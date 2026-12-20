@@ -1,0 +1,650 @@
+{
+  "demand": {
+    "actuals": [
+      {
+        "period": "2025",
+        "units": 18000,
+        "scope": "world",
+        "note": "IDC says about 18,000 humanoids shipped worldwide in 2025, up nearly 800 percent. Seen second-hand only.",
+        "source": "IDC via NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/science/humanoid-robots-idc-reports-18000-shipments-in-2025/tldr",
+        "date": "2026-01",
+        "grade": "broker"
+      },
+      {
+        "period": "2025",
+        "units": 13000,
+        "scope": "world",
+        "note": "Omdia puts 2025 world shipments at about 13,000. Chinese firms held the top five places.",
+        "source": "CNBC, citing Omdia",
+        "url": "https://www.cnbc.com/2026/06/24/morgan-stanley-china-humanoid-robot-market-forecast.html",
+        "date": "2026-06",
+        "grade": "broker"
+      },
+      {
+        "period": "2025",
+        "units": 20000,
+        "scope": "world",
+        "note": "Bank of America Institute uses a base of about 20,000 for 2025. Read from a search summary, the PDF itself could not be parsed.",
+        "source": "Bank of America Institute, Physical AI part 2",
+        "url": "https://institute.bankofamerica.com/content/dam/transformation/physical-ai-part-2.pdf",
+        "date": "2026-03",
+        "grade": "broker"
+      },
+      {
+        "period": "H1 2026",
+        "units": 19100,
+        "scope": "world",
+        "note": "Smart Analytics Global: up 272 percent on H1 2025 (about 5,100). Chinese vendors above 97 percent of units. Chinese customers above 85 percent of demand. AgiBot about 8,400, Unitree about 5,900. SAG expects close to 60,000 for the full year.",
+        "source": "Smart Analytics Global via TechNode",
+        "url": "https://technode.com/2026/08/11/chinese-makers-accounted-for-more-than-97-of-global-humanoid-robot-shipments-in-h1-2026/",
+        "date": "2026-08",
+        "grade": "broker"
+      },
+      {
+        "period": "H1 2026",
+        "units": 25000,
+        "scope": "world",
+        "note": "IDC: almost 25,000, up 432.1 percent, revenue above $740 million. Chinese vendors above 95 percent of units. Shipments inside China above 19,000, about 77.9 percent of the world total. The two shares measure different things: vendor origin versus destination.",
+        "source": "IDC (Chinese-language blog, 29 Sep 2026)",
+        "url": "https://www.idc.com/resource-center/blog/%E5%8D%8A%E5%B9%B4%E5%87%BA%E8%B4%A7-2.5-%E4%B8%87%E5%8F%B0%EF%BC%8C%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF432-1%EF%BC%9A%E5%85%A8%E7%90%83%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%95%86%E4%B8%9A/",
+        "date": "2026-09",
+        "grade": "broker"
+      },
+      {
+        "period": "H1 2026",
+        "units": 22000,
+        "scope": "world",
+        "note": "Counterpoint: more than 22,000, up nearly 300 percent. Top five vendors, all Chinese, hold 86 percent. AgiBot about 9,700, Unitree more than 7,000, Galbot more than 1,100, Leju 650.",
+        "source": "Counterpoint Research",
+        "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026",
+        "date": "2026-08",
+        "grade": "broker"
+      },
+      {
+        "period": "Q3 2026",
+        "units": 16000,
+        "scope": "world",
+        "note": "Counterpoint: more than 16,000 in the quarter. Shares: AgiBot 28.8 percent, Unitree 26.1, UBTECH 19.8, Booster 5.3, Galbot 5.0. No Western maker in the top five.",
+        "source": "Counterpoint Research",
+        "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+        "date": "2026-12",
+        "grade": "broker"
+      },
+      {
+        "period": "Q1-Q3 2026",
+        "units": 38000,
+        "scope": "world",
+        "note": "Counterpoint: year-to-date total above 38,000 after Q3. Only Counterpoint publishes a nine-month figure. IDC and SAG stop at H1.",
+        "source": "Counterpoint Research",
+        "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+        "date": "2026-12",
+        "grade": "broker"
+      }
+    ],
+    "forecasts": [
+      {
+        "year": 2026,
+        "units": 50000,
+        "scope": "world",
+        "by": "Counterpoint Research",
+        "note": "Expects more than 50,000 for full-year 2026, up 210 percent.",
+        "source": "Counterpoint Research",
+        "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026",
+        "date": "2026-08",
+        "grade": "broker"
+      },
+      {
+        "year": 2026,
+        "units": 60000,
+        "scope": "world",
+        "by": "Smart Analytics Global",
+        "note": "Says shipments will approach 60,000 in 2026, revenue about $1.6 billion.",
+        "source": "TechNode, citing SAG",
+        "url": "https://technode.com/2026/08/11/chinese-makers-accounted-for-more-than-97-of-global-humanoid-robot-shipments-in-h1-2026/",
+        "date": "2026-08",
+        "grade": "broker"
+      },
+      {
+        "year": 2026,
+        "units": 75000,
+        "scope": "world",
+        "by": "Goldman Sachs",
+        "note": "Starting point of a revised outlook. Seen via a news aggregator, not the bank report.",
+        "source": "BigGo Finance, citing Goldman Sachs",
+        "url": "https://finance.biggo.com/news/f946b229-ffdf-4471-a637-bf8798dd9aec",
+        "date": "2026-09",
+        "grade": "broker"
+      },
+      {
+        "year": 2026,
+        "units": 90000,
+        "scope": "world",
+        "by": "Bank of America",
+        "note": "Expects sales of about 90,000 in 2026. Well above the H1 trackers.",
+        "source": "Bank of America Institute, Physical AI part 2",
+        "url": "https://institute.bankofamerica.com/content/dam/transformation/physical-ai-part-2.pdf",
+        "date": "2026-03",
+        "grade": "broker"
+      },
+      {
+        "year": 2026,
+        "units": 50000,
+        "scope": "china",
+        "by": "Morgan Stanley",
+        "note": "China only, external sales only. Excludes prototypes, pre-order trials and internal use. Raised from 28,000 and, before that, 14,000 in January.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/06/24/morgan-stanley-china-humanoid-robot-market-forecast.html",
+        "date": "2026-06",
+        "grade": "broker"
+      },
+      {
+        "year": 2027,
+        "units": 76000,
+        "scope": "world",
+        "by": "Goldman Sachs",
+        "note": "Newer Physical AI report. Also 502,000 by 2032.",
+        "source": "CGTN, citing Goldman Sachs",
+        "url": "https://news.cgtn.com/news/2026-08-21/China-s-humanoid-robot-IPO-boom-draws-global-investor-interest-1PMQjrjF42I/p.html",
+        "date": "2026-08",
+        "grade": "broker"
+      },
+      {
+        "year": 2027,
+        "units": 115000,
+        "scope": "world",
+        "by": "ABI Research",
+        "note": "ABI says the market heats up in 2027 with 115,000 shipped. Chart page is partly behind a login. Possibly an older edition.",
+        "source": "ABI Research chart data",
+        "url": "https://www.abiresearch.com/news-resources/chart-data/humanoid-robot-market-size-outlook",
+        "date": "2026-01",
+        "grade": "broker"
+      },
+      {
+        "year": 2027,
+        "units": 63420,
+        "scope": "world",
+        "by": "ABI Research",
+        "note": "A different ABI page cites about 63,420 units for 2027. Conflicts with the 115,000 row. The page was not opened, only seen in a search summary, and the edition date is unknown.",
+        "source": "ABI Research blog, Robotics Research 2027",
+        "url": "https://www.abiresearch.com/blog/robotics-research-2027",
+        "date": "2026-01",
+        "grade": "broker"
+      },
+      {
+        "year": 2030,
+        "units": 195000,
+        "scope": "world",
+        "by": "ABI Research",
+        "note": "Shipments at the end of ABI's forecast window, which is about 2030. Installed base 248,000 by 2030 per a separate ABI dataset.",
+        "source": "ABI Research chart data",
+        "url": "https://www.abiresearch.com/news-resources/chart-data/humanoid-robot-market-size-outlook",
+        "date": "2026-01",
+        "grade": "broker"
+      },
+      {
+        "year": 2030,
+        "units": 446000,
+        "scope": "china",
+        "by": "Morgan Stanley",
+        "note": "China external sales only. Market value about $15 billion by 2030.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/06/24/morgan-stanley-china-humanoid-robot-market-forecast.html",
+        "date": "2026-06",
+        "grade": "broker"
+      },
+      {
+        "year": 2030,
+        "units": 750000,
+        "scope": "world",
+        "by": "IDC",
+        "note": "Above about 750,000, roughly 50 percent more than its April 2026 forecast of above 510,000.",
+        "source": "IDC H1 2026 shipments blog",
+        "url": "https://www.idc.com/resource-center/blog/%E5%8D%8A%E5%B9%B4%E5%87%BA%E8%B4%A7-2.5-%E4%B8%87%E5%8F%B0%EF%BC%8C%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF432-1%EF%BC%9A%E5%85%A8%E7%90%83%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%95%86%E4%B8%9A/",
+        "date": "2026-09",
+        "grade": "broker"
+      },
+      {
+        "year": 2030,
+        "units": 890000,
+        "scope": "world",
+        "by": "Goldman Sachs",
+        "note": "Revised up from 256,000. Also about 6.5 million by 2035. Seen via a news aggregator.",
+        "source": "BigGo Finance, citing Goldman Sachs",
+        "url": "https://finance.biggo.com/news/f946b229-ffdf-4471-a637-bf8798dd9aec",
+        "date": "2026-09",
+        "grade": "broker"
+      },
+      {
+        "year": 2030,
+        "units": 1200000,
+        "scope": "world",
+        "by": "Bank of America",
+        "note": "About 1.2 million a year in 2030 and 10 million by 2035.",
+        "source": "Bank of America Institute, Physical AI part 2",
+        "url": "https://institute.bankofamerica.com/content/dam/transformation/physical-ai-part-2.pdf",
+        "date": "2026-03",
+        "grade": "broker"
+      }
+    ],
+    "makers": [
+      {
+        "name": "AgiBot",
+        "country": "China",
+        "region": "china",
+        "shipped": "H1 2026: about 8,400 (SAG), more than 8,600 (IDC), about 9,700 (Counterpoint). 10,000th unit built 28 Mar 2026. 15,000 produced by June 2026. Q3 2026 share 28.8 percent (Counterpoint).",
+        "plan": "Expects 40,000 to 50,000 total shipments in 2026 (Shanghai government release, July 2026). Not stated whether that is capacity or shipments.",
+        "source": "Shanghai municipal government",
+        "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260709/05d456edac9b471093610ebdd5a01705.html",
+        "date": "2026-07",
+        "grade": "claim"
+      },
+      {
+        "name": "Unitree",
+        "country": "China",
+        "region": "china",
+        "shipped": "2025: more than 5,500 humanoids (prospectus, excludes wheeled dual-arm robots). H1 2026: about 5,000 (IDC), about 5,900 (SAG), more than 7,000 (Counterpoint). Q3 2026 share 26.1 percent.",
+        "plan": "Prospectus targets about 75,000 humanoids a year within five years. One report says 10,000 to 20,000 in 2026. Listing on Shanghai STAR Market, subscriptions opened 10 Aug 2026.",
+        "source": "China Daily via SSE",
+        "url": "https://english.sse.com.cn/news/newsrelease/voice/c/c_20260811_10828578.shtml",
+        "date": "2026-08",
+        "grade": "claim"
+      },
+      {
+        "name": "UBTECH",
+        "country": "China",
+        "region": "china",
+        "shipped": "More than 500 Walker S2 delivered by early Jan 2026. 1,000th Walker S2 built. Q3 2026 share 19.8 percent (Counterpoint).",
+        "plan": "Raised 2026 Walker S guidance to 5,000 units (Counterpoint, Dec 2026). Earlier stated capacity target: 5,000 in 2026 and 10,000 in 2027. Orders above 800 million yuan.",
+        "source": "Counterpoint Research Q3 2026",
+        "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+        "date": "2026-12",
+        "grade": "broker"
+      },
+      {
+        "name": "Galbot",
+        "country": "China",
+        "region": "china",
+        "shipped": "H1 2026: more than 1,100 units, about 5 percent share (Counterpoint). Q3 2026 share 5.0 percent.",
+        "plan": "No stated capacity target found.",
+        "source": "Counterpoint Research",
+        "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026",
+        "date": "2026-08",
+        "grade": "broker"
+      },
+      {
+        "name": "Leju Robotics",
+        "country": "China",
+        "region": "china",
+        "shipped": "H1 2026: 650 units, 2.9 percent share (Counterpoint).",
+        "plan": "No stated capacity target found.",
+        "source": "Counterpoint Research",
+        "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026",
+        "date": "2026-08",
+        "grade": "broker"
+      },
+      {
+        "name": "Booster Robotics",
+        "country": "China",
+        "region": "china",
+        "shipped": "No unit count found. Q3 2026 share 5.3 percent of more than 16,000 units, so roughly 850 (derived, not stated).",
+        "plan": "No stated capacity target found.",
+        "source": "Counterpoint Research Q3 2026",
+        "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+        "date": "2026-12",
+        "grade": "broker"
+      },
+      {
+        "name": "Tesla Optimus",
+        "country": "United States",
+        "region": "west",
+        "shipped": "No unit count disclosed. Early production began on a high-volume line in Fremont, listed as Early Ramp in the Q3 2026 update (21 Oct 2026). Nothing sold outside Tesla.",
+        "plan": "Fremont line is designed for 1 million robots a year, and Musk said most of the equipment has landed. He said reaching an annualised rate of 20,000 a week (as paraphrased in coverage) takes at least a year, maybe longer. Outside deliveries expected around the end of 2027. A second Optimus factory in Austin is under construction.",
+        "source": "Tesla Q3 2026 call transcript (Motley Fool) and Tesla 8-K exhibit 99.1",
+        "url": "https://www.fool.com/earnings/call-transcripts/2026/10/22/tesla-tsla-q3-2026-earnings-call-transcript/",
+        "date": "2026-10",
+        "grade": "claim"
+      },
+      {
+        "name": "Figure AI",
+        "country": "United States",
+        "region": "west",
+        "shipped": "More than 350 Figure 03 robots delivered as of 29 Apr 2026, mostly to its own fleet. Output went from one a day to one an hour. One later report says the 1,000th robot was built in July (not confirmed elsewhere). IDC reportedly credits only a few dozen to outside customers.",
+        "plan": "Secondary reports say the first BotQ line has capacity for 12,000 a year. No firm order of 100 or more confirmed. BMW scope disputed.",
+        "source": "Figure AI, Ramping Figure 03 Production",
+        "url": "https://www.figure.ai/news/ramping-figure-03-production",
+        "date": "2026-04",
+        "grade": "claim"
+      },
+      {
+        "name": "Agility Robotics",
+        "country": "United States",
+        "region": "west",
+        "shipped": "Units built or shipped not disclosed. 2025 revenue about $1.8 million. Digit v4 deployed or committed at nine customer sites.",
+        "plan": "RoboFab designed for up to 10,000 a year, with a warning it may not be reached. Reported order book above $300 million, including a contract for 1,000 Digit v5 on a three-year robots-as-a-service term. Digit v5 rollout to partners in H1 2027, general availability end of 2027. Going public via SPAC with Churchill Capital XI.",
+        "source": "SEC Form 425, Churchill Capital Corp XI",
+        "url": "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026112499/ea0309659-425_churchill11.htm",
+        "date": "2026-07",
+        "grade": "primary"
+      },
+      {
+        "name": "Apptronik",
+        "country": "United States",
+        "region": "west",
+        "shipped": "No 2026 volume published. Apollo in pilots at Mercedes-Benz, GXO and Jabil.",
+        "plan": "Jabil is the contract manufacturer. No capacity or firm order of 100 or more found.",
+        "source": "RoboZaps Apptronik review",
+        "url": "https://blog.robozaps.com/b/apptronik-apollo-review",
+        "date": "2026-06",
+        "grade": "trade"
+      },
+      {
+        "name": "1X Technologies",
+        "country": "United States",
+        "region": "west",
+        "shipped": "Hayward factory opened 30 Apr 2026. Early output goes to internal R&D and home testing. No confirmed customer delivery found as of today.",
+        "plan": "Factory capacity of 10,000 NEO a year. First customer shipments planned for 2026. EQT partnership for up to 10,000 NEOs to portfolio companies over 2026 to 2030. Claims first-year capacity sold out.",
+        "source": "1X press release via GlobeNewswire",
+        "url": "https://www.globenewswire.com/news-release/2026/04/30/3285118/0/en/1X-Opens-NEO-Factory.html",
+        "date": "2026-04",
+        "grade": "claim"
+      },
+      {
+        "name": "Boston Dynamics (Atlas)",
+        "country": "United States",
+        "region": "west",
+        "shipped": "Atlas production began after CES 2026. All 2026 units reported committed to Hyundai's RMAC and Google DeepMind. No unit count found.",
+        "plan": "Hyundai plans about 25,000 Atlas in its plants from 2028. Selected suppliers asked to prepare purchase orders covering 10,000 units (27 Oct 2026). Supply chain mostly Korean.",
+        "source": "KED Global",
+        "url": "https://www.kedglobal.com/robotics/newsView/ked202610270008",
+        "date": "2026-10",
+        "grade": "trade"
+      },
+      {
+        "name": "Neura Robotics",
+        "country": "Germany",
+        "region": "west",
+        "shipped": "No confirmed delivery count. Gen 3.5 deliveries reported for late 2026, with conflicting dates.",
+        "plan": "Reported plan to build 6,000 humanoids in 2026. Seen via a search summary only, so treat as a target.",
+        "source": "eWeek",
+        "url": "https://www.eweek.com/news/neura-robotics-funding-humanoid-robots-emea-germany/",
+        "date": "2026-06",
+        "grade": "trade"
+      },
+      {
+        "name": "Humanoid (UK)",
+        "country": "United Kingdom",
+        "region": "west",
+        "shipped": "HMND 01 Alpha in early-access pilots, for example at Siemens Erlangen. No delivered unit count found.",
+        "plan": "Bosch signed in May 2026 to help build HMND 01 for Europe. Plan to deploy thousands of wheeled robots at Schaeffler from late 2026. Beta robots from Q4 2026. No firm order count verified.",
+        "source": "eWeek, Humanoid and Bosch",
+        "url": "https://eweek.com/news/humanoid-bosch-warehouse-robots-production",
+        "date": "2026-05",
+        "grade": "trade"
+      }
+    ],
+    "summary": "About 19,000 to 25,000 humanoids shipped in the first half of 2026, depending on the tracker, and Counterpoint counts over 38,000 for nine months. Chinese vendors built 95 to 97 percent of them. AgiBot and Unitree lead. Western makers ship in the hundreds at most: Figure reports over 350 by April, and Tesla gives no count. For 2027, Goldman Sachs says 76,000 and ABI Research 115,000."
+  },
+  "triggers": [
+    {
+      "date": "2025-04",
+      "status": "past",
+      "title": "China starts licensing seven medium and heavy rare earths and magnets",
+      "why": "Announcement 18 put licences on samarium, terbium, dysprosium and others, including magnet materials. It was never suspended and still applies. Licence delays hit magnet supply for actuators.",
+      "parts": [
+        "magnets"
+      ],
+      "source": "Thomson Reuters OneSource, 9 Nov 2026 note",
+      "url": "https://www.thomsonreuters.com/en-us/help/onesource-global-trade/regulatory-insights/2026/november-9th/china-extends-rare-earth-export-controls-2027",
+      "grade": "trade"
+    },
+    {
+      "date": "2025-10-09",
+      "status": "past",
+      "title": "China adds extraterritorial rare earth rules and a 0.1 percent content test",
+      "why": "Announcements 61 and 62 would cover foreign-made goods with Chinese rare earth content above 0.1 percent by value, plus processing technology. That would reach magnet and motor makers outside China.",
+      "parts": [
+        "magnets"
+      ],
+      "source": "CSET Georgetown translation of MOFCOM Notice 2025/61",
+      "url": "https://cset.georgetown.edu/publication/mofcom-notice-2025-61/",
+      "grade": "primary"
+    },
+    {
+      "date": "2025-11",
+      "status": "past",
+      "title": "China suspends the October 2025 package until 10 November 2026",
+      "why": "After the 30 October 2025 Trump-Xi meeting, China paused the October measures but kept the April licences. The pause removed the sharpest threat to magnet supply for a year.",
+      "parts": [
+        "magnets"
+      ],
+      "source": "Pillsbury",
+      "url": "https://pillsburylaw.com/en/news-and-insights/china-suspends-export-controls-certain-critical-minerals-related-items.html",
+      "grade": "trade"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "past",
+      "title": "China extends the suspension to 10 January 2027, not longer",
+      "why": "MOFCOM and customs paused six October 2025 measures from 11 Nov 2026 to 10 Jan 2027. Sources saying 10 November 2026 refer to the old expiry. The pause is short, so supply risk returns in weeks.",
+      "parts": [
+        "magnets"
+      ],
+      "source": "Thomson Reuters OneSource, 9 Nov 2026 note",
+      "url": "https://www.thomsonreuters.com/en-us/help/onesource-global-trade/regulatory-insights/2026/november-9th/china-extends-rare-earth-export-controls-2027",
+      "grade": "trade"
+    },
+    {
+      "date": "2027-01-10",
+      "status": "upcoming",
+      "title": "China's rare earth suspension and 24 percent tariff pause expire",
+      "why": "No extension was confirmed as of 20 Dec 2026. Trump said at the G20 that the truce would be extended, but China had not confirmed. If it lapses, the 0.1 percent rule returns for magnets and motors.",
+      "parts": [
+        "magnets"
+      ],
+      "source": "FXStreet, 20 Dec 2026",
+      "url": "https://fxstreet.com/analysis/summit-season-ends-with-thin-paper-and-thick-risk-202612201830",
+      "grade": "trade"
+    },
+    {
+      "date": "2026-03-26",
+      "status": "past",
+      "title": "Cotton and Schumer introduce the American Security Robotics Act",
+      "why": "The bill would bar federal agencies from buying or running ground robots, humanoids included, linked to adversary governments. It is a federal-use ban, so it limits Chinese humanoids and parts in government supply chains. Still a bill.",
+      "parts": [
+        "hands",
+        "reducers",
+        "compute"
+      ],
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/tech/us-targets-chinese-robots-over-security-fears.amp",
+      "grade": "trade"
+    },
+    {
+      "date": "2026-07-22",
+      "status": "past",
+      "title": "House passes FY2027 NDAA with a ban on Pentagon use of adversary-linked humanoids",
+      "why": "The House text bars the Defense Department from obtaining humanoids made in China or using Chinese firmware or AI. The Senate counterpart is framed around unmanned ground vehicles. Final text not agreed as of the last report found.",
+      "parts": [
+        "hands",
+        "reducers",
+        "compute"
+      ],
+      "source": "Lexology, Mapping China in the FY2027 NDAA",
+      "url": "https://www.lexology.com/library/detail.aspx?g=23b0597d-a97d-48eb-b5dc-e431a0e9912e",
+      "grade": "trade"
+    },
+    {
+      "date": "2026-07-28",
+      "status": "past",
+      "title": "FCC puts foreign-made advanced robots on its Covered List",
+      "why": "This is an FCC action on a White House national security determination, not an executive order. New foreign-made humanoid and quadruped models cannot get FCC authorisation without Department of War conditional approval. Models already authorised stay legal.",
+      "parts": [
+        "reducers",
+        "roller-screws",
+        "magnets",
+        "hands",
+        "compute",
+        "ft-sensors"
+      ],
+      "source": "FCC fact sheet (DOC-423682A1) and Legal 500 summary of Public Notice DA 26-786",
+      "url": "https://docs.fcc.gov/public/attachments/DOC-423682A1.pdf",
+      "grade": "primary"
+    },
+    {
+      "date": "2026-10-28",
+      "status": "past",
+      "title": "Presidential proclamation on robotics imports orders talks, no tariffs yet",
+      "why": "Section 232 proclamation finds robotics, industrial machinery and their parts a national security threat. It orders negotiations and keeps tariffs, quotas and fees as later options. Parts tariffs could follow if talks fail.",
+      "parts": [
+        "reducers",
+        "roller-screws",
+        "magnets",
+        "hands",
+        "compute",
+        "ft-sensors"
+      ],
+      "source": "White House, Adjusting Imports of Robotics, Industrial Machinery, and Their Parts and Components",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/10/adjusting-imports-of-robotics-industrial-machinery-and-their-parts-and-components-into-the-united-states/",
+      "grade": "primary"
+    },
+    {
+      "date": "2027-04",
+      "status": "upcoming",
+      "title": "Section 232 robotics negotiation update due, about 26 April 2027",
+      "why": "Commerce and USTR must report within 180 days. A weak outcome could lead to a second proclamation with tariffs on robot parts.",
+      "parts": [
+        "reducers",
+        "roller-screws",
+        "magnets",
+        "hands",
+        "compute",
+        "ft-sensors"
+      ],
+      "source": "White House proclamation, 28 Oct 2026",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/10/adjusting-imports-of-robotics-industrial-machinery-and-their-parts-and-components-into-the-united-states/",
+      "grade": "primary"
+    },
+    {
+      "date": "2028-01-01",
+      "status": "upcoming",
+      "title": "Deadline for foreign robot makers to apply for FCC conditional approval",
+      "why": "Applications must include a bill of materials, sole-source suppliers and a US onshoring plan. This forces foreign makers to map and shift their parts supply. Authorised devices keep software updates until at least 1 Jan 2029.",
+      "parts": [
+        "reducers",
+        "roller-screws",
+        "magnets",
+        "hands",
+        "compute",
+        "ft-sensors"
+      ],
+      "source": "Legal 500, FCC Adds Advanced Robotic Devices To The Covered List",
+      "url": "https://www.legal500.com/intelligence/united-states/media-telecoms-it-entertainment/fcc-adds-advanced-robotic-devices-to-the-covered-list",
+      "grade": "trade"
+    },
+    {
+      "date": "2026-02",
+      "status": "past",
+      "title": "MP Materials picks Northlake, Texas for its 10X magnet plant, targeting 2028",
+      "why": "A $1.25 billion campus adds about 10,000 tonnes a year of NdFeB magnet capacity, with the Defense Department buying all output. It is the main non-Chinese magnet capacity plan, but it lands in 2028.",
+      "parts": [
+        "magnets"
+      ],
+      "source": "MP Materials press release via Business Wire",
+      "url": "https://www.businesswire.com/news/home/20260226050358/en",
+      "grade": "claim"
+    },
+    {
+      "date": "2028",
+      "status": "upcoming",
+      "title": "MP Materials 10X magnet campus due to be up and running",
+      "why": "Date comes from secondary coverage of the company plan. Until then Western humanoid makers rely on Chinese magnets or small Western output.",
+      "parts": [
+        "magnets"
+      ],
+      "source": "Yahoo Finance, MP Materials executives",
+      "url": "https://finance.yahoo.com/news/mp-materials-execs-share-next-133755038.html",
+      "grade": "claim"
+    },
+    {
+      "date": "2027",
+      "status": "upcoming",
+      "title": "Schaeffler plans mass production of formed strain wave gearboxes in Germany",
+      "why": "Validation tests finished in 2026. Schaeffler claims over 25 percent lower component cost. No customer, capacity or independent test data disclosed. A possible non-Chinese source of reducers.",
+      "parts": [
+        "reducers"
+      ],
+      "source": "The Robot Report",
+      "url": "https://www.therobotreport.com/schaeffler-plans-to-mass-manufacture-gearboxes-for-humanoids-in-2027/",
+      "grade": "claim"
+    },
+    {
+      "date": "2026",
+      "status": "upcoming",
+      "title": "Beite plans Kunshan planetary roller screw base to start in 2026",
+      "why": "One blog citing Hualong Securities says about 2.6 million sets a year at Kunshan and 800,000 in Thailand. No confirmation that Kunshan has started, and no named humanoid customer.",
+      "parts": [
+        "roller-screws"
+      ],
+      "source": "Optimusk blog, Beite Technology",
+      "url": "https://optimusk.blog/blog/beite-technology-stock/",
+      "grade": "trade"
+    },
+    {
+      "date": "2027",
+      "status": "upcoming",
+      "title": "Leaderdrive capacity seen above 2 million reducers a year in 2027",
+      "why": "Deutsche Bank expects over 1 million in 2026 and over 2 million annualised in 2027, close to Harmonic Drive Systems at about 2.2 million. Leaderdrive built 433,655 in 2025. Eases harmonic reducer supply, mostly for Chinese makers.",
+      "parts": [
+        "reducers"
+      ],
+      "source": "Deutsche Bank note via Fxbaogao",
+      "url": "https://www.fxbaogao.com/detail/5526721",
+      "grade": "broker"
+    },
+    {
+      "date": "2026-10-21",
+      "status": "past",
+      "title": "Tesla starts early Optimus production on a Fremont line built for 1 million a year",
+      "why": "Tesla says it must build a large global supply chain. Hands are among the hardest parts, with bespoke gears still in development. Demand from Tesla could be the biggest single pull on Western actuator parts.",
+      "parts": [
+        "hands",
+        "reducers",
+        "roller-screws",
+        "magnets"
+      ],
+      "source": "Tesla Form 8-K, exhibit 99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm",
+      "grade": "primary"
+    },
+    {
+      "date": "2027-12",
+      "status": "upcoming",
+      "title": "Tesla expects first Optimus deliveries to outside companies around end of 2027",
+      "why": "Musk said issues should be solved around the end of next year, and that 20,000 a week needs at least a year of ramp. This is a company claim and dates have slipped before.",
+      "parts": [
+        "hands",
+        "reducers",
+        "roller-screws",
+        "magnets"
+      ],
+      "source": "Tesla Q3 2026 call transcript (Motley Fool)",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/22/tesla-tsla-q3-2026-earnings-call-transcript/",
+      "grade": "claim"
+    },
+    {
+      "date": "2026-12-29",
+      "status": "upcoming",
+      "title": "China puts high-torque robot joints under export licence",
+      "why": "Announcement 63 of 30 November adds some legged robots, joints above 200 N·m, and legged-robot software to China's dual-use list. Western makers who buy Chinese joints will need the exporter to hold a licence. Two-legged robots sold alone are reported as excluded.",
+      "parts": [
+        "reducers",
+        "roller-screws",
+        "hands"
+      ],
+      "source": "Robotics and Automation News",
+      "url": "https://roboticsandautomationnews.com/2026/12/17/china-to-impose-export-controls-on-certain-legged-robot-items/108840/",
+      "grade": "trade"
+    }
+  ]
+}

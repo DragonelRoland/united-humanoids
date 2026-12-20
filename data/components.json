@@ -1,0 +1,2072 @@
+{
+  "updated": "2026-12-20",
+  "stage": "",
+  "lens": "Western supply: parts a robot maker in the US or Europe can buy without relying on a Chinese supplier. China is shown as the comparison.",
+  "grades": {
+    "primary": "Company filing or investor slides",
+    "broker": "Broker estimate, quoted second-hand",
+    "trade": "Trade site or newsletter",
+    "claim": "A company's own claim in the press"
+  },
+  "statuses": {
+    "crunch": "Shortage now",
+    "tightening": "Tightening",
+    "no_crunch_yet": "No shortage yet",
+    "no_crunch_expected": "No shortage expected",
+    "not_researched": "Not yet researched"
+  },
+  "components": [
+    {
+      "id": "hands",
+      "name": "Dexterous hands",
+      "status": "tightening",
+      "one_line": "Hands are limited by design and hand assembly more than by bought-in parts. Western hand supply is tiny, and China makes most hands.",
+      "what": "The robot hand with fingers, small motors, tiny screws or tendons, and touch sensors. It is the hardest part of a humanoid to build in volume, because it packs about 20 drives into the space of a human hand.",
+      "per_robot_note": "Two hands per robot. Tesla's next Optimus hand has 22 degrees of freedom, about 17 motors and 94 touch points per hand (Guolian Minsheng, via a March 2026 report). A 22-degree hand typically uses 16 to 20 coreless motors, each 6 to 8 mm wide.",
+      "verdict": "The limit today is the hand maker's own design and assembly, not a shortage of bought-in parts. Tesla said in October 2026 that hands are its main remaining problem and pushed outside Optimus sales to late 2027. Western makers with published hands (Tactilia, Shadow, Tesollo, Psyonic) sell in the hundreds or low thousands, at $7,000 to $70,000 or more per hand. China's two largest hand makers alone build roughly 5,000 hands a month. Supply for Western buyers runs short at a few thousand robots a year. The biggest open risk is miniature motors, where a few firms (Maxon, Faulhaber) publish no capacity.",
+      "thesis_note": "The thesis fits partly. China has hand capacity well ahead of demand and prices are falling fast, so there is no global shortage. But Western hand makers are small and unproven at volume, and Western buyers who avoid Chinese hands would face a real gap. The sharper limit for Tesla is its own design and assembly, which contradicts a pure parts-shortage story.",
+      "changes_verdict": [
+        "Tactilia, Shadow or Tesollo publishes a firm order or monthly output above 1,000 hands.",
+        "Tesla says the hand design is frozen and starts automated hand assembly.",
+        "Maxon or Faulhaber quotes lead times above six months for 6 to 8 mm coreless motors.",
+        "The US or EU limits imports of Chinese hands or micro actuators, or China limits their export."
+      ],
+      "supply_math": {
+        "unit": "hands",
+        "per_robot": 2,
+        "today_units": 60000,
+        "today_label": "today's Chinese capacity (no non-Chinese figure exists)",
+        "today_note": "Linkerbot reportedly builds about 5,000 hands a month across five factories. Inspire and others add more. No Western maker publishes monthly output.",
+        "today_source": "China Robotics Insider",
+        "today_url": "https://www.robotichina.com/china-dexterous-hand-suppliers.html",
+        "today_date": "2026-09",
+        "today_grade": "trade",
+        "announced_units": 200000,
+        "announced_label": "if Inspire and Linkerbot hit their 2026 targets",
+        "announced_note": "Inspire targets 50,000 to 100,000 hands in 2026 (China Robotics Insider). Linkerbot targets 50,000 to 100,000 deliveries (China Humanoid Robotics Tracker). Upper ends added.",
+        "assumption_note": "Assumes 2 hands per robot and that every hand goes to a humanoid, which overstates supply; many go to research and industrial grippers. Western capacity is far below this."
+      },
+      "suppliers": [
+        {
+          "name": "Tactilia Robotics (ex-Schunk)",
+          "country": "Germany",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "Schunk spun out its humanoid hand unit in January 2026 and renamed it on 18 November 2026. No price, volume or delivery date; sales planned for spring 2027. Partners include DLR and Bosch.",
+          "source": "i-SCOOP",
+          "url": "https://www.i-scoop.eu/tactilia-robot-hand/",
+          "date": "2026-12",
+          "grade": "trade"
+        },
+        {
+          "name": "Shadow Robot",
+          "country": "UK",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "Research-grade hands. A 2026 market report lists $70,000; Shadow's own post gives about 110,000 euros for a full system with support. Lead times only quoted per order.",
+          "source": "Shadow Robot",
+          "url": "https://shadowrobot.com/how-much-does-a-robot-hand-cost/",
+          "date": "2026",
+          "grade": "claim"
+        },
+        {
+          "name": "Tesollo",
+          "country": "South Korea",
+          "region": "west",
+          "capacity": "Over 1,000 cumulative hands and grippers by end 2026",
+          "note": "Company expects this on its current sales trend. Expanded its production site in 2026. Investors include HL Mando and Daesung Hi-Tech; IPO being prepared. Makes its own actuator.",
+          "source": "Robotics and Automation News",
+          "url": "https://roboticsandautomationnews.com/2026/10/19/tesollo-robotic-hand-sales-set-to-surpass-1000-units-in-2026/106066/",
+          "date": "2026-10",
+          "grade": "claim"
+        },
+        {
+          "name": "Psyonic",
+          "country": "US",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "Ability Hand, listed at about $17,500 to $20,000 in reseller listings. No volume figures found.",
+          "source": "Robo2u hands leaderboard",
+          "url": "https://data.robo2u.com/hands",
+          "date": "2026",
+          "grade": "trade"
+        },
+        {
+          "name": "maxon",
+          "country": "Switzerland",
+          "region": "west",
+          "capacity": "Company says tens of thousands of robot drive systems a year",
+          "note": "Leading maker of small coreless motors. Documented in Reachy 2. No confirmed humanoid supply deal. Coreless motors cost about $50 to $80 each.",
+          "source": "maxon robotics page",
+          "url": "https://www.maxongroup.com/en-us/market-solutions/mobility-solutions/robotics",
+          "date": "2026",
+          "grade": "claim"
+        },
+        {
+          "name": "Faulhaber",
+          "country": "Germany",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "Named with maxon as the benchmark for coreless motors. No capacity or humanoid customer found.",
+          "source": "36Kr Europe",
+          "url": "https://eu.36kr.com/en/p/3864146944414980",
+          "date": "2026-06",
+          "grade": "trade"
+        },
+        {
+          "name": "AMETEK",
+          "country": "US",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "Ranked among the top three coreless motor makers worldwide by one Chinese report. Not confirmed for Optimus.",
+          "source": "36Kr Europe",
+          "url": "https://eu.36kr.com/en/p/3780414717129481",
+          "date": "2026-04",
+          "grade": "trade"
+        },
+        {
+          "name": "Inspire Robots",
+          "country": "China",
+          "region": "china",
+          "capacity": "About 10,000 hands in 2025; target 50,000 to 100,000 in 2026",
+          "note": "Customers reported to include Agility Robotics and NEURA, so some Western robot makers already buy Chinese hands.",
+          "source": "China Robotics Insider",
+          "url": "https://www.robotichina.com/china-dexterous-hand-suppliers.html",
+          "date": "2026-09",
+          "grade": "trade"
+        },
+        {
+          "name": "Linkerbot",
+          "country": "China",
+          "region": "china",
+          "capacity": "About 5,000 hands a month",
+          "note": "10,000 cumulative by December 2025. Only maker above 1,000 high-degree hands a month. O6 hand priced at 6,666 yuan.",
+          "source": "China Robotics Insider",
+          "url": "https://www.robotichina.com/china-dexterous-hand-suppliers.html",
+          "date": "2026-09",
+          "grade": "trade"
+        },
+        {
+          "name": "Zhaowei Machinery and Electronics",
+          "country": "China",
+          "region": "china",
+          "capacity": "Not published",
+          "note": "Sells hand drive modules that combine micro motor, gearbox and lead screw. Reported Optimus link is unconfirmed.",
+          "source": "36Kr Europe",
+          "url": "https://eu.36kr.com/en/p/3780414717129481",
+          "date": "2026-04",
+          "grade": "trade"
+        },
+        {
+          "name": "Moons'",
+          "country": "China",
+          "region": "china",
+          "capacity": "Not published",
+          "note": "Coreless motors at 1,200 to 2,300 yuan each, against 4,000 yuan and up for foreign ones. Reported 35% share of Chinese hand motors.",
+          "source": "China Humanoid Robotics Tracker",
+          "url": "https://robotics.techbuzzchina.com/reports/robot-hands-china.html",
+          "date": "2026-03",
+          "grade": "trade"
+        },
+        {
+          "name": "PaXini",
+          "country": "China",
+          "region": "china",
+          "capacity": "Not published",
+          "note": "Touch-sensor specialist. Its DexH13 hand has about 1,140 touch units. Backed by BYD and JD.com.",
+          "source": "China Robotics Insider",
+          "url": "https://www.robotichina.com/china-dexterous-hand-suppliers.html",
+          "date": "2026-09",
+          "grade": "trade"
+        }
+      ],
+      "observations": [
+        {
+          "date": "2026-10",
+          "metric": "Demand",
+          "region": "west",
+          "value": "Tesla pushes outside Optimus deliveries to about end 2027",
+          "note": "Musk said the hand, especially the fingers, is the main remaining difficulty; fingers must be soft but survive wear. Production line is built for 1 million a year but 20,000 a week needs at least a year more.",
+          "source": "Tesla Q3 2026 call transcript (Investing.com)",
+          "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-tesla-beats-q3-2026-estimates-as-stock-slips-after-hours-93CH-4964365",
+          "grade": "primary"
+        },
+        {
+          "date": "2026-10",
+          "metric": "Demand",
+          "region": "west",
+          "value": "Tesla builds robots without finished hands",
+          "note": "Musk said Tesla is building robots before the hand design is final. Engineering lead said custom load-bearing gears still raise reliability questions.",
+          "source": "Tesla Q3 2026 call transcript (Investing.com)",
+          "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-tesla-beats-q3-2026-estimates-as-stock-slips-after-hours-93CH-4964365",
+          "grade": "primary"
+        },
+        {
+          "date": "2026-09",
+          "metric": "Yield",
+          "region": "west",
+          "value": "Over 100 small parts in hand and forearm, assembled by hand",
+          "note": "Reported by The Information via Electrek; touch sensors had reliability issues. The 'over 100 screws' lead we had is a parts count in this source.",
+          "source": "Electrek",
+          "url": "https://electrek.co/2026/10/22/tesla-optimus-delivery-late-2027-hands-ai-problems/",
+          "grade": "trade"
+        },
+        {
+          "date": "2025-09",
+          "metric": "Yield",
+          "region": "west",
+          "value": "About 500 hours failure-free, against 2,000 hours industrial standard",
+          "note": "Supply chain reports on the Optimus hand, as relayed by RobotToday.",
+          "source": "RobotToday",
+          "url": "https://robottoday.com/article/tesla-s-optimus-hand-undergoes-redesign-gen-3-robot-may-adopt-gearbox-lead-screw-and-tendon-drive",
+          "grade": "trade"
+        },
+        {
+          "date": "2025",
+          "metric": "Share of cost",
+          "region": "west",
+          "value": "About 17% of Optimus parts cost",
+          "note": "Morgan Stanley estimate, quoted second-hand. Other sources give 10 to 20%, up to 30%.",
+          "source": "36Kr Europe",
+          "url": "https://eu.36kr.com/en/p/3864146944414980",
+          "grade": "broker"
+        },
+        {
+          "date": "2026-06",
+          "metric": "Capacity",
+          "region": "china",
+          "value": "China sold about 19,200 hands in 2025; forecast 70,200 in 2026",
+          "note": "GGII figures. They are sales, not production, despite a headline implying production.",
+          "source": "ITES China",
+          "url": "https://global.iteschina.com/en/news/details/2994/dexterous-hands-70-000-units-of-annual-demand-fewer-than-20-000-in-production-industry-chain-observation",
+          "grade": "broker"
+        },
+        {
+          "date": "2026-09",
+          "metric": "Capacity",
+          "region": "china",
+          "value": "Linkerbot about 5,000 hands a month",
+          "note": "Across five factories.",
+          "source": "China Robotics Insider",
+          "url": "https://www.robotichina.com/china-dexterous-hand-suppliers.html",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-03",
+          "metric": "Price",
+          "region": "china",
+          "value": "6,666 yuan (about $920) for a six-degree hand",
+          "note": "Linkerbot O6. Foreign comparable hands quoted at 150,000 to 220,000 dollars.",
+          "source": "China Humanoid Robotics Tracker",
+          "url": "https://robotics.techbuzzchina.com/reports/robot-hands-china.html",
+          "grade": "trade"
+        },
+        {
+          "date": "2026",
+          "metric": "Price",
+          "region": "west",
+          "value": "$17,500 to $70,000 per hand; Sharpa about $50,000",
+          "note": "Reseller and market-report listings, unofficial. Tactilia has published no price.",
+          "source": "Robo2u leaderboard",
+          "url": "https://data.robo2u.com/hands",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-06",
+          "metric": "Price",
+          "region": "west",
+          "value": "$50 to $80 per imported coreless motor",
+          "note": "Domestic Chinese versions at 30 to 40% of that. Each 22-degree hand needs 16 to 20 motors.",
+          "source": "36Kr Europe",
+          "url": "https://eu.36kr.com/en/p/3864146944414980",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-06",
+          "metric": "Import share",
+          "region": "china",
+          "value": "Domestic share of hand coreless motors 30 to 40% in 2025",
+          "note": "High-end motors and control chips need 3 to 5 years to substitute. Touch sensors wear out after 1 million touches; volume needs 5 million.",
+          "source": "36Kr Europe",
+          "url": "https://eu.36kr.com/en/p/3864146944414980",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-09",
+          "metric": "Market share",
+          "region": "china",
+          "value": "Agility Robotics and NEURA reported as Inspire customers",
+          "note": "Shows Western humanoid makers already buy Chinese hands. No export volumes found.",
+          "source": "China Robotics Insider",
+          "url": "https://www.robotichina.com/china-dexterous-hand-suppliers.html",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-08",
+          "metric": "Yield",
+          "region": "china",
+          "value": "Yields can swing widely; micro screws down to 1.4 mm and gears under 1 mm module",
+          "note": "No yield percentages published anywhere we found.",
+          "source": "ITES China",
+          "url": "https://global.iteschina.com/en/news/details/2994/dexterous-hands-70-000-units-of-annual-demand-fewer-than-20-000-in-production-industry-chain-observation",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-12",
+          "metric": "Lead time",
+          "region": "west",
+          "value": "Tactilia: sales planned spring 2027, no firm schedule",
+          "note": "No Western maker publishes a lead time for hands.",
+          "source": "i-SCOOP",
+          "url": "https://www.i-scoop.eu/tactilia-robot-hand/",
+          "grade": "trade"
+        }
+      ],
+      "conflicts": [
+        "Tesla hand complexity: some reports say over 100 screws. The one source found (Electrek, citing The Information) says over 100 small parts.",
+        "Optimus hand drive: 22 degrees of freedom and 17 motors (Guolian Minsheng) against 13 to 17 miniature ball screw sets (RobotToday, speculation). The 44 lead screws from Guojin Securities was not found on any page we could open.",
+        "Hand share of robot cost: 17% (Morgan Stanley), 10 to 20% (several), over 30% (RobotToday).",
+        "Hand prices: Chinese 6-degree hands at 6,000 to 8,000 yuan in some reports, 6,666 yuan from Linkerbot; Western hands $17,500 to $70,000, Tesollo $21,000 on one list but 'quote only' on another; Shadow $70,000 or 110,000 euros.",
+        "Chinese hand output: 19,200 sold in 2025 (GGII) against Inspire 10,000 plus Unitree 5,000 plus AgiBot 5,000 plus Linkerbot 10,000 cumulative, which adds to more than that total.",
+        "Hand degrees of freedom 21 vs 22 for comparable hands across sources."
+      ],
+      "open_questions": [
+        "No Western hand maker publishes capacity, yield or lead time.",
+        "Wonik Robotics, Sanctuary AI and Sharpa volumes were not found.",
+        "Maxon and Faulhaber capacity and lead times are not published, and no confirmed Optimus or Figure supply link.",
+        "The Guojin Securities 44-screw figure could not be verified.",
+        "How many Western humanoid makers buy Chinese hands, and in what numbers, is unknown beyond Agility and NEURA reports.",
+        "Whether Tesla's hand limit is assembly yield or bought-in micro screws is not stated; Tesla gave no numbers.",
+        "Exact current Tesla supplier for micro lead screws; Chinese names are reports, not confirmations."
+      ],
+      "tickers": [
+        {
+          "symbol": "AME",
+          "name": "AMETEK",
+          "region": "west"
+        },
+        {
+          "symbol": "003021.SZ",
+          "name": "Zhaowei Machinery and Electronics",
+          "region": "china"
+        },
+        {
+          "symbol": "603728.SS",
+          "name": "Moons' Electric",
+          "region": "china"
+        },
+        {
+          "symbol": "601689.SS",
+          "name": "Tuopu Group",
+          "region": "china"
+        }
+      ]
+    },
+    {
+      "id": "magnets",
+      "name": "Rare-earth magnets",
+      "status": "tightening",
+      "one_line": "Not a volume shortage. A licensing risk: China controls heavy rare earths, and outside China they cost several times more.",
+      "what": "Strong permanent magnets made from neodymium, iron and boron, sitting inside every joint motor. Dysprosium and terbium are added so the magnet keeps its strength when the motor gets hot.",
+      "per_robot_note": "Published estimates run from 0.7 to 4.5 kg per humanoid; the most cited range is 2 to 4.5 kg (35 to 79 g of dysprosium). MP Materials' chief executive used 3 to 5 kg. No maker has published a figure for Optimus.",
+      "verdict": "Volume is not the limit. At 150,000 robots a year and 3.5 kg each, robots need about 525 tonnes. Non-Chinese plants have roughly 13,000 to 15,000 tonnes of nameplate capacity, but most is committed to cars and defence, and real output is lower. The risk is licensing: China's April 2025 licence rule on dysprosium and terbium is still in force, and the wider October 2025 package is only paused until 10 January 2027. Non-Chinese heavy rare earths cost several times the Chinese price.",
+      "thesis_note": "The thesis fits well. China has large magnet capacity (JL Mag alone reports 38,000 tonnes a year) and its own exports to the EU and US were steady in 2026. The squeeze falls on Western buyers who need non-Chinese material, because heavy rare earths outside China are scarce and priced at a large premium. The weak point is that many Western magnet plants still depend on Chinese feedstock.",
+      "changes_verdict": [
+        "China lets the October 2025 package come back into force after 10 January 2027, or adds magnets and dysprosium or terbium to a stricter licence regime.",
+        "A Western robot maker reports a production delay caused by magnet licences, as Tesla did in April 2025.",
+        "MP Materials, USA Rare Earth or Noveon publish monthly magnet tonnage showing output above 3,000 tonnes a year outside China.",
+        "Dysprosium and terbium prices outside China fall back toward Chinese levels, or Western makers report secured non-Chinese heavy rare earth supply."
+      ],
+      "supply_math": {
+        "unit": "tonnes of magnet",
+        "per_robot": 0.0035,
+        "today_units": 13000,
+        "today_label": "today's non-Chinese sintered capacity (nameplate, low end)",
+        "today_note": "SMM puts operating non-Chinese nameplate at 13,000 to 15,000 tonnes a year. Effective output is lower. 13,000 tonnes equals about 3.7 million robots if every tonne went to robots, which it will not.",
+        "today_source": "Shanghai Metals Market (SMM), non-China sintered NdFeB capacity map",
+        "today_url": "https://news.metal.com/newscontent/104137370-smm-analysis-non-china-sintered-ndfeb-capacity-map-tiered-realization-of-western-magnetic-material-supply-from-estonias-start-of-production",
+        "today_date": "2026-09",
+        "today_grade": "trade",
+        "announced_units": 35000,
+        "announced_label": "non-Chinese capacity if current projects are built, around 2028 to 2030",
+        "announced_note": "SMM adds 20,000 to 25,000 tonnes under construction to the 13,000 to 15,000 operating. Another analysis gives 25,000 to 35,000 tonnes ex-China through 2028. Dates for most projects are missing.",
+        "assumption_note": "Assumes 3.5 kg of magnet per robot. At 2 kg a robot, capacity covers 75% more robots; at 4.5 kg, 22% fewer. Nameplate overstates what is usable: car-grade approval and heavy rare earth supply cut effective output."
+      },
+      "suppliers": [
+        {
+          "name": "Shin-Etsu Chemical",
+          "country": "Japan, Vietnam",
+          "region": "west",
+          "capacity": "2,200 tonnes a year in Vietnam (2026); about 3,400 with Japan, estimate",
+          "note": "Largest established non-Chinese maker. Capacity figure is SMM's, not a company filing.",
+          "source": "SMM, non-China capacity map",
+          "url": "https://news.metal.com/newscontent/104137370-smm-analysis-non-china-sintered-ndfeb-capacity-map-tiered-realization-of-western-magnetic-material-supply-from-estonias-start-of-production",
+          "date": "2026-09",
+          "grade": "trade"
+        },
+        {
+          "name": "Proterial (formerly Hitachi Metals)",
+          "country": "Japan",
+          "region": "west",
+          "capacity": "2,500 to 3,000 tonnes a year (2026), estimate",
+          "note": "A 1,200 tonne plant in India is planned, no date.",
+          "source": "SMM, non-China capacity map",
+          "url": "https://news.metal.com/newscontent/104137370-smm-analysis-non-china-sintered-ndfeb-capacity-map-tiered-realization-of-western-magnetic-material-supply-from-estonias-start-of-production",
+          "date": "2026-09",
+          "grade": "trade"
+        },
+        {
+          "name": "eVAC Magnetics (Vacuumschmelze)",
+          "country": "Germany, US (South Carolina)",
+          "region": "west",
+          "capacity": "2,000 tonnes a year nameplate at Sumter (2026), room for 4,000",
+          "note": "Commercial production since 2025, opening ceremony in July 2026. Energy Fuels agreed in June 2026 to buy VAC for $1.9 billion; closing not confirmed.",
+          "source": "Energy Fuels announcement",
+          "url": "https://www.barchart.com/story/news/2598432/energy-fuels-announces-definitive-agreement-to-acquire-vac-for-1-9-billion-equity-value",
+          "date": "2026-06",
+          "grade": "primary"
+        },
+        {
+          "name": "Neo Performance Materials",
+          "country": "Estonia (Narva)",
+          "region": "west",
+          "capacity": "2,000 tonnes a year phase 1 (2026); 5,000 planned",
+          "note": "Began commercial production and shipped sintered magnets to a Tier 1 electric vehicle supplier in Q3 2026. Its own Dy and Tb separation line started in April 2026, per SMM.",
+          "source": "Neo Q3 2026 results; SMM",
+          "url": "https://investingnews.com/neo-performance-materials-reports-third-quarter-2026-results/",
+          "date": "2026-11",
+          "grade": "primary"
+        },
+        {
+          "name": "MP Materials",
+          "country": "US (Texas)",
+          "region": "west",
+          "capacity": "Not published. Analysts say about 1,000 tonnes now, 3,000 later; management did not confirm.",
+          "note": "Independence plant. GM qualification done, saleable deliveries start Q4 2026; Apple from 2H 2027. 10X plant commissioning late 2028, said to be fully contracted.",
+          "source": "MP Q3 2026 results and call",
+          "url": "https://mpmaterials.com/news/mp-materials-reports-third-quarter-2026-results/",
+          "date": "2026-11",
+          "grade": "primary"
+        },
+        {
+          "name": "Noveon Magnetics",
+          "country": "US (Texas)",
+          "region": "west",
+          "capacity": "About 2,000 tonnes a year, planned",
+          "note": "Raised $215 million in January 2026 to expand. Recycled-material process. Nidec offtake over 1,000 tonnes in five years.",
+          "source": "SMM, non-China capacity map",
+          "url": "https://news.metal.com/newscontent/104137370-smm-analysis-non-china-sintered-ndfeb-capacity-map-tiered-realization-of-western-magnetic-material-supply-from-estonias-start-of-production",
+          "date": "2026-09",
+          "grade": "trade"
+        },
+        {
+          "name": "USA Rare Earth",
+          "country": "US (Oklahoma)",
+          "region": "west",
+          "capacity": "600 tonnes a year line (2026); 1,200 with a second line, now Q2 2027",
+          "note": "First magnet sales in September 2026, at prototype scale. Management said output is limited by a shortage of dysprosium oxide.",
+          "source": "USA Rare Earth Q3 2026 results",
+          "url": "https://investors.usare.com/news-releases/news-release-details/usa-rare-earth-reports-third-quarter-2026-financial-results",
+          "date": "2026-11",
+          "grade": "primary"
+        },
+        {
+          "name": "Lynas Rare Earths",
+          "country": "Australia, Malaysia",
+          "region": "west",
+          "capacity": "19 tonnes of Dy and Tb oxide in the June 2026 quarter; 23 tonnes in September quarter",
+          "note": "Not a magnet maker. The only large non-Chinese source of separated heavy rare earths. Also plans a 3,000 tonne magnet plant in Malaysia with JS Link, 2027 to 2028.",
+          "source": "Kalkine, quoting Lynas quarterly report",
+          "url": "https://kalkinemedia.com/au/news/announcements/lynas-rare-earths-reports-record-a2889-million-revenue-in-june-2026-quarter-amid-heavy-rare-earth-expansion",
+          "date": "2026-06",
+          "grade": "trade"
+        },
+        {
+          "name": "JL Mag Rare-Earth",
+          "country": "China",
+          "region": "china",
+          "capacity": "40,000 tonnes a year designed, 38,000 actual (end of 2025); 60,000 target by end of 2027",
+          "note": "Capacity utilisation above 90%. Supplies car and robot makers. Output figures for 2025 differ by source.",
+          "source": "JL Mag filing, Hong Kong exchange",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0401/2026040103012.pdf",
+          "date": "2025",
+          "grade": "primary"
+        },
+        {
+          "name": "Yantai Zhenghai Magnetic Material",
+          "country": "China",
+          "region": "china",
+          "capacity": "30,000 tonnes a year",
+          "note": "Ranked second by sintered capacity in a profile that gives no date.",
+          "source": "Rare Earth Exchanges / JL Mag profile search result",
+          "url": "https://rareearthexchanges.com/news/china-rare-earth-magnet-ecosystem/",
+          "date": "2026",
+          "grade": "trade"
+        },
+        {
+          "name": "Ningbo Yunsheng",
+          "country": "China",
+          "region": "china",
+          "capacity": "26,000 tonnes a year, secondhand",
+          "note": "Only one profile gives a figure. Not checked against the company's filing.",
+          "source": "Rare Earth Exchanges / JL Mag profile search result",
+          "url": "https://rareearthexchanges.com/news/china-rare-earth-magnet-ecosystem/",
+          "date": "2026",
+          "grade": "trade"
+        },
+        {
+          "name": "Zhong Ke San Huan",
+          "country": "China",
+          "region": "china",
+          "capacity": "25,000 tonnes a year sintered (2025); 10,000 more planned",
+          "note": "5,000 tonnes of the extra capacity built by 2025 per the profile.",
+          "source": "Peculiar Materials supply chain atlas",
+          "url": "https://peculiarmaterials.com/insights/rare-earth-magnet-supply-chain-atlas/zhongke-sanhuan-beijing/",
+          "date": "2025",
+          "grade": "trade"
+        }
+      ],
+      "observations": [
+        {
+          "date": "2026-11",
+          "metric": "Export control",
+          "region": "china",
+          "value": "Suspension of the October 2025 package extended to 10 January 2027",
+          "note": "MOFCOM and customs Announcement No. 58 of 2026, issued 9 November, moved the end of the pause from 10 November 2026. It covers the wider rare earth items, equipment, technology and the 0.1% rule for foreign goods. Official text not opened; reported by several outlets.",
+          "source": "SMM",
+          "url": "https://news.metal.com/newscontent/CNTOCBN4QTSC2L3BEOVBYILPAZVOOIHVV6INVPY-china-extends-suspension-of-rare-earth-export-controls-until-january-2027",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-11",
+          "metric": "Export control",
+          "region": "china",
+          "value": "April 2025 licence rule still in force for seven elements including dysprosium and terbium",
+          "note": "Never suspended. Magnets containing dysprosium or terbium need a licence per shipment. Approvals are case by case.",
+          "source": "Carra Globe",
+          "url": "https://carraglobe.com/china-rare-earth-export-controls-2026/",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-11",
+          "metric": "Price",
+          "region": "west",
+          "value": "Dysprosium oxide $3,400 to $4,200/kg in Rotterdam; terbium oxide $7,520 to $8,350/kg",
+          "note": "Against RMB 1,580/kg (dysprosium) and RMB 6,700/kg (terbium) in China. SMM calls the gap about five times, but RMB 1,580 is roughly $220, so the dysprosium gap looks larger. SMM warns it could unwind quickly.",
+          "source": "SMM",
+          "url": "https://news.metal.com/newscontent/L47HKC3YQH4CK2WJLBCRTPTPKQQSUPQ6JPE74IQ-rare-earth-oxide-prices-surge-abroad-exceeding-domestic-chinese-levels-by-five-timessmm-analysis",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-09",
+          "metric": "Price",
+          "region": "west",
+          "value": "Dysprosium oxide $1,250 to $1,675/kg in Rotterdam against $270 to $330/kg FOB China",
+          "note": "Fastmarkets assessment, seen in a social media post. Terbium oxide about 3.8 times the Chinese price.",
+          "source": "Fastmarkets via MINING.COM",
+          "url": "https://x.com/mining/status/2098067340323627386",
+          "grade": "broker"
+        },
+        {
+          "date": "2026-12",
+          "metric": "Price",
+          "region": "china",
+          "value": "NdPr alloy $134.02/kg in China, up 5.4% in a month; dysprosium metal $261/kg; terbium metal $1,103/kg",
+          "note": "Assessed by SMM on 1 December 2026. These are alloy and metal prices, not oxide. Neodymium FOB China premium over domestic is about 9%.",
+          "source": "Rare Earth Mining, citing SMM",
+          "url": "https://rare-earth-mining.com/rare-earth-market-outlook-december-2026/",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-10",
+          "metric": "Export control",
+          "region": "china",
+          "value": "China exported 5,693 tonnes of magnets in October 2026, up 4% on the year",
+          "note": "To the EU 2,216 tonnes, to the US 564 tonnes, to Japan 215 tonnes. Chinese magnets are still flowing in volume; the licence regime slows individual shipments rather than stopping trade.",
+          "source": "SMM, citing China customs",
+          "url": "https://news.metal.com/newscontent/SO3ZG5PR6T2RPLFIKKKWJZ6XZOOX725W2Y3BTTA-chinas-rare-earth-magnet-exports-rise-4-yoy-in-oct-2026-smm-projects-13-annual-growth",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-09",
+          "metric": "Capacity",
+          "region": "west",
+          "value": "Non-Chinese sintered capacity 13,000 to 15,000 tonnes a year operating; 20,000 to 25,000 more under construction",
+          "note": "Nameplate. SMM says effective output is well below this because of car-grade approval, heavy rare earth supply and yield. Another source says 8,000 to 10,000 tonnes.",
+          "source": "SMM",
+          "url": "https://news.metal.com/newscontent/104137370-smm-analysis-non-china-sintered-ndfeb-capacity-map-tiered-realization-of-western-magnetic-material-supply-from-estonias-start-of-production",
+          "grade": "trade"
+        },
+        {
+          "date": "2025",
+          "metric": "Capacity",
+          "region": "china",
+          "value": "JL Mag: 38,000 tonnes a year actual capacity, above 90% utilisation, 60,000 target for 2027",
+          "note": "One company out of about a dozen large Chinese makers.",
+          "source": "JL Mag filing, Hong Kong exchange",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0401/2026040103012.pdf",
+          "grade": "primary"
+        },
+        {
+          "date": "2026-11",
+          "metric": "Capacity",
+          "region": "west",
+          "value": "MP Materials: magnet revenue $18.6 million in Q3 2026; first saleable deliveries to GM in Q4",
+          "note": "No tonnage given. Management declined volume guidance. Magnet output began in December 2025. 10X commissioning is late 2028.",
+          "source": "MP Materials Q3 2026 results",
+          "url": "https://mpmaterials.com/news/mp-materials-reports-third-quarter-2026-results/",
+          "grade": "primary"
+        },
+        {
+          "date": "2026-11",
+          "metric": "Demand",
+          "region": "west",
+          "value": "MP says 1 million humanoids a year without Chinese magnets would need 40 to 70% of its 10X plant",
+          "note": "Chief executive's estimate on the earnings call, using 3 to 5 kg per robot. Says robotics inquiries exceed planned 10X capacity. A company claim.",
+          "source": "MP Materials Q3 2026 call transcript",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/mp-materials-mp-q3-2026-earnings-call-transcript/",
+          "grade": "claim"
+        },
+        {
+          "date": "2026-11",
+          "metric": "Capacity",
+          "region": "west",
+          "value": "USA Rare Earth: first magnet sales September 2026 from a 600 tonne a year line",
+          "note": "Prototype volumes. Management blamed a shortage of dysprosium oxide for limiting output. Second line slipped to Q2 2027 per one summary; the release says a finishing line by end of 2026.",
+          "source": "USA Rare Earth Q3 2026 results",
+          "url": "https://investors.usare.com/news-releases/news-release-details/usa-rare-earth-reports-third-quarter-2026-financial-results",
+          "grade": "primary"
+        },
+        {
+          "date": "2026-06",
+          "metric": "Capacity",
+          "region": "west",
+          "value": "Lynas produced 19 tonnes of dysprosium and terbium oxide in the June 2026 quarter; 23 tonnes in September",
+          "note": "The main non-Chinese source of separated heavy rare earths. Tiny against Chinese output. September figure from a summary, not the filing.",
+          "source": "Kalkine, quoting Lynas",
+          "url": "https://kalkinemedia.com/au/news/announcements/lynas-rare-earths-reports-record-a2889-million-revenue-in-june-2026-quarter-amid-heavy-rare-earth-expansion",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-09",
+          "metric": "Demand",
+          "region": "west",
+          "value": "2 to 4.5 kg of NdFeB per humanoid; 35 to 79 g of dysprosium",
+          "note": "Published estimates the author collected. Low end for high-gear designs, high end for direct-drive designs. Some sources go as low as 0.7 kg.",
+          "source": "Foundation for American Innovation",
+          "url": "https://www.thefai.org/posts/the-robot-boom-has-a-magnet-problem",
+          "grade": "broker"
+        },
+        {
+          "date": "2026-06",
+          "metric": "Market share",
+          "region": "west",
+          "value": "VAC's Sumter plant: 2,000 tonnes a year nameplate, about $65 to $75 million of yearly EBITDA at that level",
+          "note": "Energy Fuels' own figures in its deal announcement. Shows what a full non-Chinese plant is worth and how small it is.",
+          "source": "Energy Fuels announcement",
+          "url": "https://www.barchart.com/story/news/2598432/energy-fuels-announces-definitive-agreement-to-acquire-vac-for-1-9-billion-equity-value",
+          "grade": "primary"
+        }
+      ],
+      "conflicts": [
+        "End of the October 2025 pause: some sources say 10 November 2026, others 10 January 2027. Announcement No. 58 of 2026 (9 November) moved it to 10 January 2027, so the earlier date is out of date. The official text was not opened.",
+        "Non-Chinese sintered capacity: SMM says 13,000 to 15,000 tonnes operating; another analysis says 8,000 to 10,000; a scenario estimate says 25,000 to 35,000 through 2028.",
+        "Magnet content per humanoid: 0.7 to 4.5 kg across sources; FAI 2 to 4.5 kg; MP's chief executive 3 to 5 kg; one source 3.5 kg and another 4 kg for Optimus.",
+        "USA Rare Earth capacity: 600 or 1,200 tonnes a year for the first phase. Second line timing: Q1 2027 in older reports, Q2 2027 in one summary.",
+        "MP Materials: analysts quote about 1,000 tonnes now and 3,000 tonnes a year later; management confirmed neither. The 10X plant is described as 10,000 tonnes combined with Texas in one source and about 7,000 tonnes in another.",
+        "Dysprosium oxide gap outside China: Fastmarkets says 4.9 times (Sept 2026); SMM says about five times but its own quotes imply 15 times or more; Adamas transaction averages are about $224/kg, close to the Chinese price.",
+        "Premium for non-Chinese magnets: some reports say 20 to 40%; one report cites about 30% for a single buyer; one low-quality page says 40 to 60%. No credible source for 20 to 40% found.",
+        "JL Mag 2025 output: 34,400 tonnes of blanks in one profile, 29,300 in another.",
+        "World magnet output: MP's chief executive says about 250,000 tonnes a year; other estimates say over 200,000."
+      ],
+      "open_questions": [
+        "The official MOFCOM text of Announcement No. 58 of 2026 was not opened. The extension rests on law-firm, trade and news reports that agree.",
+        "What happens after 10 January 2027 is not known. No source says whether the pause will be extended again.",
+        "No data found on how many licences for dysprosium and terbium magnets were approved or rejected in the second half of 2026, or on current approval times. The latest detailed source is from December 2025 (45 to 120 days, case by case).",
+        "Musk's remark that export curbs set Optimus back two to three months was not found. Only the April 2025 statement that licences affected Optimus was confirmed.",
+        "Actual tonnes shipped by MP Materials, Noveon, USA Rare Earth and Neo are not published. Only revenue or nameplate figures exist.",
+        "Whether non-Chinese magnet plants have secured non-Chinese dysprosium and terbium is unclear. USA Rare Earth reported a shortage.",
+        "NdPr oxide price in December 2026 was not found for China or outside it; only alloy and metal prices.",
+        "Proterial, TDK, Shin-Etsu and Noveon capacity comes from SMM estimates, not company filings. No vendor data for Optimus magnet grade or count."
+      ],
+      "tickers": [
+        {
+          "symbol": "MP",
+          "name": "MP Materials",
+          "region": "west"
+        },
+        {
+          "symbol": "USAR",
+          "name": "USA Rare Earth",
+          "region": "west"
+        },
+        {
+          "symbol": "NEO.TO",
+          "name": "Neo Performance Materials",
+          "region": "west"
+        },
+        {
+          "symbol": "UUUU",
+          "name": "Energy Fuels (buying VAC)",
+          "region": "west"
+        },
+        {
+          "symbol": "LYC.AX",
+          "name": "Lynas Rare Earths",
+          "region": "west"
+        },
+        {
+          "symbol": "4063.T",
+          "name": "Shin-Etsu Chemical",
+          "region": "west"
+        },
+        {
+          "symbol": "300748.SZ",
+          "name": "JL Mag Rare-Earth",
+          "region": "china"
+        },
+        {
+          "symbol": "000970.SZ",
+          "name": "Zhong Ke San Huan",
+          "region": "china"
+        }
+      ]
+    },
+    {
+      "id": "ft-sensors",
+      "name": "Force and torque sensors",
+      "status": "tightening",
+      "one_line": "Four six-axis sensors per robot, built as precision instruments. Western makers publish no capacity and calibrate one by one; China is scaling fast.",
+      "what": "Sensors that measure how hard a robot pushes and twists. Six-axis units sit in wrists and ankles. Joint torque sensors sit inside actuators. Tactile sensors give fingertips and skin a sense of touch.",
+      "per_robot_note": "Tesla Optimus Gen 2 has 4 six-axis force sensors (wrists and ankles) and 14 single-axis torque sensors. A fingertip tactile set is about 10 MEMS sensors plus a thin-film body skin, per a Chinese government think tank.",
+      "verdict": "Not short today, but the most fragile sensor part for Western buyers. A robot needs about 4 six-axis units, so 10,000 robots a year means 40,000 sensors. No Western maker publishes output, and the units are made and calibrated one at a time. The one capacity figure found is Chinese: Kunwei's 60,000 units a year, enough for about 15,000 robots. Chinese prices fell to roughly one half to one tenth of ATI's. Volume tactile skin outside China is not proven. The biggest open risk is that Western makers cannot add calibration capacity fast enough.",
+      "thesis_note": "The thesis fits only in part. China has capacity far ahead of demand (announced plants of 200,000 to 2 million six-axis units a year against about 40,000 humanoid units shipped worldwide in 2025). Western makers publish no matching volume, so a Western robot maker barred from Chinese sensors would face a real gap here. The Western gap is about thin supply, not an announced global shortage.",
+      "changes_verdict": [
+        "ATI, Bota Systems or Schunk publish annual output above 50,000 six-axis units, or a new plant.",
+        "A Western robot maker reports sensor lead times above six months, or a stop in builds caused by sensors.",
+        "A Western or allied maker ships tactile skin in lots above 10,000 units.",
+        "Tesla or a Western maker reports builds above 10,000 robots a year while still buying mainly from ATI or other instrument makers."
+      ],
+      "supply_math": {
+        "unit": "six-axis force sensors",
+        "per_robot": 4,
+        "today_units": 60000,
+        "today_label": "capacity of one Chinese maker (Kunwei); no Western figure is published",
+        "today_note": "About 60,000 six-axis units a year at end of June 2026, target 120,000 by end of 2026. Company figure. BluePoint Touch reported a 50,000-unit base from December 2025.",
+        "today_source": "Kunwei Technology (own website)",
+        "today_url": "https://www.czkunweitech.com/china-six-axis-force-sensor-market-share-2026/",
+        "today_date": "2026-09",
+        "today_grade": "claim",
+        "announced_units": 2000000,
+        "announced_label": "Keli Sensing phase II plant, if built",
+        "announced_note": "Keli: 2 million six-axis units a year, production planned from H1 2026. LinkTouch plans 200,000 end-effector units a year. Both are announced, not confirmed output.",
+        "assumption_note": "Assumes 4 six-axis sensors per robot and that all output goes to humanoids; cobots also use them (about 85,000 units in China in 2025), so real supply for robots is lower."
+      },
+      "suppliers": [
+        {
+          "name": "ATI Industrial Automation (Novanta)",
+          "country": "US",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "The long-standing reference maker (Nano, Mini, Gamma, Omega). Named as UBTECH's supplier. Reported 14-week lead time on Axia80 at a reseller; list prices about $4,800 to $8,700.",
+          "source": "SemiconductorX; humanoid.guide",
+          "url": "https://semiconductorx.com/force-torque-sensor-ics.html",
+          "date": "2026-10",
+          "grade": "trade"
+        },
+        {
+          "name": "Bota Systems",
+          "country": "Switzerland",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "ETH Zurich spin-off. Raised $2.5 million seed in 2023, which suggests small scale. Sells SensONE and Medusa sensors.",
+          "source": "SemiconductorX; Startupticker",
+          "url": "https://www.startupticker.ch/en/news/bota-systems-raises-2-5-million-in-seed-round",
+          "date": "2023-10",
+          "grade": "trade"
+        },
+        {
+          "name": "Schunk",
+          "country": "Germany",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "Listed with Bota as European industrial and humanoid supply. No volume or price figures.",
+          "source": "SemiconductorX",
+          "url": "https://semiconductorx.com/force-torque-sensor-ics.html",
+          "date": "2026-10",
+          "grade": "trade"
+        },
+        {
+          "name": "FUTEK",
+          "country": "US",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "US-made strain wave gear joint torque sensors and a compact 6-axis sensor for humanoids. Says it has an OEM and high volume range; no quantities given.",
+          "source": "FUTEK website",
+          "url": "https://www.futek.com/applications/humanoid-robot-sensors",
+          "date": "2026",
+          "grade": "claim"
+        },
+        {
+          "name": "Schaeffler",
+          "country": "Germany (plants in China)",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "Offers force sensors and torque sensors in its humanoid portfolio. Its plant map shows force sensor, torque sensor and encoder work at Changchun, China.",
+          "source": "Schaeffler investor slides (Goldman Sachs APAC robotics call)",
+          "url": "https://www.schaeffler.com/remotemedien/media/_shared_media_rwd/08_investor_relations/presentations/20260709_schaeffler_gs_apac_robotics_call_series.pdf",
+          "date": "2026-07",
+          "grade": "primary"
+        },
+        {
+          "name": "Robotous",
+          "country": "South Korea",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "Named with ATI as a leading global maker of six-axis sensors.",
+          "source": "China Humanoid Robotics Tracker",
+          "url": "https://robotics.techbuzzchina.com/reports/sensors-perception.html",
+          "date": "2026-03",
+          "grade": "trade"
+        },
+        {
+          "name": "XELA Robotics",
+          "country": "Japan",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "uSkin tactile sensors. Integrated into Tesollo DG-5F hand in Q4 2025; commercial orders open from late Q1 2026. Partners include Wonik, Weiss and Robotiq. No volume figures.",
+          "source": "iConnect007",
+          "url": "https://iconnect007.com/article/147949/xela-robotics-announces-integration-milestone-and-reveals-its-2026-technology-roadmap/147946/flex",
+          "date": "2025-12",
+          "grade": "claim"
+        },
+        {
+          "name": "BluePoint Touch (LinkTouch)",
+          "country": "China",
+          "region": "china",
+          "capacity": "50,000 a year base (Dec 2025); plans 200,000 end-effector units and 1 million joint torque units",
+          "note": "72.6% of China's humanoid six-axis market in Q1-Q3 2025 (GGII), above 80% for 2025 (CCID). Reported primary Optimus supplier. Nearly 70,000 sets shipped in H1 2025 (Yicai).",
+          "source": "Tianxia Gongchang; RobotHOT",
+          "url": "https://www.robothot.com/chinas-linktouch-showcases-robot-force-sensors-at-iros-2026",
+          "date": "2026-10",
+          "grade": "trade"
+        },
+        {
+          "name": "Kunwei Technology",
+          "country": "China",
+          "region": "china",
+          "capacity": "60,000 six-axis units a year (June 2026); 300,000 joint torque units",
+          "note": "Claims 58% of China's six-axis market by installations in H1 2026 (Frost & Sullivan, via its own site). CCID gives it 9.2% for 2025.",
+          "source": "Kunwei website",
+          "url": "https://www.czkunweitech.com/china-six-axis-force-sensor-market-share-2026/",
+          "date": "2026-09",
+          "grade": "claim"
+        },
+        {
+          "name": "Keli Sensing",
+          "country": "China",
+          "region": "china",
+          "capacity": "2 million six-axis units a year planned (phase II)",
+          "note": "Phase II planned for production in H1 2026. KOR-6F shipping to Unitree and UBTECH since September 2025.",
+          "source": "Tianxia Gongchang",
+          "url": "https://faxiangongchang.com/en/reports/china-force-sensor-2026",
+          "date": "2026",
+          "grade": "trade"
+        },
+        {
+          "name": "PaXini",
+          "country": "China",
+          "region": "china",
+          "capacity": "Not published",
+          "note": "Ranked first in China tactile sensors by 2023 shipments. Raised about 1 billion yuan. A Gen3 sensor lists at about $800 at a distributor.",
+          "source": "China Humanoid Robotics Tracker",
+          "url": "https://robotics.techbuzzchina.com/reports/sensors-perception.html",
+          "date": "2026-03",
+          "grade": "trade"
+        },
+        {
+          "name": "GelSight",
+          "country": "US",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "Named in October 2024 as maker and distributor of Meta's Digit 360 optical tactile sensor. No volume figures.",
+          "source": "Roboticscenter.ai comparison (search result)",
+          "url": "https://www.roboticscenter.ai/guides/tactile-sensor-comparison",
+          "date": "2024-10",
+          "grade": "trade"
+        }
+      ],
+      "observations": [
+        {
+          "date": "2026-07",
+          "metric": "Capacity",
+          "region": "west",
+          "value": "Schaeffler offers force sensors, torque sensors and encoders for humanoids, built at Changchun, China",
+          "note": "Even a large German group makes these in China. No Western plant listed for them on the map.",
+          "source": "Schaeffler investor slides (Goldman Sachs APAC robotics call), slide 12",
+          "url": "https://www.schaeffler.com/remotemedien/media/_shared_media_rwd/08_investor_relations/presentations/20260709_schaeffler_gs_apac_robotics_call_series.pdf",
+          "grade": "primary"
+        },
+        {
+          "date": "2026-07",
+          "metric": "Market share",
+          "region": "west",
+          "value": "Torque and tactile sensors listed as parts of Schaeffler's humanoid actuator and hand portfolio, sold \"from a single partner\"",
+          "note": "Slides 5 and 6. Shows intent to bundle sensors with actuators. No volumes given.",
+          "source": "Schaeffler investor slides (Goldman Sachs APAC robotics call), slides 5 and 6",
+          "url": "https://www.schaeffler.com/remotemedien/media/_shared_media_rwd/08_investor_relations/presentations/20260709_schaeffler_gs_apac_robotics_call_series.pdf",
+          "grade": "primary"
+        },
+        {
+          "date": "2025",
+          "metric": "Price",
+          "region": "west",
+          "value": "ATI Mini40 about $12,000, held flat 2022 to 2025",
+          "note": "Report says domestic Chinese 200N units fell from 25,000 yuan to 8,000 yuan over the same years, about one tenth of ATI.",
+          "source": "Tianxia Gongchang Research",
+          "url": "https://faxiangongchang.com/en/reports/china-force-sensor-2026",
+          "grade": "trade"
+        },
+        {
+          "date": "2025",
+          "metric": "Price",
+          "region": "west",
+          "value": "ATI Axia80 about $4,800; Gamma IP68 about $8,700",
+          "note": "Reseller list prices from a search result; different models than the Mini40.",
+          "source": "E-Motion Supply",
+          "url": "https://www.e-motionsupply.com/ATI_6_Axis_F_T_Sensor_Gamma_IP68_Series_p/gammaip68.htm",
+          "grade": "trade"
+        },
+        {
+          "date": "2025-11",
+          "metric": "Price",
+          "region": "china",
+          "value": "3,000 to 4,000 yuan domestic against 10,000 yuan or more imported",
+          "note": "For six-axis units. Four sensors per robot: 8,000 to 16,000 yuan domestic, 30,000 to 60,000 yuan imported (2 to 4 sensors).",
+          "source": "JD Capital",
+          "url": "https://www.jdcapital.com/en/news/1e6b5efc355be2784dc817d08d3ee9a0",
+          "grade": "broker"
+        },
+        {
+          "date": "2025-12",
+          "metric": "Price",
+          "region": "china",
+          "value": "Under 5,000 yuan (Fourier optical sensor); comparable parts about 10,000 yuan",
+          "note": "Insider quote reported by Yicai, via humanoid.guide.",
+          "source": "humanoid.guide, citing Yicai",
+          "url": "https://humanoid.guide/six-axis-force-torque-sensors-humanoid-robots/",
+          "grade": "trade"
+        },
+        {
+          "date": "2025-11",
+          "metric": "Lead time",
+          "region": "west",
+          "value": "About 3 months for foreign suppliers, about 1 month for domestic custom units",
+          "note": "Customization lead time. Reseller lists ATI Axia80 at 14 weeks (undated).",
+          "source": "JD Capital",
+          "url": "https://www.jdcapital.com/en/news/1e6b5efc355be2784dc817d08d3ee9a0",
+          "grade": "broker"
+        },
+        {
+          "date": "2025-07",
+          "metric": "Lead time",
+          "region": "china",
+          "value": "3 to 4 weeks, down from 6 to 8 weeks",
+          "note": "LinkTouch customization lead time.",
+          "source": "Yicai",
+          "url": "https://www.yicaiglobal.com/news/six-axis-force-sensors-for-humanoid-robots-are-close-to-achieving-mass-production",
+          "grade": "trade"
+        },
+        {
+          "date": "2025-11",
+          "metric": "Yield",
+          "region": "west",
+          "value": "Manual or semi-automatic calibration: half a day per axis",
+          "note": "Chinese makers say automated calibration cuts this to minutes, with no figure given. No Western calibration time found.",
+          "source": "JD Capital",
+          "url": "https://www.jdcapital.com/en/news/1e6b5efc355be2784dc817d08d3ee9a0",
+          "grade": "broker"
+        },
+        {
+          "date": "2025",
+          "metric": "Demand",
+          "region": "china",
+          "value": "About 40,000 six-axis units shipped for humanoids worldwide in 2025",
+          "note": "Mostly R&D samples and small lots. Forecast 80,000 to 120,000 for 2026 and 300,000 to 500,000 for 2027.",
+          "source": "Tianxia Gongchang Research",
+          "url": "https://faxiangongchang.com/en/reports/china-force-sensor-2026",
+          "grade": "trade"
+        },
+        {
+          "date": "2025-07",
+          "metric": "Demand",
+          "region": "china",
+          "value": "Leading suppliers each delivered about 1,000 six-axis units in H1 2025",
+          "note": "Yicai. LinkTouch alone claims nearly 70,000 sets in the same half-year; the two do not fit.",
+          "source": "Yicai",
+          "url": "https://www.yicaiglobal.com/news/six-axis-force-sensors-for-humanoid-robots-are-close-to-achieving-mass-production",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-09",
+          "metric": "Capacity",
+          "region": "china",
+          "value": "Kunwei: 60,000 six-axis units a year, 120,000 target by end 2026",
+          "note": "Company figure. Joint torque capacity about 300,000 units.",
+          "source": "Kunwei website",
+          "url": "https://www.czkunweitech.com/china-six-axis-force-sensor-market-share-2026/",
+          "grade": "claim"
+        },
+        {
+          "date": "2026-05",
+          "metric": "Share of cost",
+          "region": "west",
+          "value": "Six-axis sensors are 11.2% of Optimus component value",
+          "note": "Western Securities estimate, via a tracker.",
+          "source": "China Humanoid Robotics Tracker",
+          "url": "https://robotics.techbuzzchina.com/reports/sensors-perception.html",
+          "grade": "broker"
+        },
+        {
+          "date": "2026-10",
+          "metric": "Market share",
+          "region": "china",
+          "value": "BluePoint Touch 72.6% of China humanoid six-axis market, Q1-Q3 2025",
+          "note": "GGII figure. CCID gives LinkTouch above 80% for 2025.",
+          "source": "SemiconductorX, citing GGII",
+          "url": "https://semiconductorx.com/force-torque-sensor-ics.html",
+          "grade": "broker"
+        }
+      ],
+      "conflicts": [
+        "Price of Western sensors: ATI Mini40 about $12,000 (Tianxia) against ATI Axia80 about $4,800 and Gamma about $8,700 (reseller). Different models, so not strictly the same thing.",
+        "Chinese six-axis price: 3,000 to 4,000 yuan (JD Capital), about 8,000 yuan (Tianxia), about 10,000 yuan (Yicai insider), under 5,000 yuan (Fourier). Ratio to imports is one half to one tenth.",
+        "2025 volumes: about 40,000 humanoid six-axis units worldwide (Tianxia); leading suppliers about 1,000 each in H1 2025 (Yicai); LinkTouch nearly 70,000 sets in H1 2025.",
+        "BluePoint Touch / LinkTouch share of China: 72.6% (GGII, Q1-Q3 2025) against above 80% (CCID, 2025). Kunwei: 9.2% (CCID, 2025) against 58% (own claim, H1 2026).",
+        "Chinese capacity: LinkTouch 200,000 six-axis units planned (RobotHOT) against a vendor listing of 1.2 million; Keli 2 million planned.",
+        "Cobot six-axis units in China 2025: 85,000 and 120,000 in two places in the same report."
+      ],
+      "open_questions": [
+        "McKinsey's own page (April 2026) timed out, so I could not read its text on ATI, OnRobot and calibration. A search snippet only says robotics-grade force and tactile sensing lacks the volume anchor that motors have.",
+        "No yearly output for ATI, Bota, Schunk, OnRobot, Kistler or Robotiq. No Novanta disclosure of force-torque units.",
+        "No Western calibration time per sensor. Only a Chinese half-day-per-axis figure for manual work. Whether calibration is the true limit is unproven.",
+        "The claim that instrument makers cannot serve 10,000 robots a year, and that six-axis units are single-source for many makers, was not found in a source I could open. Only IDTechEx (low-volume precision instruments, little supply chain overlap) was confirmed, via Assembly magazine.",
+        "No volume tactile supply found outside China. XELA, GelSight, Tekscan and Touchlab give no output figures.",
+        "Joint torque sensors: no price or Western capacity found. Kunwei claims 300,000 a year.",
+        "Schaeffler slide 12 layout suggests the sensors are made at Changchun, but the plant map is a graphic and the link between label and plant is my reading."
+      ],
+      "tickers": [
+        {
+          "symbol": "NOVT",
+          "name": "Novanta (owns ATI)",
+          "region": "west"
+        },
+        {
+          "symbol": "SHA0.DE",
+          "name": "Schaeffler",
+          "region": "west"
+        },
+        {
+          "symbol": "603662.SS",
+          "name": "Keli Sensing",
+          "region": "china"
+        },
+        {
+          "symbol": "300007.SZ",
+          "name": "Hanwei Technology (tactile skin via Nengstda)",
+          "region": "china"
+        }
+      ]
+    },
+    {
+      "id": "compute",
+      "name": "Memory and edge compute",
+      "status": "tightening",
+      "one_line": "Memory is short and dear for everyone, and Nvidia's robot module costs 50 to 67% more since July. No robot maker reports a delay yet.",
+      "what": "The on-board computer that runs a robot's AI, its memory chips (DRAM for working memory, flash for storage), and the small power and motor-control chips in each joint.",
+      "per_robot_note": "Nvidia's Jetson T5000 module carries 128 GB of memory. Tesla's next chip, AI5, was set at 72 GB, then 96 GB (Musk, October 2026). Micron says a future humanoid needs about 200 GB of DRAM. Infineon puts its own chip content at about $500 per robot, with up to 70 motor-control systems.",
+      "verdict": "Memory is in real shortage in 2026, and robots feel it, but robots did not cause it. Data centres did. Conventional DRAM contract prices rose roughly four times over the year, by our compounding of TrendForce's quarterly figures. Nvidia raised Jetson Thor module prices 67% in July, and Tesla cut the planned memory of its robot chip to get volume. No maker has reported a delay or redesign caused by chips. At today's tiny robot volumes the shortage shows up as cost, not missing units. The open risk is 2027, when Micron expects tighter supply.",
+      "thesis_note": "The decoupling thesis does not fit. The memory shortage is global: Chinese makers also use Nvidia's Jetson modules and pay the same rising memory prices. Nothing here splits Western buyers from Chinese ones.",
+      "changes_verdict": [
+        "A named humanoid maker reports a delayed shipment or a price rise caused by memory or compute supply.",
+        "Nvidia publishes lead times above 6 months for the Jetson T5000 module, or confirms an allocation system.",
+        "TrendForce reports DRAM contract prices falling in 2027, which would move the status to no shortage yet."
+      ],
+      "supply_math": null,
+      "supply_math_note": "No allocation or capacity figure exists for robot compute modules, and memory is sold into data centres, phones and cars, so units per year say nothing about robots.",
+      "suppliers": [
+        {
+          "name": "Nvidia (Jetson Thor)",
+          "country": "United States",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "The default brain for high-end humanoids. T5000 module (128 GB) went from $2,999 to $4,999 at 1,000 units or more in July 2026. Dev kit out of stock on Nvidia's store on 6 November 2026. Nvidia gave no reason for the rise.",
+          "source": "Notebookcheck, citing Nvidia's price page",
+          "url": "https://www.notebookcheck.net/Nvidia-quietly-increases-Jetson-prices-by-up-to-101.1348323.0.html",
+          "date": "2026-07",
+          "grade": "trade"
+        },
+        {
+          "name": "Qualcomm (Dragonwing IQ10)",
+          "country": "United States",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "Robot processor of up to 700 TOPS, launched at CES 2026. Named partners include Booster and VinMotion. Qualcomm says it works with Figure on future compute.",
+          "source": "Qualcomm press release",
+          "url": "https://www.qualcomm.com/news/releases/2026/01/qualcomm-introduces-a-full-suite-of-robotics-technologies-power",
+          "date": "2026-01",
+          "grade": "primary"
+        },
+        {
+          "name": "Micron",
+          "country": "United States",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "Says a humanoid needs about 200 GB of DRAM and several terabytes of flash, and expects supply to stay tight in 2027 and 2028. Gave Tesla a memory allocation, per Musk.",
+          "source": "Wccftech, reporting Micron's fiscal Q4 2026 results",
+          "url": "https://wccftech.com/dont-expect-cheaper-memory-even-if-the-ai-bubble-pops-micron-says-each-humanoid-robot-would-need-over-200-gb-of-dram-and-multiple-terabytes-of-nand/",
+          "date": "2026-09",
+          "grade": "claim"
+        },
+        {
+          "name": "SK Hynix",
+          "country": "South Korea",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "Major DRAM maker. Press coverage says robots could extend its memory boom. No robot allocation figure found.",
+          "source": "TheStreet",
+          "url": "https://www.thestreet.com/investing/sk-hynix-skhy-stock-robot-memory-demand",
+          "date": "2026",
+          "grade": "trade"
+        },
+        {
+          "name": "Samsung",
+          "country": "South Korea",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "Makes Tesla's AI5 chip at its Texas plant. Electrek reports volume output not before the second half of 2027.",
+          "source": "Electrek",
+          "url": "https://electrek.co/2026/11/23/tesla-fsd-v15-ai4-last-shot-compute-limit/",
+          "date": "2026-11",
+          "grade": "trade"
+        },
+        {
+          "name": "Infineon",
+          "country": "Germany",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "Estimates about $500 of its chips per humanoid. An executive says motor control is 40 to 50% of a robot's chip cost, with up to 70 motor-control systems.",
+          "source": "Silicon Saxony, repeating Infineon's March 2026 announcement",
+          "url": "https://silicon-saxony.de/en/?p=539541",
+          "date": "2026-03",
+          "grade": "claim"
+        },
+        {
+          "name": "NXP, STMicroelectronics, Texas Instruments",
+          "country": "Netherlands, Switzerland and France, United States",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "McKinsey says all three, with Infineon, announced humanoid-specific products for motor control, communications, sensors and safety. No supply figures found.",
+          "source": "McKinsey, via search summary",
+          "url": "https://www.mckinsey.com/industries/industrials-and-electronics/our-insights/turning-humanoid-supply-chain-constraints-into-billion-dollar-wins",
+          "date": "2026",
+          "grade": "broker"
+        },
+        {
+          "name": "Horizon Robotics and D-Robotics",
+          "country": "China",
+          "region": "china",
+          "capacity": "Not published",
+          "note": "RDK S100 series at 100 to 128 TOPS for entry-level humanoids. D-Robotics, a Horizon spin-out, raised $400 million. Trails Thor on compute.",
+          "source": "Tech Times",
+          "url": "https://www.techtimes.com/articles/327765/20260919/d-robotics-raises-400m-humanoid-chips-us-bans-chinese-robot-imports.htm",
+          "date": "2026-09",
+          "grade": "trade"
+        },
+        {
+          "name": "Rockchip",
+          "country": "China",
+          "region": "china",
+          "capacity": "Not published",
+          "note": "RK3588 reportedly used in cheaper Chinese robots. Enough for basic navigation, not for heavy scene understanding. Claim from an explainer, not checked against robot makers.",
+          "source": "Physical AI Voices",
+          "url": "https://physicalaivoices.com/questions/robot-chips",
+          "date": "2026",
+          "grade": "trade"
+        },
+        {
+          "name": "Black Sesame",
+          "country": "China",
+          "region": "china",
+          "capacity": "Not published",
+          "note": "SesameX platform aimed at delivery and inspection robots, not high-end humanoid brains.",
+          "source": "Physical AI Voices",
+          "url": "https://physicalaivoices.com/questions/robot-chips",
+          "date": "2026",
+          "grade": "trade"
+        },
+        {
+          "name": "Unitree (as a buyer)",
+          "country": "China",
+          "region": "china",
+          "capacity": "Not applicable",
+          "note": "Buys flash memory and its main computing board from outside suppliers. No memory cost figure found. Cut the R1 price to 26,900 yuan in April 2026, so no sign of chip-driven price rises.",
+          "source": "Kucoin, summarising Unitree's IPO prospectus",
+          "url": "https://www.kucoin.com/news/flash/unitree-robotics-ipo-on-the-horizon-insights-from-the-prospectus",
+          "date": "2026",
+          "grade": "trade"
+        }
+      ],
+      "observations": [
+        {
+          "date": "2026-07",
+          "metric": "Price",
+          "region": "west",
+          "value": "Jetson T5000 module: $2,999 to $4,999 (+67%), at 1,000 units or more",
+          "note": "Dev kit $3,499 to $5,499. The older Orin 32GB module doubled from $899 to $1,799. Nvidia gave no reason. Observers suspect memory cost.",
+          "source": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Nvidia-quietly-increases-Jetson-prices-by-up-to-101.1348323.0.html",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-11",
+          "metric": "Lead time",
+          "region": "west",
+          "value": "Thor dev kit out of stock on Nvidia's store on 6 November 2026",
+          "note": "No lead time for the T5000 module is stated. One guide says lead times reach Q4 2026, but that is unconfirmed.",
+          "source": "Physical AI Lab",
+          "url": "https://physicalailab.io/en/jetson-agx-thor-price-vs-orin/",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-10",
+          "metric": "Demand",
+          "region": "west",
+          "value": "Tesla AI5 chip memory cut from 144 GB to 72 GB, then set at 96 GB a day later",
+          "note": "Musk said the cut was the only way to get enough volume for Optimus. AI6 cut by a third to 144 GB. Said in an X post, not a filing.",
+          "source": "Electrek",
+          "url": "https://electrek.co/2026/11/23/tesla-fsd-v15-ai4-last-shot-compute-limit/",
+          "grade": "claim"
+        },
+        {
+          "date": "2026-11",
+          "metric": "Price",
+          "region": "west",
+          "value": "Tesla's AI4 car computer costs about twice as much, because of memory and storage prices",
+          "note": "Musk also cut AI4.5 RAM from 32 GB to 24 GB because RAM is very expensive. This is the car chip, not Optimus.",
+          "source": "Electrek",
+          "url": "https://electrek.co/2026/11/23/tesla-fsd-v15-ai4-last-shot-compute-limit/",
+          "grade": "claim"
+        },
+        {
+          "date": "2026-07",
+          "metric": "Demand",
+          "region": "west",
+          "value": "Musk thanked Micron for a memory allocation on reasonable terms despite insane prices",
+          "note": "Said on Tesla's Q2 2026 earnings call. Shows large buyers get allocations. Terms not disclosed.",
+          "source": "Tesla Q2 2026 call transcript (Motley Fool)",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/08/05/tesla-tsla-q2-2026-earnings-call-transcript/",
+          "grade": "primary"
+        },
+        {
+          "date": "2026-01",
+          "metric": "Price",
+          "region": "west",
+          "value": "Conventional DRAM contract prices forecast +55 to 60% in Q1 2026",
+          "note": "Later reported as actual +93 to 98% for the quarter. LPDDR4X and LPDDR5X expected to stay undersupplied. No LPDDR-only price figure found.",
+          "source": "TrendForce press release",
+          "url": "https://www.trendforce.com/presscenter/news/20260105-12860.html",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-09",
+          "metric": "Price",
+          "region": "west",
+          "value": "Q4 2026 contract prices forecast: conventional DRAM +10 to 15%, NAND +15 to 20%",
+          "note": "Pace of rises moderating. Mobile DRAM allocations stay tight as makers shift capacity to servers. Q2 forecast was +58 to 63%, Q3 +13 to 18%.",
+          "source": "TrendForce press release",
+          "url": "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-11",
+          "metric": "Price",
+          "region": "west",
+          "value": "NAND contract prices expected to start falling in Q1 2027",
+          "note": "TrendForce expects oversupply in 2027 as Chinese cloud buyers cut orders. Flash is easing while DRAM stays tight.",
+          "source": "TrendForce NAND bulletin",
+          "url": "https://www.trendforce.com/research/download/RP261118TU",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-09",
+          "metric": "Demand",
+          "region": "west",
+          "value": "Micron: a humanoid needs about 200 GB of DRAM and several terabytes of NAND",
+          "note": "Micron expects supply tighter in 2027 and 2028 than in 2026. Analysts see robots as future demand, not the cause of 2026 prices.",
+          "source": "Wccftech, on Micron fiscal Q4 2026 results",
+          "url": "https://wccftech.com/dont-expect-cheaper-memory-even-if-the-ai-bubble-pops-micron-says-each-humanoid-robot-would-need-over-200-gb-of-dram-and-multiple-terabytes-of-nand/",
+          "grade": "claim"
+        },
+        {
+          "date": "2025-12",
+          "metric": "Share of cost",
+          "region": "west",
+          "value": "Chips are 4 to 6% of a humanoid's parts cost today, rising to 24% by 2045",
+          "note": "Morgan Stanley estimate, with a parts cost of about $131,000 per robot.",
+          "source": "Morgan Stanley, via Roic.ai",
+          "url": "https://www.roic.ai/news/morgan-stanley-forecasts-305-billion-humanoid-chip-market-by-2045-driven-by-ai-brains-12-01-2025",
+          "grade": "broker"
+        },
+        {
+          "date": "2025",
+          "metric": "Share of cost",
+          "region": "west",
+          "value": "Semiconductors about 10% of parts cost in 2025, 21.3% by 2031; 1,000 to 2,000 chips per robot",
+          "note": "Interact Analysis estimate.",
+          "source": "Interact Analysis, via ISA",
+          "url": "https://www.isa.org/web/acom/article/how-many-chips-build-humanoid-robot",
+          "grade": "broker"
+        },
+        {
+          "date": "2026-03",
+          "metric": "Share of cost",
+          "region": "west",
+          "value": "About $500 of Infineon-type chips per humanoid",
+          "note": "Infineon's own estimate. Leaves out the large AI processors. Motor control is 40 to 50% of chip cost.",
+          "source": "Silicon Saxony",
+          "url": "https://silicon-saxony.de/en/?p=539541",
+          "grade": "claim"
+        }
+      ],
+      "conflicts": [
+        "Tesla AI5 memory: 72 GB (first post, 1 October 2026) versus 96 GB (a day later). Both are Musk's statements, reported by Electrek. The earlier 144 GB figure is the old target.",
+        "Memory per robot: Micron says about 200 GB of DRAM; Tesla's planned Optimus chips carry 72 to 144 GB; Nvidia's Thor module carries 128 GB. These measure different robots and years.",
+        "Chip share of parts cost: Morgan Stanley 4 to 6%, Interact Analysis about 10%, a McKinsey figure quoted second-hand 10 to 15% for compute and control together. Different baselines.",
+        "Q1 2026 DRAM: TrendForce forecast +55 to 60% in January, then +90 to 95% in February; the June report puts the actual rise at roughly 93 to 98%.",
+        "Q4 2026 NAND: TrendForce forecast +15 to 20% on 30 September, reportedly cut to +8 to 13% later. The Q4 DRAM figure of 15 to 20% in one outlet includes HBM; TrendForce's figure for conventional DRAM is 10 to 15%.",
+        "Jetson price change date: 21 July or 22 July 2026, depending on the outlet. Nvidia announced nothing.",
+        "Thor availability: one guide says lead times run into Q4 2026, while Nvidia's store showed the dev kit out of stock in November. Neither is a lead time from Nvidia.",
+        "NAND 'tripled since end of 2025': not confirmed. Compounding TrendForce's Q1 and Q2 forecasts gives about 2.3 to 2.4 times by mid-year.",
+        "McKinsey 'only three foundries' claim: it appears on humanoidintel.ai, but McKinsey's own text says the bottleneck is missing certified platforms, not scarce components."
+      ],
+      "open_questions": [
+        "No robot maker has publicly said it delayed, redesigned or repriced a humanoid because of memory or compute supply. Tesla's chip memory cut is the only redesign found, and it concerns Tesla's own chips.",
+        "No primary Nvidia statement on Jetson Thor lead times, allocation or the reason for the July price rise.",
+        "No LPDDR-only contract price from TrendForce; only general DRAM and mobile DRAM commentary.",
+        "Memory cost per robot at the start and end of 2026 is not published. Only module prices and general DRAM contract trends were found.",
+        "Could not open the Micron prepared remarks or McKinsey page text to confirm wording; both were taken from search summaries.",
+        "Renesas programmes, and supply status for NXP, STMicro, Texas Instruments and Infineon joint-motor chips, not found. The 'three foundries' claim is unverified.",
+        "No capacity or allocation figure for robot compute modules, or for Chinese memory makers such as CXMT."
+      ],
+      "tickers": [
+        {
+          "symbol": "NVDA",
+          "name": "Nvidia",
+          "region": "west"
+        },
+        {
+          "symbol": "MU",
+          "name": "Micron",
+          "region": "west"
+        },
+        {
+          "symbol": "000660.KS",
+          "name": "SK Hynix",
+          "region": "west"
+        },
+        {
+          "symbol": "005930.KS",
+          "name": "Samsung Electronics",
+          "region": "west"
+        },
+        {
+          "symbol": "IFX.DE",
+          "name": "Infineon",
+          "region": "west"
+        },
+        {
+          "symbol": "QCOM",
+          "name": "Qualcomm",
+          "region": "west"
+        },
+        {
+          "symbol": "NXPI",
+          "name": "NXP Semiconductors",
+          "region": "west"
+        },
+        {
+          "symbol": "9660.HK",
+          "name": "Horizon Robotics",
+          "region": "china"
+        }
+      ]
+    },
+    {
+      "id": "roller-screws",
+      "name": "Planetary roller screws",
+      "status": "no_crunch_yet",
+      "one_line": "Fine at today's volumes. Short once robots with linear joints pass roughly 50,000 to 70,000 a year.",
+      "what": "A screw that turns a motor's rotation into a strong linear push. Robots with linear joints in the legs and arms need them; robots built only from rotary joints need none.",
+      "per_robot_note": "Tesla Optimus Gen 2 has 14 linear actuators, each built around one planetary roller screw. Full-size humanoids with linear joints use 10 to 14.",
+      "verdict": "No shortage today, because Western makers build very few robots. The arithmetic turns at roughly 70,000 robots a year: that would take every roller screw the world can make today, for all uses. China is adding plants fast and prices there fell 39% in 2025, which is the opposite of a shortage. The open risk is Tesla: its line is designed for a million robots a year, which needs 14 times today's world output.",
+      "thesis_note": "The decoupling thesis does not hold for this part. Swiss and Swedish makers supply the high-grade screws, and China imports 80 to 85% of what its robot makers use. Here it is China that is replacing foreign suppliers.",
+      "changes_verdict": [
+        "Tesla reports Optimus output above about 1,400 a week. That alone equals today's world capacity.",
+        "A Western maker places an order for more than 10,000 robots with linear joints.",
+        "A Western supplier or customer states lead times above six months.",
+        "Beite's Kunshan plant reports real output, not planned capacity."
+      ],
+      "suppliers": [
+        {
+          "name": "GSA and Rollvis",
+          "country": "Switzerland",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "Together more than half of world supply. Reported first supplier of Optimus screws.",
+          "source": "China Robotics Insider",
+          "url": "https://www.robotichina.com/china-planetary-roller-screws-vs-gsa-rollvis.html",
+          "date": "2026-09",
+          "grade": "trade"
+        },
+        {
+          "name": "Ewellix (Schaeffler)",
+          "country": "Sweden, Germany",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "Schaeffler makes its humanoid roller screw at the Pinghu-Ewellix plant in China. Humanoid products entered series production in Q2 2026; 29 sample orders and 1 pre-series order.",
+          "source": "Schaeffler investor slides, slides 12 and 13",
+          "url": "https://www.schaeffler.com/remotemedien/media/_shared_media_rwd/08_investor_relations/presentations/20260709_schaeffler_gs_apac_robotics_call_series.pdf",
+          "date": "2026-07",
+          "grade": "primary"
+        },
+        {
+          "name": "Bosch Rexroth",
+          "country": "Germany",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "Sells planetary screw assemblies. No humanoid figures found.",
+          "source": "China Robotics Insider",
+          "url": "https://www.robotichina.com/china-planetary-roller-screws-vs-gsa-rollvis.html",
+          "date": "2026-09",
+          "grade": "trade"
+        },
+        {
+          "name": "Moog",
+          "country": "US, built in Italy",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "No humanoid figures found.",
+          "source": "China Robotics Insider",
+          "url": "https://www.robotichina.com/china-planetary-roller-screws-vs-gsa-rollvis.html",
+          "date": "2026-09",
+          "grade": "trade"
+        },
+        {
+          "name": "HIWIN",
+          "country": "Taiwan",
+          "region": "west",
+          "capacity": "Small batches from 2027",
+          "note": "Said in August 2026 that its humanoid screw is ready for mass production.",
+          "source": "Humanoid.guide",
+          "url": "https://humanoid.guide/planetary-roller-screws-humanoid-robots/",
+          "date": "2026-08",
+          "grade": "trade"
+        },
+        {
+          "name": "Beite Technology",
+          "country": "China",
+          "region": "china",
+          "capacity": "2.6 million a year from 2026, plus 800,000 in Thailand",
+          "note": "Announced capacity. Screw sales had no visible effect on its results yet.",
+          "source": "36Kr Europe",
+          "url": "https://eu.36kr.com/en/p/3636380217885702",
+          "date": "2026-01",
+          "grade": "trade"
+        },
+        {
+          "name": "Xinjian Transmission",
+          "country": "China",
+          "region": "china",
+          "capacity": "1 million a year, target",
+          "note": "Line under construction.",
+          "source": "Humanoid.guide, citing 36Kr",
+          "url": "https://humanoid.guide/planetary-roller-screws-humanoid-robots/",
+          "date": "2026",
+          "grade": "trade"
+        },
+        {
+          "name": "Wuzhou Xinchun",
+          "country": "China",
+          "region": "china",
+          "capacity": "98,000 or 980,000 a year; sources disagree",
+          "note": "Shipped 87,000 in 2025. No large output expected before 2027.",
+          "source": "36Kr Europe and China Robotics Insider",
+          "url": "https://www.robotichina.com/china-planetary-roller-screw-suppliers.html",
+          "date": "2026-09",
+          "grade": "trade"
+        },
+        {
+          "name": "Shuanglin",
+          "country": "China",
+          "region": "china",
+          "capacity": "100,000 a year line for 2026",
+          "note": "Started mass production in January 2026.",
+          "source": "China Robotics Insider",
+          "url": "https://www.robotichina.com/china-planetary-roller-screws-vs-gsa-rollvis.html",
+          "date": "2026-09",
+          "grade": "trade"
+        },
+        {
+          "name": "Nanjing Gongyi",
+          "country": "China",
+          "region": "china",
+          "capacity": "Not published",
+          "note": "8 to 14% of the Chinese market.",
+          "source": "China Robotics Insider",
+          "url": "https://www.robotichina.com/china-planetary-roller-screw-suppliers.html",
+          "date": "2026-09",
+          "grade": "trade"
+        }
+      ],
+      "observations": [
+        {
+          "date": "2025-12",
+          "metric": "Price",
+          "region": "west",
+          "value": "$1,350 to $2,700 per screw",
+          "note": "Swiss screws for Optimus. Attributed to Morgan Stanley in some reports and J.P. Morgan in others.",
+          "source": "China Robotics Insider",
+          "url": "https://www.robotichina.com/china-planetary-roller-screws-vs-gsa-rollvis.html",
+          "grade": "broker"
+        },
+        {
+          "date": "2026-02",
+          "metric": "Price",
+          "region": "west",
+          "value": "Under €500 for a whole actuator",
+          "note": "Schaeffler's stated target sales price to robot makers. A target, not today's price.",
+          "source": "Schaeffler investor slides, slide 10",
+          "url": "https://www.schaeffler.com/remotemedien/media/_shared_media_rwd/08_investor_relations/presentations/20260205_humanoids_at_schaeffler.pdf",
+          "grade": "primary"
+        },
+        {
+          "date": "2025-12",
+          "metric": "Price",
+          "region": "china",
+          "value": "¥1,360 average, down 39% in a year",
+          "note": "Wuzhou Xinchun, 2025, on about 87,000 screws.",
+          "source": "China Robotics Insider",
+          "url": "https://www.robotichina.com/china-planetary-roller-screw-suppliers.html",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-09",
+          "metric": "Price",
+          "region": "china",
+          "value": "¥800 to ¥1,500 (about $110 to $210)",
+          "note": "20 mm screw, mid precision grade, in volume.",
+          "source": "China Robotics Insider",
+          "url": "https://www.robotichina.com/china-planetary-roller-screw-suppliers.html",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-01",
+          "metric": "Price",
+          "region": "china",
+          "value": "¥499",
+          "note": "Shuanglin's humanoid screw, against ¥5,000 or more for imports.",
+          "source": "Humanoid.guide, citing China Daily",
+          "url": "https://humanoid.guide/planetary-roller-screws-humanoid-robots/",
+          "grade": "claim"
+        },
+        {
+          "date": "2026-09",
+          "metric": "Lead time",
+          "region": "china",
+          "value": "14 days standard; 6 to 12 weeks for top-grade or custom",
+          "note": "Nanjing Gongyi. The source calls the 6 to 12 weeks comparable to European lead times.",
+          "source": "China Robotics Insider",
+          "url": "https://www.robotichina.com/china-planetary-roller-screw-suppliers.html",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-09",
+          "metric": "Lead time",
+          "region": "west",
+          "value": "10 months",
+          "note": "No source given. Conflicts with the 6 to 12 weeks above.",
+          "source": "AKI Humanoid Atlas",
+          "url": "https://aki1k.com/humanoids",
+          "grade": "trade"
+        },
+        {
+          "date": "2024-03",
+          "metric": "Machine lead time",
+          "region": "west",
+          "value": "12 to 24 months",
+          "note": "Thread grinding machines, imported from Japan and Europe. Old figure; a second source says 18 months.",
+          "source": "Dongwu Securities, via Moomoo",
+          "url": "https://www.moomoo.com/news/post/34183819/dongwu-securities-roller-screws-will-leverage-humanoid-robots-to-localize",
+          "grade": "broker"
+        },
+        {
+          "date": "2026-09",
+          "metric": "Yield",
+          "region": "west",
+          "value": "80 to 90%, against 60 to 70% in China",
+          "note": "Single source.",
+          "source": "China Robotics Insider",
+          "url": "https://www.robotichina.com/china-planetary-roller-screws-vs-gsa-rollvis.html",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-09",
+          "metric": "Import share",
+          "region": "china",
+          "value": "China imports 80 to 85%",
+          "note": "Of the roller screws its robot industry uses. GSA, Rollvis and Ewellix hold about 70% of China's market.",
+          "source": "China Robotics Insider",
+          "url": "https://www.robotichina.com/china-planetary-roller-screws-vs-gsa-rollvis.html",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-02",
+          "metric": "Share of cost",
+          "region": "west",
+          "value": "Actuators are about 50% of a humanoid's parts cost; linear actuators about 30% of that",
+          "note": "",
+          "source": "Schaeffler investor slides, slide 11",
+          "url": "https://www.schaeffler.com/remotemedien/media/_shared_media_rwd/08_investor_relations/presentations/20260205_humanoids_at_schaeffler.pdf",
+          "grade": "primary"
+        }
+      ],
+      "conflicts": [
+        "Who supplies Tesla: one source says GSA, others say Chinese suppliers (Tuopu, Hengli, Wuzhou), one says entirely Chinese.",
+        "Wuzhou Xinchun's planned capacity: 98,000 or 980,000 a year.",
+        "Western lead time: 6 to 12 weeks or 10 months.",
+        "Western price: $1,350 to $2,700 per screw, against a separate estimate of $200 to $500."
+      ],
+      "open_questions": [
+        "No Western supplier publishes capacity. The Western column cannot be filled from public sources.",
+        "One headline says Tesla already builds 1,000 Optimus a week. If true, Tesla alone uses about 70% of world capacity. Not confirmed."
+      ],
+      "tickers": [
+        {
+          "symbol": "SHA0.DE",
+          "name": "Schaeffler (owns Ewellix)",
+          "region": "west"
+        },
+        {
+          "symbol": "2049.TW",
+          "name": "HIWIN",
+          "region": "west"
+        },
+        {
+          "symbol": "6481.T",
+          "name": "THK",
+          "region": "west"
+        },
+        {
+          "symbol": "MOG-A",
+          "name": "Moog",
+          "region": "west"
+        },
+        {
+          "symbol": "603009.SS",
+          "name": "Beite Technology",
+          "region": "china"
+        },
+        {
+          "symbol": "603667.SS",
+          "name": "Wuzhou Xinchun",
+          "region": "china"
+        },
+        {
+          "symbol": "300100.SZ",
+          "name": "Shuanglin",
+          "region": "china"
+        },
+        {
+          "symbol": "601100.SS",
+          "name": "Hengli Hydraulic",
+          "region": "china"
+        }
+      ],
+      "supply_math": {
+        "unit": "screws",
+        "per_robot": 14,
+        "today_units": 1000000,
+        "today_label": "today's world capacity",
+        "today_note": "World effective capacity, all uses, under one million a year",
+        "today_source": "36Kr Europe",
+        "today_url": "https://eu.36kr.com/en/p/3636380217885702",
+        "today_date": "2026-01",
+        "today_grade": "trade",
+        "announced_units": 4600000,
+        "announced_label": "every announced Chinese plant is built",
+        "announced_note": "Chinese plants announced: Beite 3.4 million, Xinjian 1 million, Shuanglin 100,000, Wuzhou 98,000 (low figure)",
+        "assumption_note": "Assumes 14 screws per robot and that every screw made goes to robots, which overstates supply."
+      }
+    },
+    {
+      "id": "reducers",
+      "name": "Strain-wave reducers",
+      "status": "no_crunch_yet",
+      "one_line": "Japan has spare capacity and lead times are 3 to 4 months. Only the US plant is full. Chips and surgery, not robots, use most output.",
+      "what": "A compact gearbox that cuts a motor's speed and raises its turning force. Humanoid arms, wrists and shoulders use it because it is light and precise. Planetary and cycloidal gearboxes can replace it in legs.",
+      "per_robot_note": "Estimates run from 14 to 40 per robot. Chinese supply-chain reporting puts an Optimus-class robot at about 14. Harmonic Drive's own slides count about 12 arm axes, 8 leg axes and 15 hand axes.",
+      "verdict": "No shortage yet for Western buyers. Harmonic Drive Systems, the main non-Chinese maker, ran Japan at about 50% of capacity in 2025 and says lead times are 3 to 4 months. Its US plant is full, and a 50% expansion is planned. Its 2022 capacity of 2.64 million units a year would cover roughly 66,000 to 190,000 robots, if robots took every unit. Chips and surgical robots take most. The biggest open risk is Western lead times: one trade source reports 9 to 12 months for high-precision units, and no primary source confirms it.",
+      "thesis_note": "The thesis mostly holds. China has fast-growing capacity and prices near half the Japanese level, so there is no global shortage. But for Western buyers the Japanese supplier is not short today, so the shortage the thesis predicts has not appeared. The risk is a US-side squeeze and a 2027 jump in robot orders.",
+      "changes_verdict": [
+        "Harmonic Drive reports standard lead times above six months, or a second quarter with robot orders above 5 billion yen.",
+        "Harmonic Drive Systems reports Japanese plant utilisation above 90%, or the US expansion slips past mid-2027.",
+        "A Western robot maker publishes a reducer order or a delay linked to Harmonic Drive supply.",
+        "Schaeffler's formed strain-wave gearbox misses its 2027 mass-production date, or Chinese output is shown to be blocked from Western buyers."
+      ],
+      "supply_math": {
+        "unit": "reducers",
+        "per_robot": 14,
+        "today_units": 2640000,
+        "today_label": "today's non-Chinese capacity (Harmonic Drive Systems, Japan, 2022 figure)",
+        "today_note": "220,000 units a month across the Ariake and Hotaka plants, planned for August 2022, including automotive units. Later capacity may be higher. Utilisation was about 50% in the year to March 2025.",
+        "today_source": "Harmonic Drive LLC capacity notice (company)",
+        "today_url": "https://www.harmonicdrive.net/about-us/capacity-update",
+        "today_date": "2022",
+        "today_grade": "primary",
+        "announced_units": 1440000,
+        "announced_label": "Leaderdrive reaches its end-2026 target of 120,000 a month",
+        "announced_note": "Chinese only. Leaderdrive makes about 70,000 a month (May 2026) and targets 100,000 to 120,000. Its large new plant for 1 million units a year is delayed to end-2028.",
+        "assumption_note": "Uses 14 reducers per robot, the low end. At 40 per robot, Japanese capacity covers about 66,000 robots. Assumes every unit goes to humanoids, which overstates supply."
+      },
+      "suppliers": [
+        {
+          "name": "Harmonic Drive Systems (incl. Harmonic Drive LLC, US)",
+          "country": "Japan",
+          "region": "west",
+          "capacity": "220,000 units a month in Japan, 2022 plan; US plant full",
+          "note": "Inventor and market leader. Standard lead time 3 to 4 months. US capacity to rise 50% from end-2026.",
+          "source": "Harmonic Drive LLC capacity notice; BigGo call summary",
+          "url": "https://www.harmonicdrive.net/about-us/capacity-update",
+          "date": "2022",
+          "grade": "primary"
+        },
+        {
+          "name": "Harmonic Drive SE",
+          "country": "Germany",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "Owned by Harmonic Drive Systems. Europe sales grew in the half to September 2026 on industrial robots and aerospace.",
+          "source": "Harmonic Drive Systems half-year report",
+          "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZG9S.pdf",
+          "date": "2026-09",
+          "grade": "primary"
+        },
+        {
+          "name": "Schaeffler",
+          "country": "Germany",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "Formed (not machined) strain-wave gearbox. Validation done, mass production planned for 2027 in Germany. No volume given.",
+          "source": "Humanoid.guide",
+          "url": "https://humanoid.guide/schaeffler-targets-2027-for-humanoid-gearbox-production/",
+          "date": "2026-08",
+          "grade": "claim"
+        },
+        {
+          "name": "Nidec Drive Technology (Shimpo)",
+          "country": "Japan",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "Sells FLEXWAVE strain-wave gears. No humanoid volume found.",
+          "source": "DOF Wire",
+          "url": "https://dofwire.com/en/harmonic/",
+          "date": "2026-11",
+          "grade": "trade"
+        },
+        {
+          "name": "Cone Drive (Timken)",
+          "country": "United States",
+          "region": "west",
+          "capacity": "Not published",
+          "note": "Sells Harmonics-CBC strain-wave gears. No humanoid figures found.",
+          "source": "DOF Wire",
+          "url": "https://dofwire.com/en/harmonic/",
+          "date": "2026-11",
+          "grade": "trade"
+        },
+        {
+          "name": "Nabtesco",
+          "country": "Japan",
+          "region": "west",
+          "capacity": "1.15 million precision units a year (cycloidal)",
+          "note": "Substitute, not strain-wave. Cycloidal units suit hips and ankles. Plants ran at 85% to 100% in April to June 2026. No expansion planned.",
+          "source": "Note.com (iqoys)",
+          "url": "https://note.com/iqoys/n/nca5bda0790a2?hl=en",
+          "date": "2026-06",
+          "grade": "trade"
+        },
+        {
+          "name": "Leaderdrive (Leader Harmonious Drive)",
+          "country": "China",
+          "region": "china",
+          "capacity": "About 70,000 a month in May 2026; target 100,000 to 120,000 by end-2026",
+          "note": "Also called Green Harmonic. Sold 425,000 units in 2025. Says it has 80 to 90% of Chinese humanoid demand. Prices about half Harmonic Drive's.",
+          "source": "Stockstar (Chinese press)",
+          "url": "https://wap.stockstar.com/detail/SS2026080600014201",
+          "date": "2026-08",
+          "grade": "claim"
+        },
+        {
+          "name": "Laifual",
+          "country": "China",
+          "region": "china",
+          "capacity": "Not published",
+          "note": "Sells FSG and FSN strain-wave lines, listed by DOF Wire. Figures seen elsewhere could not be traced to a source.",
+          "source": "DOF Wire",
+          "url": "https://dofwire.com/en/harmonic/",
+          "date": "2026-11",
+          "grade": "trade"
+        },
+        {
+          "name": "Shuanghuan Driveline",
+          "country": "China",
+          "region": "china",
+          "capacity": "500,000 reducers a year added in 2026",
+          "note": "Suzhou plant. Reducer type not stated, so it may not be strain-wave.",
+          "source": "Humanoid.guide, citing Next Financial",
+          "url": "https://humanoid.guide/harmonic-vs-planetary-vs-cycloidal-humanoid-joints/",
+          "date": "2026-08",
+          "grade": "trade"
+        },
+        {
+          "name": "Haozhi",
+          "country": "China",
+          "region": "china",
+          "capacity": "Not published",
+          "note": "Sells DCS(G) strain-wave gears, rated up to 50,000 hours.",
+          "source": "DOF Wire",
+          "url": "https://dofwire.com/en/harmonic/",
+          "date": "2026-11",
+          "grade": "trade"
+        }
+      ],
+      "observations": [
+        {
+          "date": "2026-09",
+          "metric": "Demand",
+          "region": "west",
+          "value": "Orders 50.39 billion yen in the half to September 2026, up 70.7%",
+          "note": "Driven by chip equipment, surgical robots and industrial robots. The filing does not give humanoid orders.",
+          "source": "Harmonic Drive Systems half-year report (EDINET)",
+          "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZG9S.pdf",
+          "grade": "primary"
+        },
+        {
+          "date": "2026-06",
+          "metric": "Demand",
+          "region": "west",
+          "value": "Orders 24.13 billion yen in April to June 2026, up 55.7%",
+          "note": "Includes about 3 billion yen of one-off medical orders.",
+          "source": "BigGo call summary",
+          "url": "https://finance.biggo.com/news/JP_6324.T_2026-08-07",
+          "grade": "claim"
+        },
+        {
+          "date": "2026-08",
+          "metric": "Lead time",
+          "region": "west",
+          "value": "3 to 4 months, no supply bottleneck",
+          "note": "Management said Japan is on schedule and could take somewhat more orders.",
+          "source": "BigGo call summary",
+          "url": "https://finance.biggo.com/news/JP_6324.T_2026-08-07",
+          "grade": "claim"
+        },
+        {
+          "date": "2026-11",
+          "metric": "Lead time",
+          "region": "west",
+          "value": "Goal of keeping delivery inside a 4-month window",
+          "note": "Plants added second shifts. Company said US and German units gave firmer delivery dates.",
+          "source": "East Asia Brief",
+          "url": "https://eastasiabrief.com/robotics/harmonic-drive-lifts-operating-profit-forecast-10-2-billion-1333",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-08",
+          "metric": "Capacity",
+          "region": "west",
+          "value": "US plant at full capacity; +50% planned from end-2026",
+          "note": "Some US products are now made in Japan. About a quarter of the Ariake building has no machines yet.",
+          "source": "BigGo call summary",
+          "url": "https://finance.biggo.com/news/JP_6324.T_2026-08-07",
+          "grade": "claim"
+        },
+        {
+          "date": "2022",
+          "metric": "Capacity",
+          "region": "west",
+          "value": "220,000 units a month (Japan), up from 150,000",
+          "note": "Cost about 6.5 billion yen. Includes automotive units.",
+          "source": "Harmonic Drive LLC capacity notice",
+          "url": "https://www.harmonicdrive.net/about-us/capacity-update",
+          "grade": "primary"
+        },
+        {
+          "date": "2025-05",
+          "metric": "Capacity",
+          "region": "west",
+          "value": "Japan at about 50% of maximum output",
+          "note": "Said by management. They did not expect 70 to 80% in the first half of the year. They also said they do not plan capacity to supply all humanoid axes.",
+          "source": "Harmonic Drive Systems May 2025 results call transcript",
+          "url": "https://www.hds.co.jp/Portals/0/files/english/ir/data/investor_event/pdf/E-script%2020250520%20v3.pdf",
+          "grade": "primary"
+        },
+        {
+          "date": "2026-08",
+          "metric": "Demand",
+          "region": "west",
+          "value": "About 1.2 billion yen a quarter of AI-robot orders, one North American customer",
+          "note": "Two quarters running. Management expects one or two more customers at 10 to 100 robots scale within 1 to 2 years.",
+          "source": "BigGo call summary",
+          "url": "https://finance.biggo.com/news/JP_6324.T_2026-08-07",
+          "grade": "claim"
+        },
+        {
+          "date": "2026-06",
+          "metric": "Capacity",
+          "region": "china",
+          "value": "Leaderdrive about 70,000 units a month, from 50,000 early 2026",
+          "note": "Target 100,000 to 120,000 a month by end-2026.",
+          "source": "Stockstar",
+          "url": "https://wap.stockstar.com/detail/SS2026080600014201",
+          "grade": "claim"
+        },
+        {
+          "date": "2025",
+          "metric": "Capacity",
+          "region": "china",
+          "value": "Leaderdrive made 433,700 units at 67.8% utilisation",
+          "note": "Implies about 640,000 units of capacity. That is the writer's own sum, not a company figure. Its 1 million unit plant had spent 8.4% of funds by June 2026 and slipped to end-2028.",
+          "source": "10jqka",
+          "url": "https://news.10jqka.com.cn/20260828/c679365757.shtml",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-08",
+          "metric": "Market share",
+          "region": "china",
+          "value": "80 to 90% of Chinese humanoid harmonic demand",
+          "note": "Management claim. Another source gives 30 to 40% of China's harmonic market overall.",
+          "source": "Stockstar",
+          "url": "https://wap.stockstar.com/detail/SS2026080600014201",
+          "grade": "claim"
+        },
+        {
+          "date": "2026-08",
+          "metric": "Price",
+          "region": "china",
+          "value": "About 40 to 60% of Japanese prices",
+          "note": "Stockstar says about half. Humanoid.guide cites 36Kr for the 40 to 60% range.",
+          "source": "Humanoid.guide",
+          "url": "https://humanoid.guide/harmonic-vs-planetary-vs-cycloidal-humanoid-joints/",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-06",
+          "metric": "Lead time",
+          "region": "west",
+          "value": "9 to 12 months for high-precision harmonic and RV units in H1 2026",
+          "note": "Region not stated. Said to be double the 2024 level. Cited to MarketScale, which I could not open.",
+          "source": "SourceBySpec",
+          "url": "https://www.sourcebyspec.com/news/humanoid-robot-supply-shortage-2026-component-bottlenecks-and-risk-map.html",
+          "grade": "trade"
+        },
+        {
+          "date": "2026-07",
+          "metric": "Export control",
+          "region": "west",
+          "value": "SKF takes 60% of a China venture with Leaderdrive",
+          "note": "Starts end-2026. Aims to sell to Europe, Japan and the US. It would give Western buyers a route to Chinese-made reducers.",
+          "source": "SKF press release",
+          "url": "https://news.cision.com/skf/r/skf-and-leaderdrive-form-a-venture-for-precision-components-in-humanoids,c4370057",
+          "grade": "primary"
+        }
+      ],
+      "conflicts": [
+        "Western lead time: Harmonic Drive says 3 to 4 months (August and November 2026). SourceBySpec says 9 to 12 months for high-precision units in H1 2026. Other figures seen: 16 weeks, 26 weeks, 8 months. The main sources are social posts and trade blogs.",
+        "Harmonic Drive capacity: the company notice gives 220,000 units a month (2022). A Morningstar note says 270,000 a month including 90,000 for cars, undated. East Asia Brief says the plants make 80 billion yen of sales at full capacity, close to the 78 billion yen sales forecast for FY2026, yet management also says Japan has headroom.",
+        "Utilisation: about 50% in the year to March 2025 (company), but 'just above regular-time production' with overtime on some lines in 2026.",
+        "Leaderdrive capacity: about 640,000 a year implied for 2025, against 800,000 in a forum post. Mid-2026 monthly output is 70,000 in the Chinese press and 80,000 in some English write-ups.",
+        "Market share: Harmonic Drive about 85% of strain-wave gears in 2023 (Next Financial) against about 40% global in 2024 (Chinese broker view via Stockstar). Leaderdrive share of China ranges from 28% to over 60%.",
+        "Humanoid.guide lists Leaderdrive and Green Harmonic as two companies. They are the same firm (688017), so its share is double counted there.",
+        "Reducers per robot: 14 (Chinese supply chain), more than 20 (East Asia Brief), about 35 if the axes in Harmonic Drive's slides are added up, 40 in an analyst question.",
+        "Harmonic Drive's US expansion: 50% (call summary) against 33% (a smaller research site)."
+      ],
+      "open_questions": [
+        "Harmonic Drive's current capacity in units a year. The 2022 notice is the latest primary figure; no 2026 figure was found.",
+        "What share of Harmonic Drive output goes to humanoids. The company gives about 1.2 billion yen of AI-robot orders a quarter, and nothing else.",
+        "A primary source for Western lead times. Harmonic Drive LLC and Harmonic Drive SE publish none.",
+        "Capacity for Nidec, Cone Drive, SPG (Korea), Han's Motion and Harmonic Drive SE. None published.",
+        "Whether Chinese reducers can be bought by Western robot makers, and at what volume. SKF's venture is the first sign.",
+        "Schaeffler's planned volume and customers for its 2027 gearbox.",
+        "Whether a Harmonic Drive Ariake line will be added for humanoids. Only an empty quarter of the building was reported."
+      ],
+      "tickers": [
+        {
+          "symbol": "6324.T",
+          "name": "Harmonic Drive Systems",
+          "region": "west"
+        },
+        {
+          "symbol": "6268.T",
+          "name": "Nabtesco",
+          "region": "west"
+        },
+        {
+          "symbol": "6594.T",
+          "name": "Nidec",
+          "region": "west"
+        },
+        {
+          "symbol": "TKR",
+          "name": "Timken (Cone Drive)",
+          "region": "west"
+        },
+        {
+          "symbol": "SHA0.DE",
+          "name": "Schaeffler",
+          "region": "west"
+        },
+        {
+          "symbol": "SKF-B.ST",
+          "name": "SKF",
+          "region": "west"
+        },
+        {
+          "symbol": "688017.SS",
+          "name": "Leaderdrive",
+          "region": "china"
+        }
+      ]
+    },
+    {
+      "id": "batteries",
+      "name": "Batteries",
+      "status": "no_crunch_expected",
+      "one_line": "A million robots need about 2.3 GWh, a rounding error against world battery output. Runtime is a design limit, not a supply limit."
+    },
+    {
+      "id": "pcbs",
+      "name": "PCBs",
+      "status": "no_crunch_expected",
+      "one_line": "No evidence of a shortage found."
+    },
+    {
+      "id": "wiring",
+      "name": "Wiring harnesses",
+      "status": "no_crunch_expected",
+      "one_line": "A design and labour problem inside the robot. No evidence of a supply shortage found."
+    }
+  ]
+}

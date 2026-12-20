@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Humanoid Onramp</title>
+<style>
+:root{
+  color-scheme: light dark;
+  --page: light-dark(#f9f9f9,#0b0b0b); --surface: light-dark(#ffffff,#191919);
+  --ink: light-dark(#191919,#efefef); --ink2: light-dark(#666666,#9c9c9c);
+  --grid: light-dark(#e7e7e7,#303030); --axis: light-dark(#c2c2c2,#474747);
+  --red: light-dark(#d64533,#e5604f); --amber: light-dark(#c98a00,#d9a21b); --green: light-dark(#1f9d6b,#2fb37f);
+  --red-bg: light-dark(#fbe9e6,#3a1814); --amber-bg: light-dark(#fbf1d9,#33290d); --green-bg: light-dark(#e2f5ec,#10301f);
+  --none-bg: light-dark(#efefef,#2a2a2a);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
+main{max-width:1080px;margin:0 auto;padding:28px 20px 64px}
+h1{font-size:28px;line-height:1.15;margin:0 0 6px;letter-spacing:-.01em}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink2);margin:34px 0 10px;font-weight:600}
+h3{font-size:14px;margin:22px 0 8px;font-weight:600}
+p{margin:0 0 10px}
+a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--axis);text-underline-offset:3px}
+.sub{color:var(--ink2);max-width:72ch}
+.meta{color:var(--ink2);font-size:13px;margin-top:8px}
+.card{background:var(--surface);border:1px solid var(--grid);border-radius:10px;padding:16px}
+.chip{display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.chip.crunch{background:var(--red-bg);box-shadow:inset 0 0 0 1px var(--red)}
+.chip.tightening{background:var(--amber-bg);box-shadow:inset 0 0 0 1px var(--amber)}
+.chip.no_crunch_yet{background:var(--green-bg);box-shadow:inset 0 0 0 1px var(--green)}
+.chip.no_crunch_expected{background:var(--green-bg)}
+.chip.not_researched{background:var(--none-bg);color:var(--ink2)}
+.grade{font-size:11px;color:var(--ink2);border:1px solid var(--grid);border-radius:4px;padding:1px 5px;white-space:nowrap}
+.grade.primary{color:var(--ink);border-color:var(--axis);font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;font-size:12px;color:var(--ink2);font-weight:600;padding:8px 10px;border-bottom:1px solid var(--grid)}
+td{padding:9px 10px;border-bottom:1px solid var(--grid);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.name{font-weight:600;white-space:nowrap}
+.tablecard{padding:4px 6px}
+.small{font-size:13px;color:var(--ink2)}
+.short{color:var(--red);font-weight:600}
+.ok{color:var(--green);font-weight:600}
+.verdict{font-size:16px;line-height:1.5;max-width:78ch}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:860px){.two{grid-template-columns:1fr}.hide-s{display:none}}
+ul{margin:0;padding-left:18px}
+li{margin:4px 0}
+.region{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2);padding-top:14px}
+details.part{background:transparent;margin-bottom:10px}
+details.part>summary{list-style:none;cursor:pointer;background:var(--surface);border:1px solid var(--grid);border-radius:10px;padding:12px 16px;display:grid;grid-template-columns:230px 150px 1fr;gap:12px;align-items:center}
+details.part>summary::-webkit-details-marker{display:none}
+details.part>summary .ttl{font-weight:600}
+details.part[open]>summary{margin-bottom:12px}
+@media (max-width:860px){details.part>summary{grid-template-columns:1fr}}
+.chip.holds{background:var(--green-bg);box-shadow:inset 0 0 0 1px var(--green)}
+.chip.partly{background:var(--amber-bg);box-shadow:inset 0 0 0 1px var(--amber)}
+.chip.fails{background:var(--red-bg);box-shadow:inset 0 0 0 1px var(--red)}
+.chip.open{background:var(--none-bg);color:var(--ink2)}
+.chip.upcoming{background:var(--amber-bg)}
+.chip.past{background:var(--none-bg);color:var(--ink2)}
+footer{margin-top:40px;color:var(--ink2);font-size:13px;max-width:78ch}
+</style>
+</head>
+<body>
+<main>
+  <h1>Humanoid Onramp</h1>
+  <p class="sub">Which parts run short as humanoid robots go from thousands to millions a year, and at what volume. Every number is dated and linked to its source.</p>
+  <p class="meta" id="meta"></p>
+
+  <h2>The board</h2>
+  <div class="card tablecard"><table id="board"></table></div>
+
+  <h2>Theses</h2>
+  <div class="card tablecard"><table id="theses"></table></div>
+
+  <h2>Demand: how many robots</h2>
+  <div id="demand"></div>
+
+  <h2>Dated triggers</h2>
+  <div class="card tablecard"><table id="triggers"></table></div>
+
+  <h2>The parts</h2>
+  <div id="details"></div>
+
+  <footer>
+    <p><b>How to read the source labels.</b> <span id="grades"></span></p>
+    <p>Verdicts are one reader's judgement and change only through a dated commit. Nothing here is investment advice.</p>
+  </footer>
+</main>
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt = n => Number(n).toLocaleString("en-US");
+const pct = x => (x >= 0 ? "+" : "−") + Math.abs(x * 100).toFixed(0) + "%";
+const link = (url, text) => url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>` : esc(text);
+const src = o => link(o.url, o.source);
+const REGION = {west: "West", china: "China"};
+let G = {};
+const grade = g => g ? `<span class="grade ${esc(g)}" title="${esc(G[g] || "")}">${esc({primary:"Primary",broker:"Broker",trade:"Trade",claim:"Claim"}[g] || g)}</span>` : "";
+const when = d => d.length === 4 ? d + "-12-31" : d.length === 7 ? d + "-31" : d;   // a bare year or month sorts at its end
+const getJSON = u => fetch(u).then(r => r.ok ? r.json() : null).catch(() => null);
+
+async function load() {
+  const [data, series, theses, market] = await Promise.all(["data/components.json", "data/series.json", "data/theses.json", "data/market.json"].map(getJSON));
+  G = data.grades; const S = data.statuses;
+  document.getElementById("meta").textContent = `${data.stage ? data.stage + " " : ""}View: ${data.lens} Updated ${data.updated}.`;
+  document.getElementById("grades").innerHTML = Object.entries(G).map(([k, v]) => `${grade(k)} ${esc(v)}`).join(" &nbsp; ");
+
+  document.getElementById("board").innerHTML =
+    `<tr><th>Part</th><th>Status</th><th>In one line</th></tr>` +
+    data.components.map(c => `<tr><td class="name">${c.verdict ? `<a href="#${esc(c.id)}" data-open="${esc(c.id)}">${esc(c.name)}</a>` : esc(c.name)}</td>
+      <td><span class="chip ${esc(c.status)}">${esc(S[c.status])}</span></td><td>${esc(c.one_line)}</td></tr>`).join("");
+
+  section("theses", theses && theses.theses, t => `<tr><th>Thesis</th><th>Status</th><th>What the evidence says</th></tr>` +
+    t.map(x => `<tr><td class="name" style="white-space:normal;min-width:220px">${esc(x.title)}</td>
+      <td><span class="chip ${esc(x.status)}">${esc(theses.statuses[x.status])}</span></td><td>${esc(x.verdict)}</td></tr>`).join(""));
+
+  const dm = market && market.demand;
+  document.getElementById("demand").innerHTML = dm ? demand(dm) : "";
+  if (!dm) hideHeading("demand");
+
+  section("triggers", market && market.triggers, t => `<tr><th>When</th><th></th><th>Event</th><th>Why it matters</th><th>Source</th></tr>` +
+    [...t].sort((a, b) => (a.status === b.status ? when(a.date).localeCompare(when(b.date)) * (a.status === "past" ? -1 : 1) : a.status === "upcoming" ? -1 : 1))
+      .map(x => `<tr><td class="name">${esc(x.date)}</td><td><span class="chip ${esc(x.status)}">${x.status === "upcoming" ? "Upcoming" : "Past"}</span></td>
+      <td style="font-weight:600">${esc(x.title)}</td><td>${esc(x.why)}</td><td class="small">${src(x)} ${grade(x.grade)}</td></tr>`).join(""));
+
+  document.getElementById("details").innerHTML = data.components.filter(c => c.verdict).map((c, i) => detail(c, series, S, i === 0)).join("");
+  document.querySelectorAll("[data-open]").forEach(a => a.addEventListener("click", () => { const d = document.getElementById(a.dataset.open); if (d) d.open = true; }));
+  if (location.hash) { const d = document.getElementById(location.hash.slice(1)); if (d && d.tagName === "DETAILS") { d.open = true; d.scrollIntoView(); } }
+}
+
+function hideHeading(id) { const el = document.getElementById(id); const card = el.closest(".card") || el; if (card.previousElementSibling) card.previousElementSibling.style.display = "none"; card.style.display = "none"; }
+function section(id, rows, render) { if (rows && rows.length) document.getElementById(id).innerHTML = render(rows); else hideHeading(id); }
+
+function demand(d) {
+  const t = (head, rows) => rows && rows.length ? `<div class="card tablecard" style="margin-top:12px"><table><tr>${head.map(h => `<th${h[1] ? ' class="num"' : ""}>${h[0]}</th>`).join("")}</tr>${rows.join("")}</table></div>` : "";
+  return `<div class="card"><p class="verdict" style="margin:0">${esc(d.summary)}</p></div>
+    <details class="part" style="margin-top:10px"><summary style="grid-template-columns:1fr"><span class="ttl">Show shipments, forecasts and makers</span></summary>` +
+    t([["Shipped"], ["Robots", 1], ["Scope"], ["Note"], ["Source"]], (d.actuals || []).map(a =>
+      `<tr><td class="name">${esc(a.period)}</td><td class="num">${fmt(a.units)}</td><td>${esc(a.scope)}</td><td>${esc(a.note)}</td><td class="small">${src(a)}, ${esc(a.date)} ${grade(a.grade)}</td></tr>`)) +
+    t([["Forecast for"], ["Robots", 1], ["By"], ["Note"], ["Source"]], [...(d.forecasts || [])].sort((a, b) => a.year - b.year).map(a =>
+      `<tr><td class="name">${esc(a.year)}</td><td class="num">${fmt(a.units)}</td><td>${esc(a.by)}</td><td>${esc(a.note)}</td><td class="small">${src(a)}, ${esc(a.date)} ${grade(a.grade)}</td></tr>`)) +
+    t([["Maker"], ["Region"], ["Shipped"], ["Plan"], ["Source"]], [...(d.makers || [])].sort((a, b) => (a.region === b.region ? 0 : a.region === "west" ? -1 : 1)).map(a =>
+      `<tr><td class="name">${esc(a.name)}</td><td>${esc(REGION[a.region] || a.region)}</td><td>${esc(a.shipped)}</td><td>${esc(a.plan)}</td><td class="small">${src(a)}, ${esc(a.date)} ${grade(a.grade)}</td></tr>`)) + `</details>`;
+}
+
+function supplyTable(c) {
+  const m = c.supply_math;
+  if (!m) return c.supply_math_note ? `<h3>How far supply goes</h3><div class="card"><p class="small" style="margin:0">${esc(c.supply_math_note)}</p></div>` : "";
+  const cell = x => `<span class="${x > 1 ? "short" : "ok"}">${x >= 10 ? x.toFixed(0) + "×" : x > 1 ? x.toFixed(1) + "×" : x < 0.01 ? "under 1%" : (x * 100).toFixed(0) + "%"}</span>`;
+  const hasB = m.announced_units > 0;
+  const rows = [10000, 100000, 1000000].map(r => {
+    const need = r * m.per_robot;
+    return `<tr><td class="num">${fmt(r)}</td><td class="num">${fmt(Math.round(need))}</td><td class="num">${cell(need / m.today_units)}</td>${hasB ? `<td class="num">${cell(need / (m.today_units + m.announced_units))}</td>` : ""}</tr>`;
+  }).join("");
+  const unit = m.unit.charAt(0).toUpperCase() + m.unit.slice(1);
+  return `<h3>How far supply goes</h3>
+  <div class="card tablecard"><table>
+    <tr><th class="num">Robots a year</th><th class="num">${esc(unit)} needed</th><th class="num">Share of ${esc(m.today_label)}</th>${hasB ? `<th class="num">Share if ${esc(m.announced_label)}</th>` : ""}</tr>
+    ${rows}
+  </table></div>
+  <p class="small" style="margin-top:8px">${esc(m.assumption_note)} Today: ${esc(m.today_note)} (${link(m.today_url, m.today_source)}, ${esc(m.today_date)}) ${grade(m.today_grade)}.${m.announced_note ? " " + esc(m.announced_note) + "." : ""}</p>`;
+}
+
+function detail(c, series, S, open) {
+  const sup = region => c.suppliers.filter(s => s.region === region).map(s =>
+    `<tr><td class="name" style="white-space:normal">${esc(s.name)}</td><td class="hide-s">${esc(s.country)}</td><td>${esc(s.capacity)}</td><td>${esc(s.note)}</td>
+     <td class="small">${src(s)}, ${esc(s.date)} ${grade(s.grade)}</td></tr>`).join("");
+  const obs = [...c.observations].sort((a, b) => a.metric.localeCompare(b.metric) || String(b.date).localeCompare(String(a.date))).map(o =>
+    `<tr><td class="name">${esc(o.metric)}</td><td>${esc(REGION[o.region] || o.region)}</td><td>${esc(o.value)}</td><td>${esc(o.note)}</td>
+     <td class="small">${src(o)}, ${esc(o.date)} ${grade(o.grade)}</td></tr>`).join("");
+  const px = region => (c.tickers || []).filter(t => t.region === region).map(t => {
+    const p = (series && series.prices[t.symbol]) || {error: 1};
+    return `<tr><td class="name">${esc(t.name)}</td><td class="small">${esc(t.symbol)}</td><td class="num">${p.error ? "no data" : pct(p.return)}</td></tr>`;
+  }).join("");
+  const list = a => (a && a.length) ? `<ul>${a.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="small">None found.</p>`;
+
+  return `<details class="part" id="${esc(c.id)}"${open ? " open" : ""}>
+  <summary><span class="ttl">${esc(c.name)}</span><span><span class="chip ${esc(c.status)}">${esc(S[c.status])}</span></span><span class="small">${esc(c.one_line)}</span></summary>
+  <div class="card">
+    <p class="verdict">${esc(c.verdict)}</p>
+    <p class="small" style="margin:0">${esc(c.what)} ${esc(c.per_robot_note)}</p>
+  </div>
+  ${supplyTable(c)}
+  <div class="two" style="margin-top:14px">
+    <div class="card"><h3 style="margin-top:0">Does the decoupling thesis hold here?</h3><p style="margin:0">${esc(c.thesis_note)}</p></div>
+    <div class="card"><h3 style="margin-top:0">What would change the verdict</h3>${list(c.changes_verdict)}</div>
+  </div>
+  <h3>Who makes them</h3>
+  <div class="card tablecard"><table>
+    <tr><th>Supplier</th><th class="hide-s">Country</th><th>Capacity</th><th>Note</th><th>Source</th></tr>
+    <tr><td colspan="5" class="region">West and allies</td></tr>${sup("west")}
+    <tr><td colspan="5" class="region">China</td></tr>${sup("china")}
+  </table></div>
+  <h3>Dated observations</h3>
+  <div class="card tablecard"><table>
+    <tr><th>Measure</th><th>Where</th><th>Value</th><th>Note</th><th>Source</th></tr>${obs}
+  </table></div>
+  <div class="two" style="margin-top:14px">
+    <div class="card"><h3 style="margin-top:0">Where sources disagree</h3>${list(c.conflicts)}</div>
+    <div class="card"><h3 style="margin-top:0">Open questions</h3>${list(c.open_questions)}</div>
+  </div>
+  ${(c.tickers || []).length ? `<h3>What the market prices</h3>
+  <div class="card tablecard"><table>
+    <tr><th>Listed supplier</th><th>Ticker</th><th class="num">Share price since 1 Jan 2026</th></tr>
+    <tr><td colspan="3" class="region">West and allies</td></tr>${px("west")}
+    <tr><td colspan="3" class="region">China</td></tr>${px("china")}
+  </table></div>
+  <p class="small" style="margin-top:8px">${series ? esc(series.source) + ". Fetched " + esc(series.generated_at) + "." : ""} These companies sell many other products; the price is a weak signal for this one part.</p>` : ""}
+  </details>`;
+}
+load();
+</script>
+</body>
+</html>

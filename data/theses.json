@@ -1,0 +1,53 @@
+{
+  "statuses": {
+    "holds": "Holds so far",
+    "partly": "Partly",
+    "fails": "Evidence against",
+    "open": "No evidence yet"
+  },
+  "reviewed": "2026-12-20",
+  "theses": [
+    {
+      "id": "decoupling",
+      "title": "The shortage is a decoupling shortage, not a global one",
+      "status": "partly",
+      "verdict": "Fits magnets, and in part hands and force sensors: China has capacity ahead of demand, and only buyers who avoid Chinese parts face a gap. It fails for roller screws, where the West supplies the high grade and China imports 80 to 85%, and for memory, where the shortage is global."
+    },
+    {
+      "id": "order",
+      "title": "Parts run short in this order: hands, roller screws, reducers, force sensors",
+      "status": "partly",
+      "verdict": "Hands first holds: Tesla named them as its main remaining problem in October 2026. Reducers do not fit: Harmonic Drive ran Japan at about half capacity and quotes 3 to 4 months. Force sensors move up, because no Western maker publishes any capacity."
+    },
+    {
+      "id": "machines",
+      "title": "Machine tools are the root limit",
+      "status": "open",
+      "verdict": "The 12 to 24 month wait for thread grinding machines rests on old broker notes, and one source says China now builds its own. No company filing confirms a machine shortage."
+    },
+    {
+      "id": "magnets",
+      "title": "Magnets are a political risk with a date, not a volume problem",
+      "status": "holds",
+      "verdict": "150,000 robots need about 525 tonnes, against 13,000 tonnes of non-Chinese capacity on paper. The risk is licences: China's pause on its wider export rules ends on 10 January 2027, and heavy rare earths cost several times more outside China."
+    },
+    {
+      "id": "car-suppliers",
+      "title": "Car suppliers fill the gap, not component startups",
+      "status": "partly",
+      "verdict": "Schaeffler has 29 sample orders and one pre-series order, and Bosch is helping build Humanoid's robot. But Schaeffler makes its humanoid roller screws and sensors in China, and SKF is forming a China venture with Leaderdrive. Western car suppliers are filling the gap, partly from Chinese plants."
+    },
+    {
+      "id": "timing",
+      "title": "The parts shortage lands in 2028, not 2027",
+      "status": "open",
+      "verdict": "Western makers ship in the hundreds today. Tesla's outside deliveries start around the end of 2027, Hyundai plans 25,000 Atlas robots from 2028, and the first large non-Chinese magnet plant starts in 2028. Nothing tests this before late 2027."
+    },
+    {
+      "id": "compute",
+      "title": "Memory and compute is the one shortage already here",
+      "status": "partly",
+      "verdict": "Memory contract prices rose roughly four times in 2026, Nvidia raised its robot module price by 67%, and Tesla cut the memory of its robot chip to get volume. But no robot maker reports a delay. So far it is a cost, not missing units."
+    }
+  ]
+}
