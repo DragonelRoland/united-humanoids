@@ -305,6 +305,18 @@
   }
  },
  "parts": [],
- "image": null,
+ "image": {
+  "url": "https://www.dobot-robots.com/media/upload/2025/06/atom/Max.png",
+  "page": "https://www.dobot-robots.com/products/humanoid-robots/atom.html",
+  "credit": "Dobot",
+  "as_of": "2026-12-21",
+  "crop": [
+   0.38,
+   0.0,
+   0.67,
+   1.0
+  ],
+  "full_body": false
+ },
  "measured": []
 }

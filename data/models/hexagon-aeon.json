@@ -327,7 +327,19 @@
    "note": "Jetson Orin onboard, said by the supplier; Hexagon's product page lists Nvidia as partner only."
   }
  ],
- "image": null,
+ "image": {
+  "url": "https://robotics.hexagon.com/wp-content/uploads/2026/02/AEON-Steps-IF-DESIGN-AWARD.jpg",
+  "page": "https://robotics.hexagon.com/",
+  "credit": "Hexagon Robotics",
+  "as_of": "2026-12-21",
+  "crop": [
+   0.44,
+   0.08,
+   0.78,
+   0.93
+  ],
+  "full_body": false
+ },
  "measured": [
   {
    "what": "missions completed without interruption",

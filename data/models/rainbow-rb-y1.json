@@ -303,6 +303,12 @@
   }
  },
  "parts": [],
- "image": null,
+ "image": {
+  "url": "https://rainbow-robotics.com/wp-content/uploads/2026/03/RB-Y1-main.png",
+  "page": "https://rainbow-robotics.com/products/rb-y1/",
+  "credit": "Rainbow Robotics",
+  "as_of": "2026-12-21",
+  "full_body": true
+ },
  "measured": []
 }

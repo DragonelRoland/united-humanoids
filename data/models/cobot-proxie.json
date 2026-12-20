@@ -1,0 +1,255 @@
+{
+ "id": "cobot-proxie",
+ "company": "cobot",
+ "name": "Proxie",
+ "generation": "Gen 2",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A swerve-drive mobile robot whose Gen 2 adds a bimanual manipulator, for hospitals, factories and distribution centres; Owens & Minor is the named customer.",
+ "status": {
+  "value": "pilot",
+  "as_of": "2026-12-21",
+  "source": "Cobot, Proxie page",
+  "url": "https://co.bot/proxie",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Page features a customer quote; whether the quoted fleet is Gen 2 and its size are not stated."
+ },
+ "announced": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://co.bot/proxie",
+  "note": "No launch date on pages read."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://co.bot/proxie",
+  "note": "Not stated."
+ },
+ "tasks": {
+  "value": [
+   "logistics",
+   "healthcare",
+   "manufacturing"
+  ],
+  "as_of": "2026-12-21",
+  "source": "Cobot, Proxie page",
+  "url": "https://co.bot/proxie",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Maker: 'hospitals, manufacturing floors, and logistics facilities'; bimanual arms 'pick, place, and restock materials'."
+ },
+ "body": {
+  "height_cm": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://co.bot/proxie",
+   "note": "No numeric spec on the page; stat tiles show placeholders."
+  },
+  "weight_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://co.bot/proxie",
+   "note": "No numeric spec on the page; stat tiles show placeholders."
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://co.bot/proxie",
+   "note": "No numeric spec on the page; stat tiles show placeholders."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://co.bot/proxie",
+   "note": "No numeric spec on the page; stat tiles show placeholders."
+  },
+  "payload_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://co.bot/proxie",
+   "note": "No numeric spec on the page; stat tiles show placeholders."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://co.bot/proxie",
+   "note": "No numeric spec on the page; stat tiles show placeholders."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Glide 360 swerve drive base; bimanual manipulator (arms), maker and type not stated",
+   "as_of": "2026-12-21",
+   "source": "Cobot, Proxie page",
+   "url": "https://co.bot/proxie",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker names '360 swerve drive architecture' and a 'Bimanual Manipulator' in Gen 2."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://co.bot/proxie",
+   "note": "Not stated."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://co.bot/proxie",
+   "note": "Not stated."
+  },
+  "type": {
+   "value": "gripper (Flex Grasp)",
+   "as_of": "2026-12-21",
+   "source": "Cobot, Proxie page",
+   "url": "https://co.bot/proxie",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker: handles cart handles, boxes and totes."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://co.bot/proxie",
+   "note": "Not stated."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://co.bot/proxie",
+   "note": "Not stated."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "ScoutSense perception system, captures environment from human eye level",
+   "as_of": "2026-12-21",
+   "source": "Cobot, Proxie page",
+   "url": "https://co.bot/proxie",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Camera count and type not given."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://co.bot/proxie",
+   "note": "Not stated."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://co.bot/proxie",
+   "note": "Not stated."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://co.bot/proxie",
+   "note": "Not stated."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://co.bot/proxie",
+   "note": "Not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://co.bot/proxie",
+   "note": "Not named."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://co.bot/proxie",
+   "note": "Not stated."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://co.bot/proxie",
+   "note": "Not stated."
+  },
+  "runtime_h": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://co.bot/proxie",
+   "note": "Not stated."
+  },
+  "charge": {
+   "value": "hot-swappable batteries ('Zero Charge')",
+   "as_of": "2026-12-21",
+   "source": "Cobot, Proxie page",
+   "url": "https://co.bot/proxie",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker feature name."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://co.bot/proxie",
+   "note": "No price on pages read."
+  },
+  "availability": {
+   "value": "Enterprise customers; contact via info@co.bot; no public price or order route found",
+   "as_of": "2026-12-21",
+   "source": "Cobot, Physical AI page",
+   "url": "https://co.bot/physical",
+   "grade": "spec",
+   "note": "Read on 2026-12-21."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://co.bot/proxie",
+   "note": "No unit count; '500,000 robots' on the Team page refers to Amazon, not Cobot."
+  },
+  "customers": [
+   {
+    "name": "Owens & Minor",
+    "note": "Featured customer with a VP Distribution Operations quote; unit count and Gen 2 use not stated.",
+    "as_of": "2026-12-21",
+    "source": "Cobot, Proxie page",
+    "url": "https://co.bot/proxie",
+    "grade": "spec"
+   },
+   {
+    "name": "Maersk",
+    "note": "Named in the Proxie launch customer list; scope not stated.",
+    "as_of": "2026-12-21",
+    "source": "Cobot, Team page",
+    "url": "https://co.bot/team",
+    "grade": "spec"
+   },
+   {
+    "name": "Mayo Clinic",
+    "note": "Named in the Proxie launch customer list; also a Series A backer; scope not stated.",
+    "as_of": "2026-12-21",
+    "source": "Cobot, Team page",
+    "url": "https://co.bot/team",
+    "grade": "spec"
+   }
+  ],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://co.bot/proxie",
+   "note": "Not stated."
+  }
+ },
+ "parts": [],
+ "image": null,
+ "measured": []
+}

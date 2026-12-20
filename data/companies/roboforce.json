@@ -1,0 +1,74 @@
+{
+ "id": "roboforce",
+ "name": "RoboForce",
+ "aka": [
+  "RoboForce Inc"
+ ],
+ "region": "west",
+ "country": "United States",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Milpitas",
+  "country": "United States",
+  "lat": 37.4323,
+  "lon": -121.8996,
+  "as_of": "2025-05-19",
+  "source": "RoboForce, Titan launch release (dateline Milpitas, Calif.)",
+  "url": "https://www.prnewswire.com/news-releases/roboforce-introduces-ai-robot-titan-for-real-world-industrial-deployment-and-announces-15m-in-total-funding-302458546.html",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2023,
+  "unit": "year",
+  "as_of": "2026-12-21",
+  "source": "RoboForce, About page",
+  "url": "https://www.roboforce.ai/about-us",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Timeline lists 2023 'RoboForce Founded'."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-12-21",
+  "source": "RoboForce, home page",
+  "url": "https://roboforce.ai",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Footer reads RoboForce Inc; no listing found."
+ },
+ "funding": {
+  "value": 67000000,
+  "unit": "USD",
+  "as_of": "2026-03-16",
+  "source": "RoboForce, fundraising announcement",
+  "url": "https://www.roboforce.ai/news/roboforce-fundraising-announcement-2026-03",
+  "grade": "spec",
+  "note": "Article says $67 million total; $52 million oversubscribed round led by YZi Labs."
+ },
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.roboforce.ai/about-us",
+  "note": "Not on the About page."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "A 10,000-unit robot letter of intent was secured in 2025.",
+   "as_of": "2026-12-21",
+   "source": "RoboForce, About page timeline",
+   "url": "https://www.roboforce.ai/about-us",
+   "grade": "spec",
+   "note": "Letter of intent, counterparty not named on the page; not an order."
+  }
+ ],
+ "links": {
+  "website": "https://www.roboforce.ai",
+  "careers": "https://www.roboforce.ai/careers",
+  "press": "https://www.roboforce.ai/news"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in Milpitas, California, United States."
+ }
+}

@@ -294,11 +294,11 @@
   }
  ],
  "image": {
-  "url": "https://en-engineai-sv-1304599088.cos.na-siliconvalley.myqcloud.com/uploads/upload/images/20251201/514fba4aa34753f7c0b87ecb81fe6044.PNG",
+  "url": "https://en-engineai-sv-1304599088.cos.na-siliconvalley.myqcloud.com/uploads/frame/PM01/PM01_00005.png",
   "page": "https://en.engineai.com.cn/product-pm01.html",
   "credit": "EngineAI",
   "as_of": "2026-12-21",
-  "full_body": false
+  "full_body": true
  },
  "measured": []
 }

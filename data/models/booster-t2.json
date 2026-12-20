@@ -287,11 +287,11 @@
   }
  ],
  "image": {
-  "url": "https://fe-cdn.booster.tech/booster-official-website/release-0.1.31/_astro/robot-t2.DZUi1Dbz.webp",
-  "page": "https://www.booster.tech/",
+  "url": "https://fe-cdn.booster.tech/booster-official-website/release-0.1.31/_astro/specification-robot.DCVt-l6K.webp",
+  "page": "https://www.booster.tech/booster-t2",
   "credit": "Booster Robotics",
   "as_of": "2026-12-21",
-  "full_body": false
+  "full_body": true
  },
  "measured": []
 }

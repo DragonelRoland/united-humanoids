@@ -316,11 +316,11 @@
   }
  ],
  "image": {
-  "url": "https://fe-cdn.booster.tech/booster-official-website/release-0.1.31/_astro/robot-k1.Bjwl1Psx.webp",
-  "page": "https://www.booster.tech/",
+  "url": "https://fe-cdn.booster.tech/booster-official-website/release-0.1.31/_astro/robot.CSH3ZJyt.webp",
+  "page": "https://www.booster.tech/booster-k1",
   "credit": "Booster Robotics",
   "as_of": "2026-12-21",
-  "full_body": false
+  "full_body": true
  },
  "measured": []
 }

@@ -1,0 +1,66 @@
+{
+ "id": "dyna",
+ "name": "Dyna Robotics",
+ "aka": [
+  "DYNA",
+  "Dyna Robotics Inc."
+ ],
+ "region": "west",
+ "country": "United States",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Redwood City",
+  "country": "United States",
+  "lat": 37.4852,
+  "lon": -122.2364,
+  "as_of": "2026-12-21",
+  "source": "Dyna Robotics, careers FAQ",
+  "url": "https://dyna.co/careers",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2024,
+  "unit": "year",
+  "as_of": "2025-09-15",
+  "source": "Dyna Robotics, Series A post",
+  "url": "https://dyna.co/news/series-a",
+  "grade": "spec",
+  "note": "Inferred from 'just as DYNA turned one year old' in Sept 2025; exact year not stated."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-12-21",
+  "source": "Dyna Robotics, Series A post",
+  "url": "https://dyna.co/news/series-a",
+  "grade": "spec",
+  "note": "Read on 2026-12-21; footer reads Dyna Robotics Inc."
+ },
+ "funding": {
+  "value": 120000000,
+  "unit": "USD",
+  "as_of": "2025-09-15",
+  "source": "Dyna Robotics, Series A post",
+  "url": "https://dyna.co/news/series-a",
+  "grade": "spec",
+  "note": "Series A of $120M, Sept 2025; backers named include Robostrategy, CRV, First Round; no lead or valuation; earlier rounds not given."
+ },
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://dyna.co/company",
+  "note": "No headcount on site."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [],
+ "links": {
+  "website": "https://dyna.co",
+  "careers": "https://dyna.co/careers",
+  "press": "https://dyna.co/news"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in Redwood City, California, USA."
+ }
+}

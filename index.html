@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>United Robotics: humanoid robots, what is inside them, and how many exist</title>
+<title>United Humanoids: humanoid robots, what is inside them, and how many exist</title>
 <meta name="description" content="A directory of humanoid robot models. Actuators, hands, compute, battery, price and units shipped. Every figure has a date and a source link. Where a maker publishes nothing, it says so.">
 <style>
 :root{
@@ -46,8 +46,10 @@ mark{background:var(--mark);color:inherit;padding:2px 3px;margin:0 -3px}
 .lineup .fig svg *{stroke:currentColor;fill:none;stroke-width:1.15;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}
 .lineup .fig svg .j{fill:var(--page)}
 .lineup .fig.unknown svg *{stroke-dasharray:3 3}
-.lineup .fig img{display:block;filter:grayscale(1) contrast(1.04);opacity:.82;transition:filter .15s,opacity .15s}
+.lineup .fig img{display:block;max-width:128px;object-fit:contain;object-position:bottom;filter:grayscale(1) contrast(1.04);opacity:.82;transition:filter .15s,opacity .15s}
 .lineup .fig:hover img,.lineup .fig.on img{filter:none;opacity:1}
+.lineup .fig.unknown img{opacity:.38}
+.lineup .fig.unknown:hover img,.lineup .fig.unknown.on img{opacity:.7}
 .top{display:flex;gap:28px;align-items:flex-start;margin:6px 0 26px}
 .top .one{margin:0}
 .shot{flex:none;margin:0;width:150px}
@@ -113,7 +115,7 @@ footer p{margin:0 0 10px}
 </head>
 <body>
 <header>
-  <a href="./" style="text-decoration:none">united robotics</a>
+  <a href="./" style="text-decoration:none">united humanoids</a>
   <nav>
     <button id="nav-list" class="on">list</button>
     <button id="nav-map">map</button>
@@ -146,6 +148,7 @@ footer p{margin:0 0 10px}
     <p>Every figure has a date and a link to its source. A dotted dash means the maker publishes nothing; what others report is listed next to it, never instead of it.</p>
     <p>Source grades: <span id="grades"></span></p>
     <p>The data is free to use with credit (CC BY 4.0). Found a mistake, or build one of these robots? <a href="https://github.com/DragonelRoland/humanoid-onramp/issues">Send a correction</a> with a link. Not affiliated with any company named here.</p>
+    <p>Robot images belong to their makers and are shown with credit. A maker that wants its image changed or removed: <a href="https://github.com/DragonelRoland/humanoid-onramp/issues">say so here</a> and it is done the same day.</p>
   </footer>
 </main>
 <div class="corner" id="corner"></div>
@@ -306,7 +309,7 @@ function drawLineup(rows) {
   for (const m of rows) {
     const f = get(m, 'body.height_cm'), known = pub(f) && typeof first(f).value === 'number';
     const hm = known ? first(f).value / 100 : 1.7;
-    h += `<button class="fig${known ? '' : ' unknown'}${open === m.id ? ' on' : ''}" data-id="${esc(m.id)}" title="${known ? '' : 'Height not published. Drawn at 1.70 m.'}">${known && m.image && m.image.file && m.image.full_body ? `<img src="${esc(m.image.file)}" height="${(hm * PX).toFixed(0)}" alt="" loading="lazy">` : figure(hm, m.form)}<span class="cap"><b>${esc(m.name)}</b><br>${esc((D.companies[m.company] || {}).short || (D.companies[m.company] || {}).name || '')}<br>${known ? (hm).toFixed(2) + ' m' : 'height —'}</span></button>`;
+    h += `<button class="fig${known ? '' : ' unknown'}${open === m.id ? ' on' : ''}" data-id="${esc(m.id)}" title="${known ? '' : 'Height not published. Drawn at 1.70 m, not to scale.'}">${m.image && m.image.file && m.image.full_body ? `<img src="${esc(m.image.file)}" height="${(hm * PX).toFixed(0)}" alt="" loading="lazy">` : figure(hm, m.form)}<span class="cap"><b>${esc(m.name)}</b><br>${esc((D.companies[m.company] || {}).short || (D.companies[m.company] || {}).name || '')}<br>${known ? (hm).toFixed(2) + ' m' : 'height —'}</span></button>`;
   }
   $('#lineup').innerHTML = h + '</div>';
 }

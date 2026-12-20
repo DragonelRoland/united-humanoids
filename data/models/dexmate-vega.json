@@ -292,11 +292,11 @@
   }
  ],
  "image": {
-  "url": "https://cdn.sanity.io/images/b8xzly2c/production/7d097f1b1ed9720af355dc41753f85d2cef16466-630x630.png",
-  "page": "https://www.dexmate.com/",
+  "url": "https://cdn.sanity.io/images/b8xzly2c/production/345e4a1cd27c55f27ea4a88c873bb5af657d92cc-1500x1500.png",
+  "page": "https://www.dexmate.com/product/vega-1-pro",
   "credit": "Dexmate",
   "as_of": "2026-12-21",
-  "full_body": false
+  "full_body": true
  },
  "measured": []
 }

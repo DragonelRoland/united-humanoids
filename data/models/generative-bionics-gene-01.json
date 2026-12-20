@@ -318,6 +318,12 @@
    "note": "AMD CPUs, GPUs and FPGA-based platforms named; AMD is also an investor via AMD Ventures."
   }
  ],
- "image": null,
+ "image": {
+  "url": "https://cms.gbionics.ai/uploads/medigene169_7711c9971b.jpg",
+  "page": "https://news.gbionics.ai/",
+  "credit": "Generative Bionics",
+  "as_of": "2026-12-21",
+  "full_body": false
+ },
  "measured": []
 }

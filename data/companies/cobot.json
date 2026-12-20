@@ -1,0 +1,65 @@
+{
+ "id": "cobot",
+ "name": "Collaborative Robotics",
+ "aka": [
+  "Cobot"
+ ],
+ "region": "west",
+ "country": "United States",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Santa Clara",
+  "country": "United States",
+  "lat": 37.3541,
+  "lon": -121.9552,
+  "as_of": "2026-12-21",
+  "source": "Cobot, Team page (offices in Seattle and Santa Clara)",
+  "url": "https://co.bot/team",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2022,
+  "unit": "year",
+  "as_of": "2026-12-21",
+  "source": "Cobot, Team page",
+  "url": "https://co.bot/team",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Founded by Brad Porter and Steph Tryphonas."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-12-21",
+  "source": "Cobot, Team page",
+  "url": "https://co.bot/team",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Series A: Sequoia, Mayo Clinic, Khosla; Series B led by General Catalyst."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://co.bot/team",
+  "note": "Rounds and investors named, no amounts."
+ },
+ "headcount": {
+  "value": 130,
+  "unit": "people",
+  "as_of": "2026-12-21",
+  "source": "Cobot, Team page",
+  "url": "https://co.bot/team",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Page says over 130 employees; value is the lower bound."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [],
+ "links": {
+  "website": "https://co.bot",
+  "careers": null,
+  "press": null
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Santa Clara, California office listed; founded in the United States."
+ }
+}

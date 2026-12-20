@@ -292,7 +292,13 @@
    "note": "Jetson Orin 64G on the high-performance board; the page names the module, not a supply agreement."
   }
  ],
- "image": null,
+ "image": {
+  "url": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/A2_Ultra/A2Ultra_Seven-img.png",
+  "page": "https://agibot.com/products/A2_Ultra",
+  "credit": "AgiBot",
+  "as_of": "2026-12-21",
+  "full_body": true
+ },
  "measured": [
   {
    "what": "longest journey walked by a humanoid robot",

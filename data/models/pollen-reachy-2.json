@@ -354,6 +354,12 @@
    "note": "Read on 2026-12-21. Bedrock v3000."
   }
  ],
- "image": null,
+ "image": {
+  "url": "https://raw.githubusercontent.com/pollen-robotics/reachy2-docs/HEAD/assets/images/advanced/overview/reachy-mobile.png",
+  "page": "https://github.com/pollen-robotics/reachy2-docs",
+  "credit": "Pollen Robotics",
+  "as_of": "2026-12-21",
+  "full_body": true
+ },
  "measured": []
 }

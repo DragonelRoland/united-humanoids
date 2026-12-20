@@ -332,7 +332,19 @@
    "note": "Jetson AGX Orin and Orin NX in Apollo's main computing system; 2024 wording, generation not stated."
   }
  ],
- "image": null,
+ "image": {
+  "url": "https://cdn.prod.website-files.com/6a0dd86942776facbc2f6ba4/6a31be3b8cd2ff01014d4ce1_Studio%20Render%20Pose1%20Center%20c.jpg",
+  "page": "https://apptronik.com/apollo/apollo-2",
+  "credit": "Apptronik",
+  "as_of": "2026-12-21",
+  "crop": [
+   0.29,
+   0.15,
+   0.45,
+   0.9
+  ],
+  "full_body": true
+ },
  "measured": [
   {
    "what": "automotive kitting success rate",

@@ -288,6 +288,18 @@
   }
  },
  "parts": [],
- "image": null,
+ "image": {
+  "url": "https://framerusercontent.com/assets/yPNz3eREQq94CNoQk574rHcMo.jpg",
+  "page": "https://foundation.bot/phantom",
+  "credit": "Foundation",
+  "as_of": "2026-12-21",
+  "crop": [
+   0.36,
+   0.08,
+   0.64,
+   0.96
+  ],
+  "full_body": true
+ },
  "measured": []
 }

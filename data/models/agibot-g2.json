@@ -345,7 +345,13 @@
    "note": "Jetson Thor T5000 on the high-computing version; the maker pages opened do not name it."
   }
  ],
- "image": null,
+ "image": {
+  "url": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/G2/G2One-img1.jpg",
+  "page": "https://www.agibot.com/products/G2",
+  "credit": "AgiBot",
+  "as_of": "2026-12-21",
+  "full_body": true
+ },
  "measured": [
   {
    "what": "6-day tablet inspection livestream, 8 robots",

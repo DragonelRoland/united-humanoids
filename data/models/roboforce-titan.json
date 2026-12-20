@@ -1,0 +1,249 @@
+{
+ "id": "roboforce-titan",
+ "company": "roboforce",
+ "name": "TITAN",
+ "generation": "TITAN",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 2.10 m dual-arm industrial robot with a waist module on a wheeled or tracked base, introduced May 2025 and past one unnamed commercial pilot; no price or public order route.",
+ "status": {
+  "value": "pilot",
+  "as_of": "2026-11-18",
+  "source": "RoboForce, Sunrise news post",
+  "url": "https://www.roboforce.ai/news/sunrise",
+  "grade": "spec",
+  "note": "Maker says TITAN completed a commercial pilot; no site, customer or unit count named."
+ },
+ "announced": {
+  "value": "2025-05-19",
+  "as_of": "2025-05-19",
+  "source": "RoboForce, Titan launch release (dateline Milpitas)",
+  "url": "https://www.prnewswire.com/news-releases/roboforce-introduces-ai-robot-titan-for-real-world-industrial-deployment-and-announces-15m-in-total-funding-302458546.html",
+  "grade": "spec",
+  "note": "Press release via PR Newswire, also listed on the maker's news page."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.roboforce.ai/news",
+  "note": "No delivery date on maker pages; a 2025 'First Commercial Pilot Signed' is listed on the About page."
+ },
+ "tasks": {
+  "value": [
+   "manufacturing"
+  ],
+  "as_of": "2025-05-19",
+  "source": "RoboForce, Titan launch release",
+  "url": "https://www.prnewswire.com/news-releases/roboforce-introduces-ai-robot-titan-for-real-world-industrial-deployment-and-announces-15m-in-total-funding-302458546.html",
+  "grade": "spec",
+  "note": "Maker: customers across solar, mining, manufacturing, space; product page lists solar, data center, oil and gas, construction, logistics."
+ },
+ "body": {
+  "height_cm": {
+   "value": 210,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "RoboForce, Technology page",
+   "url": "https://www.roboforce.ai/technology",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page lists height 2.10 m with a 600 mm lifting range from 1.50 m to 2.10 m."
+  },
+  "weight_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.roboforce.ai/technology",
+   "note": "Weight not listed."
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.roboforce.ai/technology",
+   "note": "No degree-of-freedom count on pages read."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.roboforce.ai/technology",
+   "note": "Not stated."
+  },
+  "payload_kg": {
+   "value": 40,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "RoboForce, Technology page",
+   "url": "https://www.roboforce.ai/technology",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page says 40 kg peak for dual arm; launch release also says 40 kg."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.roboforce.ai/technology",
+   "note": "Travel speed not listed."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.roboforce.ai/technology",
+   "note": "Actuator type and maker not stated."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.roboforce.ai/technology",
+   "note": "Not stated."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.roboforce.ai/technology",
+   "note": "Page shows interchangeable hand modules (general gripper, heavy gripper, swage gun, screwdriver) without DoF."
+  },
+  "type": {
+   "value": "interchangeable end-effector modules (gripper, heavy gripper, swage gun, screwdriver)",
+   "as_of": "2026-12-21",
+   "source": "RoboForce, Technology page",
+   "url": "https://www.roboforce.ai/technology",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Image file names on the page; maker text: 'Expert robotic hands built for industrial applications'."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.roboforce.ai/technology",
+   "note": "Launch news post RF-0.5 on touch exists; hand sensor spec not read."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.roboforce.ai/technology",
+   "note": "Hand maker not named."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.roboforce.ai/technology",
+   "note": "Not stated."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.roboforce.ai/technology",
+   "note": "Not stated."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.roboforce.ai/technology",
+   "note": "Not stated."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.roboforce.ai/technology",
+   "note": "Not stated on pages read; NVIDIA named as ecosystem partner in news, no chip given."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.roboforce.ai/technology",
+   "note": "Not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "RF-IFM industrial foundation model, RF-0.5 release",
+   "as_of": "2026-11-18",
+   "source": "RoboForce, Sunrise news post",
+   "url": "https://www.roboforce.ai/news/sunrise",
+   "grade": "spec",
+   "note": "Early RF-IFM field tests on TITAN reported; model name from the news list (RF-0.5, 2026-12-09)."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-12-21",
+   "source": "RoboForce, home page",
+   "url": "https://roboforce.ai",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker describes Physical AI and an industrial foundation model of its own."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.roboforce.ai/technology",
+   "note": "Not stated."
+  },
+  "runtime_h": {
+   "value": 8,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "RoboForce, Technology page",
+   "url": "https://www.roboforce.ai/technology",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page says 8 h per battery pack; launch release says 8 h production runtime."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.roboforce.ai/technology",
+   "note": "Charging method not stated."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.roboforce.ai/technology",
+   "note": "No price on maker pages."
+  },
+  "availability": {
+   "value": "Pilot and enquiry basis; no public price or order route found; contact form",
+   "as_of": "2026-12-21",
+   "source": "RoboForce, Technology page",
+   "url": "https://www.roboforce.ai/technology",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Release says 'actively working with customers across solar, mining, manufacturing, space'."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.roboforce.ai/news",
+   "note": "No unit count. About page timeline lists a 10,000-unit LOI (2025), which is not shipments."
+  },
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.roboforce.ai/technology",
+   "note": "Build location not stated."
+  }
+ },
+ "parts": [],
+ "image": {
+  "url": "https://cdn.prod.website-files.com/68242280f6fbc0d64e77076d/682b3fc9830e6d4addf7a0b1_TITAN%202700px.webp",
+  "page": "https://www.roboforce.ai/news",
+  "credit": "RoboForce",
+  "as_of": "2026-12-21",
+  "crop": [
+   0.3,
+   0.05,
+   0.72,
+   1.0
+  ],
+  "full_body": false
+ },
+ "measured": []
+}

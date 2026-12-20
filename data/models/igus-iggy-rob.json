@@ -279,6 +279,12 @@
   }
  },
  "parts": [],
- "image": null,
+ "image": {
+  "url": "https://igus.widen.net/content/e8vjul2l63/png/LCA_PROD_iggyRob_1.png?w=1200&h=1200&color=ffffff00&crop=no",
+  "page": "https://www.igus.eu/product/22702",
+  "credit": "igus",
+  "as_of": "2026-12-21",
+  "full_body": true
+ },
  "measured": []
 }

@@ -92,10 +92,10 @@
   {
    "name": "Eno",
    "maker": "Genesis AI",
-   "country": "France",
-   "why": "Seen second-hand only; not confirmed that it is a two-armed humanoid.",
+   "country": "United States and France",
+   "why": "Its site names a robot, Eno, with a waitlist and deployments planned by end of 2026; it shows no hardware.",
    "checked": "2026-12-21",
-   "url": null
+   "url": "https://genesis.ai"
   },
   {
    "name": "Iron",
@@ -160,6 +160,54 @@
    "why": "Shown at Machina Summit 2026 per its own post; no photo of the physical robot found on its pages yet.",
    "checked": "2026-12-21",
    "url": "https://uma.bot/tendon-driven-hands/"
+  },
+  {
+   "name": "(model not named)",
+   "maker": "Nimble",
+   "country": "United States",
+   "why": "Says it builds industrial superhumanoids; its one-page site shows no robot.",
+   "checked": "2026-12-21",
+   "url": "https://nimble.ai"
+  },
+  {
+   "name": "(model not named)",
+   "maker": "Mind Robotics",
+   "country": "United States",
+   "why": "Rivian spin-out; its site names no model and shows no physical robot.",
+   "checked": "2026-12-21",
+   "url": "https://mindrobotics.com"
+  },
+  {
+   "name": "(model not named)",
+   "maker": "Rhoda AI",
+   "country": "United States",
+   "why": "Research pages imply a mobile base with two arms; no robot is named or shown whole.",
+   "checked": "2026-12-21",
+   "url": "https://rhoda.ai"
+  },
+  {
+   "name": "(model not named)",
+   "maker": "Maven Robotics",
+   "country": "United States",
+   "why": "Describes an industrial robot with dexterity and mobility; its site names no body type and shows no hardware.",
+   "checked": "2026-12-21",
+   "url": "https://www.mavenrobotics.ai"
+  },
+  {
+   "name": "(model not named)",
+   "maker": "The Bot Company",
+   "country": "United States",
+   "why": "Says it builds a helpful robot for every home; its site shows no robot and no specs.",
+   "checked": "2026-12-21",
+   "url": "https://bot.co"
+  },
+  {
+   "name": "Mech",
+   "maker": "Dexterity",
+   "country": "United States",
+   "why": "Two arms mounted directly on a four-wheel rover, with no torso or head; the maker calls it a superhumanoid.",
+   "checked": "2026-12-21",
+   "url": "https://dexterity.ai/platform"
   }
  ]
 }

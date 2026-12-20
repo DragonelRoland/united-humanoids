@@ -291,6 +291,18 @@
    "note": "EDU only, optional high-power module, example 'Orin (40-100 TOPS)'."
   }
  ],
- "image": null,
+ "image": {
+  "url": "https://www.unitree.com/images/8e4b720597e04e1192d978d3bfac9af0_1851x2910.png",
+  "page": "https://www.unitree.com/R1",
+  "credit": "Unitree Robotics",
+  "as_of": "2026-12-21",
+  "crop": [
+   0.28,
+   0.12,
+   0.72,
+   0.86
+  ],
+  "full_body": true
+ },
  "measured": []
 }

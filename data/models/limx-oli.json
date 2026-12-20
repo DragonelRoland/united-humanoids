@@ -293,6 +293,18 @@
    "note": "Orin NX for perception; optional AGX Orin backpack."
   }
  ],
- "image": null,
+ "image": {
+  "url": "https://oss.limxdynamics.com/uploads/image/2026/03/19/1773888510421_oli.webp",
+  "page": "https://www.limxdynamics.com/en",
+  "credit": "LimX Dynamics",
+  "as_of": "2026-12-21",
+  "crop": [
+   0.34,
+   0.3,
+   0.435,
+   0.97
+  ],
+  "full_body": true
+ },
  "measured": []
 }

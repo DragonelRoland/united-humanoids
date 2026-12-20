@@ -329,6 +329,12 @@
   }
  },
  "parts": [],
- "image": null,
+ "image": {
+  "url": "https://images.prismic.io/enchanted-tools/KgH5as6wolUBfiM9_Miroka_Newdesign_buy.png",
+  "page": "https://enchanted.tools/robot",
+  "credit": "Enchanted Tools",
+  "as_of": "2026-12-21",
+  "full_body": true
+ },
  "measured": []
 }

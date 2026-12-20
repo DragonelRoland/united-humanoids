@@ -1,0 +1,254 @@
+{
+ "id": "dyna-taku",
+ "company": "dyna",
+ "name": "Taku",
+ "generation": "Taku",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A semi-humanoid with a human-shaped upper body, two 7-DoF arms and a folding lower body on a four-wheel steerable base, shown on video in a hotel laundry room; no price or specs published.",
+ "status": {
+  "value": "prototype",
+  "as_of": "2026-09-29",
+  "source": "Dyna Robotics, Dyna-2.1 post",
+  "url": "https://dyna.co/dyna-2.1",
+  "grade": "spec",
+  "note": "Maker shows Taku on video; the post names no customer or delivery of Taku units."
+ },
+ "announced": {
+  "value": "2026-09-29",
+  "as_of": "2026-09-29",
+  "source": "Dyna Robotics, Dyna-2.1 post",
+  "url": "https://dyna.co/dyna-2.1",
+  "grade": "spec",
+  "note": "Date of the Dyna-2.1 post, which introduces Taku."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://dyna.co/dyna-2.1",
+  "note": "No delivery of Taku stated."
+ },
+ "tasks": {
+  "value": [
+   "hospitality",
+   "retail"
+  ],
+  "as_of": "2026-09-29",
+  "source": "Dyna Robotics, Dyna-2.1 post",
+  "url": "https://dyna.co/dyna-2.1",
+  "grade": "spec",
+  "note": "Maker: commercial laundry is one deployment vertical; also shows server servicing and fridge retrieval; warehouse and food service on homepage."
+ },
+ "body": {
+  "height_cm": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://dyna.co/dyna-2.1",
+   "note": "Maker says sized like an average person; no figure."
+  },
+  "weight_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://dyna.co/dyna-2.1",
+   "note": "Not stated."
+  },
+  "dof_total": {
+   "value": 21,
+   "unit": "DoF",
+   "as_of": "2026-09-29",
+   "source": "Dyna Robotics, Dyna-2.1 post",
+   "url": "https://dyna.co/dyna-2.1",
+   "grade": "spec",
+   "note": "Figure label '21-DoF upper body + mobile base'; base DoF not counted separately."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://dyna.co/dyna-2.1",
+   "note": "Page gives two 7-DoF arms and the 21-DoF upper-body label; no full split."
+  },
+  "payload_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://dyna.co/dyna-2.1",
+   "note": "Not stated."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://dyna.co/dyna-2.1",
+   "note": "Not stated."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Arms use low-ratio planetary actuators; maker says this gives speeds closer to human motion than harmonic-drive arms.",
+   "as_of": "2026-09-29",
+   "source": "Dyna Robotics, Dyna-2.1 post",
+   "url": "https://dyna.co/dyna-2.1",
+   "grade": "spec",
+   "note": "Maker does not say who makes them."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://dyna.co/dyna-2.1",
+   "note": "Not stated."
+  },
+  "groups": [
+   {
+    "group": "arms",
+    "type": "rotary",
+    "transmission": "planetary",
+    "motor": null,
+    "made": "unknown",
+    "supplier": null,
+    "count": 14,
+    "peak": null,
+    "as_of": "2026-09-29",
+    "source": "Dyna Robotics, Dyna-2.1 post",
+    "url": "https://dyna.co/dyna-2.1",
+    "grade": "spec",
+    "note": "Maker states two 7-DoF arms with low-ratio planetary actuators; count of 14 assumes one actuator per arm DoF."
+   }
+  ]
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://dyna.co/dyna-2.1",
+   "note": "Page mentions grippers only in a figure caption; no specification."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://dyna.co/dyna-2.1",
+   "note": "Page mentions grippers only in a figure caption; no specification."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://dyna.co/dyna-2.1",
+   "note": "Page mentions grippers only in a figure caption; no specification."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://dyna.co/dyna-2.1",
+   "note": "Page mentions grippers only in a figure caption; no specification."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://dyna.co/dyna-2.1",
+   "note": "No camera specification for Taku."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://dyna.co/dyna-2.1",
+   "note": "Not stated."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://dyna.co/dyna-2.1",
+   "note": "Not stated."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://dyna.co/dyna-2.1",
+   "note": "Not stated."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://dyna.co/dyna-2.1",
+   "note": "Not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Dyna-2.1, with a whole-body controller",
+   "as_of": "2026-09-29",
+   "source": "Dyna Robotics, Dyna-2.1 post",
+   "url": "https://dyna.co/dyna-2.1",
+   "grade": "spec",
+   "note": "Maker describes Dyna-2.1 as its physical agent stack."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-12-21",
+   "source": "Dyna Robotics, company page",
+   "url": "https://dyna.co/company",
+   "grade": "spec",
+   "note": "Dyna builds hardware and models; read on 2026-12-21."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://dyna.co/dyna-2.1",
+   "note": "Not stated."
+  },
+  "runtime_h": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://dyna.co/dyna-2.1",
+   "note": "Not stated."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://dyna.co/dyna-2.1",
+   "note": "Not stated."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://dyna.co/",
+   "note": "Homepage offers 'Explore a pilot'; no price."
+  },
+  "availability": {
+   "value": "Pilot enquiries via contact form; no public order route found",
+   "as_of": "2026-12-21",
+   "source": "Dyna Robotics homepage",
+   "url": "https://dyna.co/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://dyna.co/dyna-2.1",
+   "note": "No unit count for Taku."
+  },
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://dyna.co/dyna-2.1",
+   "note": "Not stated."
+  }
+ },
+ "parts": [],
+ "image": {
+  "url": "https://www.dyna.co/assets/research/we-ingredients-taku-render.png",
+  "page": "https://dyna.co/dyna-2.1",
+  "credit": "Dyna",
+  "as_of": "2026-12-21",
+  "full_body": true
+ },
+ "measured": []
+}

@@ -314,6 +314,18 @@
    "note": "Jetson AGX Orin 64GB named in the maker's spec list."
   }
  ],
- "image": null,
+ "image": {
+  "url": "https://cdn.prod.website-files.com/6931911db0300aa6e7e3fc81/6b0fab721122029185c10712_fauna-lab-sprout-walk.jpg",
+  "page": "https://faunarobotics.com/news",
+  "credit": "Fauna Robotics",
+  "as_of": "2026-12-21",
+  "crop": [
+   0.36,
+   0.08,
+   0.62,
+   0.99
+  ],
+  "full_body": true
+ },
  "measured": []
 }
