@@ -9,7 +9,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-UA = "Mozilla/5.0 (humanoid-onramp data fetch)"
+UA = "Mozilla/5.0 (united-humanoids data fetch)"
 BASE = "2026-01-01"   # returns are measured from the first trading day of 2026
 
 
