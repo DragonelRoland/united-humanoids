@@ -443,7 +443,7 @@ fetch('data/directory.json').then(r => r.json()).then(d => {
   $('#watch').innerHTML = (D.watchlist || []).length ? `<h3>checked, not listed</h3>` + D.watchlist.map(w => `<p><b>${esc(w.name.startsWith(w.maker) ? w.name : w.maker + ' ' + w.name)}</b>, ${esc(w.country)}. ${esc(w.why)} <span class="dim">Checked ${esc(day(w.checked))}${w.url ? `, <a href="${esc(w.url)}" target="_blank" rel="noopener">source</a>` : ''}.</span></p>`).join('') : '';
   $('#stats').innerHTML = `${D.models.length} models from ${nc} makers. ${figs} figures, each with a date and a source. Makers publish <mark>${pubd} of ${total}</mark> fields; the rest is marked, not guessed.`;
   $('#grades').innerHTML = Object.entries(D.grades).map(([k, v]) => `<span class="g">${k}</span> ${esc(v.charAt(0).toLowerCase() + v.slice(1))}`).join(' · ');
-  $('#corner').textContent = `updated ${day(D.built).toLowerCase()} · sample`;
+  $('#corner').textContent = `updated ${day(D.built).toLowerCase()}`;
   route();
   addEventListener('hashchange', route);
 });
