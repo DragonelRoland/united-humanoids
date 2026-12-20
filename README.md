@@ -4,6 +4,8 @@ A directory of humanoid robot models: what is inside them and how many exist. Ev
 
 The second page tracks which parts run short as production goes from thousands to millions a year (first published as Humanoid Onramp).
 
+Site: https://united-humanoids.vercel.app/
+
 This repository is the database. The site is two static pages that read JSON files.
 
 ## The directory
