@@ -1,0 +1,130 @@
+# Directory schema
+
+One file per company in `data/companies/<id>.json`, one file per robot model in `data/models/<id>.json`. `pipeline/directory.py build` joins them into `data/directory.json`, the one file the page reads.
+
+## The figure
+
+Every fact that can be looked up is a **figure**: an object in one of three shapes.
+
+Published:
+
+```json
+{"value": 61, "unit": "kg", "as_of": "2025-10-09",
+ "source": "Figure, Introducing Figure 03",
+ "url": "https://www.figure.ai/news/introducing-figure-03",
+ "grade": "spec", "note": ""}
+```
+
+- `value`: a number where the field is numeric, else a short string. Convert to the field's unit; put the maker's original wording in `note` if you converted ("maker states 5 ft 8 in").
+- `unit`: omit for strings.
+- `as_of`: the date the source was published or the date the figure refers to, `YYYY-MM-DD` or `YYYY-MM`. Not today's date, unless the source is a live product page with no date; then use the day it was read and say "read on" in `note`.
+- `source`: who says it, in a few words. `url`: the page that states it. Never a link that was not opened.
+- `grade`: one of
+  - `primary`: company filing, prospectus, investor slides, regulator's own text
+  - `spec`: the maker's own spec sheet, product page, manual or launch post
+  - `teardown`: an independent teardown or measurement
+  - `broker`: a research-firm or broker estimate
+  - `trade`: trade press or a newsletter
+  - `claim`: a statement by the company or its executives, reported in the press, on an earnings call or on social media
+- `note`: optional. Doubts, definitions (for payload: per arm, both arms, carried while walking), conversions.
+
+Not published by the maker:
+
+```json
+{"status": "not_published", "checked": "2026-12-20",
+ "checked_url": "https://www.figure.ai/figure", "note": ""}
+```
+
+Use this when the maker's own pages were read and the figure is not there, and no source of grade `primary`, `spec` or `teardown` gives it. If only press or broker figures exist, give a list instead: first the `not_published` object, then the press figures. The page then shows "not published" and lists what others report.
+
+Not yet researched: `{"status": "not_researched"}`.
+
+Where sources disagree, the field is a **list** of figures, best grade first, then newest. Nobody picks a winner by deleting the other.
+
+## Model file
+
+```
+id, company, name, generation, predecessor (model id or null)
+form                 "biped" | "wheeled" | "other"
+last_reviewed        YYYY-MM-DD
+confirmed_by_maker   null, or {"date": ..., "note": ...}
+one_line             one plain sentence: what it is and where it stands. No praise.
+
+status               figure; value is concept | prototype | pilot | production | discontinued
+announced            figure; value is a date
+first_delivery       figure; value is a date
+tasks                figure; value is a list of tags from: logistics, automotive, manufacturing,
+                     household, research, education, retail, hospitality, healthcare, hazardous, entertainment.
+                     note carries the maker's own wording.
+
+body.height_cm  body.weight_kg  body.dof_total  body.dof_breakdown (string, e.g. "legs 6x2, arms 7x2, waist 2, neck 3; hands not counted")
+body.payload_kg  body.speed_m_s
+
+actuators.summary    figure; one sentence: rotary or linear, in-house or bought
+actuators.count      figure; number of actuators in the body, hands excluded
+actuators.groups     list (may be empty) of
+    {"group": "legs" | "arms" | "waist" | "neck" | "hands",
+     "type": "rotary" | "linear" | "tendon" | "hydraulic" | "unknown",
+     "transmission": "strain-wave" | "planetary" | "cycloidal" | "quasi-direct-drive" |
+                     "planetary roller screw" | "ball screw" | "tendon" | "unknown",
+     "motor": string or null,
+     "made": "in-house" | "supplier" | "unknown",
+     "supplier": name or null,
+     "count": number or null,
+     "peak": string or null            (peak torque or force, with unit)
+     + as_of, source, url, grade, note}
+  Only add a group when a source states it. Do not infer a transmission from photos.
+
+hands.dof            figure; active degrees of freedom per hand. note: total incl. passive, if stated
+hands.type           figure; string: tendon | linkage | direct drive | gripper, plus where the motors sit
+hands.tactile        figure; string
+hands.made           figure; "in-house" or the supplier's name
+
+sensors.cameras  sensors.lidar  sensors.force_torque      figures; strings
+
+compute.chip  compute.memory                              figures; strings
+ai.model             figure; the name of the control model or stack
+ai.partner           figure; "in-house" or the partner's name
+
+battery.capacity_wh  battery.runtime_h  battery.charge (string)
+
+commercial.price_usd        figure; list price in USD for the base version. note: other currencies, lease, deposit
+commercial.availability     figure; string: who can order it today, and where
+commercial.units_shipped    figure or list; cumulative units of THIS model delivered to customers. note: what the source counts
+commercial.customers        list of {"name", "note", as_of, source, url, grade}
+commercial.manufacturer     figure; string: own factory (name, city) or contract manufacturer
+
+parts                list of links to parts tracked on the parts page
+    {"part": "hands" | "roller-screws" | "reducers" | "ft-sensors" | "magnets" | "compute",
+     "supplier": name or null,
+     "relation": "confirmed" | "reported" | "rumoured",
+     "qty_per_robot": number or null,
+     + as_of, source, url, grade, note}
+  confirmed: the maker or the supplier says so. reported: named press or broker. rumoured: unnamed sources.
+```
+
+## Company file
+
+```
+id, name, aka (list), region ("west" | "china" | "other"), country
+last_reviewed, confirmed_by_maker
+hq                  {"city", "country", "lat", "lon", as_of, source, url, grade}   city level is enough
+founded             figure; year
+ownership           figure; string: private | listed (exchange: ticker) | subsidiary of X
+funding             figure; total raised in USD. note: last round, date, lead, valuation
+headcount           figure
+factories           list of {"name", "city", "lat", "lon", "capacity_per_year", "status", as_of, source, url, grade, note}
+shipments           list of {"period", "units", "scope", as_of, source, url, grade, note}
+                    units is a number. scope says what is counted (all humanoids, one model, wheeled included or not)
+plans               list of figures; value is one sentence with its number
+links               {"website", "careers", "press"}
+inclusion           {"rule": "west" | "volume" | "reach", "note"}
+```
+
+## Rules
+
+- A figure without a date and a link does not go in.
+- Read the maker's own pages first. Press figures never replace "not published"; they sit next to it.
+- Never write a link you did not open. If a number was seen only in a search result, say "seen second-hand only" in `note` and grade it `trade`.
+- Do not estimate, average or convert a range into one number. A range goes in `note`, and `value` is the lower bound with "from" in `note`, or the field stays a string.
+- Wikipedia and other robot directories are leads, not sources. Use them only for a company's founding year and stock listing, never for a spec, a price or a count.

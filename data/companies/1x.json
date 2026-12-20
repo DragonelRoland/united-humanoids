@@ -1,0 +1,94 @@
+{
+ "id": "1x",
+ "name": "1X Technologies",
+ "aka": [
+  "Halodi Robotics",
+  "1X"
+ ],
+ "region": "west",
+ "country": "US",
+ "last_reviewed": "2026-12-20",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "San Carlos",
+  "country": "US",
+  "lat": 37.5072,
+  "lon": -122.2605,
+  "as_of": "2026-12-20",
+  "source": "1X, About page",
+  "url": "https://www.1x.tech/about",
+  "grade": "spec",
+  "note": "Read on 2026-12-20. The about page says San Carlos, CA. The NEO launch post (2025-10-28) has a Palo Alto dateline, and StockAnalysis lists Palo Alto. Recheck."
+ },
+ "founded": {
+  "value": 2014,
+  "as_of": "2026-12-20",
+  "source": "1X, About page",
+  "url": "https://www.1x.tech/about",
+  "grade": "spec",
+  "note": "Read on 2026-12-20. Founded as Halodi Robotics in Norway; Wikipedia says 2014 by Bernt Bornich and a 2022 rename to 1X."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-12-20",
+  "source": "StockAnalysis, 1X private company page",
+  "url": "https://stockanalysis.com/private/1x/",
+  "grade": "trade",
+  "note": "Read on 2026-12-20. Secondary-market and takeover items reported (SoftBank majority-stake talks at about $6B, Aug 2026) are unconfirmed."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-20",
+  "checked_url": "https://www.1x.tech/investor-relations",
+  "note": "Investor page has no figures. No total raised published by 1X on pages read."
+ },
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-20",
+  "checked_url": "https://www.1x.tech/about",
+  "note": "No company headcount on the about page. The Hayward factory post says over 200 team members at that site (2026-04-30)."
+ },
+ "factories": [
+  {
+   "name": "1X NEO Factory",
+   "city": "Hayward",
+   "lat": 37.6688,
+   "lon": -122.0808,
+   "capacity_per_year": 10000,
+   "status": "production",
+   "as_of": "2026-04-30",
+   "source": "1X, NEO factory post",
+   "url": "https://www.1x.tech/discover/neo-factory",
+   "grade": "spec",
+   "note": "58,000 sq ft; full-scale production of NEO started; capacity is up to 10,000 NEOs a year. Second facility in San Carlos due 'later this year'. Motor (Revo2) development in Moss, Norway since 2015."
+  }
+ ],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "100,000+ NEOs a year of factory capacity by the end of 2027.",
+   "as_of": "2026-04-30",
+   "source": "1X, NEO factory post",
+   "url": "https://www.1x.tech/discover/neo-factory",
+   "grade": "spec",
+   "note": ""
+  },
+  {
+   "value": "Up to 10,000 NEOs made available to EQT portfolio companies between 2026 and 2030, non-binding.",
+   "as_of": "2025-12-11",
+   "source": "1X press release via Business Wire (syndicated copy)",
+   "url": "https://markets.financialcontent.com/dowtheoryletters/article/bizwire-2025-12-11-1x-announces-strategic-partnership-to-make-up-to-10000-humanoid-robots-available-to-eqts-global-portfolio",
+   "grade": "claim",
+   "note": ""
+  }
+ ],
+ "links": {
+  "website": "https://www.1x.tech",
+  "careers": "https://www.1x.tech/careers",
+  "press": "https://www.1x.tech/press"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "US-headquartered maker of a consumer humanoid with a US factory."
+ }
+}

@@ -1,0 +1,296 @@
+{
+ "id": "figure-03",
+ "company": "figure",
+ "name": "Figure 03",
+ "generation": 3,
+ "predecessor": "figure-02",
+ "form": "biped",
+ "last_reviewed": "2026-12-20",
+ "confirmed_by_maker": null,
+ "one_line": "Third-generation general-purpose biped from Figure AI, built at its BotQ line, with deployments named at BMW Spartanburg and Catalyst Brands, and most hardware detail not published.",
+ "status": {
+  "value": "production",
+  "as_of": "2026-04-29",
+  "source": "Figure, Ramping Figure 03 Production",
+  "url": "https://www.figure.ai/news/ramping-figure-03-production",
+  "grade": "spec",
+  "note": "Page reports one robot per hour demonstrated and over 350 delivered."
+ },
+ "announced": {
+  "value": "2025-10-09",
+  "as_of": "2025-10-09",
+  "source": "Figure, Introducing Figure 03",
+  "url": "https://www.figure.ai/news/introducing-figure-03",
+  "grade": "spec",
+  "note": ""
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-20",
+  "checked_url": "https://www.figure.ai/news/ramping-figure-03-production",
+  "note": "No first-delivery date on the launch post, the production post or the BMW post. The production post gives over 350 delivered by 2026-04-29."
+ },
+ "tasks": {
+  "value": [
+   "logistics",
+   "automotive",
+   "household",
+   "research"
+  ],
+  "as_of": "2026-06-30",
+  "source": "Figure, F.03 Arrives at BMW; Ramping Figure 03 Production",
+  "url": "https://figure.ai/news/f-03-at-bmw",
+  "grade": "spec",
+  "note": "BMW post: logistics sequencing at Plant Spartanburg Hall 52. Production post: robots go to internal R&D, data collection, end-to-end housework efforts and commercial use-case development. The Catalyst Brands announcement does not name the model."
+ },
+ "body": {
+  "height_cm": {
+   "value": 172.7,
+   "unit": "cm",
+   "as_of": "2026-12-20",
+   "source": "Figure, product page",
+   "url": "https://www.figure.ai/figure",
+   "grade": "spec",
+   "note": "Maker states 5'8\". Read on 2026-12-20, page undated."
+  },
+  "weight_kg": {
+   "value": 61,
+   "unit": "kg",
+   "as_of": "2026-12-20",
+   "source": "Figure, product page",
+   "url": "https://www.figure.ai/figure",
+   "grade": "spec",
+   "note": "Read on 2026-12-20, page undated. Launch post says 9% less mass than Figure 02 but gives no weight."
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.figure.ai/figure",
+   "note": "Not on the product page or the launch post."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.figure.ai/figure",
+   "note": "Not on the product page or the launch post."
+  },
+  "payload_kg": {
+   "value": 20,
+   "unit": "kg",
+   "as_of": "2026-12-20",
+   "source": "Figure, product page",
+   "url": "https://www.figure.ai/figure",
+   "grade": "spec",
+   "note": "Page does not say whether per arm, both arms or while walking. Read on 2026-12-20, page undated."
+  },
+  "speed_m_s": {
+   "value": 1.2,
+   "unit": "m/s",
+   "as_of": "2026-12-20",
+   "source": "Figure, product page",
+   "url": "https://www.figure.ai/figure",
+   "grade": "spec",
+   "note": "Read on 2026-12-20, page undated."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Figure says most modules, including actuators, are designed in-house and uses outside vendors for some piece parts. Rotary or linear type and transmission are not published.",
+   "as_of": "2025-10-09",
+   "source": "Figure, Introducing Figure 03; BotQ",
+   "url": "https://www.figure.ai/news/introducing-figure-03",
+   "grade": "spec",
+   "note": "Launch post: most modules vertically integrated and designed in-house; actuators run 2x faster with improved torque density versus the prior generation. BotQ post (2025-03-15, https://figure.ai/news/botq): actuators, hands, batteries and final assembly done in-house; outside vendors used for piece part manufacturing."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.figure.ai/news/introducing-figure-03",
+   "note": "Per-robot count not stated. The production post (https://www.figure.ai/news/ramping-figure-03-production, 2026-04-29) says over 9,000 actuators produced across more than 10 SKUs, which is a production total, not a per-robot count."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.figure.ai/news/introducing-figure-03",
+   "note": "Not on the launch post or the product page."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.figure.ai/news/introducing-figure-03",
+   "note": "Launch post describes a redesigned hand system with softer fingertips and a palm camera; no drive type or motor placement."
+  },
+  "tactile": {
+   "value": "Fingertip sensors that detect forces as small as three grams of pressure; softer, more adaptive fingertips; palm camera in each hand.",
+   "as_of": "2025-10-09",
+   "source": "Figure, Introducing Figure 03",
+   "url": "https://www.figure.ai/news/introducing-figure-03",
+   "grade": "spec",
+   "note": ""
+  },
+  "made": {
+   "value": "in-house",
+   "as_of": "2025-03-15",
+   "source": "Figure, BotQ",
+   "url": "https://figure.ai/news/botq",
+   "grade": "spec",
+   "note": "Post says Figure will focus on in-house assembly of actuators, hands, batteries and final assembly. It predates Figure 03 and does not name the model."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "Head camera system with twice the frame rate, one-quarter the latency and 60% wider field of view per camera than Figure 02, plus one palm camera per hand. Camera count and resolution not stated.",
+   "as_of": "2025-10-09",
+   "source": "Figure, Introducing Figure 03",
+   "url": "https://www.figure.ai/news/introducing-figure-03",
+   "grade": "spec",
+   "note": "Production post (2026-04-29) says Helix System 0 uses RGB images from onboard head cameras with a stereo model."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.figure.ai/news/introducing-figure-03",
+   "note": "No lidar mentioned."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.figure.ai/news/introducing-figure-03",
+   "note": "Only fingertip tactile sensors are described."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.figure.ai/news/introducing-figure-03",
+   "note": "Not on the launch post, product page or production post. Nvidia is a Series C investor (SiliconAngle) but no source opened states Figure 03 uses a Nvidia chip."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.figure.ai/news/introducing-figure-03",
+   "note": ""
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Helix (vision-language-action model); Helix System 0 for whole-body control",
+   "as_of": "2026-04-29",
+   "source": "Figure, Ramping Figure 03 Production",
+   "url": "https://www.figure.ai/news/ramping-figure-03-production",
+   "grade": "spec",
+   "note": "System 0 is trained with reinforcement learning in simulation; stairs shown as first use."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2025-10-09",
+   "source": "Figure, Introducing Figure 03",
+   "url": "https://www.figure.ai/news/introducing-figure-03",
+   "grade": "spec",
+   "note": "Launch post calls Helix Figure's proprietary model. Figure signed a data partnership with Brookfield (2025-09-17, https://figure.ai/news/figure-announces-strategic-partnership-with-brookfield) for pretraining data, not for the model."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "value": 2300,
+   "unit": "Wh",
+   "as_of": "2025-07-17",
+   "source": "Figure, F.03 Battery Development",
+   "url": "https://figure.ai/news/f-03-battery-development",
+   "grade": "spec",
+   "note": "Maker states 2.3 kWh. Figure engineered and made the pack in-house at BotQ; cell supplier and chemistry not stated."
+  },
+  "runtime_h": {
+   "value": 5,
+   "unit": "h",
+   "as_of": "2025-07-17",
+   "source": "Figure, F.03 Battery Development",
+   "url": "https://figure.ai/news/f-03-battery-development",
+   "grade": "spec",
+   "note": "Maker wording: 2.3 kWh enables 5 hours of run time at peak performance. Product page also lists 5HR. No independent test found."
+  },
+  "charge": {
+   "value": "Wireless inductive charging at 2 kW through coils in the feet; robot steps onto a stand.",
+   "as_of": "2025-10-09",
+   "source": "Figure, Introducing Figure 03",
+   "url": "https://www.figure.ai/news/introducing-figure-03",
+   "grade": "spec",
+   "note": "Battery post says 2 kW fast charge with active cooling. Pack certified to UN38.3 per launch post."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.figure.ai/figure",
+   "note": "No price on the product page or launch post."
+  },
+  "availability": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-20",
+    "checked_url": "https://www.figure.ai/figure",
+    "note": "Product page gives no ordering information."
+   },
+   {
+    "value": "Business customers only; not sold to the public",
+    "as_of": "2026-11-03",
+    "source": "The Gadgeteer",
+    "url": "https://the-gadgeteer.com/2026/11/03/figure-03-humanoids-walk-out-of-botq/",
+    "grade": "trade",
+    "note": "Press statement, not from Figure."
+   }
+  ],
+  "units_shipped": [
+   {
+    "value": 350,
+    "unit": "robots",
+    "as_of": "2026-04-29",
+    "source": "Figure, Ramping Figure 03 Production",
+    "url": "https://www.figure.ai/news/ramping-figure-03-production",
+    "grade": "spec",
+    "note": "Page says over 350 Figure 03 delivered; lower bound. It counts robots out of BotQ, which go to Figure's internal R&D, data collection and housework efforts as well as commercial work. Customer split not given."
+   },
+   {
+    "value": 1000,
+    "unit": "robots",
+    "as_of": "2026-07-23",
+    "source": "The Gadgeteer, reporting Brett Adcock",
+    "url": "https://the-gadgeteer.com/2026/11/03/figure-03-humanoids-walk-out-of-botq/",
+    "grade": "claim",
+    "note": "Article says Adcock marked the 1,000th Figure 03 on July 23. It counts units made, not units delivered to customers. Figure page not found."
+   }
+  ],
+  "customers": [
+   {
+    "name": "BMW Group (Plant Spartanburg)",
+    "note": "Figure 03 shown on a logistics sequencing task in Hall 52. No robot count given. Earlier Figure 02 pilot on the assembly line.",
+    "as_of": "2026-06-30",
+    "source": "Figure, F.03 Arrives at BMW",
+    "url": "https://figure.ai/news/f-03-at-bmw",
+    "grade": "spec"
+   },
+   {
+    "name": "Catalyst Brands (Reno, Nevada distribution center)",
+    "note": "Commercial agreement; announcement says only Figure's next-generation humanoids and does not name Figure 03 or give a robot count. The Gadgeteer links it to Figure 03.",
+    "as_of": "2026-05-26",
+    "source": "Figure, Figure Signs Agreement with Catalyst Brands",
+    "url": "https://figure.ai/news/figure-signs-agreement-with-catalyst-brands",
+    "grade": "spec"
+   }
+  ],
+  "manufacturer": {
+   "value": "Own factory, BotQ (city not stated on Figure pages)",
+   "as_of": "2026-04-29",
+   "source": "Figure, Ramping Figure 03 Production",
+   "url": "https://www.figure.ai/news/ramping-figure-03-production",
+   "grade": "spec",
+   "note": "Launch post: first line capable of up to 12,000 robots per year. Reached one robot per hour. Figure pages read do not give BotQ's location."
+  }
+ },
+ "parts": []
+}

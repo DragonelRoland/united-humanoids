@@ -1,0 +1,386 @@
+{
+ "id": "agibot-x2",
+ "company": "agibot",
+ "name": "AgiBot X2",
+ "generation": "Lingxi X-series, second model",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-20",
+ "confirmed_by_maker": null,
+ "one_line": "A 1.31 m, 39 kg biped sold in China since 2025 for performance, guiding, retail and research; the maker does not publish a list price or X2-only unit counts.",
+ "status": {
+  "value": "production",
+  "as_of": "2025-12-08",
+  "source": "IT Home, report of AgiBot's factory event",
+  "url": "https://www.ithome.com/0/903/339.htm",
+  "grade": "trade",
+  "note": "The 5,000th AgiBot robot, a Lingxi X2, was announced as rolled off the line on 2025-12-08. Presale opened 2025-08-18 (see commercial.availability)."
+ },
+ "announced": {
+  "value": "2025-03-11",
+  "as_of": "2025-03-11",
+  "source": "TechNode, Lingxi X2 launch report",
+  "url": "https://technode.com/2025/03/11/agibot-unveils-lingxi-x2-an-advanced-humanoid-robot-with-multimodal-intelligence/",
+  "grade": "trade",
+  "note": "Video release by Peng Zhihui. The report gives 28 DoF and 33.8 kg at that time, which differs from the current maker page. A refreshed version (X2 Ultra, new version, 31 DoF) was reported on 2026-11-06 by ifeng."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-20",
+  "checked_url": "https://www.agibot.com/products/X2",
+  "note": "The page lists no launch or delivery date. Press: partner recruitment and pre-orders opened 2025-05-22 (Jiemian, https://m.jiemian.com/article/12809274.html); online presale opened 2025-08-18 (The Paper, https://m.thepaper.cn/newsDetail_forward_31422066). No first delivery date found."
+ },
+ "tasks": {
+  "value": ["entertainment", "retail", "research", "education"],
+  "as_of": "2026-11-06",
+  "source": "ifeng report on the refreshed Lingxi X2",
+  "url": "https://i.ifeng.com/c/8xptAMvorxt",
+  "grade": "trade",
+  "note": "Scenarios named in the report: exhibition halls and cultural tourism, guided tours and shopping guidance, retail service, entertainment performances, research, education and data collection. Jiemian (2025-05-22) names entertainment performance and exhibition guiding as the fastest-commercialising uses. Tags are the closest schema match."
+ },
+ "body": {
+  "height_cm": {
+   "value": 131,
+   "unit": "cm",
+   "as_of": "2026-12-20",
+   "source": "AgiBot X2 product page",
+   "url": "https://www.agibot.com/products/X2",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Page states about 1.31 m; dimensions 1310 x 460 x 210 mm. Same for X2 Ultra, X2 Ultra (new version), X2 EDU and X2 Neo per the developer docs."
+  },
+  "weight_kg": [
+   {
+    "value": 39,
+    "unit": "kg",
+    "as_of": "2026-12-20",
+    "source": "AgiBot X2 product page",
+    "url": "https://www.agibot.com/products/X2",
+    "grade": "spec",
+    "note": "Read on 2026-12-20. About 39 kg for the X2 Ultra (new version) and X2 Ultra. The page's X2 Neo comparison column states about 35 kg; the developer docs state about 33 kg for X2 EDU."
+   },
+   {
+    "value": 33.8,
+    "unit": "kg",
+    "as_of": "2025-03-11",
+    "source": "TechNode, Lingxi X2 launch report",
+    "url": "https://technode.com/2025/03/11/agibot-unveils-lingxi-x2-an-advanced-humanoid-robot-with-multimodal-intelligence/",
+    "grade": "trade",
+    "note": "Weight at the March 2025 launch, before the current versions. Jiemian (2025-05-22) reported 35 kg."
+   }
+  ],
+  "dof_total": [
+   {
+    "value": 31,
+    "unit": "DoF",
+    "as_of": "2026-12-20",
+    "source": "AgiBot X2 product page",
+    "url": "https://www.agibot.com/products/X2",
+    "grade": "spec",
+    "note": "Read on 2026-12-20. Body DoF of the X2 Ultra (new version). Page states 47 total with the optional dexterous hands (10 active + 6 passive per hand). X2 Neo: 30 body DoF."
+   },
+   {
+    "value": 30,
+    "unit": "DoF",
+    "as_of": "2026-12-20",
+    "source": "AgiBot X2 developer docs, robot specifications",
+    "url": "https://x2-aimdk.agibot.com/en/latest/about_agibot_X2/robot_specifications.html",
+    "grade": "spec",
+    "note": "Read on 2026-12-20. Earlier X2 Ultra: 30 actuated DoF (neck 1). X2 EDU: 29 (no neck)."
+   }
+  ],
+  "dof_breakdown": {
+   "value": "legs 6x2, arms 7x2, waist 3, head/neck 2 (X2 Ultra new version; 1 on earlier X2 Ultra, 0 on X2 EDU); hands not counted in 31",
+   "as_of": "2026-12-20",
+   "source": "AgiBot X2 product page and developer docs",
+   "url": "https://www.agibot.com/products/X2",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Docs: https://x2-aimdk.agibot.com/en/latest/about_agibot_X2/robot_specifications.html"
+  },
+  "payload_kg": {
+   "value": 3,
+   "unit": "kg",
+   "as_of": "2026-12-20",
+   "source": "AgiBot X2 product page",
+   "url": "https://www.agibot.com/products/X2",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Up to 3 kg in specific poses, 1 kg or less across the full range of motion, no end effector. The page does not say whether this is per arm or both arms."
+  },
+  "speed_m_s": [
+   {
+    "value": 2,
+    "unit": "m/s",
+    "as_of": "2026-12-20",
+    "source": "AgiBot X2 product page",
+    "url": "https://www.agibot.com/products/X2",
+    "grade": "spec",
+    "note": "Read on 2026-12-20. Lab measurement; page says typical use is 0.8 m/s or less."
+   },
+   {
+    "value": 1.8,
+    "unit": "m/s",
+    "as_of": "2026-12-20",
+    "source": "AgiBot X2 developer docs, robot specifications",
+    "url": "https://x2-aimdk.agibot.com/en/latest/about_agibot_X2/robot_specifications.html",
+    "grade": "spec",
+    "note": "Read on 2026-12-20. Max 1.8 m/s, daily use 0.8 m/s or less. The two maker pages disagree on the maximum."
+   }
+  ]
+ },
+ "actuators": {
+  "summary": {
+   "value": "Rotary joint modules with low-inertia high-speed inner-rotor PMSM motors, dual encoders and cross-roller bearings. Reducer type, supplier and in-house status are not stated for the X2.",
+   "as_of": "2026-12-20",
+   "source": "AgiBot X2 product page",
+   "url": "https://www.agibot.com/products/X2",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. TechNode (2025-03-11) quotes AgiBot as calling the core joint modules self-developed (grade trade). AgiBot's X1 page lists PowerFlow modules R86-3, R86-2, R52 and L28; neither X2 page names PowerFlow or assigns those modules to the X2, so they are not recorded here. Separate: AgiBot agreed in Oct 2024 with Fulin Precision to prioritise it for reducers and smart joints for a joint-venture plant (Yicai, https://yicaiglobal.com/news/fulin-precision-jumps-on-plan-to-set-up-humanoid-robots-venture-with-five-others); no X2 link is stated."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.agibot.com/products/X2",
+   "note": "Page and developer docs give DoF only; they do not state an actuator count or per-group counts."
+  },
+  "groups": [
+   {
+    "group": "legs",
+    "type": "rotary",
+    "transmission": "unknown",
+    "motor": "low-inertia high-speed inner-rotor PMSM, dual encoders",
+    "made": "unknown",
+    "supplier": null,
+    "count": null,
+    "peak": "120 N·m (knee)",
+    "as_of": "2026-12-20",
+    "source": "AgiBot X2 product page",
+    "url": "https://www.agibot.com/products/X2",
+    "grade": "spec",
+    "note": "Read on 2026-12-20. Page gives knee peak torque 120 N·m, not rated for every joint, and a general motor description for all joints. Developer docs give 120 N·m as the single peak joint torque for all variants. No per-group torque for arms, waist or neck."
+   }
+  ]
+ },
+ "hands": {
+  "dof": {
+   "value": 10,
+   "unit": "DoF",
+   "as_of": "2026-12-20",
+   "source": "AgiBot X2 product page",
+   "url": "https://www.agibot.com/products/X2",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Optional dexterous hand: 10 active, 6 passive (16 total). AgiBot's OmniHand 2025 page also states 10 active, 16 total. The OmniHand and the OmniPicker gripper are listed as options for the X2 Ultra in the developer docs. X2 EDU: clamp only."
+  },
+  "type": {
+   "value": "linkage, motor and gear drive; motor placement not stated",
+   "as_of": "2026-12-20",
+   "source": "AgiBot OmniHand 2025 product page",
+   "url": "https://www.agibot.com/products/OmniHand_O10",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Stated for OmniHand 2025. The X2 page does not say which hand model ships with the X2 and does not name the transmission."
+  },
+  "tactile": {
+   "value": "Optional OmniHand 2025 with tactile: over 400 tactile points, 0 to 20 N range, 200 N max allowable force",
+   "as_of": "2026-12-20",
+   "source": "AgiBot OmniHand 2025 product page",
+   "url": "https://www.agibot.com/products/OmniHand_O10",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. The X2 page does not state tactile sensing for its hand. A user manual and a second page give over 300 taxels in search results (seen second-hand only)."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.agibot.com/products/OmniHand_O10",
+   "note": "OmniHand is sold under the AgiBot name. Neither the X2 page nor the OmniHand page states who manufactures it."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "RGB camera, front stereo RGB camera (2), RGB-D camera, rear-view camera; head touch sensor; microphone array",
+   "as_of": "2026-12-20",
+   "source": "AgiBot X2 product page",
+   "url": "https://www.agibot.com/products/X2",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. X2 Ultra versions. X2 Neo has an interactive RGB camera only; X2 EDU none."
+  },
+  "lidar": {
+   "value": "3D LiDAR (X2 Ultra versions); none on X2 Neo and EDU",
+   "as_of": "2026-12-20",
+   "source": "AgiBot X2 developer docs, robot specifications",
+   "url": "https://x2-aimdk.agibot.com/en/latest/about_agibot_X2/robot_specifications.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Make and model not stated."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.agibot.com/products/X2",
+   "note": "No force-torque sensor listed on the product page or in the developer docs specification table. The docs list an IMU and GNSS module without specs."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "NVIDIA Jetson Orin NX 16GB (157 TOPS) plus RK3588 x2 (RK3588s + RK3588)",
+   "as_of": "2026-12-20",
+   "source": "AgiBot X2 product page and developer docs",
+   "url": "https://www.agibot.com/products/X2",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. X2 Neo and X2 EDU: RK3588 only, no Orin NX. Docs: https://x2-aimdk.agibot.com/en/latest/about_agibot_X2/robot_specifications.html"
+  },
+  "memory": {
+   "value": "16 GB (Orin NX module); RK3588 memory not stated",
+   "as_of": "2026-12-20",
+   "source": "AgiBot X2 product page",
+   "url": "https://www.agibot.com/products/X2",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. The 16 GB comes from the module name only; no memory table is published."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "WITA-Omni (interaction) and AGILE (unified perception and control)",
+   "as_of": "2026-12-20",
+   "source": "AgiBot X2 product page",
+   "url": "https://www.agibot.com/products/X2",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. No architecture or parameter counts on the page."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.agibot.com/products/X2",
+   "note": "The page names no AI partner. The model names are AgiBot's own but the page does not say in-house."
+  }
+ },
+ "battery": {
+  "capacity_wh": [
+   {
+    "value": 500,
+    "unit": "Wh",
+    "as_of": "2026-12-20",
+    "source": "AgiBot X2 product page",
+    "url": "https://www.agibot.com/products/X2",
+    "grade": "spec",
+    "note": "Read on 2026-12-20. About 500 Wh, replaceable. ifeng (2026-11-06) also reports about 500 Wh."
+   },
+   {
+    "value": 421,
+    "unit": "Wh",
+    "as_of": "2026-12-20",
+    "source": "AgiBot X2 developer docs, robot specifications",
+    "url": "https://x2-aimdk.agibot.com/en/latest/about_agibot_X2/robot_specifications.html",
+    "grade": "spec",
+    "note": "Read on 2026-12-20. Docs state about 421 Wh for X2 Ultra, new version and EDU. The two maker pages disagree; the difference may be rated versus nominal, not stated."
+   }
+  ],
+  "runtime_h": {
+   "value": 2,
+   "unit": "h",
+   "as_of": "2026-12-20",
+   "source": "AgiBot X2 product page",
+   "url": "https://www.agibot.com/products/X2",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. About 2 h walking at 0.5 m/s; varies with load, environment and battery condition."
+  },
+  "charge": {
+   "value": "1.5 h or less (10% to 100%); input 100-220 V, output 54.6 V / 10 A; battery swap supported; automatic charging optional on Ultra versions",
+   "as_of": "2026-12-20",
+   "source": "AgiBot X2 product page and developer docs",
+   "url": "https://www.agibot.com/products/X2",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Low-battery return threshold configurable from 5% to 30%."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-20",
+    "checked_url": "https://www.agibot.com/products/X2",
+    "note": "The page states the price is not listed. AgiBot's store page returned HTTP 429 and was not read; a search snippet suggests its product data holds a 999999 USD placeholder (seen second-hand only). Chinese list prices: Youth Edition 98,000 RMB at presale on 2025-08-18, Explorer and Flagship on request (Jiemian, https://m.jiemian.com/article/13195641.html); AgiBot's Lingxi lead gave a range of roughly 100,000 to 400,000 RMB across versions on 2025-05-22 (Jiemian, https://m.jiemian.com/article/12809274.html)."
+   },
+   {
+    "value": 27999,
+    "unit": "USD",
+    "as_of": "2026-12-20",
+    "source": "Dealer guide comparing X2 and X2 Ultra (GlobalDroneHQ)",
+    "url": "https://globaldronehq.com/blogs/guides/agibot-x2-vs-x2-ultra",
+    "grade": "trade",
+    "note": "Seen second-hand only, in a search result; the page was not opened. Dealer price for the base X2 (30 DoF, RK3588 only), quoted per order. Same snippet lists X2 Ultra at 42,999 USD. A second dealer listing shows 27,300 USD on backorder (roboticscenter.ai, seen second-hand only)."
+   }
+  ],
+  "availability": {
+   "value": "China: online presale from 2025-08-18 via Zhiyuan Mall and JD.com; Explorer and Flagship on request. Outside China: UK, Italy, Germany and Spain partners announced; X2 order terms there not stated. No US distributor found.",
+   "as_of": "2025-08-18",
+   "source": "The Paper (presale); AgiBot London event post 2026-07-01",
+   "url": "https://m.thepaper.cn/newsDetail_forward_31422066",
+   "grade": "trade",
+   "note": "Europe: https://www.agibot.com/article/231/detail/81.html (maker post, 2026-07-01; UK channel partner Scancom). Dealer RobotShop describes itself as an official AgiBot distributor (seen second-hand only, North America and Europe)."
+  },
+  "units_shipped": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-20",
+    "checked_url": "https://www.agibot.com/products/X2",
+    "note": "No X2-only unit count on the product page. Counterpoint (2026-08-20) gives no X2 figure either; it says the X2 underlies several commercial variants and is widely rented for performances."
+   },
+   {
+    "value": 1846,
+    "unit": "units",
+    "as_of": "2025-12-08",
+    "source": "36Kr, citing AgiBot co-founder Peng Zhihui at the 5,000th unit event",
+    "url": "https://eu.36kr.com/zh/p/3587759254913280",
+    "grade": "claim",
+    "note": "Cumulative Lingxi X1 and X2 combined, off the production line, as of 2025-12-08. X2 cannot be split out. Company total then 5,000 (A1/A2 1,742; G1/G2 1,412)."
+   }
+  ],
+  "customers": [
+   {
+    "name": "Scancom (UK)",
+    "note": "UK channel partner for AgiBot robots, named at the London event on 2026-06-30. The post does not state which models it sells.",
+    "as_of": "2026-07-01",
+    "source": "AgiBot London partner event post",
+    "url": "https://www.agibot.com/article/231/detail/81.html",
+    "grade": "spec"
+   },
+   {
+    "name": "Smart City Consultancy (Milton Keynes, UK)",
+    "note": "Runs a retail venue with an AgiBot deployment area that lists the X2 among displayed robots.",
+    "as_of": "2026-07-01",
+    "source": "AgiBot London partner event post",
+    "url": "https://www.agibot.com/article/231/detail/81.html",
+    "grade": "spec"
+   }
+  ],
+  "manufacturer": {
+   "value": "AgiBot's own Lingang factory, Shanghai (X2 not named)",
+   "as_of": "2025",
+   "source": "Lingang Special Area government page",
+   "url": "https://en.lingang.gov.cn/html/website/lg/English/Investment/Companies/1903016832071168001.html",
+   "grade": "claim",
+   "note": "Page describes the first Shanghai factory to mass-produce humanoids, with a target of 10,000 units per year. It does not name the X2. AgiBot named Minth Group as European manufacturing partner (production later in 2026, humanoid.guide, https://humanoid.guide/?p=8797); X2 not named there."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "NVIDIA",
+   "relation": "confirmed",
+   "qty_per_robot": 1,
+   "as_of": "2026-12-20",
+   "source": "AgiBot X2 product page",
+   "url": "https://www.agibot.com/products/X2",
+   "grade": "spec",
+   "note": "Jetson Orin NX 16GB, X2 Ultra versions only. The page names the module, not a supply agreement."
+  },
+  {
+   "part": "compute",
+   "supplier": "Rockchip",
+   "relation": "confirmed",
+   "qty_per_robot": 2,
+   "as_of": "2026-12-20",
+   "source": "AgiBot X2 product page",
+   "url": "https://www.agibot.com/products/X2",
+   "grade": "spec",
+   "note": "RK3588 x2 on Ultra versions (docs: RK3588s + RK3588); one RK3588 on X2 EDU. The page names the chip, not a supply agreement."
+  }
+ ]
+}

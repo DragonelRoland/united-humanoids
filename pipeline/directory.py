@@ -1,0 +1,269 @@
+#!/usr/bin/env python3
+"""The robot directory: check the company and model files, and build the one file the page reads.
+
+Standard library only. Prints only what needs attention.
+
+  python3 pipeline/directory.py check          # structure; exit code 1 on a field problem
+  python3 pipeline/directory.py check --links  # also request every source URL
+  python3 pipeline/directory.py build          # check, then write data/directory.json
+  python3 pipeline/directory.py map <ne_land.geojson>   # one-off: write data/land.json
+
+The schema is in data/SCHEMA.md.
+"""
+import datetime, json, math, sys, urllib.request, urllib.error
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+GRADES = {"primary", "spec", "teardown", "broker", "trade", "claim"}
+UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36"
+
+# Every field of a model that is one figure (or a list of figures). The page counts
+# "published x of n" over exactly this list.
+FIELDS = [
+    "status", "announced", "first_delivery", "tasks",
+    "body.height_cm", "body.weight_kg", "body.dof_total", "body.dof_breakdown", "body.payload_kg", "body.speed_m_s",
+    "actuators.summary", "actuators.count",
+    "hands.dof", "hands.type", "hands.tactile", "hands.made",
+    "sensors.cameras", "sensors.lidar", "sensors.force_torque",
+    "compute.chip", "compute.memory", "ai.model", "ai.partner",
+    "battery.capacity_wh", "battery.runtime_h", "battery.charge",
+    "commercial.price_usd", "commercial.availability", "commercial.units_shipped", "commercial.manufacturer",
+]
+COMPANY_FIELDS = ["founded", "ownership", "funding", "headcount"]
+FORMS = {"biped", "wheeled", "other"}
+STATUS = {"concept", "prototype", "pilot", "production", "discontinued"}
+GROUPS = {"legs", "arms", "waist", "neck", "hands"}
+RELATIONS = {"confirmed", "reported", "rumoured"}
+problems, urls = [], {}
+
+
+def get(obj, path):
+    for k in path.split("."):
+        obj = obj.get(k) if isinstance(obj, dict) else None
+    return obj
+
+
+def sourced(o, where, need_date=True):
+    for k in ["source", "url", "grade"] + (["as_of"] if need_date else []):
+        if o.get(k) in (None, ""):
+            problems.append(f"{where}: missing {k}")
+    if o.get("grade") and o["grade"] not in GRADES:
+        problems.append(f"{where}: grade {o['grade']!r} not allowed")
+    u = o.get("url")
+    if u:
+        if not str(u).startswith("http"):
+            problems.append(f"{where}: url is not a link")
+        urls.setdefault(u, where)
+
+
+def figure(f, where):
+    """One figure, or a list of figures where sources disagree."""
+    if f is None:
+        problems.append(f"{where}: field is missing")
+        return
+    for i, o in enumerate(f if isinstance(f, list) else [f]):
+        w = where if not isinstance(f, list) else f"{where}[{i}]"
+        if not isinstance(o, dict):
+            problems.append(f"{w}: not an object")
+        elif o.get("status") == "not_researched":
+            pass
+        elif o.get("status") == "not_published":
+            if not o.get("checked"):
+                problems.append(f"{w}: not_published without a checked date")
+            if o.get("checked_url"):
+                urls.setdefault(o["checked_url"], w)
+        elif "value" in o and o["value"] not in (None, ""):
+            sourced(o, w)
+        else:
+            problems.append(f"{w}: neither a value nor a status")
+
+
+def published(f):
+    """True if the first entry carries a value. A press figure listed after
+    'not published' does not make the field published."""
+    o = f[0] if isinstance(f, list) and f else f
+    return isinstance(o, dict) and o.get("value") not in (None, "")
+
+
+def load(folder):
+    out = {}
+    for p in sorted((DATA / folder).glob("*.json")):
+        try:
+            d = json.loads(p.read_text())
+        except json.JSONDecodeError as e:
+            problems.append(f"{folder}/{p.name}: not valid JSON ({e})")
+            continue
+        if d.get("id") != p.stem:
+            problems.append(f"{folder}/{p.name}: id {d.get('id')!r} does not match the file name")
+        out[p.stem] = d
+    return out
+
+
+def check():
+    parts = {c["id"] for c in json.loads((DATA / "components.json").read_text())["components"]}
+    companies, models = load("companies"), load("models")
+    for cid, c in companies.items():
+        w = f"companies/{cid}"
+        for k in ("name", "region", "country", "last_reviewed"):
+            if not c.get(k):
+                problems.append(f"{w}: missing {k}")
+        if c.get("region") not in ("west", "china", "other"):
+            problems.append(f"{w}: region {c.get('region')!r}")
+        hq = c.get("hq") or {}
+        if not (isinstance(hq.get("lat"), (int, float)) and -90 <= hq["lat"] <= 90
+                and isinstance(hq.get("lon"), (int, float)) and -180 <= hq["lon"] <= 180):
+            problems.append(f"{w}.hq: lat and lon missing or out of range")
+        if not hq.get("city"):
+            problems.append(f"{w}.hq: missing city")
+        for k in COMPANY_FIELDS:
+            figure(c.get(k), f"{w}.{k}")
+        for i, s in enumerate(c.get("shipments") or []):
+            sourced(s, f"{w}.shipments[{i}]")
+            if not isinstance(s.get("units"), (int, float)):
+                problems.append(f"{w}.shipments[{i}]: units is not a number")
+            for k in ("period", "scope"):
+                if not s.get(k):
+                    problems.append(f"{w}.shipments[{i}]: missing {k}")
+        for i, s in enumerate(c.get("factories") or []):
+            sourced(s, f"{w}.factories[{i}]")
+        for i, s in enumerate(c.get("plans") or []):
+            figure(s, f"{w}.plans[{i}]")
+        if (c.get("inclusion") or {}).get("rule") not in ("west", "volume", "reach"):
+            problems.append(f"{w}.inclusion: rule must be west, volume or reach")
+    for mid, m in models.items():
+        w = f"models/{mid}"
+        for k in ("name", "company", "form", "last_reviewed", "one_line"):
+            if not m.get(k):
+                problems.append(f"{w}: missing {k}")
+        if m.get("company") not in companies:
+            problems.append(f"{w}: company {m.get('company')!r} has no file")
+        if m.get("form") not in FORMS:
+            problems.append(f"{w}: form {m.get('form')!r}")
+        for k in FIELDS:
+            figure(get(m, k), f"{w}.{k}")
+        st = get(m, "status")
+        st = st[0] if isinstance(st, list) and st else st
+        if isinstance(st, dict) and st.get("value") and st["value"] not in STATUS:
+            problems.append(f"{w}.status: {st['value']!r} not allowed")
+        for i, g in enumerate(get(m, "actuators.groups") or []):
+            sourced(g, f"{w}.actuators.groups[{i}]")
+            if g.get("group") not in GROUPS:
+                problems.append(f"{w}.actuators.groups[{i}]: group {g.get('group')!r}")
+        for i, c in enumerate(get(m, "commercial.customers") or []):
+            sourced(c, f"{w}.customers[{i}]")
+        for i, p in enumerate(m.get("parts") or []):
+            sourced(p, f"{w}.parts[{i}]")
+            if p.get("part") not in parts:
+                problems.append(f"{w}.parts[{i}]: part {p.get('part')!r} is not on the parts page")
+            if p.get("relation") not in RELATIONS:
+                problems.append(f"{w}.parts[{i}]: relation {p.get('relation')!r}")
+    return companies, models
+
+
+def head(url):
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+        with urllib.request.urlopen(req, timeout=25) as r:
+            return url, r.status
+    except urllib.error.HTTPError as e:
+        return url, e.code
+    except Exception as e:
+        return url, type(e).__name__
+
+
+def links():
+    with ThreadPoolExecutor(12) as ex:
+        res = list(ex.map(head, urls))
+    bad = [(u, s) for u, s in res if s != 200]
+    for u, s in bad:
+        print(f"  {s}  {u}   ({urls[u]})")
+    print(f"{len(urls)} links, {len(bad)} did not return 200")
+
+
+def build(companies, models):
+    comp = json.loads((DATA / "components.json").read_text())
+    out = {
+        "built": datetime.date.today().isoformat(),
+        "fields": FIELDS,
+        "grades": {
+            "primary": "Company filing, prospectus, investor slides or a regulator's text",
+            "spec": "The maker's own spec sheet, product page or launch post",
+            "teardown": "Independent teardown or measurement",
+            "broker": "Research-firm or broker estimate",
+            "trade": "Trade press or newsletter",
+            "claim": "A statement by the company or its executives",
+        },
+        "parts": {c["id"]: {"name": c["name"], "status": c["status"], "label": comp["statuses"][c["status"]]}
+                  for c in comp["components"]},
+        "companies": companies,
+        "models": sorted(models.values(), key=lambda m: m["id"]),
+    }
+    (DATA / "directory.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n")
+    n = sum(len(FIELDS) for _ in models)
+    pub = sum(published(get(m, k)) for m in models.values() for k in FIELDS)
+    print(f"{len(models)} models, {len(companies)} companies, {pub} of {n} fields published")
+
+
+# --- map outline -------------------------------------------------------------
+A1, A2, A3, A4, M = 1.340264, -0.081106, 0.000893, 0.003796, math.sqrt(3) / 2
+W = 2000.0
+S = W / (2 * math.pi / (M * A1))
+
+
+def project(lon, lat):
+    """Equal Earth projection. The page uses the same formula to place the dots."""
+    t = math.asin(M * math.sin(math.radians(lat)))
+    t2 = t * t
+    t6 = t2 * t2 * t2
+    x = math.radians(lon) * math.cos(t) / (M * (A1 + 3 * A2 * t2 + t6 * (7 * A3 + 9 * A4 * t2)))
+    y = t * (A1 + A2 * t2 + t6 * (A3 + A4 * t2))
+    return W / 2 + x * S, HEIGHT / 2 - y * S
+
+
+HEIGHT = 2 * S * (math.pi / 3) * (A1 + A2 * (math.pi / 3) ** 2 + (math.pi / 3) ** 6 * (A3 + A4 * (math.pi / 3) ** 2))
+
+
+def make_map(src):
+    geo = json.loads(Path(src).read_text())
+    d, kept = [], 0
+    for ft in geo["features"]:
+        g = ft["geometry"]
+        polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
+        for poly in polys:
+            ring = poly[0]
+            if max(p[1] for p in ring) < -60:      # Antarctica
+                continue
+            pts, last = [], None
+            for lon, lat in ring:
+                x, y = project(lon, max(lat, -60))
+                if last is None or abs(x - last[0]) + abs(y - last[1]) >= 0.7:
+                    pts.append((x, y))
+                    last = (x, y)
+            if len(pts) < 4:
+                continue
+            area = abs(sum(pts[i][0] * pts[i - 1][1] - pts[i - 1][0] * pts[i][1] for i in range(len(pts)))) / 2
+            if area < 3:
+                continue
+            kept += 1
+            d.append("M" + "L".join(f"{x:.1f},{y:.1f}" for x, y in pts) + "Z")
+    out = {"w": W, "h": round(HEIGHT, 1), "note": "Land outline from Natural Earth (public domain), Equal Earth projection.", "d": "".join(d)}
+    (DATA / "land.json").write_text(json.dumps(out, separators=(",", ":")) + "\n")
+    print(f"{kept} outlines, {len(out['d']) // 1024} KB")
+
+
+if __name__ == "__main__":
+    cmd = sys.argv[1] if len(sys.argv) > 1 else "check"
+    if cmd == "map":
+        make_map(sys.argv[2])
+        sys.exit(0)
+    companies, models = check()
+    for p in problems:
+        print("  " + p)
+    print(f"{len(problems)} field problems")
+    if "--links" in sys.argv:
+        links()
+    if cmd == "build" and not problems:
+        build(companies, models)
+    sys.exit(1 if problems else 0)

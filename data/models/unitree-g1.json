@@ -1,0 +1,393 @@
+{
+ "id": "unitree-g1",
+ "company": "unitree",
+ "name": "Unitree G1",
+ "generation": "G1",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-20",
+ "confirmed_by_maker": null,
+ "one_line": "A 1.32 m, 35 kg biped sold mainly to research and education buyers, without hands in the base version; in production since 2024.",
+ "status": {
+  "value": "production",
+  "as_of": "2026-08-20",
+  "source": "Counterpoint Research, H1 2026 humanoid shipments",
+  "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026",
+  "grade": "broker",
+  "note": "Counterpoint says the G1 series remained Unitree's main humanoid shipment driver in H1 2026."
+ },
+ "announced": {
+  "value": "2024-05",
+  "as_of": "2024-08-19",
+  "source": "Maginative",
+  "url": "https://www.maginative.com/article/unitree-launches-production-version-of-g1-humanoid-robot/",
+  "grade": "trade",
+  "note": "Maginative (opened) says the price launch preceded this article by three months. May 2024, ICRA 2024 and a CNY 99,000 China price were seen second-hand only in search results (Digitimes, Robot Report; Robot Report page refused to load). Earlier teaser videos not checked."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-20",
+  "checked_url": "https://www.unitree.com/g1",
+  "note": "The product page and shop page give no delivery date. Maginative (2024-08-19) gives no delivery date either."
+ },
+ "tasks": {
+  "value": [
+   "research",
+   "education"
+  ],
+  "as_of": "2026-08-20",
+  "source": "Counterpoint Research, H1 2026 humanoid shipments",
+  "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026",
+  "grade": "broker",
+  "note": "Counterpoint says the G1 keeps Unitree's edge in the research and education segment. Maker's own task wording not found on the product page (it describes an open developer platform only for EDU, as secondary development)."
+ },
+ "body": {
+  "height_cm": {
+   "value": 132,
+   "unit": "cm",
+   "as_of": "2026-12-20",
+   "source": "Unitree, G1 product page",
+   "url": "https://www.unitree.com/g1",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Maker states 1320x450x200 mm standing; 690x450x300 mm folded."
+  },
+  "weight_kg": {
+   "value": 35,
+   "unit": "kg",
+   "as_of": "2026-12-20",
+   "source": "Unitree, G1 product page",
+   "url": "https://www.unitree.com/g1",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Maker states approx. 35 kg with battery (EDU approx. 35 kg+). iFixit lists 31.5 kg without battery."
+  },
+  "dof_total": {
+   "value": 23,
+   "unit": "DoF",
+   "as_of": "2026-12-20",
+   "source": "Unitree, G1 product page",
+   "url": "https://www.unitree.com/g1",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. EDU: 23 to 43 depending on options."
+  },
+  "dof_breakdown": {
+   "value": "legs 6x2, arms 5x2, waist 1; hands not counted",
+   "as_of": "2026-12-20",
+   "source": "Unitree, G1 product page",
+   "url": "https://www.unitree.com/g1",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Maker lists 6 per leg, 5 per arm, 1 waist, no hand DoF in the base version. EDU: waist can add 2 DoF, wrist can add 2 DoF (as the page words it), each optional Dex3-1 hand adds 7 DoF."
+  },
+  "payload_kg": {
+   "value": 2,
+   "unit": "kg",
+   "as_of": "2026-12-20",
+   "source": "Unitree, G1 product page",
+   "url": "https://www.unitree.com/g1",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Maker states arm max payload approx. 2 kg (EDU approx. 3 kg). Page does not say per arm or both arms."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.unitree.com/g1",
+   "note": "Walking speed not on the product page."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Rotary joints with internal-rotor PMSM motors and a two-stage planetary gearbox; Unitree states all core parts, including motors and reducers, are self-made.",
+   "as_of": "2026-09-13",
+   "source": "humanoid.guide (Munro Live teardown); 36Kr on prospectus",
+   "url": "https://humanoid.guide/unitree-g1-teardown-reveals-actuator-and-cooling-tradeoffs/",
+   "grade": "teardown",
+   "note": "Transmission from teardown. In-house claim is from 36Kr (2026-08-19, https://eu.36kr.com/en/p/3947320384208256), which reports the prospectus as saying core components are self-developed and self-manufactured; the figure is not broken down by part. Maker page names only the motor type: low-inertia high-speed internal-rotor PMSM."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.unitree.com/g1",
+   "note": "Maker gives 23 DoF but not the number of actuators; one motor per DoF is not stated, so no count is entered."
+  },
+  "groups": [
+   {
+    "group": "legs",
+    "type": "rotary",
+    "transmission": "planetary",
+    "motor": "low-inertia high-speed internal-rotor PMSM",
+    "made": "in-house",
+    "supplier": null,
+    "count": null,
+    "peak": "knee 90 N·m (base), 120 N·m (EDU)",
+    "as_of": "2026-09-13",
+    "source": "humanoid.guide (Munro Live teardown)",
+    "url": "https://humanoid.guide/unitree-g1-teardown-reveals-actuator-and-cooling-tradeoffs/",
+    "grade": "teardown",
+    "note": "Munro Live teardown (Munro & Associates, with Schaeffler representatives on the panel), reported by humanoid.guide, published 2026-09-13. Describes hips, knees, shoulders and elbows as rotary actuators with a two-stage planetary gearbox at roughly 15:1. Ankle motors sit remotely and drive the ankle through two tie rods. Other write-ups give 22.5:1 and about 20.58 (seen second-hand only, not opened). Torque, encoder type and supplier names are not given in the article. Peak knee torque and motor type are from the maker page https://www.unitree.com/g1 (read 2026-12-20). 'in-house' rests on 36Kr's report of the prospectus, not on the teardown."
+   },
+   {
+    "group": "arms",
+    "type": "rotary",
+    "transmission": "planetary",
+    "motor": "low-inertia high-speed internal-rotor PMSM",
+    "made": "in-house",
+    "supplier": null,
+    "count": null,
+    "peak": null,
+    "as_of": "2026-09-13",
+    "source": "humanoid.guide (Munro Live teardown)",
+    "url": "https://humanoid.guide/unitree-g1-teardown-reveals-actuator-and-cooling-tradeoffs/",
+    "grade": "teardown",
+    "note": "Shoulders and elbows are described as the same rotary design, scaled. 'in-house' rests on 36Kr's report of the prospectus. Arm torque not published on the product page."
+   }
+  ]
+ },
+ "hands": {
+  "dof": {
+   "value": 0,
+   "as_of": "2026-12-20",
+   "source": "Unitree, G1 product page",
+   "url": "https://www.unitree.com/g1",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Base G1 lists no hand ('/'). The EDU lists an optional force-controlled three-fingered hand (Dex3-1) with 7 DoF per hand. Unitree's page does not say whether the base can be upgraded."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.unitree.com/g1",
+   "note": "Base G1 ships without hands. Page names only the optional three-fingered Dex3-1; its mechanism (tendon, linkage, direct drive) is not stated there."
+  },
+  "tactile": {
+   "value": "Optional tactile sensor arrays on the Dex3-1 hand",
+   "as_of": "2026-12-20",
+   "source": "Unitree, G1 product page (mobile)",
+   "url": "https://www.unitree.com/mobile/g1",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Page says the Dex3-1 can include tactile sensor arrays."
+  },
+  "made": {
+   "value": "in-house",
+   "as_of": "2026-05-25",
+   "source": "KuCoin news summary of the prospectus",
+   "url": "https://www.kucoin.com/news/flash/analysis-of-unitree-s-ipo-filing-reveals-robot-market-realities",
+   "grade": "trade",
+   "note": "Summary lists dexterous hands among parts made in-house. Not from the prospectus itself."
+  }
+ },
+ "sensors": {
+  "cameras": [
+   {
+    "value": "Depth camera (model not named)",
+    "as_of": "2026-12-20",
+    "source": "Unitree, G1 product page",
+    "url": "https://www.unitree.com/g1",
+    "grade": "spec",
+    "note": "Read on 2026-12-20. Product page also lists a 4-microphone array only via iFixit."
+   },
+   {
+    "value": "Intel RealSense D435i depth camera",
+    "as_of": "2025",
+    "source": "Weston Robot, G1 user guide (third party)",
+    "url": "https://westonrobot.github.io/docs-legacy/robot_user_guide/unitree/g1.html",
+    "grade": "trade",
+    "note": "Third-party integrator docs, not Unitree. Maginative (2024-08-19) says D435."
+   }
+  ],
+  "lidar": [
+   {
+    "value": "3D LiDAR (model not named)",
+    "as_of": "2026-12-20",
+    "source": "Unitree, G1 product page",
+    "url": "https://www.unitree.com/g1",
+    "grade": "spec",
+    "note": "Read on 2026-12-20."
+   },
+   {
+    "value": "Livox Mid-360",
+    "as_of": "2025",
+    "source": "Weston Robot, G1 user guide (third party)",
+    "url": "https://westonrobot.github.io/docs-legacy/robot_user_guide/unitree/g1.html",
+    "grade": "trade",
+    "note": "Third-party integrator docs. Maginative (2024-08-19, opened) also says Livox Mid-360."
+   }
+  ],
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.unitree.com/g1",
+   "note": "No force-torque sensor listed on the product page. Teardown says motor current gives an indication of output torque, and joints carry dual encoders."
+  }
+ },
+ "compute": {
+  "chip": [
+   {
+    "value": "8-core high-performance CPU (maker does not name the chip)",
+    "as_of": "2026-12-20",
+    "source": "Unitree, G1 product page",
+    "url": "https://www.unitree.com/g1",
+    "grade": "spec",
+    "note": "Read on 2026-12-20. EDU can add a high-compute module, 'such as Orin'."
+   },
+   {
+    "value": "8-core MediaTek CPU",
+    "as_of": "2026-12-20",
+    "source": "iFixit device page",
+    "url": "https://www.ifixit.com/Device/Unitree_G1",
+    "grade": "trade",
+    "note": "iFixit gives no source for this. EDU: Nvidia Jetson Orin NX per Weston Robot guide, https://westonrobot.github.io/docs-legacy/robot_user_guide/unitree/g1.html."
+   }
+  ],
+  "memory": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-20",
+    "checked_url": "https://www.unitree.com/g1",
+    "note": "Not on the product page for the base version."
+   },
+   {
+    "value": "16 GB (EDU, Jetson Orin NX user unit)",
+    "as_of": "2025",
+    "source": "Weston Robot, G1 user guide (third party)",
+    "url": "https://westonrobot.github.io/docs-legacy/robot_user_guide/unitree/g1.html",
+    "grade": "trade",
+    "note": "Third-party docs; EDU only."
+   }
+  ]
+ },
+ "ai": {
+  "model": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.unitree.com/g1",
+   "note": "No control model or stack is named on the product page."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.unitree.com/g1",
+   "note": "No AI partner is named on the product page."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.unitree.com/g1",
+   "note": "Maker states 9000 mAh, 13-series lithium, quick-release. It gives no pack voltage, so Wh is not converted. Charger is 54V 5A."
+  },
+  "runtime_h": {
+   "value": 2,
+   "unit": "h",
+   "as_of": "2026-12-20",
+   "source": "Unitree, G1 product page",
+   "url": "https://www.unitree.com/g1",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Maker states approx. 2 h."
+  },
+  "charge": {
+   "value": "54V 5A charger; quick-release smart battery",
+   "as_of": "2026-12-20",
+   "source": "Unitree, G1 product page",
+   "url": "https://www.unitree.com/g1",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Charge time not stated on the page."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "value": 13500,
+    "unit": "USD",
+    "as_of": "2026-12-20",
+    "source": "Unitree, G1 product page",
+    "url": "https://www.unitree.com/g1",
+    "grade": "spec",
+    "note": "Read on 2026-12-20. Maker lists 'US $13.5K', tax and shipping excluded; EDU 'Contact sales'. Both unitree.com/g1 and /mobile/g1 showed $13.5K when read. A search snippet showed a $16K figure on a Unitree page (seen second-hand only). China price CNY 99,000 per TechBuzz China (2026-03-24). No EU price found on a maker page."
+   },
+   {
+    "value": 16000,
+    "unit": "USD",
+    "as_of": "2024-08-19",
+    "source": "Maginative",
+    "url": "https://www.maginative.com/article/unitree-launches-production-version-of-g1-humanoid-robot/",
+    "grade": "trade",
+    "note": "Launch price reported at the time."
+   },
+   {
+    "value": 17900,
+    "unit": "USD",
+    "as_of": "2026-12-20",
+    "source": "RobotShop (dealer)",
+    "url": "https://www.robotshop.com/products/unitree-g1-humanoid-robot-us",
+    "grade": "trade",
+    "note": "US dealer price, special order. Read on 2026-12-20. EDU prices at dealers (for example EDU Standard U1 at $43,900 on RobotShop) were seen second-hand only."
+   }
+  ],
+  "availability": {
+   "value": "Orderable from Unitree and dealers worldwide; EDU through sales contact",
+   "as_of": "2026-12-20",
+   "source": "Unitree, G1 product page",
+   "url": "https://www.unitree.com/g1",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Page shows a price for the base and 'Contact sales' for EDU. US dealer RobotShop lists it as special order."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.unitree.com/g1",
+   "note": "No G1-only shipment count found. Unitree's company-wide humanoid figure (more than 5,500 in 2025) is in the company file. Counterpoint calls the G1 series the main driver of H1 2026 shipments, with no number."
+  },
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.unitree.com/g1",
+   "note": "Maker pages do not say where the G1 is built. Press mentions a Hangzhou factory (about 10,000 square metres, opened 2025) and a Wuxi base; neither is tied to the G1 in a source I opened. See company file."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "Nvidia",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-12-20",
+   "source": "Unitree, G1 product page",
+   "url": "https://www.unitree.com/g1",
+   "grade": "spec",
+   "note": "EDU only, as an optional high-compute module 'such as Orin'. Orin NX 16 GB per Weston Robot guide. Base uses an 8-core CPU, supplier not named by the maker."
+  },
+  {
+   "part": "compute",
+   "supplier": "MediaTek",
+   "relation": "reported",
+   "qty_per_robot": null,
+   "as_of": "2026-12-20",
+   "source": "iFixit device page",
+   "url": "https://www.ifixit.com/Device/Unitree_G1",
+   "grade": "trade",
+   "note": "Base CPU, no source given by iFixit."
+  },
+  {
+   "part": "reducers",
+   "supplier": "Unitree (in-house)",
+   "relation": "reported",
+   "qty_per_robot": null,
+   "as_of": "2026-08-19",
+   "source": "36Kr, on the prospectus",
+   "url": "https://eu.36kr.com/en/p/3947320384208256",
+   "grade": "trade",
+   "note": "Reducers listed among self-made core components. Prospectus not read directly."
+  },
+  {
+   "part": "hands",
+   "supplier": "Unitree (in-house)",
+   "relation": "reported",
+   "qty_per_robot": null,
+   "as_of": "2026-05-25",
+   "source": "KuCoin news summary of the prospectus",
+   "url": "https://www.kucoin.com/news/flash/analysis-of-unitree-s-ipo-filing-reveals-robot-market-realities",
+   "grade": "trade",
+   "note": "Dexterous hands listed as made in-house. Optional on G1."
+  }
+ ]
+}

@@ -3,215 +3,430 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Humanoid Onramp</title>
+<title>United Robotics: humanoid robots, what is inside them, and how many exist</title>
+<meta name="description" content="A directory of humanoid robot models. Actuators, hands, compute, battery, price and units shipped. Every figure has a date and a source link. Where a maker publishes nothing, it says so.">
 <style>
 :root{
-  color-scheme: light dark;
-  --page: light-dark(#f9f9f9,#0b0b0b); --surface: light-dark(#ffffff,#191919);
-  --ink: light-dark(#191919,#efefef); --ink2: light-dark(#666666,#9c9c9c);
-  --grid: light-dark(#e7e7e7,#303030); --axis: light-dark(#c2c2c2,#474747);
-  --red: light-dark(#d64533,#e5604f); --amber: light-dark(#c98a00,#d9a21b); --green: light-dark(#1f9d6b,#2fb37f);
-  --red-bg: light-dark(#fbe9e6,#3a1814); --amber-bg: light-dark(#fbf1d9,#33290d); --green-bg: light-dark(#e2f5ec,#10301f);
-  --none-bg: light-dark(#efefef,#2a2a2a);
+  color-scheme: light;
+  --page: light-dark(#f7f7f4,#0e0e0d);
+  --ink: light-dark(#141413,#e9e7e1);
+  --ink2: light-dark(#77756e,#8f8d86);
+  --rule: light-dark(#dddbd3,#2b2b28);
+  --mark: light-dark(#ffe94d,#6b5c00);
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--page);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
-main{max-width:1080px;margin:0 auto;padding:28px 20px 64px}
-h1{font-size:28px;line-height:1.15;margin:0 0 6px;letter-spacing:-.01em}
-h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink2);margin:34px 0 10px;font-weight:600}
-h3{font-size:14px;margin:22px 0 8px;font-weight:600}
-p{margin:0 0 10px}
-a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--axis);text-underline-offset:3px}
-.sub{color:var(--ink2);max-width:72ch}
-.meta{color:var(--ink2);font-size:13px;margin-top:8px}
-.card{background:var(--surface);border:1px solid var(--grid);border-radius:10px;padding:16px}
-.chip{display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;white-space:nowrap}
-.chip.crunch{background:var(--red-bg);box-shadow:inset 0 0 0 1px var(--red)}
-.chip.tightening{background:var(--amber-bg);box-shadow:inset 0 0 0 1px var(--amber)}
-.chip.no_crunch_yet{background:var(--green-bg);box-shadow:inset 0 0 0 1px var(--green)}
-.chip.no_crunch_expected{background:var(--green-bg)}
-.chip.not_researched{background:var(--none-bg);color:var(--ink2)}
-.grade{font-size:11px;color:var(--ink2);border:1px solid var(--grid);border-radius:4px;padding:1px 5px;white-space:nowrap}
-.grade.primary{color:var(--ink);border-color:var(--axis);font-weight:600}
-table{width:100%;border-collapse:collapse;font-size:13.5px}
-th{text-align:left;font-size:12px;color:var(--ink2);font-weight:600;padding:8px 10px;border-bottom:1px solid var(--grid)}
-td{padding:9px 10px;border-bottom:1px solid var(--grid);vertical-align:top}
-tr:last-child td{border-bottom:0}
-td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-td.name{font-weight:600;white-space:nowrap}
-.tablecard{padding:4px 6px}
-.small{font-size:13px;color:var(--ink2)}
-.short{color:var(--red);font-weight:600}
-.ok{color:var(--green);font-weight:600}
-.verdict{font-size:16px;line-height:1.5;max-width:78ch}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-@media (max-width:860px){.two{grid-template-columns:1fr}.hide-s{display:none}}
-ul{margin:0;padding-left:18px}
-li{margin:4px 0}
-.region{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2);padding-top:14px}
-details.part{background:transparent;margin-bottom:10px}
-details.part>summary{list-style:none;cursor:pointer;background:var(--surface);border:1px solid var(--grid);border-radius:10px;padding:12px 16px;display:grid;grid-template-columns:230px 150px 1fr;gap:12px;align-items:center}
-details.part>summary::-webkit-details-marker{display:none}
-details.part>summary .ttl{font-weight:600}
-details.part[open]>summary{margin-bottom:12px}
-@media (max-width:860px){details.part>summary{grid-template-columns:1fr}}
-.chip.holds{background:var(--green-bg);box-shadow:inset 0 0 0 1px var(--green)}
-.chip.partly{background:var(--amber-bg);box-shadow:inset 0 0 0 1px var(--amber)}
-.chip.fails{background:var(--red-bg);box-shadow:inset 0 0 0 1px var(--red)}
-.chip.open{background:var(--none-bg);color:var(--ink2)}
-.chip.upcoming{background:var(--amber-bg)}
-.chip.past{background:var(--none-bg);color:var(--ink2)}
-footer{margin-top:40px;color:var(--ink2);font-size:13px;max-width:78ch}
+html{scrollbar-gutter:stable}
+body{margin:0;background:var(--page);color:var(--ink);
+  font:13px/1.75 ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--ink)}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+header{display:flex;justify-content:space-between;align-items:baseline;padding:22px 28px 0}
+header nav{display:flex;gap:22px}
+header nav a,header nav button{text-decoration:none;color:var(--ink2)}
+header nav .on{color:var(--ink)}
+main{padding:0 28px 90px}
+.intro{max-width:640px;margin:72px 0 0 clamp(0px,13vw,190px)}
+.intro p{margin:0 0 14px}
+.intro .q{color:var(--ink2)}
+mark{background:var(--mark);color:inherit;padding:2px 3px;margin:0 -3px}
+.dim{color:var(--ink2)}
+
+/* line-up */
+.lineup{position:relative;margin:54px 0 0;height:286px;overflow-x:auto;overflow-y:hidden}
+.lineup .axis{position:absolute;left:0;right:0;border-top:1px solid var(--rule);height:0}
+.lineup .axis span{position:absolute;left:0;top:-19px;color:var(--ink2);font-size:11px}
+.lineup .row{position:absolute;left:clamp(46px,13vw,190px);bottom:0;display:flex;align-items:flex-end;gap:6px;height:100%}
+.lineup .fig{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;width:104px;height:100%;color:var(--ink2);transition:color .15s}
+.lineup .fig svg{display:block;overflow:visible}
+.lineup .fig .cap{height:44px;padding-top:8px;font-size:11px;line-height:1.45;text-align:center;white-space:nowrap}
+.lineup .fig:hover,.lineup .fig.on{color:var(--ink)}
+.lineup .fig svg *{stroke:currentColor;fill:none;stroke-width:1.15;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}
+.lineup .fig svg .j{fill:var(--page)}
+.lineup .fig.unknown svg *{stroke-dasharray:3 3}
+
+/* controls */
+.bar{display:flex;gap:22px;align-items:baseline;margin:40px 0 6px;color:var(--ink2);flex-wrap:wrap}
+.bar button{color:var(--ink2)}
+.bar button.on{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.bar .sp{flex:1}
+
+/* list */
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:1000px}
+th{font-weight:400;color:var(--ink2);text-align:right;padding:7px 0 7px 11px;border-bottom:1px solid var(--ink);white-space:nowrap;cursor:pointer;user-select:none}
+th:first-child,td:first-child{text-align:left}
+th.t,td.t{text-align:left}
+th .ar{display:inline-block;width:1ch;color:var(--ink)}
+td{padding:10px 0 10px 11px;border-bottom:1px solid var(--rule);text-align:right;vertical-align:top;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.m{cursor:pointer}
+tr.m:hover td,tr.m.on td{background:color-mix(in srgb,var(--ink) 4%,transparent)}
+th:first-child,td:first-child{padding-left:0}
+td .mk{color:var(--ink2)}
+td .u{color:var(--ink2)}
+.np{color:var(--ink2);border-bottom:1px dotted var(--ink2);cursor:help}
+tr.d td{white-space:normal;text-align:left;padding:6px 0 44px;border-bottom:1px solid var(--ink)}
+tr.m.open td{border-bottom-color:transparent}
+
+/* sheet */
+.wrap{position:sticky;left:0;width:min(100%,calc(100vw - 72px))}
+.one{max-width:760px;margin:6px 0 26px}
+.sheet{display:grid;grid-template-columns:repeat(auto-fill,minmax(430px,1fr));gap:26px 54px}
+.sec h3{font:inherit;color:var(--ink2);margin:0 0 6px;padding-bottom:5px;border-bottom:1px solid var(--rule)}
+.f{display:grid;grid-template-columns:150px 1fr;gap:0 14px;padding:3px 0}
+.f .l{color:var(--ink2)}
+.f .v{overflow-wrap:anywhere}
+.f .s,.f .n{grid-column:2;color:var(--ink2);font-size:11.5px;line-height:1.6}
+.f .n{max-width:62ch}
+.g{border:1px solid var(--rule);border-radius:2px;padding:0 4px;font-size:10.5px;white-space:nowrap}
+.sub{padding:5px 0 5px 0;border-top:1px dotted var(--rule)}
+.sub:first-of-type{border-top:0}
+.sub b{font-weight:400}
+
+/* map */
+#map{margin-top:40px}
+#map svg{display:block;width:100%;height:auto;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+#map path{fill:color-mix(in srgb,var(--ink) 5%,transparent);stroke:var(--ink2);stroke-width:.6;vector-effect:non-scaling-stroke}
+#map .dot{fill:var(--ink);cursor:pointer}
+#map .halo{fill:var(--mark);opacity:.75}
+#map text{fill:var(--ink);font:inherit}
+#map .places{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:4px 40px}
+#map .places div.on{background:var(--mark)}
+footer{margin:70px 0 0 clamp(0px,13vw,190px);max-width:640px;color:var(--ink2)}
+footer p{margin:0 0 10px}
+.corner{color:var(--ink2);margin:-64px 0 40px calc(28px + clamp(0px,13vw,190px))}
+@media (max-width:820px){header,main{padding-left:16px;padding-right:16px}.intro{margin-top:44px}.f{grid-template-columns:112px 1fr}.sheet{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
+<header>
+  <a href="./" style="text-decoration:none">united robotics</a>
+  <nav>
+    <button id="nav-list" class="on">list</button>
+    <button id="nav-map">map</button>
+    <a href="parts.html">parts</a>
+    <a href="https://github.com/DragonelRoland/humanoid-onramp">data</a>
+    <button id="nav-dark" title="Light or dark">◐</button>
+  </nav>
+</header>
 <main>
-  <h1>Humanoid Onramp</h1>
-  <p class="sub">Which parts run short as humanoid robots go from thousands to millions a year, and at what volume. Every number is dated and linked to its source.</p>
-  <p class="meta" id="meta"></p>
+  <div class="intro">
+    <p>Humanoid robots, what is inside them, and how many exist.</p>
+    <p class="q" id="stats"></p>
+  </div>
 
-  <h2>The board</h2>
-  <div class="card tablecard"><table id="board"></table></div>
+  <section id="list">
+    <div class="lineup" id="lineup"></div>
+    <div class="bar" id="bar"></div>
+    <div class="scroll"><table id="tbl"></table></div>
+  </section>
 
-  <h2>Theses</h2>
-  <div class="card tablecard"><table id="theses"></table></div>
-
-  <h2>Demand: how many robots</h2>
-  <div id="demand"></div>
-
-  <h2>Dated triggers</h2>
-  <div class="card tablecard"><table id="triggers"></table></div>
-
-  <h2>The parts</h2>
-  <div id="details"></div>
+  <section id="map" hidden>
+    <div class="bar" id="mapbar"></div>
+    <div id="mapbox"></div>
+    <div class="places" id="places"></div>
+  </section>
 
   <footer>
-    <p><b>How to read the source labels.</b> <span id="grades"></span></p>
-    <p>Verdicts are one reader's judgement and change only through a dated commit. Nothing here is investment advice.</p>
+    <p>Every figure has a date and a link to its source. A dotted dash means the maker publishes nothing; what others report is listed next to it, never instead of it.</p>
+    <p>Source grades: <span id="grades"></span></p>
+    <p>The data is free to use with credit (CC BY 4.0). Found a mistake, or build one of these robots? <a href="https://github.com/DragonelRoland/humanoid-onramp/issues">Send a correction</a> with a link. Not affiliated with any company named here.</p>
   </footer>
 </main>
+<div class="corner" id="corner"></div>
+
 <script>
-const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const fmt = n => Number(n).toLocaleString("en-US");
-const pct = x => (x >= 0 ? "+" : "−") + Math.abs(x * 100).toFixed(0) + "%";
-const link = (url, text) => url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>` : esc(text);
-const src = o => link(o.url, o.source);
-const REGION = {west: "West", china: "China"};
-let G = {};
-const grade = g => g ? `<span class="grade ${esc(g)}" title="${esc(G[g] || "")}">${esc({primary:"Primary",broker:"Broker",trade:"Trade",claim:"Claim"}[g] || g)}</span>` : "";
-const when = d => d.length === 4 ? d + "-12-31" : d.length === 7 ? d + "-31" : d;   // a bare year or month sorts at its end
-const getJSON = u => fetch(u).then(r => r.ok ? r.json() : null).catch(() => null);
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const get = (o, p) => p.split('.').reduce((a, k) => (a && typeof a === 'object') ? a[k] : undefined, o);
+const first = f => Array.isArray(f) ? f[0] : f;
+const pub = f => { const o = first(f); return !!o && o.value !== undefined && o.value !== null && o.value !== ''; };
+const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const day = d => { if (!d) return ''; const [y, m, dd] = String(d).split('-'); return (dd ? +dd + ' ' : '') + (m ? MON[+m - 1] + ' ' : '') + y; };
+const num = v => typeof v === 'number' ? (Math.round(v * 10) / 10).toLocaleString('en-US') : String(v);
+const link = (u, t) => /^https?:\/\//.test(u || '') ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>` : esc(t);
+const UNIT = {'body.height_cm':'cm','body.weight_kg':'kg','body.payload_kg':'kg','body.speed_m_s':'m/s','battery.capacity_wh':'Wh','battery.runtime_h':'h'};
 
-async function load() {
-  const [data, series, theses, market] = await Promise.all(["data/components.json", "data/series.json", "data/theses.json", "data/market.json"].map(getJSON));
-  G = data.grades; const S = data.statuses;
-  document.getElementById("meta").textContent = `${data.stage ? data.stage + " " : ""}View: ${data.lens} Updated ${data.updated}.`;
-  document.getElementById("grades").innerHTML = Object.entries(G).map(([k, v]) => `${grade(k)} ${esc(v)}`).join(" &nbsp; ");
+let D, sortKey = 'announced', sortDir = -1, region = 'all', open = null;
 
-  document.getElementById("board").innerHTML =
-    `<tr><th>Part</th><th>Status</th><th>In one line</th></tr>` +
-    data.components.map(c => `<tr><td class="name">${c.verdict ? `<a href="#${esc(c.id)}" data-open="${esc(c.id)}">${esc(c.name)}</a>` : esc(c.name)}</td>
-      <td><span class="chip ${esc(c.status)}">${esc(S[c.status])}</span></td><td>${esc(c.one_line)}</td></tr>`).join("");
+const COLS = [
+  {k:'name', label:'model', t:1},
+  {k:'status', p:'status', label:'status', t:1},
+  {k:'announced', p:'announced', label:'shown', date:1},
+  {p:'body.height_cm', label:'height'},
+  {p:'body.weight_kg', label:'weight'},
+  {p:'body.dof_total', label:'dof'},
+  {p:'body.payload_kg', label:'payload'},
+  {p:'hands.dof', label:'hand dof'},
+  {p:'actuators.count', label:'actuat.'},
+  {p:'compute.chip', label:'compute', t:1, cut:15},
+  {p:'battery.capacity_wh', label:'battery'},
+  {p:'commercial.price_usd', label:'price', usd:1},
+  {p:'commercial.units_shipped', label:'shipped'},
+  {k:'pub', label:'publ.'},
+];
 
-  section("theses", theses && theses.theses, t => `<tr><th>Thesis</th><th>Status</th><th>What the evidence says</th></tr>` +
-    t.map(x => `<tr><td class="name" style="white-space:normal;min-width:220px">${esc(x.title)}</td>
-      <td><span class="chip ${esc(x.status)}">${esc(theses.statuses[x.status])}</span></td><td>${esc(x.verdict)}</td></tr>`).join(""));
+const SECTIONS = [
+  ['body', [['body.height_cm','height'],['body.weight_kg','weight'],['body.dof_total','degrees of freedom'],['body.dof_breakdown','by body part'],['body.payload_kg','payload'],['body.speed_m_s','speed']]],
+  ['actuators', [['actuators.summary','summary'],['actuators.count','count']]],
+  ['hands', [['hands.dof','degrees of freedom'],['hands.type','drive'],['hands.tactile','touch'],['hands.made','made by']]],
+  ['sensing', [['sensors.cameras','cameras'],['sensors.lidar','lidar'],['sensors.force_torque','force and torque']]],
+  ['compute and ai', [['compute.chip','chip'],['compute.memory','memory'],['ai.model','model'],['ai.partner','partner']]],
+  ['battery', [['battery.capacity_wh','capacity'],['battery.runtime_h','runtime'],['battery.charge','charging']]],
+  ['commercial', [['status','status'],['announced','shown'],['first_delivery','first delivery'],['tasks','tasks'],['commercial.price_usd','price'],['commercial.availability','availability'],['commercial.units_shipped','units shipped'],['commercial.manufacturer','built at']]],
+];
 
-  const dm = market && market.demand;
-  document.getElementById("demand").innerHTML = dm ? demand(dm) : "";
-  if (!dm) hideHeading("demand");
-
-  section("triggers", market && market.triggers, t => `<tr><th>When</th><th></th><th>Event</th><th>Why it matters</th><th>Source</th></tr>` +
-    [...t].sort((a, b) => (a.status === b.status ? when(a.date).localeCompare(when(b.date)) * (a.status === "past" ? -1 : 1) : a.status === "upcoming" ? -1 : 1))
-      .map(x => `<tr><td class="name">${esc(x.date)}</td><td><span class="chip ${esc(x.status)}">${x.status === "upcoming" ? "Upcoming" : "Past"}</span></td>
-      <td style="font-weight:600">${esc(x.title)}</td><td>${esc(x.why)}</td><td class="small">${src(x)} ${grade(x.grade)}</td></tr>`).join(""));
-
-  document.getElementById("details").innerHTML = data.components.filter(c => c.verdict).map((c, i) => detail(c, series, S, i === 0)).join("");
-  document.querySelectorAll("[data-open]").forEach(a => a.addEventListener("click", () => { const d = document.getElementById(a.dataset.open); if (d) d.open = true; }));
-  if (location.hash) { const d = document.getElementById(location.hash.slice(1)); if (d && d.tagName === "DETAILS") { d.open = true; d.scrollIntoView(); } }
+function fresh(o) {
+  // The highlighter marks what is new. In this sample: a source under 30 days old.
+  if (!o || !o.as_of || /read on/i.test(o.note || '')) return false;
+  const t = Date.parse(String(o.as_of).length === 7 ? o.as_of + '-15' : o.as_of);
+  return (Date.parse(D.built) - t) / 864e5 < 30;
+}
+function val(o, path) {
+  let v = o.value, u = o.unit || UNIT[path] || '';
+  if (Array.isArray(v)) return esc(v.join(', '));
+  if (path === 'commercial.price_usd' && typeof v === 'number') return '$' + num(v);
+  if (/^\d{4}-\d{2}/.test(String(v))) return esc(day(v));
+  return esc(num(v)) + (u && typeof v === 'number' ? ' ' + esc(u) : '');
+}
+function src(o) {
+  return `${link(o.url, o.source || 'source')} · ${esc(day(o.as_of))} · <span class="g" title="${esc(D.grades[o.grade] || '')}">${esc(o.grade || '')}</span>`;
+}
+function npText(o) {
+  if (o.status === 'not_researched') return 'Not yet researched.';
+  return `Not published by the maker. Checked ${day(o.checked)}.`;
+}
+function cell(m, c) {
+  if (c.k === 'name') return `${esc(m.name)}<br><span class="mk">${esc(D.companies[m.company]?.name || m.company)}</span>`;
+  if (c.k === 'pub') return `${m._pub}<span class="u"> of ${D.fields.length}</span>`;
+  const f = get(m, c.p), o = first(f);
+  if (!pub(f)) {
+    const others = Array.isArray(f) ? f.slice(1).filter(x => x.value !== undefined) : [];
+    const tip = npText(o || {status:'not_researched'}) + (others.length ? ' Others report: ' + others.map(x => num(x.value) + (x.unit ? ' ' + x.unit : '') + ' (' + x.grade + ')').join('; ') + '.' : '');
+    return `<span class="np" title="${esc(tip)}">—${others.length ? '°' : ''}</span>`;
+  }
+  let v = o.value, s;
+  if (c.usd && typeof v === 'number') s = '$' + num(v);
+  else if (c.date) s = esc(day(String(v).slice(0, 7)));
+  else if (typeof v === 'number') s = num(v) + (UNIT[c.p] ? `<span class="u"> ${UNIT[c.p]}</span>` : '');
+  else { s = String(v); if (c.cut && s.length > c.cut) s = s.slice(0, c.cut - 1) + '…'; else if (!c.t && s.length > 12) s = s.slice(0, 11) + '…'; s = esc(s); }
+  return fresh(o) ? `<mark>${s}</mark>` : s;
+}
+function sortVal(m, c) {
+  if (c.k === 'name') return m.name.toLowerCase();
+  if (c.k === 'pub') return m._pub;
+  const f = get(m, c.p);
+  if (!pub(f)) return null;
+  const v = first(f).value;
+  if (typeof v === 'number') return v;
+  if (c.t || c.date) return String(v).toLowerCase();
+  const n = parseFloat(String(v).replace(/,/g, ''));
+  return isNaN(n) ? null : n;
 }
 
-function hideHeading(id) { const el = document.getElementById(id); const card = el.closest(".card") || el; if (card.previousElementSibling) card.previousElementSibling.style.display = "none"; card.style.display = "none"; }
-function section(id, rows, render) { if (rows && rows.length) document.getElementById(id).innerHTML = render(rows); else hideHeading(id); }
-
-function demand(d) {
-  const t = (head, rows) => rows && rows.length ? `<div class="card tablecard" style="margin-top:12px"><table><tr>${head.map(h => `<th${h[1] ? ' class="num"' : ""}>${h[0]}</th>`).join("")}</tr>${rows.join("")}</table></div>` : "";
-  return `<div class="card"><p class="verdict" style="margin:0">${esc(d.summary)}</p></div>
-    <details class="part" style="margin-top:10px"><summary style="grid-template-columns:1fr"><span class="ttl">Show shipments, forecasts and makers</span></summary>` +
-    t([["Shipped"], ["Robots", 1], ["Scope"], ["Note"], ["Source"]], (d.actuals || []).map(a =>
-      `<tr><td class="name">${esc(a.period)}</td><td class="num">${fmt(a.units)}</td><td>${esc(a.scope)}</td><td>${esc(a.note)}</td><td class="small">${src(a)}, ${esc(a.date)} ${grade(a.grade)}</td></tr>`)) +
-    t([["Forecast for"], ["Robots", 1], ["By"], ["Note"], ["Source"]], [...(d.forecasts || [])].sort((a, b) => a.year - b.year).map(a =>
-      `<tr><td class="name">${esc(a.year)}</td><td class="num">${fmt(a.units)}</td><td>${esc(a.by)}</td><td>${esc(a.note)}</td><td class="small">${src(a)}, ${esc(a.date)} ${grade(a.grade)}</td></tr>`)) +
-    t([["Maker"], ["Region"], ["Shipped"], ["Plan"], ["Source"]], [...(d.makers || [])].sort((a, b) => (a.region === b.region ? 0 : a.region === "west" ? -1 : 1)).map(a =>
-      `<tr><td class="name">${esc(a.name)}</td><td>${esc(REGION[a.region] || a.region)}</td><td>${esc(a.shipped)}</td><td>${esc(a.plan)}</td><td class="small">${src(a)}, ${esc(a.date)} ${grade(a.grade)}</td></tr>`)) + `</details>`;
+function line(label, f, path) {
+  const list = Array.isArray(f) ? f : [f];
+  const o = list[0] || {status:'not_researched'};
+  let h = `<div class="f"><span class="l">${esc(label)}</span>`;
+  if (o.value !== undefined && o.value !== null && o.value !== '') {
+    const v = val(o, path);
+    h += `<span class="v">${fresh(o) ? '<mark>' + v + '</mark>' : v}</span><span class="s">${src(o)}</span>`;
+  } else {
+    h += `<span class="v"><span class="np">—</span> <span class="dim">${esc(npText(o))}</span></span>`;
+    if (o.checked_url) h += `<span class="s">${link(o.checked_url, 'page checked')}</span>`;
+  }
+  if (o.note) h += `<span class="n">${esc(o.note)}</span>`;
+  for (const x of list.slice(1)) {
+    if (x.value === undefined) continue;
+    h += `<span class="s">${o.value === undefined ? 'others report' : 'also'}: ${val(x, path)} · ${src(x)}</span>`;
+    if (x.note) h += `<span class="n">${esc(x.note)}</span>`;
+  }
+  return h + '</div>';
+}
+function sub(title, o, body) {
+  return `<div class="sub"><b>${title}</b><div class="f"><span class="s" style="grid-column:1/-1">${body ? body + '<br>' : ''}${src(o)}</span>${o.note ? `<span class="n" style="grid-column:1/-1">${esc(o.note)}</span>` : ''}</div></div>`;
+}
+function sheet(m) {
+  const c = D.companies[m.company] || {};
+  let h = `<p class="one">${esc(m.one_line)} <span class="dim">Reviewed ${esc(day(m.last_reviewed))}.${m.confirmed_by_maker ? ' Confirmed by the maker ' + esc(day(m.confirmed_by_maker.date)) + '.' : ' Not yet confirmed by the maker.'}</span></p><div class="sheet">`;
+  for (const [name, fields] of SECTIONS) {
+    h += `<div class="sec"><h3>${name}</h3>` + fields.map(([p, l]) => line(l, get(m, p), p)).join('');
+    if (name === 'actuators') {
+      const gs = get(m, 'actuators.groups') || [];
+      h += gs.map(g => sub(esc(g.group), g, [g.type, g.transmission, g.motor, g.made === 'supplier' ? g.supplier : g.made, g.count ? g.count + ' per robot' : '', g.peak].filter(Boolean).map(esc).join(' · '))).join('')
+        || `<div class="f"><span class="l">by joint group</span><span class="v"><span class="np">—</span> <span class="dim">No source states it.</span></span></div>`;
+    }
+    if (name === 'commercial') h += (get(m, 'commercial.customers') || []).map(x => sub('customer: ' + esc(x.name), x, '')).join('');
+    h += '</div>';
+  }
+  h += `<div class="sec"><h3>parts it depends on</h3>` + ((m.parts || []).map(p => {
+    const part = D.parts[p.part] || {name: p.part, label: ''};
+    return sub(`<a href="parts.html#${esc(p.part)}">${esc(part.name.toLowerCase())}</a> <span class="dim">· ${esc(part.label.toLowerCase())}</span>`, p,
+      [p.supplier, p.relation, p.qty_per_robot ? p.qty_per_robot + ' per robot' : ''].filter(Boolean).map(esc).join(' · '));
+  }).join('') || `<div class="f"><span class="v dim" style="grid-column:1/-1">No supplier is named by a source.</span></div>`) + '</div>';
+  h += `<div class="sec"><h3>maker: ${esc(c.name || '')}</h3>`
+    + `<div class="f"><span class="l">headquarters</span><span class="v">${esc(c.hq?.city || '')}, ${esc(c.hq?.country || c.country || '')}</span></div>`
+    + [['founded','founded'],['ownership','ownership'],['funding','raised'],['headcount','people']].map(([k, l]) => line(l, c[k], k === 'funding' ? 'commercial.price_usd' : k)).join('')
+    + (c.shipments || []).map(s => sub(`shipped ${esc(s.period)}: ${num(s.units)}`, s, esc(s.scope || ''))).join('')
+    + (c.plans || []).map(p => { const o = first(p); return o && o.value ? sub('plan', o, esc(o.value)) : ''; }).join('')
+    + (c.factories || []).map(x => sub('factory: ' + esc(x.name || x.city), x, [x.city, x.capacity_per_year ? num(x.capacity_per_year) + ' a year stated' : '', x.status].filter(Boolean).map(esc).join(' · '))).join('')
+    + '</div></div>';
+  return h;
 }
 
-function supplyTable(c) {
-  const m = c.supply_math;
-  if (!m) return c.supply_math_note ? `<h3>How far supply goes</h3><div class="card"><p class="small" style="margin:0">${esc(c.supply_math_note)}</p></div>` : "";
-  const cell = x => `<span class="${x > 1 ? "short" : "ok"}">${x >= 10 ? x.toFixed(0) + "×" : x > 1 ? x.toFixed(1) + "×" : x < 0.01 ? "under 1%" : (x * 100).toFixed(0) + "%"}</span>`;
-  const hasB = m.announced_units > 0;
-  const rows = [10000, 100000, 1000000].map(r => {
-    const need = r * m.per_robot;
-    return `<tr><td class="num">${fmt(r)}</td><td class="num">${fmt(Math.round(need))}</td><td class="num">${cell(need / m.today_units)}</td>${hasB ? `<td class="num">${cell(need / (m.today_units + m.announced_units))}</td>` : ""}</tr>`;
-  }).join("");
-  const unit = m.unit.charAt(0).toUpperCase() + m.unit.slice(1);
-  return `<h3>How far supply goes</h3>
-  <div class="card tablecard"><table>
-    <tr><th class="num">Robots a year</th><th class="num">${esc(unit)} needed</th><th class="num">Share of ${esc(m.today_label)}</th>${hasB ? `<th class="num">Share if ${esc(m.announced_label)}</th>` : ""}</tr>
-    ${rows}
-  </table></div>
-  <p class="small" style="margin-top:8px">${esc(m.assumption_note)} Today: ${esc(m.today_note)} (${link(m.today_url, m.today_source)}, ${esc(m.today_date)}) ${grade(m.today_grade)}.${m.announced_note ? " " + esc(m.announced_note) + "." : ""}</p>`;
+/* line-up: plain figures drawn to scale by height */
+const PX = 112; // pixels per metre
+function figure(hm, form) {
+  const H = hm * PX, Wd = H * 0.42;
+  const legs = form === 'wheeled'
+    ? `<path d="M0 .47V.86"/><rect x="-.13" y=".86" width=".26" height=".09" rx=".02"/><circle class="j" cx="-.09" cy=".965" r=".032"/><circle class="j" cx=".09" cy=".965" r=".032"/>`
+    : [-1, 1].map(s => `<path d="M${s * .055} .5L${s * .06} .73L${s * .06} .95"/><rect x="${s > 0 ? .03 : -.115}" y=".955" width=".085" height=".04" rx=".012"/><circle class="j" cx="${s * .055}" cy=".5" r=".016"/><circle class="j" cx="${s * .06}" cy=".73" r=".016"/><circle class="j" cx="${s * .06}" cy=".95" r=".013"/>`).join('');
+  const arms = [-1, 1].map(s => `<path d="M${s * .14} .19L${s * .165} .36L${s * .175} .52L${s * .178} .575"/><circle class="j" cx="${s * .14}" cy=".19" r=".016"/><circle class="j" cx="${s * .165}" cy=".36" r=".014"/><circle class="j" cx="${s * .175}" cy=".52" r=".011"/>`).join('');
+  return `<svg width="${Wd.toFixed(1)}" height="${H.toFixed(1)}" viewBox="-.21 -.005 .42 1.01" aria-hidden="true"><rect x="-.045" y="0" width=".09" height=".115" rx=".032"/><path d="M0 .115V.15"/><path d="M-.12 .17H.12L.085 .47H-.085Z"/>${arms}${legs}</svg>`;
+}
+function drawLineup(rows) {
+  let h = [1, 1.5, 2].map(mt => `<div class="axis" style="bottom:${44 + mt * PX}px"><span>${mt.toFixed(1)} m</span></div>`).join('') + `<div class="axis" style="bottom:44px"></div><div class="row">`;
+  for (const m of rows) {
+    const f = get(m, 'body.height_cm'), known = pub(f) && typeof first(f).value === 'number';
+    const hm = known ? first(f).value / 100 : 1.7;
+    h += `<button class="fig${known ? '' : ' unknown'}${open === m.id ? ' on' : ''}" data-id="${esc(m.id)}" title="${known ? '' : 'Height not published. Drawn at 1.70 m.'}">${figure(hm, m.form)}<span class="cap">${esc(m.name)}<br>${known ? (hm).toFixed(2) + ' m' : 'height —'}</span></button>`;
+  }
+  $('#lineup').innerHTML = h + '</div>';
 }
 
-function detail(c, series, S, open) {
-  const sup = region => c.suppliers.filter(s => s.region === region).map(s =>
-    `<tr><td class="name" style="white-space:normal">${esc(s.name)}</td><td class="hide-s">${esc(s.country)}</td><td>${esc(s.capacity)}</td><td>${esc(s.note)}</td>
-     <td class="small">${src(s)}, ${esc(s.date)} ${grade(s.grade)}</td></tr>`).join("");
-  const obs = [...c.observations].sort((a, b) => a.metric.localeCompare(b.metric) || String(b.date).localeCompare(String(a.date))).map(o =>
-    `<tr><td class="name">${esc(o.metric)}</td><td>${esc(REGION[o.region] || o.region)}</td><td>${esc(o.value)}</td><td>${esc(o.note)}</td>
-     <td class="small">${src(o)}, ${esc(o.date)} ${grade(o.grade)}</td></tr>`).join("");
-  const px = region => (c.tickers || []).filter(t => t.region === region).map(t => {
-    const p = (series && series.prices[t.symbol]) || {error: 1};
-    return `<tr><td class="name">${esc(t.name)}</td><td class="small">${esc(t.symbol)}</td><td class="num">${p.error ? "no data" : pct(p.return)}</td></tr>`;
-  }).join("");
-  const list = a => (a && a.length) ? `<ul>${a.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="small">None found.</p>`;
-
-  return `<details class="part" id="${esc(c.id)}"${open ? " open" : ""}>
-  <summary><span class="ttl">${esc(c.name)}</span><span><span class="chip ${esc(c.status)}">${esc(S[c.status])}</span></span><span class="small">${esc(c.one_line)}</span></summary>
-  <div class="card">
-    <p class="verdict">${esc(c.verdict)}</p>
-    <p class="small" style="margin:0">${esc(c.what)} ${esc(c.per_robot_note)}</p>
-  </div>
-  ${supplyTable(c)}
-  <div class="two" style="margin-top:14px">
-    <div class="card"><h3 style="margin-top:0">Does the decoupling thesis hold here?</h3><p style="margin:0">${esc(c.thesis_note)}</p></div>
-    <div class="card"><h3 style="margin-top:0">What would change the verdict</h3>${list(c.changes_verdict)}</div>
-  </div>
-  <h3>Who makes them</h3>
-  <div class="card tablecard"><table>
-    <tr><th>Supplier</th><th class="hide-s">Country</th><th>Capacity</th><th>Note</th><th>Source</th></tr>
-    <tr><td colspan="5" class="region">West and allies</td></tr>${sup("west")}
-    <tr><td colspan="5" class="region">China</td></tr>${sup("china")}
-  </table></div>
-  <h3>Dated observations</h3>
-  <div class="card tablecard"><table>
-    <tr><th>Measure</th><th>Where</th><th>Value</th><th>Note</th><th>Source</th></tr>${obs}
-  </table></div>
-  <div class="two" style="margin-top:14px">
-    <div class="card"><h3 style="margin-top:0">Where sources disagree</h3>${list(c.conflicts)}</div>
-    <div class="card"><h3 style="margin-top:0">Open questions</h3>${list(c.open_questions)}</div>
-  </div>
-  ${(c.tickers || []).length ? `<h3>What the market prices</h3>
-  <div class="card tablecard"><table>
-    <tr><th>Listed supplier</th><th>Ticker</th><th class="num">Share price since 1 Jan 2026</th></tr>
-    <tr><td colspan="3" class="region">West and allies</td></tr>${px("west")}
-    <tr><td colspan="3" class="region">China</td></tr>${px("china")}
-  </table></div>
-  <p class="small" style="margin-top:8px">${series ? esc(series.source) + ". Fetched " + esc(series.generated_at) + "." : ""} These companies sell many other products; the price is a weak signal for this one part.</p>` : ""}
-  </details>`;
+function rows() {
+  const c = COLS.find(c => (c.k || c.p) === sortKey);
+  return D.models.filter(m => region === 'all' || D.companies[m.company]?.region === region).sort((a, b) => {
+    const x = sortVal(a, c), y = sortVal(b, c);
+    if (x === null && y === null) return a.name.localeCompare(b.name);
+    if (x === null) return 1; if (y === null) return -1;
+    return (x < y ? -1 : x > y ? 1 : 0) * sortDir;
+  });
 }
-load();
+function draw() {
+  const rs = rows();
+  drawLineup(rs);
+  $('#bar').innerHTML = ['all', 'west', 'china'].map(r => `<button data-r="${r}" class="${region === r ? 'on' : ''}">${r}</button>`).join('')
+    + `<span class="sp"></span><span>click a column to sort · click a row for the full sheet</span>`;
+  let h = '<thead><tr>' + COLS.map(c => { const k = c.k || c.p; return `<th data-k="${k}" class="${c.t ? 't' : ''}">${c.label}<span class="ar">${sortKey === k ? (sortDir > 0 ? '↑' : '↓') : ''}</span></th>`; }).join('') + '</tr></thead><tbody>';
+  for (const m of rs) {
+    h += `<tr class="m${open === m.id ? ' open on' : ''}" data-id="${esc(m.id)}" id="${esc(m.id)}">` + COLS.map(c => `<td class="${c.t ? 't' : ''}">${cell(m, c)}</td>`).join('') + '</tr>';
+    if (open === m.id) h += `<tr class="d"><td colspan="${COLS.length}"><div class="wrap">${sheet(m)}</div></td></tr>`;
+  }
+  $('#tbl').innerHTML = h + '</tbody>';
+}
+function toggle(id, scroll) {
+  open = open === id ? null : id;
+  history.replaceState(null, '', open ? '#' + open : location.pathname);
+  draw();
+  if (open && scroll) document.getElementById(open)?.scrollIntoView({behavior: 'smooth', block: 'start'});
+}
+
+/* map: Natural Earth outline, Equal Earth projection, no tiles */
+let LAND, view, mapZoom = 'world', picked = null;
+const A1 = 1.340264, A2 = -0.081106, A3 = 0.000893, A4 = 0.003796, MM = Math.sqrt(3) / 2;
+function proj(lon, lat) {
+  const S = LAND.w / (2 * Math.PI / (MM * A1));
+  const t = Math.asin(MM * Math.sin(lat * Math.PI / 180)), t2 = t * t, t6 = t2 * t2 * t2;
+  return [LAND.w / 2 + (lon * Math.PI / 180) * Math.cos(t) / (MM * (A1 + 3 * A2 * t2 + t6 * (7 * A3 + 9 * A4 * t2))) * S,
+          LAND.h / 2 - t * (A1 + A2 * t2 + t6 * (A3 + A4 * t2)) * S];
+}
+const ZOOMS = {world: [-168, 72, 180, -56], 'north america': [-128, 52, -66, 23], europe: [-12, 62, 34, 34], 'east asia': [98, 46, 146, 18]};
+function box(name) {
+  const [w, n, e, s] = ZOOMS[name];
+  const pts = [[w, n], [e, n], [w, s], [e, s], [(w + e) / 2, n], [(w + e) / 2, s]].map(p => proj(...p));
+  let x0 = Math.min(...pts.map(p => p[0])), x1 = Math.max(...pts.map(p => p[0])), y0 = Math.min(...pts.map(p => p[1])), y1 = Math.max(...pts.map(p => p[1]));
+  if (name === 'world') { x0 = 0; x1 = LAND.w; }
+  let bw = x1 - x0, bh = y1 - y0; const ar = 2.15;
+  if (bw / bh < ar) { const nw = bh * ar; x0 -= (nw - bw) / 2; bw = nw; } else { const nh = bw / ar; y0 -= (nh - bh) / 2; bh = nh; }
+  return [x0, y0, bw, bh];
+}
+function drawMap() {
+  const svg = $('#mapbox svg');
+  svg.setAttribute('viewBox', view.join(' '));
+  const k = svg.clientWidth / view[2]; // screen pixels per map unit
+  const pts = Object.values(D.companies).filter(c => region === 'all' || c.region === region).map(c => ({c, p: proj(c.hq.lon, c.hq.lat)}));
+  const cl = [];
+  for (const q of pts) {
+    const hit = cl.find(g => Math.hypot(g.x - q.p[0], g.y - q.p[1]) * k < 18);
+    if (hit) hit.cs.push(q.c); else cl.push({x: q.p[0], y: q.p[1], cs: [q.c]});
+  }
+  $('#dots').innerHTML = cl.map((g, i) => {
+    const label = g.cs.length > 2 ? g.cs.length + ' makers' : g.cs.map(c => c.name).join(', ');
+    return `<g data-i="${i}"><circle class="halo" cx="${g.x}" cy="${g.y}" r="${(picked === i ? 11 : 0) / k}"/><circle class="dot" cx="${g.x}" cy="${g.y}" r="${(3 + Math.min(g.cs.length, 6)) / k}"/><text x="${g.x + 11 / k}" y="${g.y + 4 / k}" style="font-size:${12 / k}px">${esc(label)}</text></g>`;
+  }).join('');
+  $('#places').innerHTML = cl.map((g, i) => g.cs.map(c => `<div class="${picked === i ? 'on' : ''}">${esc(c.name)} <span class="dim">· ${esc(c.hq.city)}, ${esc(c.hq.country || c.country)} · ${D.models.filter(m => m.company === c.id).map(m => `<a href="#${esc(m.id)}" data-open="${esc(m.id)}">${esc(m.name)}</a>`).join(', ')}</span></div>`).join('')).join('');
+  $('#dots').querySelectorAll('g').forEach(g => g.onclick = () => { picked = picked === +g.dataset.i ? null : +g.dataset.i; drawMap(); });
+  $('#places').querySelectorAll('[data-open]').forEach(a => a.onclick = e => { e.preventDefault(); show('list'); open = null; toggle(a.dataset.open, true); });
+  $('#mapbar').innerHTML = Object.keys(ZOOMS).map(z => `<button data-z="${z}" class="${mapZoom === z ? 'on' : ''}">${z}</button>`).join('') + `<span class="sp"></span><span>headquarters · ${pts.length} makers</span>`;
+  $('#mapbar').querySelectorAll('[data-z]').forEach(b => b.onclick = () => zoomTo(b.dataset.z));
+}
+function zoomTo(name) {
+  mapZoom = name; picked = null;
+  const from = view.slice(), to = box(name), t0 = performance.now();
+  (function step(t) {
+    const u = Math.min(1, (t - t0) / 320), e = u * u * (3 - 2 * u);
+    view = from.map((v, i) => v + (to[i] - v) * e);
+    drawMap();
+    if (u < 1) requestAnimationFrame(step);
+  })(t0);
+}
+async function showMap() {
+  if (!LAND) {
+    LAND = await (await fetch('data/land.json')).json();
+    $('#mapbox').innerHTML = `<svg preserveAspectRatio="xMidYMid meet"><path d="${LAND.d}"/><g id="dots"></g></svg>`;
+    view = box('world');
+    addEventListener('resize', () => { if (!$('#map').hidden) drawMap(); });
+  }
+  drawMap();
+}
+function show(which) {
+  $('#list').hidden = which !== 'list'; $('#map').hidden = which !== 'map';
+  $('#nav-list').classList.toggle('on', which === 'list'); $('#nav-map').classList.toggle('on', which === 'map');
+  if (which === 'map') { history.replaceState(null, '', '#map'); showMap(); } else if (location.hash === '#map') history.replaceState(null, '', location.pathname);
+}
+
+addEventListener('click', e => {
+  const th = e.target.closest('th[data-k]'), tr = e.target.closest('tr.m'), fg = e.target.closest('.fig'), rb = e.target.closest('[data-r]');
+  if (th) { const k = th.dataset.k; if (sortKey === k) sortDir = -sortDir; else { sortKey = k; sortDir = (k === 'name' || k === 'status') ? 1 : -1; } draw(); }
+  else if (rb) { region = rb.dataset.r; draw(); }
+  else if (fg) toggle(fg.dataset.id, true);
+  else if (tr && !e.target.closest('a')) toggle(tr.dataset.id);
+});
+addEventListener('mouseover', e => {
+  const el = e.target.closest('tr.m, .fig'); if (!el) return;
+  document.querySelectorAll('.fig.on, tr.m.on').forEach(x => { if (x.dataset.id !== open) x.classList.remove('on'); });
+  document.querySelectorAll(`[data-id="${CSS.escape(el.dataset.id)}"]`).forEach(x => x.classList.add('on'));
+});
+$('#nav-list').onclick = () => show('list');
+$('#nav-map').onclick = () => show('map');
+const scheme = s => { document.documentElement.style.colorScheme = s; try { localStorage.scheme = s; } catch (e) {} };
+try { if (localStorage.scheme) scheme(localStorage.scheme); } catch (e) {}
+$('#nav-dark').onclick = () => scheme(getComputedStyle(document.documentElement).colorScheme === 'dark' ? 'light' : 'dark');
+
+fetch('data/directory.json').then(r => r.json()).then(d => {
+  D = d;
+  let total = 0, pubd = 0, figs = 0;
+  for (const m of D.models) {
+    m._pub = D.fields.filter(p => pub(get(m, p))).length; pubd += m._pub; total += D.fields.length;
+    figs += m._pub + (get(m, 'actuators.groups') || []).length + (m.parts || []).length + (get(m, 'commercial.customers') || []).length;
+  }
+  const nc = Object.keys(D.companies).length;
+  $('#stats').innerHTML = `${D.models.length} models from ${nc} makers. ${figs} figures, each with a date and a source. Makers publish <mark>${pubd} of ${total}</mark> fields; the rest is marked, not guessed.`;
+  $('#grades').innerHTML = Object.entries(D.grades).map(([k, v]) => `<span class="g">${k}</span> ${esc(v.charAt(0).toLowerCase() + v.slice(1))}`).join(' · ');
+  $('#corner').textContent = `updated ${day(D.built).toLowerCase()} · sample`;
+  route();
+  addEventListener('hashchange', route);
+});
+function route() {
+  const h = location.hash.slice(1);
+  if (h === 'map') return show('map');
+  show('list');
+  open = D.models.some(m => m.id === h) ? h : null;
+  draw();
+  if (open) document.getElementById(open)?.scrollIntoView({block: 'start'});
+}
 </script>
 </body>
 </html>

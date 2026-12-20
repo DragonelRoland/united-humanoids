@@ -1,0 +1,146 @@
+{
+ "id": "unitree",
+ "name": "Unitree Robotics",
+ "aka": [
+  "Unitree",
+  "宇树科技",
+  "Hangzhou Yushu Technology"
+ ],
+ "region": "china",
+ "country": "China",
+ "last_reviewed": "2026-12-20",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Hangzhou",
+  "country": "China",
+  "lat": 30.2741,
+  "lon": 120.1551,
+  "as_of": "2026-08-10",
+  "source": "Korea Times",
+  "url": "https://www.koreatimes.co.kr/world/20260810/what-is-unitree-and-why-are-chinas-humanoid-robot-makers-racing-to-list",
+  "grade": "trade"
+ },
+ "founded": {
+  "value": 2016,
+  "as_of": "2026-08-10",
+  "source": "Korea Times",
+  "url": "https://www.koreatimes.co.kr/world/20260810/what-is-unitree-and-why-are-chinas-humanoid-robot-makers-racing-to-list",
+  "grade": "trade",
+  "note": "Founded by Wang Xingxing."
+ },
+ "ownership": {
+  "value": "listed (Shanghai STAR Market)",
+  "as_of": "2026-08-19",
+  "source": "36Kr",
+  "url": "https://eu.36kr.com/en/p/3947320384208256",
+  "grade": "trade",
+  "note": "36Kr says the STAR Market debut was on 2026-08-19. Ticker not verified."
+ },
+ "funding": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.unitree.com/g1",
+   "note": "Total raised before the IPO not found in sources opened."
+  },
+  {
+   "value": 904000000,
+   "unit": "USD",
+   "as_of": "2026-08-10",
+   "source": "Korea Times",
+   "url": "https://www.koreatimes.co.kr/world/20260810/what-is-unitree-and-why-are-chinas-humanoid-robot-makers-racing-to-list",
+   "grade": "trade",
+   "note": "IPO only, not total raised: priced at 150.8 yuan a share to raise 6.1 billion yuan, which the article puts at about $904 million. The March 2026 filing sought 4.2 billion yuan (KrASIA, 2026-03-24)."
+  }
+ ],
+ "headcount": {
+  "status": "not_researched"
+ },
+ "factories": [
+  {
+   "name": "Hangzhou factory",
+   "city": "Hangzhou",
+   "lat": 30.2741,
+   "lon": 120.1551,
+   "capacity_per_year": null,
+   "status": "opened 2025",
+   "as_of": "2025-04",
+   "source": "SCMP and The Star, via search results",
+   "url": "https://scmp.com/tech/tech-trends/article/3307315/chinese-robotics-star-unitree-opens-hangzhou-factory-amid-humanoid-frenzy",
+   "grade": "trade",
+   "note": "Seen second-hand only: SCMP page refused to load (403). Search result says about 10,000 square metres, 15 minutes from HQ. Products built there not stated."
+  },
+  {
+   "name": "Wuxi base",
+   "city": "Wuxi",
+   "lat": 31.4912,
+   "lon": 120.3119,
+   "capacity_per_year": 50000,
+   "status": "phase 2 operating since Q2 2025",
+   "as_of": "2026-01-22",
+   "source": "Jiemian, on Unitree statement",
+   "url": "https://en.jiemian.com/article/13924474.html",
+   "grade": "claim",
+   "note": "Capacity of 50,000 is for quadruped robots. No humanoid capacity stated."
+  }
+ ],
+ "shipments": [
+  {
+   "period": "2025",
+   "units": 5500,
+   "scope": "humanoids delivered to end customers, more than 5,500; excludes wheeled dual-arm robots; all models, not G1 only",
+   "as_of": "2026-01-24",
+   "source": "Caixin, Unitree statement",
+   "url": "https://www.caixinglobal.com/2026-01-24/unitree-defends-robot-sales-as-rival-claims-market-crown-102407436.html",
+   "grade": "claim",
+   "note": "Unitree also said it produced more than 6,500. AgiBot, citing Omdia, put Unitree at 4,200 and itself at over 5,100 (39% share) on 2026-01-09. Same figure appears in prospectus coverage (SSE/China Daily, 2026-08)."
+  },
+  {
+   "period": "2023-2025",
+   "units": 5632,
+   "scope": "humanoids sold, cumulative, all models",
+   "as_of": "2026-08-10",
+   "source": "China Daily via english.sse.com.cn, on the prospectus",
+   "url": "https://english.sse.com.cn/news/newsrelease/voice/c/c_20260811_10828578.shtml",
+   "grade": "trade",
+   "note": "Same article gives 33,294 quadrupeds over the same period."
+  },
+  {
+   "period": "H1 2026",
+   "units": 7000,
+   "scope": "humanoids, more than 7,000, all models",
+   "as_of": "2026-08-20",
+   "source": "Counterpoint Research",
+   "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026",
+   "grade": "broker",
+   "note": "Counterpoint puts Unitree at about 31% of global shipments, second to AgiBot at over 43%. IDC and SAG estimates not opened."
+  }
+ ],
+ "plans": [
+  {
+   "value": "Prospectus five-year target: 75,000 humanoids and 115,000 quadrupeds produced a year.",
+   "as_of": "2026-05-25",
+   "source": "KuCoin news summary of the prospectus",
+   "url": "https://www.kucoin.com/news/flash/analysis-of-unitree-s-ipo-filing-reveals-robot-market-realities",
+   "grade": "trade",
+   "note": "Second-hand summary; TechBuzz China (2026-03-24) cites 75,000 as claimed annual capacity."
+  },
+  {
+   "value": "Projected 2026 shipments of 10,000 to 20,000 units.",
+   "as_of": "2026-03-24",
+   "source": "KrASIA",
+   "url": "https://kr-asia.com/unitree-targets-ipo-after-revenue-quadruples-on-robotics-demand",
+   "grade": "trade",
+   "note": "Article does not say whether this covers humanoids only."
+  }
+ ],
+ "links": {
+  "website": "https://www.unitree.com",
+  "careers": null,
+  "press": null
+ },
+ "inclusion": {
+  "rule": "volume",
+  "note": "Unitree stated it delivered more than 5,500 humanoids to end customers in 2025 (Caixin, 2026-01-24); Counterpoint estimates more than 7,000 in H1 2026."
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "id": "tesla",
+ "name": "Tesla",
+ "aka": [
+  "Tesla, Inc.",
+  "Tesla Optimus"
+ ],
+ "region": "west",
+ "country": "US",
+ "last_reviewed": "2026-12-20",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Austin",
+  "country": "US",
+  "lat": 30.2672,
+  "lon": -97.7431,
+  "as_of": "2026-10-21",
+  "source": "SEC EDGAR filing index for Tesla 8-K, business address 1 Tesla Road, Austin, TX",
+  "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/0001628280-26-066738-index.htm",
+  "grade": "primary"
+ },
+ "founded": {
+  "value": 2003,
+  "as_of": "2026-12-20",
+  "source": "Wikipedia, Tesla, Inc.",
+  "url": "https://en.wikipedia.org/wiki/Tesla,_Inc.",
+  "grade": "trade",
+  "note": "Tesla was founded on 2003-07-01 as Tesla Motors. The Optimus programme was first shown at AI Day on 2021-08-19 (Wikipedia, Optimus (robot), https://en.wikipedia.org/wiki/Optimus_(robot)). Read on 2026-12-20."
+ },
+ "ownership": {
+  "value": "listed (Nasdaq: TSLA)",
+  "as_of": "2026-12-20",
+  "source": "Wikipedia, Tesla, Inc.",
+  "url": "https://en.wikipedia.org/wiki/Tesla,_Inc.",
+  "grade": "trade",
+  "note": "Read on 2026-12-20."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-20",
+  "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q2-2026-Update.pdf",
+  "note": "Listed company; Optimus spending is not broken out. Q2 2026 total capex was $5,789 million with no Optimus split (Q2 update, slide 29). On the Q3 2026 call the CFO said capex would rise partly to expand Optimus capacity and Musk said Optimus capex would become more meaningful next year; no figure given."
+ },
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-20",
+  "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+  "note": "No Optimus team size stated in the Q2 or Q3 2026 updates or the Q3 call."
+ },
+ "factories": [
+  {
+   "name": "Fremont Factory, Optimus line",
+   "city": "Fremont, California",
+   "lat": 37.4946,
+   "lon": -121.944,
+   "capacity_per_year": 1000000,
+   "status": "early ramp",
+   "as_of": "2026-10-21",
+   "source": "Tesla Q3 2026 update, slides 5-6",
+   "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+   "grade": "primary",
+   "note": "1,000,000 is the design capacity of the first-generation line (Q1 2026 update, slide 6), not output. Replaced the Model S and X lines. Musk (Q3 call): at least a year, maybe longer, to reach 20,000 units a week."
+  },
+  {
+   "name": "Gigafactory Texas, Optimus line",
+   "city": "Austin, Texas",
+   "lat": 30.222,
+   "lon": -97.617,
+   "capacity_per_year": 10000000,
+   "status": "construction",
+   "as_of": "2026-10-21",
+   "source": "Tesla Q3 2026 update, slide 6; Q1 2026 update, slide 6",
+   "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+   "grade": "primary",
+   "note": "10,000,000 is the long-term design capacity stated in the Q1 2026 update (https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q1-2026-Update.pdf). Electrek (2026-04-22) reports production around summer 2027; seen second-hand."
+  }
+ ],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "Tesla planned to unveil Gen 3 in Q1 2026 and start production before end of 2026 at a planned 1 million robots a year; the unveil did not happen in Q1 and no V3 unveil was found as of 2026-12-20.",
+   "as_of": "2026-01-28",
+   "source": "Tesla Q4 2025 shareholder update, slide 8",
+   "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf",
+   "grade": "primary",
+   "note": ""
+  },
+  {
+   "value": "Musk expects outside deliveries of Optimus around the end of 2027 and 20,000 units a week only after at least a year of ramp.",
+   "as_of": "2026-10-22",
+   "source": "Elon Musk, Tesla Q3 2026 earnings call",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/10/22/tesla-tsla-q3-2026-earnings-call-transcript/",
+   "grade": "claim",
+   "note": ""
+  },
+  {
+   "value": "Musk expects a useful Optimus built at scale around Q4 2027 and Optimus to be about 80% of Tesla revenue in the long term (his rough guess); no V3 reveal date was given.",
+   "as_of": "2026-12-03",
+   "source": "Elon Musk, Tesla shareholder meeting, via Not a Tesla App",
+   "url": "https://notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
+   "grade": "claim",
+   "note": "Press recap; the meeting date of 2026-12-03 comes from other press coverage in search results."
+  }
+ ],
+ "links": {
+  "website": "https://www.tesla.com/optimus",
+  "careers": "https://www.tesla.com/careers",
+  "press": "https://ir.tesla.com/"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "US company; Optimus is the programme tracked."
+ }
+}

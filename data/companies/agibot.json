@@ -1,0 +1,139 @@
+{
+ "id": "agibot",
+ "name": "AgiBot",
+ "aka": [
+  "Zhiyuan Robotics",
+  "智元机器人",
+  "AgiBot Innovation (Shanghai) Technology Co. Ltd"
+ ],
+ "region": "china",
+ "country": "China",
+ "last_reviewed": "2026-12-20",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Shanghai",
+  "country": "China",
+  "lat": 31.2304,
+  "lon": 121.4737,
+  "as_of": "2026-02-28",
+  "source": "Pudong New Area government page on AgiBot's German market entry",
+  "url": "https://english.pudong.gov.cn/2026-02/28/c_1162918.htm",
+  "grade": "claim"
+ },
+ "founded": {
+  "value": 2023,
+  "as_of": "2026-12-20",
+  "source": "Wikipedia, AgiBot (read on 2026-12-20)",
+  "url": "https://en.wikipedia.org/wiki/AgiBot",
+  "grade": "trade",
+  "note": "February 2023, by Peng Zhihui and Deng Taihua. The maker's about page returned 404 and was not read."
+ },
+ "ownership": {
+  "value": "private; Hong Kong IPO process begun",
+  "as_of": "2026-07-24",
+  "source": "Caixin, AgiBot confirmed the process on 2026-07-24",
+  "url": "https://www.caixinglobal.com/2026-07-24/agibot-begins-hong-kong-ipo-process-as-chinas-embodied-ai-startups-race-to-list-102467856.html",
+  "grade": "trade",
+  "note": "No prospectus or application proof was found, so no filing figures are used. The Caixin page also lists a July 2025 controlling stake in Shanghai-listed Swancor Advanced Materials (AI-generated timeline on a paywalled page). Swancor filing not read."
+ },
+ "funding": {
+  "status": "not_researched",
+  "note": "Not confirmed. Caixin timeline (paywalled, AI-generated summary): Tencent-led round March 2025; JD.com and SAIC Motor May 2025; valuation above 20 billion yuan. No total raised found in a source that was opened."
+ },
+ "headcount": {
+  "status": "not_researched",
+  "note": "No headcount in any page opened."
+ },
+ "factories": [
+  {
+   "name": "Lingang factory",
+   "city": "Shanghai (Lin-gang Special Area)",
+   "lat": 30.91,
+   "lon": 121.93,
+   "capacity_per_year": 10000,
+   "status": "operating",
+   "as_of": "2025",
+   "source": "Lingang Special Area government page",
+   "url": "https://en.lingang.gov.cn/html/website/lg/English/Investment/Companies/1903016832071168001.html",
+   "grade": "claim",
+   "note": "Capacity is the stated target. Page undated; it says the factory had been running less than a year, over 1,500 humanoids produced, and a second Shanghai factory planned for 2025. Coordinates are the Lingang area, not the plant address."
+  }
+ ],
+ "shipments": [
+  {
+   "period": "2025",
+   "units": 5168,
+   "scope": "Humanoid robots shipped worldwide in 2025 (Omdia, general-purpose embodied robots, all AgiBot series)",
+   "as_of": "2026-01-09",
+   "source": "TechNode, citing Omdia",
+   "url": "https://technode.com/2026/01/09/chinas-agibot-leads-global-humanoid-robot-shipments-in-2025-omdia-says/",
+   "grade": "broker",
+   "note": "About 39% share. Caixin reports Unitree disputed the ranking with over 5,500 units shipped in 2025."
+  },
+  {
+   "period": "H1 2026",
+   "units": 9700,
+   "scope": "Humanoid robots shipped in H1 2026, all AgiBot series; 'about 9,700' per Counterpoint",
+   "as_of": "2026-08-20",
+   "source": "Counterpoint Research",
+   "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026",
+   "grade": "broker",
+   "note": "Share over 43%. Other H1 2026 estimates (SAG about 8,400; IDC over 8,600) were not opened and are not recorded."
+  },
+  {
+   "period": "to 2025-12-08",
+   "units": 5000,
+   "scope": "Cumulative robots rolled off the line, all series: X1/X2 1,846; A1/A2 1,742; G1/G2 1,412",
+   "as_of": "2025-12-08",
+   "source": "36Kr, citing co-founder Peng Zhihui",
+   "url": "https://eu.36kr.com/zh/p/3587759254913280",
+   "grade": "claim",
+   "note": "Counts units produced, delivered per the article wording. The 5,000th unit was a Lingxi X2."
+  },
+  {
+   "period": "to 2026-06",
+   "units": 15000,
+   "scope": "Cumulative humanoid robots produced, all series",
+   "as_of": "2026-07-09",
+   "source": "Shanghai municipal government release",
+   "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260709/05d456edac9b471093610ebdd5a01705.html",
+   "grade": "claim",
+   "note": "Page states 15,000 produced in June 2026, up from 5,000 about six months earlier. Production, not deliveries. An undated 10,000th unit (reported built 2026-03-28, an Expedition A3) was seen second-hand only in a search result (https://interestingengineering.com/ai-robotics/china-agibot-10000th-humanoid-robots)."
+  }
+ ],
+ "plans": [
+  {
+   "value": "Expects 40,000 to 50,000 humanoid shipments in 2026.",
+   "as_of": "2026-07-09",
+   "source": "Shanghai municipal government release",
+   "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260709/05d456edac9b471093610ebdd5a01705.html",
+   "grade": "claim",
+   "note": "Repeats the company's figure."
+  },
+  {
+   "value": "Minth Group to be the European manufacturing partner, with production at a European partner plant starting later in 2026.",
+   "as_of": "2026-02-28",
+   "source": "humanoid.guide report on the Munich launch",
+   "url": "https://humanoid.guide/?p=8797",
+   "grade": "trade",
+   "note": "Pudong page (https://english.pudong.gov.cn/2026-02/28/c_1162918.htm) confirms the Minth partnership and the 2026-02-24 Munich event."
+  },
+  {
+   "value": "Started the Hong Kong IPO process, confirmed on 2026-07-24.",
+   "as_of": "2026-07-24",
+   "source": "Caixin",
+   "url": "https://www.caixinglobal.com/2026-07-24/agibot-begins-hong-kong-ipo-process-as-chinas-embodied-ai-startups-race-to-list-102467856.html",
+   "grade": "trade",
+   "note": "No filing found."
+  }
+ ],
+ "links": {
+  "website": "https://www.agibot.com",
+  "careers": null,
+  "press": null
+ },
+ "inclusion": {
+  "rule": "volume",
+  "note": "Omdia counts 5,168 AgiBot humanoids shipped in 2025 (TechNode, 2026-01-09); Counterpoint counts about 9,700 in H1 2026."
+ }
+}

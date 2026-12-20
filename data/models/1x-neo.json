@@ -1,0 +1,348 @@
+{
+ "id": "1x-neo",
+ "company": "1x",
+ "name": "NEO",
+ "generation": "NEO (consumer launch, 2025)",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-20",
+ "confirmed_by_maker": null,
+ "one_line": "Consumer home humanoid with tendon-driven joints, sold to US customers by pre-order since 28 Oct 2025; as of 20 Dec 2026 no customer delivery is confirmed.",
+ "status": {
+  "value": "pilot",
+  "as_of": "2026-04-30",
+  "source": "1X, NEO factory post",
+  "url": "https://www.1x.tech/discover/neo-factory",
+  "grade": "spec",
+  "note": "Factory in Hayward in full-scale production; output prioritised for 1X R&D and internal home testing. No customer delivery confirmed as of the review date, so listed as pilot, not production."
+ },
+ "announced": {
+  "value": "2025-10-28",
+  "as_of": "2025-10-28",
+  "source": "1X, NEO launch post",
+  "url": "https://1x.tech/discover/neo-home-robot",
+  "grade": "spec",
+  "note": "Pre-orders opened. Page dateline: Palo Alto, CA."
+ },
+ "first_delivery": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.1x.tech/neo",
+   "note": "Order page says 'US Deliveries start 2026'; no delivery date is given. Pages read: product page, order page, newsroom posts to 2026-07-09."
+  },
+  {
+   "value": "2026-12",
+   "as_of": "2026-10-01",
+   "source": "Bernt Bornich (1X CEO), Runtime 2026 keynote, reported by RoboticHub",
+   "url": "https://robotichub.ai/article/article_1795287927356",
+   "grade": "claim",
+   "note": "Stated plan to ship NEO in December 2026 to developers and 'some consumers'. A plan, not a confirmed delivery."
+  }
+ ],
+ "tasks": {
+  "value": [
+   "household"
+  ],
+  "as_of": "2026-12-20",
+  "source": "1X, AI page",
+  "url": "https://www.1x.tech/ai",
+  "grade": "spec",
+  "note": "Read on 2026-12-20. Maker wording: 'the AI model that enables NEO to help around the home'."
+ },
+ "body": {
+  "height_cm": {
+   "value": 168,
+   "unit": "cm",
+   "as_of": "2026-12-20",
+   "source": "1X, NEO product page",
+   "url": "https://www.1x.tech/neo",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Maker states 5 ft 6 in (167.6 cm)."
+  },
+  "weight_kg": {
+   "value": 29.94,
+   "unit": "kg",
+   "as_of": "2025-10-28",
+   "source": "1X, NEO launch post",
+   "url": "https://1x.tech/discover/neo-home-robot",
+   "grade": "spec",
+   "note": "Maker states 66 lb (29.94 kg). Same figure on the product page."
+  },
+  "dof_total": {
+   "value": 31,
+   "unit": "DoF",
+   "as_of": "2026-12-20",
+   "source": "1X, NEO product page",
+   "url": "https://www.1x.tech/neo",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Body without hands: legs 6x2, arms 7x2, spine 2, neck 3 as listed by the maker. The maker gives no total; 31 is the sum of its rows. Hands are listed separately (22 per hand on this page)."
+  },
+  "dof_breakdown": {
+   "value": "legs 6x2, arms 7x2, spine 2, neck 3; hands 22x2 listed separately and not counted",
+   "as_of": "2026-12-20",
+   "source": "1X, NEO product page",
+   "url": "https://www.1x.tech/neo",
+   "grade": "spec",
+   "note": "Read on 2026-12-20."
+  },
+  "payload_kg": [
+   {
+    "value": 24.95,
+    "unit": "kg",
+    "as_of": "2025-10-28",
+    "source": "1X, NEO launch post",
+    "url": "https://1x.tech/discover/neo-home-robot",
+    "grade": "spec",
+    "note": "Carry capacity, maker states 55 lb (24.95 kg). The maker also states lift of over 150 lb (68 kg); the product page says lift 154 lb and arm payload 18 lb (8.2 kg)."
+   }
+  ],
+  "speed_m_s": {
+   "value": 1.4,
+   "unit": "m/s",
+   "as_of": "2026-12-20",
+   "source": "1X, NEO product page",
+   "url": "https://www.1x.tech/neo",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Walking speed. The product page also lists 'max run speed 6.2 m/s' and 'hands 8.0 m/s'; 1X does not define the run figure."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Tendon-driven joints (1X 'Tendon Drive'); motors designed and made in-house by 1X (Revo2 motor, developed since 2015 in Moss, Norway; built at Hayward).",
+   "as_of": "2026-04-30",
+   "source": "1X, NEO factory post",
+   "url": "https://www.1x.tech/discover/neo-factory",
+   "grade": "spec",
+   "note": "Launch post: 'patented Tendon Drive that uses the highest-torque density motors on earth'. Product page lists 'low inertia tendon drives', 2% torque accuracy, 95% backdrivability. Which body joints use which motor is not stated."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.1x.tech/neo",
+   "note": "Actuator and motor counts per robot are not on the product page, launch post, factory post or hands post. The factory post says 17,000 motors were made since production start; that is output, not a per-robot count."
+  },
+  "groups": [
+   {
+    "group": "hands",
+    "type": "tendon",
+    "transmission": "tendon",
+    "motor": "In-house motors mounted in the forearm; Revo2 named by 1X as the core of NEO's tendon actuation",
+    "made": "in-house",
+    "supplier": null,
+    "count": null,
+    "peak": "thumb CMC 3.5 Nm, finger MCP 2.6 Nm, wrist 17.75 Nm; distal flexion force up to 45 N",
+    "as_of": "2026-07-09",
+    "source": "1X, NEO's Hands",
+    "url": "https://www.1x.tech/discover/neos-hands",
+    "grade": "spec",
+    "note": "Quasi-direct-drive tendons at about 5:1 to 15:1 gear ratio. Motor count per hand not stated. Revo2 is named on the factory post, not the hands post."
+   }
+  ]
+ },
+ "hands": {
+  "dof": [
+   {
+    "value": 25,
+    "unit": "DoF",
+    "as_of": "2026-07-09",
+    "source": "1X, NEO's Hands",
+    "url": "https://www.1x.tech/discover/neos-hands",
+    "grade": "spec",
+    "note": "Maker states 25 DoF per hand, all actuated: 22 in fingers and palm plus 3 at the wrist. Conflicts with the 22 on the product page; the newer post counts the wrist."
+   },
+   {
+    "value": 22,
+    "unit": "DoF",
+    "as_of": "2026-12-20",
+    "source": "1X, NEO product page",
+    "url": "https://www.1x.tech/neo",
+    "grade": "spec",
+    "note": "Read on 2026-12-20. Page lists hands '22x2'. Launch post: 'Human Level Dexterity (22 DoF Hands)'."
+   }
+  ],
+  "type": {
+   "value": "tendon; motors in the forearm",
+   "as_of": "2026-07-09",
+   "source": "1X, NEO's Hands",
+   "url": "https://www.1x.tech/discover/neos-hands",
+   "grade": "spec",
+   "note": "Quasi-direct-drive tendons at about 5:1 to 15:1. Hands IP68 per the product page."
+  },
+  "tactile": {
+   "value": "Skin senses normal force, contact location and shear on fingertips and surfaces; sensor count and type not stated",
+   "as_of": "2026-07-09",
+   "source": "1X, NEO's Hands",
+   "url": "https://www.1x.tech/discover/neos-hands",
+   "grade": "spec",
+   "note": ""
+  },
+  "made": {
+   "value": "in-house",
+   "as_of": "2026-07-09",
+   "source": "1X, NEO's Hands",
+   "url": "https://www.1x.tech/discover/neos-hands",
+   "grade": "spec",
+   "note": "Post lists 'in-house motors, custom electronics, embedded sensing'."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "Dual 8.85 MP, 90 Hz stereo fisheye",
+   "as_of": "2026-12-20",
+   "source": "1X, NEO product page",
+   "url": "https://www.1x.tech/neo",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Also 4 beamforming microphones."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.1x.tech/neo",
+   "note": "No lidar listed in the product page sensor table."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.1x.tech/neo",
+   "note": "No force-torque sensors listed. The page gives actuator torque accuracy of 2% and a hand skin measuring normal force and shear (see hands.tactile)."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "NVIDIA Jetson Thor (module name '1X NEO Cortex')",
+   "as_of": "2026-12-20",
+   "source": "1X, NEO product page",
+   "url": "https://www.1x.tech/neo",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Page states up to 2070 FP4 TFLOPS. Factory release also says Jetson Thor is the core of NEO Cortex."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://www.1x.tech/neo",
+   "note": "Memory size not listed."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Redwood AI (vision-language-action model); Redwood Mobility (RL locomotion controller); 1X World Model",
+   "as_of": "2026-01-12",
+   "source": "1X, AI page",
+   "url": "https://www.1x.tech/ai",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. World Model update dated 2026-01-12 described as NEO's 'cognitive core'. Training data includes teleoperated and autonomous episodes."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-01-12",
+   "source": "1X, AI page",
+   "url": "https://www.1x.tech/ai",
+   "grade": "spec",
+   "note": "Models are presented as 1X's own. No external model partner named on the page. Read on 2026-12-20."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "value": 842,
+   "unit": "Wh",
+   "as_of": "2026-12-20",
+   "source": "1X, NEO product page",
+   "url": "https://www.1x.tech/neo",
+   "grade": "spec",
+   "note": "Read on 2026-12-20."
+  },
+  "runtime_h": {
+   "value": 4,
+   "unit": "h",
+   "as_of": "2026-12-20",
+   "source": "1X, NEO product page",
+   "url": "https://www.1x.tech/neo",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Maker states 4 h; conditions not stated."
+  },
+  "charge": {
+   "value": "Quick charge: 6 min per hour of runtime",
+   "as_of": "2026-12-20",
+   "source": "1X, NEO product page",
+   "url": "https://www.1x.tech/neo",
+   "grade": "spec",
+   "note": "Read on 2026-12-20."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "value": 20000,
+   "unit": "USD",
+   "as_of": "2026-12-20",
+   "source": "1X, NEO order page",
+   "url": "https://www.1x.tech/order",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Early Access: $20,000 purchase with 3-year warranty, premium support, priority delivery. Subscription: $499 a month (standard delivery, later). $200 fully refundable deposit."
+  },
+  "availability": {
+   "value": "US customers can order Early Access ($20,000) or the $499 a month subscription with a $200 refundable deposit; US deliveries start 2026, other markets from 2027",
+   "as_of": "2025-10-28",
+   "source": "1X, NEO launch post",
+   "url": "https://1x.tech/discover/neo-home-robot",
+   "grade": "spec",
+   "note": "Order page read on 2026-12-20 still says 'US Deliveries start 2026'. Subscription 'will be shipped at a later date' per the launch post."
+  },
+  "units_shipped": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-20",
+    "checked_url": "https://www.1x.tech/neo",
+    "note": "No customer delivery announced on the product page, order page or newsroom up to 2026-07-09 (latest post found)."
+   },
+   {
+    "value": 0,
+    "unit": "units",
+    "as_of": "2026-08-07",
+    "source": "Off-brand Human, delivery watch",
+    "url": "https://offbrandhuman.com/blog/1x-neo-delivery-watch",
+    "grade": "trade",
+    "note": "Tracker found no verified customer delivery as of its check on 2026-08-07. Not a 1X statement."
+   },
+   {
+    "value": "none confirmed",
+    "as_of": "2026-04-30",
+    "source": "1X, NEO factory post",
+    "url": "https://www.1x.tech/discover/neo-factory",
+    "grade": "spec",
+    "note": "Units off the line go to 1X R&D and internal home testing first; 'some preorder customers will receive NEOs this year, some will get them later'."
+   }
+  ],
+  "customers": [
+   {
+    "name": "EQT portfolio companies",
+    "note": "Strategic partnership to make up to 10,000 humanoids available to EQT portfolio companies, 2026 to 2030. Non-binding: each portfolio company decides. Pilots in the US in 2026, then Europe and Asia. EQT Ventures is also an investor in 1X. No delivered units confirmed.",
+    "as_of": "2025-12-11",
+    "source": "1X press release via Business Wire (read on a syndicated copy)",
+    "url": "https://markets.financialcontent.com/dowtheoryletters/article/bizwire-2025-12-11-1x-announces-strategic-partnership-to-make-up-to-10000-humanoid-robots-available-to-eqts-global-portfolio",
+    "grade": "claim"
+   }
+  ],
+  "manufacturer": {
+   "value": "Own factory: 1X NEO Factory, Hayward, California (58,000 sq ft, over 200 staff); second site in San Carlos planned",
+   "as_of": "2026-04-30",
+   "source": "1X, NEO factory post",
+   "url": "https://www.1x.tech/discover/neo-factory",
+   "grade": "spec",
+   "note": "Capacity up to 10,000 NEOs a year; target 100,000+ a year by end of 2027. Motors, batteries, structures, transmissions, soft goods and sensors stated as made in-house. Parts not made in-house are made at suppliers whose names are not given."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "NVIDIA",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-12-20",
+   "source": "1X, NEO product page",
+   "url": "https://www.1x.tech/neo",
+   "grade": "spec",
+   "note": "Read on 2026-12-20. Product page and factory release state Jetson Thor. NVIDIA has not been checked for its own statement."
+  }
+ ]
+}

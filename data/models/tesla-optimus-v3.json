@@ -1,0 +1,322 @@
+{
+ "id": "tesla-optimus-v3",
+ "company": "tesla",
+ "name": "Optimus V3",
+ "generation": "Gen 3",
+ "predecessor": "tesla-optimus-v2-5",
+ "form": "biped",
+ "last_reviewed": "2026-12-20",
+ "confirmed_by_maker": null,
+ "one_line": "Tesla's third-generation Optimus humanoid, not yet shown in public; Tesla says early production started in Fremont in October 2026, and earlier generations (Gen 2, V2.5) exist.",
+ "status": {
+  "value": "production",
+  "as_of": "2026-10-21",
+  "source": "Tesla Q3 2026 update, slide 6",
+  "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+  "grade": "primary",
+  "note": "Tesla says Optimus production began in Fremont on high-volume lines and calls the bots the first production-quality bots it has built. Musk called it early production (Q3 call). The update does not say the bots are named V3 or Gen 3. The Q4 2025 update said Gen 3 is the design for the first production line. The Q2 2026 update said initial builds go to the Optimus Academy for training data. No public unveil of V3 was found in any source read; Musk said on 2026-10-22 that design parts are still changing."
+ },
+ "announced": {
+  "value": "2026-01-28",
+  "as_of": "2026-01-28",
+  "source": "Tesla Q4 2025 shareholder update, slide 8",
+  "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf",
+  "grade": "primary",
+  "note": "First Tesla document found that names Gen 3: 'In Q1 of this year, we plan to unveil the Gen 3 version of Optimus'. That Q1 2026 unveil did not happen. Per Electrek, Musk said on the Q1 call (2026-04-22) the reveal was 'probably middle of this year' (seen second-hand). Optimus as a programme was first shown at AI Day on 2021-08-19."
+ },
+ "first_delivery": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q2-2026-Update.pdf",
+   "note": "No customer delivery of V3 has been announced. Q2 2026 update: initial builds are used in Tesla's own Optimus Academy for training data."
+  },
+  {
+   "value": "2027-12",
+   "as_of": "2026-10-22",
+   "source": "Elon Musk, Tesla Q3 2026 earnings call",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/10/22/tesla-tsla-q3-2026-earnings-call-transcript/",
+   "grade": "claim",
+   "note": "Musk expects outstanding design and AI issues to be solved 'around the end of next year', and said that is when Optimus is delivered to companies outside Tesla. Expectation, not a delivery."
+  }
+ ],
+ "tasks": {
+  "value": [
+   "manufacturing"
+  ],
+  "as_of": "2026-10-22",
+  "source": "Elon Musk, Tesla Q3 2026 earnings call",
+  "url": "https://www.fool.com/earnings/call-transcripts/2026/10/22/tesla-tsla-q3-2026-earnings-call-transcript/",
+  "grade": "claim",
+  "note": "Musk: 'it probably would be things that are industrial applications at first'. Q4 2025 call coverage and Q1 2026 reporting say early tasks are simple factory skills (Electrek, second-hand). Tag chosen as the closest match to 'industrial'."
+ },
+ "body": {
+  "height_cm": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+   "note": "Checked Tesla's Q4 2025 to Q3 2026 shareholder updates and the Q3 2026 call transcript; none gives V3 figures. tesla.com/optimus returned HTTP 403 to automated fetch and was not read."
+  },
+  "weight_kg": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+   "note": "Checked Tesla's Q4 2025 to Q3 2026 shareholder updates and the Q3 2026 call transcript; none gives V3 figures. tesla.com/optimus returned HTTP 403 to automated fetch and was not read."
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+   "note": "Checked Tesla's Q4 2025 to Q3 2026 shareholder updates and the Q3 2026 call transcript; none gives V3 figures. tesla.com/optimus returned HTTP 403 to automated fetch and was not read."
+  },
+  "payload_kg": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+   "note": "Checked Tesla's Q4 2025 to Q3 2026 shareholder updates and the Q3 2026 call transcript; none gives V3 figures. tesla.com/optimus returned HTTP 403 to automated fetch and was not read."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+   "note": "Checked Tesla's Q4 2025 to Q3 2026 shareholder updates and the Q3 2026 call transcript; none gives V3 figures. tesla.com/optimus returned HTTP 403 to automated fetch and was not read."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+   "note": "Checked Tesla's Q4 2025 to Q3 2026 shareholder updates and the Q3 2026 call transcript; none gives V3 figures. tesla.com/optimus returned HTTP 403 to automated fetch and was not read."
+  }
+ },
+ "actuators": {
+  "summary": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-20",
+    "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+    "note": "Tesla has not published an actuator spec for V3. Checked Tesla's Q4 2025 to Q3 2026 shareholder updates and the Q3 2026 call transcript; none gives V3 figures. tesla.com/optimus returned HTTP 403 to automated fetch and was not read."
+   },
+   {
+    "value": "Tesla says it designs most Optimus manufacturing machines and is inventing new gear-making methods for harmonic drives and roller screws; type of actuators per joint not stated.",
+    "as_of": "2026-12-03",
+    "source": "Elon Musk, Tesla shareholder meeting Q&A, via Not a Tesla App",
+    "url": "https://notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
+    "grade": "claim",
+    "note": "Paraphrase of Musk's answer in the press recap; the recap does not name suppliers. Seen only in that recap."
+   },
+   {
+    "value": "Konstantinos Laskaris (Tesla) said most of the electromechanical system is 'relatively high confidence', that the hand is more complicated than the locomotion actuators, and that 'bespoke gears' carry a lot of load.",
+    "as_of": "2026-10-22",
+    "source": "Konstantinos Laskaris, Tesla Q3 2026 earnings call",
+    "url": "https://www.fool.com/earnings/call-transcripts/2026/10/22/tesla-tsla-q3-2026-earnings-call-transcript/",
+    "grade": "claim",
+    "note": "Excerpts read in the Fool transcript; not specific to V3."
+   },
+   {
+    "value": "Reported: Tuopu supplies rotary and linear actuators and hand motor assemblies; Sanhua joint drive modules and linear actuators; Joyson sensor arrays and control units.",
+    "as_of": "2026-09-27",
+    "source": "East Asia Brief, citing unnamed supply-chain sources",
+    "url": "https://eastasiabrief.com/robotics/tesla-buys-china-actuator-parts-us-optimus-robot-factory-384",
+    "grade": "trade",
+    "note": "Tesla and the suppliers have not confirmed. The article says Tesla sent audit teams to eastern China on 2026-09-23. It is not tied to V3 by name."
+   }
+  ],
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+   "note": "Earlier Tesla material gave actuator counts for older generations; they are not used here. Checked Tesla's Q4 2025 to Q3 2026 shareholder updates and the Q3 2026 call transcript; none gives V3 figures. tesla.com/optimus returned HTTP 403 to automated fetch and was not read."
+  },
+  "groups": [
+   {
+    "group": "hands",
+    "type": "tendon",
+    "transmission": "tendon",
+    "motor": null,
+    "made": "unknown",
+    "supplier": null,
+    "count": null,
+    "peak": null,
+    "as_of": "2026-04-16",
+    "source": "Teslarati, reporting on Tesla hand and forearm patents",
+    "url": "https://www.teslarati.com/tesla-optimus-v3-hand-arm-details-revealed-new-patents/",
+    "grade": "trade",
+    "note": "Patent design, not the shipping product. Per Teslarati the patents place the finger actuators in the forearm and run three tendons per finger through the wrist. Patent documents not opened; whether V3 uses this design is not stated by Tesla."
+   }
+  ]
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf",
+   "note": "Tesla has not stated V3 hand degrees of freedom. Tesla's Q4 2025 update says Gen 3 includes its 'latest hand design'. A figure of 22 DoF in the hand plus 3 in wrist/forearm was reported on 2024-11-29 for the hand shown then (Electrek attributes it to Tesla; Milan Kovac's post was not opened). It is not recorded as V3 because Tesla has not linked it to V3. Patent coverage (Teslarati, 2026-04-16) gives 4 DoF per finger plus 2 wrist, with no source attributing 22 to anyone."
+  },
+  "type": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-20",
+    "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+    "note": "Checked Tesla's Q4 2025 to Q3 2026 shareholder updates and the Q3 2026 call transcript; none gives V3 figures. tesla.com/optimus returned HTTP 403 to automated fetch and was not read."
+   },
+   {
+    "value": "tendon-driven, actuators in the forearm (patent design)",
+    "as_of": "2026-04-16",
+    "source": "Teslarati, on Tesla patents",
+    "url": "https://www.teslarati.com/tesla-optimus-v3-hand-arm-details-revealed-new-patents/",
+    "grade": "trade",
+    "note": "Patent design, not confirmed as shipping V3. Patent not opened."
+   }
+  ],
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+   "note": "Checked Tesla's Q4 2025 to Q3 2026 shareholder updates and the Q3 2026 call transcript; none gives V3 figures. tesla.com/optimus returned HTTP 403 to automated fetch and was not read."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+   "note": "Tuopu is reported to supply hand motor assemblies (see parts). Checked Tesla's Q4 2025 to Q3 2026 shareholder updates and the Q3 2026 call transcript; none gives V3 figures. tesla.com/optimus returned HTTP 403 to automated fetch and was not read."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+   "note": "Checked Tesla's Q4 2025 to Q3 2026 shareholder updates and the Q3 2026 call transcript; none gives V3 figures. tesla.com/optimus returned HTTP 403 to automated fetch and was not read."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+   "note": "Checked Tesla's Q4 2025 to Q3 2026 shareholder updates and the Q3 2026 call transcript; none gives V3 figures. tesla.com/optimus returned HTTP 403 to automated fetch and was not read."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+   "note": "Checked Tesla's Q4 2025 to Q3 2026 shareholder updates and the Q3 2026 call transcript; none gives V3 figures. tesla.com/optimus returned HTTP 403 to automated fetch and was not read."
+  }
+ },
+ "compute": {
+  "chip": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-20",
+    "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+    "note": "Checked Tesla's Q4 2025 to Q3 2026 shareholder updates and the Q3 2026 call transcript; none gives V3 figures. tesla.com/optimus returned HTTP 403 to automated fetch and was not read."
+   },
+   {
+    "value": "AI5 planned for Optimus; not stated as in V3",
+    "as_of": "2026-10-22",
+    "source": "Elon Musk, Tesla Q3 2026 earnings call",
+    "url": "https://www.fool.com/earnings/call-transcripts/2026/10/22/tesla-tsla-q3-2026-earnings-call-transcript/",
+    "grade": "claim",
+    "note": "Musk said Tesla plans to integrate the AI5 chip into Optimus, which he put at approximately April next year (2027) if things go to plan. That timing is from a paraphrase of the transcript."
+   }
+  ],
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+   "note": "Checked Tesla's Q4 2025 to Q3 2026 shareholder updates and the Q3 2026 call transcript; none gives V3 figures. tesla.com/optimus returned HTTP 403 to automated fetch and was not read."
+  }
+ },
+ "ai": {
+  "model": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-20",
+    "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+    "note": "Checked Tesla's Q4 2025 to Q3 2026 shareholder updates and the Q3 2026 call transcript; none gives V3 figures. tesla.com/optimus returned HTTP 403 to automated fetch and was not read."
+   },
+   {
+    "value": "Learns from video of people doing tasks; no exoskeleton or teleoperation suit",
+    "as_of": "2026-10-22",
+    "source": "Ashok Elluswamy, Tesla Q3 2026 earnings call",
+    "url": "https://www.fool.com/earnings/call-transcripts/2026/10/22/tesla-tsla-q3-2026-earnings-call-transcript/",
+    "grade": "claim",
+    "note": "Excerpt only. No model name given. Musk also said Tesla needs about 10,000 to 20,000 bots for self-play data (the Optimus Academy)."
+   }
+  ],
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+   "note": "Checked Tesla's Q4 2025 to Q3 2026 shareholder updates and the Q3 2026 call transcript; none gives V3 figures. tesla.com/optimus returned HTTP 403 to automated fetch and was not read."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+   "note": "Checked Tesla's Q4 2025 to Q3 2026 shareholder updates and the Q3 2026 call transcript; none gives V3 figures. tesla.com/optimus returned HTTP 403 to automated fetch and was not read."
+  },
+  "runtime_h": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+   "note": "Checked Tesla's Q4 2025 to Q3 2026 shareholder updates and the Q3 2026 call transcript; none gives V3 figures. tesla.com/optimus returned HTTP 403 to automated fetch and was not read."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+   "note": "Checked Tesla's Q4 2025 to Q3 2026 shareholder updates and the Q3 2026 call transcript; none gives V3 figures. tesla.com/optimus returned HTTP 403 to automated fetch and was not read."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-20",
+    "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+    "note": "Tesla has not set a price for V3. The Q3 2026 call transcript contains no price; CFO Taneja said it was too early to say Tesla had reached its cost goal. Earlier price targets by Musk exist but were not re-read for this record, so none is listed. Checked Tesla's Q4 2025 to Q3 2026 shareholder updates and the Q3 2026 call transcript; none gives V3 figures. tesla.com/optimus returned HTTP 403 to automated fetch and was not read."
+   }
+  ],
+  "availability": [
+   {
+    "value": "Not for sale. Initial builds are used inside Tesla; Musk expects outside deliveries around the end of 2027.",
+    "as_of": "2026-10-22",
+    "source": "Tesla Q2 2026 update, slide 6; Elon Musk, Q3 2026 call",
+    "url": "https://www.fool.com/earnings/call-transcripts/2026/10/22/tesla-tsla-q3-2026-earnings-call-transcript/",
+    "grade": "claim",
+    "note": "Q2 2026 update (2026-07-22): initial Optimus builds are used in the Optimus Academy for training data. Q3 call: about a year from the call is when it could ship to customers."
+   }
+  ],
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-20",
+   "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+   "note": "No unit count built or shipped has been stated in the Q3 2026 update or call. Musk said initial output would be quite slow (Q1 call, via Electrek) and declined a 2026 target. No units delivered to outside customers found."
+  },
+  "customers": [],
+  "manufacturer": [
+   {
+    "value": "Own factory: Fremont, California (first-generation line, designed for 1 million robots a year); second line planned at Gigafactory Texas, Austin",
+    "as_of": "2026-10-21",
+    "source": "Tesla Q3 2026 update, slides 5-6",
+    "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+    "grade": "primary",
+    "note": "Fremont row: 'California Optimus - Early Ramp'. Texas row: 'Texas Optimus - Construction'. The Q1 2026 update (slide 6) says the Texas line is designed for long-term capacity of 10 million robots a year."
+   }
+  ]
+ },
+ "parts": [
+  {
+   "part": "hands",
+   "supplier": "Ningbo Tuopu Group",
+   "relation": "reported",
+   "qty_per_robot": null,
+   "as_of": "2026-09-27",
+   "source": "East Asia Brief, citing unnamed supply-chain sources",
+   "url": "https://eastasiabrief.com/robotics/tesla-buys-china-actuator-parts-us-optimus-robot-factory-384",
+   "grade": "trade",
+   "note": "Article says Tuopu supplies rotary and linear actuators and dexterous-hand motor assemblies and processed an initial batch of about 5,000 component sets. Tesla and Tuopu have not confirmed. Not tied to V3 by name. Roller-screw and reducer suppliers were only found in blog summaries, which were not opened, so none is listed."
+  }
+ ]
+}
