@@ -1,0 +1,274 @@
+{
+ "id": "clone-alpha",
+ "company": "clone",
+ "name": "Alpha",
+ "generation": "Alpha Edition (limited run of 279); shown prototype is Protoclone V1",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A musculoskeletal android with water-driven Myofiber artificial muscles, offered for reservation as a run of 279 units; only the Protoclone V1 prototype has been shown and no delivery is reported.",
+ "status": {
+  "value": "prototype",
+  "as_of": "2026-12-21",
+  "source": "Clone Robotics, product page",
+  "url": "https://clonerobotics.com/",
+  "grade": "spec",
+  "note": "Read on 2026-12-21: page offers reservations for Alpha Edition; press (Humanoids Daily, 2025-03-27) says no complete Alpha has been demonstrated."
+ },
+ "announced": {
+  "value": "2024-12-05",
+  "as_of": "2024-12-05",
+  "source": "Maginative, on Clone Alpha pre-order announcement",
+  "url": "https://www.maginative.com/article/meet-clone-alpha-a-humanoid-robot-built-with-synthetic-organs-and-artificial-muscles/",
+  "grade": "trade",
+  "note": "Maker's own announcement date not found on its pages; article is dated 2024-12-05."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://clonerobotics.com/pre-order/",
+  "note": "Pre-order page gives no delivery date; no delivery of Alpha reported in sources read (Kalil, 2025-12-27, reports none)."
+ },
+ "tasks": {
+  "value": [
+   "household"
+  ],
+  "as_of": "2026-12-21",
+  "source": "Clone Robotics, pre-order page",
+  "url": "https://clonerobotics.com/pre-order/",
+  "grade": "spec",
+  "note": "Maker lists 16 pre-installed skills, e.g. laundry, vacuuming, dishwasher loading, making sandwiches; read on 2026-12-21."
+ },
+ "body": {
+  "height_cm": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://clonerobotics.com/android/",
+   "note": "Height not on the Alpha, home or pre-order pages."
+  },
+  "weight_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://clonerobotics.com/android/",
+   "note": "Weight not on the Alpha, home or pre-order pages."
+  },
+  "dof_total": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://clonerobotics.com/android/",
+    "note": "Maker's pages give no degrees of freedom for Alpha."
+   },
+   {
+    "value": 200,
+    "as_of": "2025-02-21",
+    "source": "heise online, on Protoclone V1",
+    "url": "https://heise.de/-10290742",
+    "grade": "trade",
+    "note": "Protoclone V1 prototype, not Alpha; article says about 200 degrees of freedom."
+   }
+  ],
+  "dof_breakdown": {
+   "value": "Upper body 164 points of articulation, especially hands, wrists and elbows; no total",
+   "as_of": "2024-12-05",
+   "source": "Maginative, on Clone Alpha",
+   "url": "https://www.maginative.com/article/meet-clone-alpha-a-humanoid-robot-built-with-synthetic-organs-and-artificial-muscles/",
+   "grade": "trade",
+   "note": "Article, based on Clone's website; also cites 26 degrees of freedom per hand, wrist and elbow combination, wording unclear."
+  },
+  "payload_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://clonerobotics.com/android/",
+   "note": "Payload not published."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://clonerobotics.com/android/",
+   "note": "Speed not published; Protoclone V1 cannot walk (heise, 2025-02-21)."
+  }
+ },
+ "actuators": {
+  "summary": [
+   {
+    "value": "Myofiber artificial muscles, no electric motors named; maker states the robot is 'powered by water and electricity'.",
+    "as_of": "2026-12-21",
+    "source": "Clone Robotics, Alpha page",
+    "url": "https://clonerobotics.com/android/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21; maker pages name no pump, fluid circuit or pressure and no in-house or supplier split beyond saying Clone pioneered Myofiber in 2021."
+   },
+   {
+    "value": "Hydraulic 'vascular system' with a compact 500-watt pump circulating water; Myofibers contract on water pressure.",
+    "as_of": "2024-12-05",
+    "source": "Maginative, on Clone Alpha",
+    "url": "https://www.maginative.com/article/meet-clone-alpha-a-humanoid-robot-built-with-synthetic-organs-and-artificial-muscles/",
+    "grade": "trade",
+    "note": "Press description of the maker's website; maker page read did not state the pump."
+   }
+  ],
+  "count": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://clonerobotics.com/android/",
+    "note": "Number of actuators in Alpha not published."
+   },
+   {
+    "value": 1000,
+    "as_of": "2025-02-21",
+    "source": "heise online, on Protoclone V1",
+    "url": "https://heise.de/-10290742",
+    "grade": "trade",
+    "note": "Protoclone V1 prototype, not Alpha; article says about 1,000 Myofiber muscles, pressurized mesh tubes that contract when filled with fluid."
+   }
+  ],
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://clonerobotics.com/hand/",
+   "note": "Hand degrees of freedom not on the Clone Hand page."
+  },
+  "type": {
+   "value": "tendon: Myofiber muscles and tendons, antagonistic and back-drivable; motor location not stated",
+   "as_of": "2026-12-21",
+   "source": "Clone Robotics, Clone Hand page",
+   "url": "https://clonerobotics.com/hand/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21; page describes the Clone Hand product, not confirmed as the Alpha hand."
+  },
+  "tactile": {
+   "value": "Myofiber proprioception; no tactile skin described",
+   "as_of": "2026-12-21",
+   "source": "Clone Robotics, Clone Hand page",
+   "url": "https://clonerobotics.com/hand/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21; the page gives no further sensing detail."
+  },
+  "made": {
+   "value": "in-house",
+   "as_of": "2026-12-21",
+   "source": "Clone Robotics, Clone Hand page",
+   "url": "https://clonerobotics.com/hand/",
+   "grade": "spec",
+   "note": "Page cites 8 years of the maker's own R&D on the hand; no supplier named."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "Four depth cameras",
+   "as_of": "2024-12-05",
+   "source": "Maginative, on Clone Alpha",
+   "url": "https://www.maginative.com/article/meet-clone-alpha-a-humanoid-robot-built-with-synthetic-organs-and-artificial-muscles/",
+   "grade": "trade",
+   "note": "Article based on Clone's website; the maker pages read did not list cameras."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://clonerobotics.com/android/",
+   "note": "No lidar listed."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://clonerobotics.com/android/",
+   "note": "No force-torque sensor listed."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "A GPU at the edge, made for robotics (model not named)",
+   "as_of": "2026-12-21",
+   "source": "Clone Robotics, Alpha page",
+   "url": "https://clonerobotics.com/android/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21; Maginative removed an NVIDIA reference pending clarification from Clone."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://clonerobotics.com/android/",
+   "note": "Not published."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Cybernet, a visuomotor foundation model",
+   "as_of": "2024-12-05",
+   "source": "Maginative, on Clone Alpha",
+   "url": "https://www.maginative.com/article/meet-clone-alpha-a-humanoid-robot-built-with-synthetic-organs-and-artificial-muscles/",
+   "grade": "trade",
+   "note": "Maker pages read name no model; also offers natural-language interface and a 'Telekinesis' training platform (pre-order page)."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://clonerobotics.com/android/",
+   "note": "No AI partner named."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://clonerobotics.com/android/",
+   "note": "Not published."
+  },
+  "runtime_h": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://clonerobotics.com/android/",
+   "note": "Not published."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://clonerobotics.com/pre-order/",
+   "note": "Not published; pre-order page lists self-charging among pre-installed skills."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://clonerobotics.com/pre-order/",
+   "note": "No price or deposit on the pre-order page; a press target of about $20,000 was seen second-hand only and is not cited."
+  },
+  "availability": {
+   "value": "Reservations open for one of the first 279 Alpha Edition units; no price, deposit or delivery date stated",
+   "as_of": "2026-12-21",
+   "source": "Clone Robotics, Alpha and pre-order pages",
+   "url": "https://clonerobotics.com/pre-order/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21; pre-order page headline says pre-orders available in 2025."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://clonerobotics.com/pre-order/",
+   "note": "No delivery reported; the maker's pages and Kalil (2025-12-27) report none."
+  },
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://clonerobotics.com/pre-order/",
+   "note": "Page says Clone is manufacturing 279 units; no factory or contract maker named."
+  }
+ },
+ "parts": [],
+ "image": {
+  "url": "https://clonerobotics.com/assets/img/home/Panel2_android.png",
+  "page": "https://clonerobotics.com/",
+  "credit": "Clone Robotics",
+  "as_of": "2026-12-21",
+  "full_body": true
+ },
+ "measured": []
+}

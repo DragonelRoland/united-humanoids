@@ -34,11 +34,11 @@
   "source": "Caixin, AgiBot confirmed the process on 2026-07-24",
   "url": "https://www.caixinglobal.com/2026-07-24/agibot-begins-hong-kong-ipo-process-as-chinas-embodied-ai-startups-race-to-list-102467856.html",
   "grade": "trade",
-  "note": "No prospectus or application proof was found, so no filing figures are used. The Caixin page also lists a July 2025 controlling stake in Shanghai-listed Swancor Advanced Materials (AI-generated timeline on a paywalled page). Swancor filing not read."
+  "note": "No prospectus found, so no filing figures; Caixin lists a July 2025 controlling stake in Swancor Advanced Materials (AI-generated, paywalled, filing not read)."
  },
  "funding": {
   "status": "not_researched",
-  "note": "Not confirmed. Caixin timeline (paywalled, AI-generated summary): Tencent-led round March 2025; JD.com and SAIC Motor May 2025; valuation above 20 billion yuan. No total raised found in a source that was opened."
+  "note": "Not confirmed: Caixin timeline (paywalled, AI-generated) lists a Tencent-led round, JD.com and SAIC, valuation over 20 billion yuan; no total raised found."
  },
  "headcount": {
   "status": "not_researched",
@@ -56,7 +56,7 @@
    "source": "Lingang Special Area government page",
    "url": "https://en.lingang.gov.cn/html/website/lg/English/Investment/Companies/1903016832071168001.html",
    "grade": "claim",
-   "note": "Capacity is the stated target. Page undated; it says the factory had been running less than a year, over 1,500 humanoids produced, and a second Shanghai factory planned for 2025. Coordinates are the Lingang area, not the plant address."
+   "note": "Capacity is the stated target; the undated page says the factory ran under a year with over 1,500 humanoids produced; coordinates are the Lingang area."
   }
  ],
  "shipments": [
@@ -98,7 +98,7 @@
    "source": "Shanghai municipal government release",
    "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260709/05d456edac9b471093610ebdd5a01705.html",
    "grade": "claim",
-   "note": "Page states 15,000 produced in June 2026, up from 5,000 about six months earlier. Production, not deliveries. An undated 10,000th unit (reported built 2026-03-28, an Expedition A3) was seen second-hand only in a search result (https://interestingengineering.com/ai-robotics/china-agibot-10000th-humanoid-robots)."
+   "note": "Page states 15,000 produced in June 2026, up from 5,000 six months earlier; production, not deliveries; a 10,000th unit report is second-hand only."
   }
  ],
  "plans": [

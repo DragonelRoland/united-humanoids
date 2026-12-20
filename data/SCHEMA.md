@@ -45,6 +45,7 @@ Where sources disagree, the field is a **list** of figures, best grade first, th
 
 ```
 id, company, name, generation, predecessor (model id or null)
+                     name: as the maker writes it, without the maker's name and without brackets ("Digit", not "Agility Digit 5")
 form                 "biped" | "wheeled" | "other"
 last_reviewed        YYYY-MM-DD
 confirmed_by_maker   null, or {"date": ..., "note": ...}
@@ -94,6 +95,25 @@ commercial.units_shipped    figure or list; cumulative units of THIS model deliv
 commercial.customers        list of {"name", "note", as_of, source, url, grade}
 commercial.manufacturer     figure; string: own factory (name, city) or contract manufacturer
 
+image                null, or {"url": direct link to an image file on the maker's own site (jpg, png or webp),
+                     "page": the page it sits on, "credit": the maker's name, "as_of": the day it was read}
+                     Prefer a full-body view of the whole robot, standing, on a plain background.
+                     Set by the reviewer after looking at the cut-out, never by the research agent:
+                       "full_body": true when the cut-out shows the whole robot standing; only then it
+                                    stands in the line-up, scaled by its published height.
+                       "crop": optional [x0, y0, x1, y1], fractions of the image, when it holds more than the robot.
+                     `python3 pipeline/directory.py images` fetches the image and writes img/<id>.png.
+                     Images belong to their makers. They are not covered by the data licence.
+                     A maker that asks gets its image removed the same day.
+
+measured             optional list. Only results somebody measured, never a spec-sheet claim:
+    {"what": "half marathon", "value": 50.43, "unit": "min",
+     "kind": "lab" | "competition" | "maker",
+     "event": name of the test, lab or event,
+     + as_of, source, url, grade, note}
+  lab: an independent lab or teardown firm measured it. competition: a result at an organised event.
+  maker: the maker's own measured run, reported with numbers (hours run, parts handled).
+
 parts                list of links to parts tracked on the parts page
     {"part": "hands" | "roller-screws" | "reducers" | "ft-sensors" | "magnets" | "compute",
      "supplier": name or null,
@@ -124,7 +144,17 @@ inclusion           {"rule": "west" | "volume" | "reach", "note"}
 ## Rules
 
 - A figure without a date and a link does not go in.
+- A note is one sentence, at most 160 characters. It says what the reader needs to judge the figure: a definition, a doubt, a conversion. Nothing else.
 - Read the maker's own pages first. Press figures never replace "not published"; they sit next to it.
 - Never write a link you did not open. If a number was seen only in a search result, say "seen second-hand only" in `note` and grade it `trade`.
 - Do not estimate, average or convert a range into one number. A range goes in `note`, and `value` is the lower bound with "from" in `note`, or the field stays a string.
 - Wikipedia and other robot directories are leads, not sources. Use them only for a company's founding year and stock listing, never for a spec, a price or a count.
+
+## Watchlist: data/watchlist.json
+
+Makers and models that were checked and are not listed. One entry each:
+
+    {"name", "maker", "country", "why": one sentence with the number that decided it, "checked": day, "url": source or null}
+
+An entry moves into the directory when a named source meets the inclusion rule, or when real hardware is shown.
+

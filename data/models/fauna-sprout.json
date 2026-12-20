@@ -1,0 +1,319 @@
+{
+ "id": "fauna-sprout",
+ "company": "fauna",
+ "name": "Sprout",
+ "generation": "Creator Edition",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 107 cm, 22.7 kg soft-bodied biped for developers and researchers, shipping since January 2026; Fauna Robotics joined Amazon in March 2026.",
+ "status": {
+  "value": "production",
+  "as_of": "2026-01-27",
+  "source": "Fauna, Sprout launch post",
+  "url": "https://faunarobotics.com/news/fauna-robotics-launches-sprout-the-easiest-way-to-build-with-humanoids",
+  "grade": "spec",
+  "note": "Launch post says shipping began on the launch date; product page says 'Shipping today'; unit volumes not stated."
+ },
+ "announced": {
+  "value": "2026-01-27",
+  "as_of": "2026-01-27",
+  "source": "Fauna, Sprout launch post",
+  "url": "https://faunarobotics.com/news/fauna-robotics-launches-sprout-the-easiest-way-to-build-with-humanoids",
+  "grade": "spec",
+  "note": "Launch post and technical report (2026-01-26) came out within a day of each other."
+ },
+ "first_delivery": {
+  "value": "2026-01-27",
+  "as_of": "2026-01-27",
+  "source": "Fauna, Sprout launch post",
+  "url": "https://faunarobotics.com/news/fauna-robotics-launches-sprout-the-easiest-way-to-build-with-humanoids",
+  "grade": "spec",
+  "note": "Maker says shipping began on launch date; no first-customer delivery date given."
+ },
+ "tasks": {
+  "value": [
+   "retail",
+   "hospitality",
+   "household",
+   "research",
+   "education",
+   "entertainment"
+  ],
+  "as_of": "2026-01-27",
+  "source": "Fauna, Sprout launch post",
+  "url": "https://faunarobotics.com/news/fauna-robotics-launches-sprout-the-easiest-way-to-build-with-humanoids",
+  "grade": "spec",
+  "note": "Product page lists retail and hospitality, consumer and home, research and education, entertainment and experiences."
+ },
+ "body": {
+  "height_cm": {
+   "value": 107,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "Fauna, Sprout product page",
+   "url": "https://faunarobotics.com/product",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 107 cm; technical report also gives 107 cm standing height."
+  },
+  "weight_kg": {
+   "value": 22.7,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Fauna, Sprout product page",
+   "url": "https://faunarobotics.com/product",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 22.7 kg; the technical report gives the same."
+  },
+  "dof_total": {
+   "value": 29,
+   "as_of": "2026-12-21",
+   "source": "Fauna, Sprout product page",
+   "url": "https://faunarobotics.com/product",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Technical report says the 29 includes two actuated eyebrows."
+  },
+  "dof_breakdown": {
+   "value": "neck 2, arms 6x2, legs 5x2, grippers 1x2, plus two actuated eyebrows per report",
+   "as_of": "2026-12-21",
+   "source": "Fauna, Sprout product page",
+   "url": "https://faunarobotics.com/product",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Listed parts do not reconcile to 29 in the sources; no waist or other joint stated."
+  },
+  "payload_kg": {
+   "value": 0.7,
+   "unit": "kg",
+   "as_of": "2026-01-26",
+   "source": "Fauna, technical report (arXiv 2601.18963)",
+   "url": "https://arxiv.org/html/2601.18963v1",
+   "grade": "spec",
+   "note": "From: per arm, rated indefinitely, forward raise; max 3.7 kg under 10 s, bent-elbow 1.1 kg indefinite and 11.2 kg max; varies with controller."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://faunarobotics.com/product",
+   "note": "No walking speed on the product page or in the technical report."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Backdrivable motors with gear reductions sized per joint and conservative torque limits; in-house or bought not stated.",
+   "as_of": "2026-01-26",
+   "source": "Fauna, technical report (arXiv 2601.18963)",
+   "url": "https://arxiv.org/html/2601.18963v1",
+   "grade": "spec",
+   "note": "Report names no motor type, transmission or supplier."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://faunarobotics.com/product",
+   "note": "Actuator count not given on the product page or in the technical report."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "value": 1,
+   "as_of": "2026-12-21",
+   "source": "Fauna, Sprout product page",
+   "url": "https://faunarobotics.com/product",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Integrated 1-DoF gripper per hand; fingertip grip force software-limited to 12 N per technical report."
+  },
+  "type": {
+   "value": "gripper: custom single-DoF grippers with rubberized interior; motor location not stated",
+   "as_of": "2026-01-26",
+   "source": "Fauna, technical report (arXiv 2601.18963)",
+   "url": "https://arxiv.org/html/2601.18963v1",
+   "grade": "spec",
+   "note": "No wrist cameras per report."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://faunarobotics.com/product",
+   "note": "No tactile sensing stated."
+  },
+  "made": {
+   "value": "custom grippers by Fauna; maker of the parts not named",
+   "as_of": "2026-01-26",
+   "source": "Fauna, technical report (arXiv 2601.18963)",
+   "url": "https://arxiv.org/html/2601.18963v1",
+   "grade": "spec",
+   "note": "Report calls them custom; does not say in-house or supplier."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "ZED 2i stereo camera, 4 time-of-flight sensors (VL53L8CX per report), 9-axis IMU, 4-microphone array",
+   "as_of": "2026-12-21",
+   "source": "Fauna, Sprout product page",
+   "url": "https://faunarobotics.com/product",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. One RGB-D stereo camera; no other cameras listed."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://faunarobotics.com/product",
+   "note": "No lidar listed on the product page or in the technical report."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://faunarobotics.com/product",
+   "note": "No force-torque sensor listed."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "NVIDIA Jetson AGX Orin 64GB",
+   "as_of": "2026-12-21",
+   "source": "Fauna, Sprout product page",
+   "url": "https://faunarobotics.com/product",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Report adds custom microcontroller-based motor control modules for real-time control."
+  },
+  "memory": {
+   "value": "64 GB (Jetson AGX Orin 64GB module), 1 TB SSD",
+   "as_of": "2026-12-21",
+   "source": "Fauna, Sprout product page",
+   "url": "https://faunarobotics.com/product",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. RAM figure is the module's name; SSD is storage."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "ROS 2 stack with Python and C++ SDK; policies trained in IsaacLab/IsaacSim; VR teleoperation; LLM agent control via MCP",
+   "as_of": "2026-01-26",
+   "source": "Fauna, technical report (arXiv 2601.18963)",
+   "url": "https://arxiv.org/html/2601.18963v1",
+   "grade": "spec",
+   "note": "No named control model."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://faunarobotics.com/product",
+   "note": "Maker does not name an AI partner; voice I/O uses Deepgram, ElevenLabs or NVIDIA Riva per report."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://faunarobotics.com/product",
+   "note": "Report gives 46.8 V nominal, 5000 or 10,000 mAh packs, but no watt-hour figure."
+  },
+  "runtime_h": {
+   "value": 3,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "Fauna, Sprout product page",
+   "url": "https://faunarobotics.com/product",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. From: maker states 3 to 3.5 hours; swappable battery."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://faunarobotics.com/product",
+   "note": "Charging time and charger not stated; report names Molicel P50B cells."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://faunarobotics.com/product",
+    "note": "Maker's pages give no price; Request Robot form only."
+   },
+   {
+    "value": 50000,
+    "unit": "USD",
+    "as_of": "2026-03-25",
+    "source": "The Next Web, on Amazon deal",
+    "url": "https://thenextweb.com/news/amazon-acquires-fauna-robotics-and-its-approachable-humanoid-sprout",
+    "grade": "trade",
+    "note": "Creator Edition; maker's pages give no price; Dealroom (2026-02-01) also says about $50,000."
+   }
+  ],
+  "availability": {
+   "value": "Orderable by researchers, educators and commercial developers through a request form; maker continues sales after joining Amazon",
+   "as_of": "2026-01-27",
+   "source": "Fauna, Sprout launch post",
+   "url": "https://faunarobotics.com/news/fauna-robotics-launches-sprout-the-easiest-way-to-build-with-humanoids",
+   "grade": "spec",
+   "note": "Request-form access; ship terms not stated."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://faunarobotics.com/product",
+   "note": "No unit count on maker pages; The Next Web (2026-03-25) also reports none."
+  },
+  "customers": [
+   {
+    "name": "Disney",
+    "note": "Named as early customer on the launch post.",
+    "as_of": "2026-01-27",
+    "source": "Fauna, Sprout launch post",
+    "url": "https://faunarobotics.com/news/fauna-robotics-launches-sprout-the-easiest-way-to-build-with-humanoids",
+    "grade": "spec"
+   },
+   {
+    "name": "Boston Dynamics",
+    "note": "Named as early customer on the launch post.",
+    "as_of": "2026-01-27",
+    "source": "Fauna, Sprout launch post",
+    "url": "https://faunarobotics.com/news/fauna-robotics-launches-sprout-the-easiest-way-to-build-with-humanoids",
+    "grade": "spec"
+   },
+   {
+    "name": "UC San Diego",
+    "note": "Named as early customer on the launch post.",
+    "as_of": "2026-01-27",
+    "source": "Fauna, Sprout launch post",
+    "url": "https://faunarobotics.com/news/fauna-robotics-launches-sprout-the-easiest-way-to-build-with-humanoids",
+    "grade": "spec"
+   },
+   {
+    "name": "NYU",
+    "note": "Named as early customer on the launch post.",
+    "as_of": "2026-01-27",
+    "source": "Fauna, Sprout launch post",
+    "url": "https://faunarobotics.com/news/fauna-robotics-launches-sprout-the-easiest-way-to-build-with-humanoids",
+    "grade": "spec"
+   }
+  ],
+  "manufacturer": {
+   "value": "Own assembly in the United States; engineering and production teams in New York City",
+   "as_of": "2026-01-27",
+   "source": "Fauna, Sprout launch post",
+   "url": "https://faunarobotics.com/news/fauna-robotics-launches-sprout-the-easiest-way-to-build-with-humanoids",
+   "grade": "spec",
+   "note": "Maker says 'Assembled in America'; no factory site named."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "NVIDIA",
+   "relation": "confirmed",
+   "qty_per_robot": 1,
+   "as_of": "2026-12-21",
+   "source": "Fauna, Sprout product page",
+   "url": "https://faunarobotics.com/product",
+   "grade": "spec",
+   "note": "Jetson AGX Orin 64GB named in the maker's spec list."
+  }
+ ],
+ "image": null,
+ "measured": []
+}

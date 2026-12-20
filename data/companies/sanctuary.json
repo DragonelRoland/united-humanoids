@@ -1,0 +1,104 @@
+{
+ "id": "sanctuary",
+ "name": "Sanctuary AI",
+ "aka": [
+  "Sanctuary Cognitive Systems Corporation"
+ ],
+ "region": "west",
+ "country": "Canada",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Vancouver",
+  "country": "Canada",
+  "lat": 49.2827,
+  "lon": -123.1207,
+  "as_of": "2026-12-21",
+  "source": "Sanctuary AI, About page",
+  "url": "https://sanctuary.ai/about",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2018,
+  "as_of": "2025-01-28",
+  "source": "The Logic",
+  "url": "https://thelogic.co/news/exclusive/sanctuary-ai-humanoid-robot-fundraise-efforts/",
+  "grade": "trade",
+  "note": "The Logic says 'since its 2018 founding'. Maker's solutions page says it has worked on dexterity since 2018."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2025-01-28",
+  "source": "The Logic",
+  "url": "https://thelogic.co/news/exclusive/sanctuary-ai-humanoid-robot-fundraise-efforts/",
+  "grade": "trade",
+  "note": "Inferred: raising a convertible note from shareholders; no listing found."
+ },
+ "funding": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://sanctuary.ai/about",
+   "note": "Maker pages give no total raised."
+  },
+  {
+   "value": 148600000,
+   "as_of": "2026-04",
+   "source": "Sacra",
+   "url": "https://sacra.com/c/sanctuary-ai/",
+   "grade": "trade",
+   "note": "Approximate disclosed total through April 2026; includes a C$75.5M Series A (2022). Investors listed include Magna, BDC Capital, Accenture."
+  },
+  {
+   "value": 140000000,
+   "as_of": "2024-07",
+   "source": "The Logic",
+   "url": "https://thelogic.co/news/exclusive/sanctuary-ai-humanoid-robot-fundraise-efforts/",
+   "grade": "trade",
+   "note": "'Over $140 million' since 2018 as of July 2024; also a US$10M convertible note being raised in January 2025."
+  }
+ ],
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://sanctuary.ai/careers/",
+  "note": "Careers and About pages give no headcount. The Logic reports over 30 layoffs in November 2024 (2025-01-28)."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "Next-generation 17-DoF hydraulic hand in human-hand form is in development, with no ship date.",
+   "as_of": "2026-12-21",
+   "source": "Sanctuary AI, Milestones page",
+   "url": "https://sanctuary.ai/milestones",
+   "grade": "spec",
+   "note": "Read on 2026-12-21."
+  },
+  {
+   "value": "Industrial humanoids are a future step; the Solutions page gives no date or hardware.",
+   "as_of": "2026-12-21",
+   "source": "Sanctuary AI, Solutions page",
+   "url": "https://sanctuary.ai/solutions",
+   "grade": "spec",
+   "note": "Read on 2026-12-21."
+  },
+  {
+   "value": "Physical AI deployed on existing commercial industrial robots, not humanoid hardware: 99.5%+ wire-plugging success, 2.54 s cycle at an unnamed Tier 1 automotive supplier.",
+   "as_of": "2026-06-17",
+   "source": "Sanctuary AI, strategy press release",
+   "url": "https://sanctuary.ai/?p=2473",
+   "grade": "spec",
+   "note": "Company's own claim, not independently tested. Release names no robot model. Milestones page lists a first paid order from the same supplier."
+  }
+ ],
+ "links": {
+  "website": "https://sanctuary.ai",
+  "careers": "https://sanctuary.ai/careers/",
+  "press": "https://sanctuary.ai/news/"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Headquartered in Vancouver, Canada (Sanctuary AI About page)."
+ }
+}

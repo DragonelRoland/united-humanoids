@@ -1,0 +1,324 @@
+{
+ "id": "pal-talos",
+ "company": "pal",
+ "name": "TALOS",
+ "generation": "TALOS",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 175 cm, 95 kg torque-controlled humanoid research platform with 32 degrees of freedom, sold on request to labs by PAL Robotics of Barcelona.",
+ "status": {
+  "value": "production",
+  "as_of": "2026-12-21",
+  "source": "PAL Robotics, TALOS product page",
+  "url": "https://pal-robotics.com/robots/talos/",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Sold on request to research labs; no volume or price stated by the maker."
+ },
+ "announced": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://pal-robotics.com/robots/talos/",
+   "note": "Product page and datasheet give no announcement date."
+  },
+  {
+   "value": "2017-03-07",
+   "as_of": "2017-03-07",
+   "source": "IEEE Spectrum, TALOS humanoid now available from PAL Robotics",
+   "url": "https://spectrum.ieee.org/talos-humanoid-now-available-from-pal-robotics",
+   "grade": "trade",
+   "note": "Date of the availability article, not an announcement date."
+  }
+ ],
+ "first_delivery": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://pal-robotics.com/robots/talos/",
+   "note": "No delivery date given by the maker."
+  },
+  {
+   "value": "2017-03-07",
+   "as_of": "2017-03-07",
+   "source": "IEEE Spectrum, TALOS humanoid now available from PAL Robotics",
+   "url": "https://spectrum.ieee.org/talos-humanoid-now-available-from-pal-robotics",
+   "grade": "trade",
+   "note": "Article says first unit is at LAAS-CNRS, Toulouse; the delivery date is not given."
+  }
+ ],
+ "tasks": {
+  "value": [
+   "research"
+  ],
+  "as_of": "2026-12-21",
+  "source": "PAL Robotics, TALOS product page",
+  "url": "https://pal-robotics.com/robots/talos/",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Page says used in top labs for robotics, AI and human-centred tech; blog mention of preparing TALOS for Airbus."
+ },
+ "body": {
+  "height_cm": {
+   "value": 175,
+   "unit": "cm",
+   "as_of": "2024-05",
+   "source": "PAL Robotics, TALOS datasheet",
+   "url": "https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-TALOS.pdf",
+   "grade": "spec",
+   "note": "Datasheet states 175 cm."
+  },
+  "weight_kg": [
+   {
+    "value": 95,
+    "unit": "kg",
+    "as_of": "2024-05",
+    "source": "PAL Robotics, TALOS datasheet",
+    "url": "https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-TALOS.pdf",
+    "grade": "spec",
+    "note": "Datasheet states 95 kg."
+   },
+   {
+    "value": 100,
+    "unit": "kg",
+    "as_of": "2026-12-21",
+    "source": "University of Waterloo RoboHub, TALOS profile",
+    "url": "https://uwaterloo.ca/robohub/profiles/talos",
+    "grade": "trade",
+    "note": "Customer lab page, undated, read on 2026-12-21; differs from the maker's 95 kg."
+   }
+  ],
+  "dof_total": {
+   "value": 32,
+   "as_of": "2024-05",
+   "source": "PAL Robotics, TALOS datasheet",
+   "url": "https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-TALOS.pdf",
+   "grade": "spec",
+   "note": "Datasheet states 32 degrees of freedom."
+  },
+  "dof_breakdown": {
+   "value": "legs 6x2, arms 7x2, waist 2, neck 2, grippers 1x2",
+   "as_of": "2024-05",
+   "source": "PAL Robotics, TALOS datasheet",
+   "url": "https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-TALOS.pdf",
+   "grade": "spec",
+   "note": "Datasheet breakdown; the 32 includes the two gripper DoF."
+  },
+  "payload_kg": {
+   "value": 6,
+   "unit": "kg",
+   "as_of": "2024-05",
+   "source": "PAL Robotics, TALOS datasheet",
+   "url": "https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-TALOS.pdf",
+   "grade": "spec",
+   "note": "Datasheet: 6 kg per arm with the arm stretched."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://pal-robotics.com/robots/talos/",
+   "note": "No walking speed on the product page or datasheet."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://pal-robotics.com/robots/talos/",
+   "note": "Actuator type, transmission and maker are not stated; page says torque sensing in all joints except head, wrists and grippers."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://pal-robotics.com/robots/talos/",
+   "note": "Number of actuators not stated."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "value": 1,
+   "as_of": "2024-05",
+   "source": "PAL Robotics, TALOS datasheet",
+   "url": "https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-TALOS.pdf",
+   "grade": "spec",
+   "note": "Datasheet: gripper with 3 fingers and 1 actuator with current limit control; head and gripper are modular."
+  },
+  "type": {
+   "value": "gripper: 3 fingers driven by 1 actuator; motor location not stated",
+   "as_of": "2024-05",
+   "source": "PAL Robotics, TALOS datasheet",
+   "url": "https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-TALOS.pdf",
+   "grade": "spec",
+   "note": "Datasheet says gripper is fully customizable."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://pal-robotics.com/robots/talos/",
+   "note": "No tactile sensing listed for the gripper."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://pal-robotics.com/robots/talos/",
+   "note": "Maker of the gripper not stated."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "RGB 1280x720 at 30 fps, depth 640x480 at 30 fps, 0.4-8 m range; camera count and model not stated",
+   "as_of": "2024-05",
+   "source": "PAL Robotics, TALOS datasheet",
+   "url": "https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-TALOS.pdf",
+   "grade": "spec",
+   "note": "Datasheet vision section."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://pal-robotics.com/robots/talos/",
+   "note": "No lidar listed on the product page or datasheet."
+  },
+  "force_torque": {
+   "value": "4x 6-axis F/T sensors (both ankles and wrists); joint torque sensors in all joints except head, wrists and grippers",
+   "as_of": "2024-05",
+   "source": "PAL Robotics, TALOS datasheet",
+   "url": "https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-TALOS.pdf",
+   "grade": "spec",
+   "note": "Datasheet sensors section."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "Intel Core i7, two PCs (control and multimedia), COM Express Type-6",
+   "as_of": "2024-05",
+   "source": "PAL Robotics, TALOS datasheet",
+   "url": "https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-TALOS.pdf",
+   "grade": "spec",
+   "note": "Model number not stated."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://pal-robotics.com/robots/talos/",
+   "note": "RAM and storage not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://pal-robotics.com/robots/talos/",
+   "note": "Software is ROS, OROCOS, MoveIt; page mentions premium whole-body control; no AI model named."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://pal-robotics.com/robots/talos/",
+   "note": "No AI partner named."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "value": 1080,
+   "unit": "Wh",
+   "as_of": "2024-05",
+   "source": "PAL Robotics, TALOS datasheet",
+   "url": "https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-TALOS.pdf",
+   "grade": "spec",
+   "note": "Datasheet: lithium-ion, nominal energy 1080 Wh."
+  },
+  "runtime_h": {
+   "value": 1.5,
+   "unit": "h",
+   "as_of": "2024-05",
+   "source": "PAL Robotics, TALOS datasheet",
+   "url": "https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-TALOS.pdf",
+   "grade": "spec",
+   "note": "Datasheet: 1.5 h walking, 3 h stand-by."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://pal-robotics.com/robots/talos/",
+   "note": "Charge time and method not stated."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://pal-robotics.com/robots/talos/",
+    "note": "Page offers a quote request only."
+   },
+   {
+    "value": 1000000,
+    "unit": "EUR",
+    "as_of": "2017-03-07",
+    "source": "IEEE Spectrum, TALOS humanoid now available from PAL Robotics",
+    "url": "https://spectrum.ieee.org/talos-humanoid-now-available-from-pal-robotics",
+    "grade": "trade",
+    "note": "Article quotes PAL: 'something around EUR 1 million'; in EUR, not converted; 2017 figure."
+   }
+  ],
+  "availability": {
+   "value": "On request: quote via the maker's website, no list price",
+   "as_of": "2026-12-21",
+   "source": "PAL Robotics, TALOS product page",
+   "url": "https://pal-robotics.com/robots/talos/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page shows 'Request a quote'."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://pal-robotics.com/robots/talos/",
+   "note": "No unit count published."
+  },
+  "customers": [
+   {
+    "name": "LAAS-CNRS (Toulouse)",
+    "note": "Article says the first unit, named Pyrene, is at LAAS-CNRS.",
+    "as_of": "2017-03-07",
+    "source": "IEEE Spectrum, TALOS humanoid now available from PAL Robotics",
+    "url": "https://spectrum.ieee.org/talos-humanoid-now-available-from-pal-robotics",
+    "grade": "trade"
+   },
+   {
+    "name": "University of Edinburgh",
+    "note": "School of Informatics announced that a TALOS joined its robotics lab; planned use is multi-contact loco-manipulation.",
+    "as_of": "2024-12-08",
+    "source": "University of Edinburgh, Informatics, news post",
+    "url": "https://informatics.ed.ac.uk/ipab/news/talos-six-foot-humanoid-robot-arrives-in-edinburgh",
+    "grade": "claim"
+   },
+   {
+    "name": "University of Waterloo (RoboHub)",
+    "note": "RoboHub lists a TALOS as a facility robot; acquisition date not stated.",
+    "as_of": "2026-12-21",
+    "source": "University of Waterloo RoboHub, TALOS profile",
+    "url": "https://uwaterloo.ca/robohub/profiles/talos",
+    "grade": "claim"
+   }
+  ],
+  "manufacturer": {
+   "value": "PAL Robotics, Barcelona, Spain (company says it designs and manufactures its robots; factory site not stated)",
+   "as_of": "2024-10-28",
+   "source": "PAL Robotics, 20th anniversary press release",
+   "url": "https://pal-robotics.com/news/press-release-pal-robotics-20-years-anniversary",
+   "grade": "spec",
+   "note": "Press release gives only the Barcelona headquarters address."
+  }
+ },
+ "parts": [],
+ "image": {
+  "url": "https://pal-robotics.com/wp-content/uploads/2024/04/TALOS-Robot-918x1024.webp",
+  "page": "https://pal-robotics.com/robots/talos/",
+  "credit": "PAL Robotics",
+  "as_of": "2026-12-21",
+  "full_body": true
+ },
+ "measured": []
+}

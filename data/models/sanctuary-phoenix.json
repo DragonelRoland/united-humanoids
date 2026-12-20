@@ -1,0 +1,355 @@
+{
+ "id": "sanctuary-phoenix",
+ "company": "sanctuary",
+ "name": "Phoenix",
+ "generation": "Gen 8",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A wheeled humanoid upper body with hydraulic hands, in its eighth generation since 2024 and built mainly to capture AI training data; Sanctuary's own pages no longer offer it.",
+ "status": [
+  {
+   "value": "prototype",
+   "as_of": "2026-12-21",
+   "source": "Sanctuary AI, Solutions page",
+   "url": "https://sanctuary.ai/solutions",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page names no Phoenix; arm AI is 'deploying now', humanoids 'future'. No statement that Phoenix is discontinued."
+  },
+  {
+   "value": "prototype",
+   "as_of": "2026-04",
+   "source": "Sacra, Sanctuary AI profile",
+   "url": "https://sacra.com/c/sanctuary-ai/",
+   "grade": "trade",
+   "note": "Sacra says Phoenix, now in its eighth generation, functions primarily as a research, data-capture and teleoperation platform."
+  }
+ ],
+ "announced": {
+  "value": "2024-12",
+  "as_of": "2026-10-22",
+  "source": "humanoid.guide, Phoenix Gen 8 page",
+  "url": "https://humanoid.guide/product/phoenix-gen-8/",
+  "grade": "trade",
+  "note": "Page gives no source. Sanctuary says Gen 8 came under 8 months after Gen 7 (2024-04-25), so before 2025-01. Phoenix was first unveiled 2023-05."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://sanctuary.ai/news/sanctuary-ai-releases-new-generation-of-ai-robots-for-high-quality-data-capture/",
+  "note": "The Gen 8 release, the Magna release and the solutions page give no delivery date. Magna deployment is a stated plan only."
+ },
+ "tasks": {
+  "value": [
+   "research"
+  ],
+  "as_of": "2024-12",
+  "source": "Sanctuary AI, Gen 8 release",
+  "url": "https://sanctuary.ai/news/sanctuary-ai-releases-new-generation-of-ai-robots-for-high-quality-data-capture/",
+  "grade": "spec",
+  "note": "Maker wording: optimized for capturing high quality data; strong enough to 'carry out work like a person'. Release names no task or industry."
+ },
+ "body": {
+  "height_cm": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://sanctuary.ai/news/sanctuary-ai-releases-new-generation-of-ai-robots-for-high-quality-data-capture/",
+    "note": "Gen 8 release gives no dimensions."
+   },
+   {
+    "value": 170,
+    "unit": "cm",
+    "as_of": "2023-05-16",
+    "source": "IEEE Spectrum, on Sanctuary's Phoenix launch release",
+    "url": "https://spectrum.ieee.org/sanctuary-humanoid-robot",
+    "grade": "trade",
+    "note": "Launch-generation figure (2023), maker states 5 ft 7 in; not confirmed for Gen 8. humanoid.guide lists 170 cm, no source."
+   }
+  ],
+  "weight_kg": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://sanctuary.ai/news/sanctuary-ai-releases-new-generation-of-ai-robots-for-high-quality-data-capture/",
+    "note": "Gen 8 release gives no weight."
+   },
+   {
+    "value": 70.3,
+    "unit": "kg",
+    "as_of": "2023-05-16",
+    "source": "IEEE Spectrum, on Sanctuary's Phoenix launch release",
+    "url": "https://spectrum.ieee.org/sanctuary-humanoid-robot",
+    "grade": "trade",
+    "note": "Launch-generation figure (2023), maker states 155 lb; not confirmed for Gen 8. humanoid.guide lists 70 kg, no source."
+   }
+  ],
+  "dof_total": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://sanctuary.ai/news/sanctuary-ai-releases-new-generation-of-ai-robots-for-high-quality-data-capture/",
+    "note": "Gen 8 release gives no DoF count."
+   },
+   {
+    "value": 58,
+    "unit": "DoF",
+    "as_of": "2026-10-22",
+    "source": "humanoid.guide, Phoenix Gen 8 page",
+    "url": "https://humanoid.guide/product/phoenix-gen-8/",
+    "grade": "trade",
+    "note": "Aggregator figure, no source cited, page marked Not Verified. Hands counted as 42 of the 58."
+   }
+  ],
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://sanctuary.ai/news/sanctuary-ai-releases-new-generation-of-ai-robots-for-high-quality-data-capture/",
+   "note": "Not published by the maker."
+  },
+  "payload_kg": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://sanctuary.ai/news/sanctuary-ai-releases-new-generation-of-ai-robots-for-high-quality-data-capture/",
+    "note": "Gen 8 release gives no payload."
+   },
+   {
+    "value": 24.9,
+    "unit": "kg",
+    "as_of": "2023-05-16",
+    "source": "IEEE Spectrum, on Sanctuary's Phoenix launch release",
+    "url": "https://spectrum.ieee.org/sanctuary-humanoid-robot",
+    "grade": "trade",
+    "note": "Launch-generation figure (2023), maker states 55 lb maximum; not confirmed for Gen 8. Does not say per arm or both."
+   }
+  ],
+  "speed_m_s": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://sanctuary.ai/news/sanctuary-ai-releases-new-generation-of-ai-robots-for-high-quality-data-capture/",
+    "note": "Gen 8 release gives no speed."
+   },
+   {
+    "value": 1.34,
+    "unit": "m/s",
+    "as_of": "2023-05-16",
+    "source": "IEEE Spectrum, on Sanctuary's Phoenix launch release",
+    "url": "https://spectrum.ieee.org/sanctuary-humanoid-robot",
+    "grade": "trade",
+    "note": "Launch-generation figure (2023), maker states 3 mph (4.8 km/h), converted; Spectrum says Phoenix moves on a small wheeled base."
+   }
+  ]
+ },
+ "actuators": {
+  "summary": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://sanctuary.ai/news/sanctuary-ai-releases-new-generation-of-ai-robots-for-high-quality-data-capture/",
+    "note": "Maker pages do not describe body actuators of Phoenix."
+   },
+   {
+    "value": "Electric actuators in the body, miniaturized hydraulic valves in the hands; supplier not stated.",
+    "as_of": "2026-10-22",
+    "source": "humanoid.guide, Phoenix Gen 8 page",
+    "url": "https://humanoid.guide/product/phoenix-gen-8/",
+    "grade": "trade",
+    "note": "Aggregator page, no source cited."
+   }
+  ],
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://sanctuary.ai/news/sanctuary-ai-releases-new-generation-of-ai-robots-for-high-quality-data-capture/",
+   "note": "Not published. The maker's 60 hydraulic valves in the hand are valves, not body actuators."
+  },
+  "groups": [
+   {
+    "group": "hands",
+    "type": "hydraulic",
+    "transmission": "unknown",
+    "motor": null,
+    "made": "in-house",
+    "supplier": null,
+    "count": null,
+    "peak": null,
+    "as_of": "2026-12-21",
+    "source": "Sanctuary AI, Milestones page",
+    "url": "https://sanctuary.ai/milestones",
+    "grade": "spec",
+    "note": "Maker: 60 proprietary closed-loop proportional hydraulic valves in a human-forearm form (2024); 'in-house' is inferred from 'proprietary'."
+   }
+  ]
+ },
+ "hands": {
+  "dof": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://sanctuary.ai/news/sanctuary-ai-releases-new-generation-of-ai-robots-for-high-quality-data-capture/",
+    "note": "Gen 8 release gives no hand DoF."
+   },
+   {
+    "value": 20,
+    "unit": "DoF",
+    "as_of": "2023-05-16",
+    "source": "IEEE Spectrum, on Sanctuary's Phoenix launch release",
+    "url": "https://spectrum.ieee.org/sanctuary-humanoid-robot",
+    "grade": "trade",
+    "note": "Maker states 20 in total (2023 launch). humanoid.guide lists 21 per hand, no source. A 17-DoF next-generation hand is 'in development' per maker."
+   }
+  ],
+  "type": {
+   "value": "hydraulic: miniaturized proportional valves in the forearm drive the fingers",
+   "as_of": "2026-12-21",
+   "source": "Sanctuary AI, Milestones page",
+   "url": "https://sanctuary.ai/milestones",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Also described on the Zeon news page as miniaturized hydraulic actuators; not tendon or direct drive."
+  },
+  "tactile": {
+   "value": "Tactile sensing covering the full grasping surfaces",
+   "as_of": "2026-12-21",
+   "source": "Sanctuary AI, Milestones page",
+   "url": "https://sanctuary.ai/milestones",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker dates this advance to 2024; sensor type and count are not given."
+  },
+  "made": {
+   "value": "in-house",
+   "as_of": "2026-12-21",
+   "source": "Sanctuary AI, Solutions page",
+   "url": "https://sanctuary.ai/solutions",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker calls the hand proprietary. Zeon (investor) advises on elastomer materials; not a hand supplier."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://sanctuary.ai/news/sanctuary-ai-releases-new-generation-of-ai-robots-for-high-quality-data-capture/",
+   "note": "Gen 8 release says depth and vision cameras improved for field of view and resolution; no models or figures."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://sanctuary.ai/news/sanctuary-ai-releases-new-generation-of-ai-robots-for-high-quality-data-capture/",
+   "note": "No lidar mentioned by the maker."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://sanctuary.ai/news/sanctuary-ai-releases-new-generation-of-ai-robots-for-high-quality-data-capture/",
+   "note": "No force-torque sensors named by the maker; tactile sensing is under hands."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://sanctuary.ai/news/sanctuary-ai-releases-new-generation-of-ai-robots-for-high-quality-data-capture/",
+   "note": "No compute chip named by the maker."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://sanctuary.ai/news/sanctuary-ai-releases-new-generation-of-ai-robots-for-high-quality-data-capture/",
+   "note": "No memory figure given by the maker."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Carbon",
+   "as_of": "2024-04-11",
+   "source": "Sanctuary AI, Magna partnership release",
+   "url": "https://www.newswire.ca/news-releases/sanctuary-ai-expands-general-purpose-robot-footprint-in-automotive-manufacturing-industry-859904028.html",
+   "grade": "spec",
+   "note": "Release describes Carbon as a separate AI control system, not part of the robot."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-12-21",
+   "source": "Sanctuary AI, News page",
+   "url": "https://sanctuary.ai/news",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker develops its Physical AI; news page also lists an NVIDIA Isaac Lab training tie-in and a Microsoft event."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://sanctuary.ai/news/sanctuary-ai-releases-new-generation-of-ai-robots-for-high-quality-data-capture/",
+   "note": "Not published."
+  },
+  "runtime_h": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://sanctuary.ai/news/sanctuary-ai-releases-new-generation-of-ai-robots-for-high-quality-data-capture/",
+   "note": "Not published. humanoid.guide lists 4 h with no source; not entered."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://sanctuary.ai/news/sanctuary-ai-releases-new-generation-of-ai-robots-for-high-quality-data-capture/",
+   "note": "Not published."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://sanctuary.ai/solutions",
+   "note": "No price on maker pages. Sacra says no standard pricing disclosed; humanoid.guide's $150,000 has no source and is not entered."
+  },
+  "availability": {
+   "value": "Not orderable: no Phoenix offer on Sanctuary's pages; its sold offer is Physical AI on industrial arms.",
+   "as_of": "2026-12-21",
+   "source": "Sanctuary AI, Solutions page",
+   "url": "https://sanctuary.ai/solutions",
+   "grade": "spec",
+   "note": "Read on 2026-12-21."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://sanctuary.ai/news/sanctuary-ai-releases-new-generation-of-ai-robots-for-high-quality-data-capture/",
+   "note": "No Phoenix unit count published. The first paid order on the milestones page is for AI software at an unnamed Tier 1 supplier."
+  },
+  "customers": [
+   {
+    "name": "Magna International",
+    "note": "Partner and investor since 2021; planned Phoenix use in Magna plants. No units, site or pilot result published.",
+    "as_of": "2024-04-11",
+    "source": "Sanctuary AI, Magna partnership release",
+    "url": "https://www.newswire.ca/news-releases/sanctuary-ai-expands-general-purpose-robot-footprint-in-automotive-manufacturing-industry-859904028.html",
+    "grade": "spec"
+   }
+  ],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://sanctuary.ai/news/sanctuary-ai-releases-new-generation-of-ai-robots-for-high-quality-data-capture/",
+   "note": "Maker pages name no factory. A Magna contract-manufacturing plan was seen second-hand only in search results."
+  }
+ },
+ "parts": [
+  {
+   "part": "hands",
+   "supplier": "Sanctuary (in-house)",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-12-21",
+   "source": "Sanctuary AI, Solutions page",
+   "url": "https://sanctuary.ai/solutions",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker calls the hydraulic hand proprietary."
+  }
+ ],
+ "image": null,
+ "measured": []
+}

@@ -41,7 +41,7 @@
   "source": "Figure, F.03 Arrives at BMW; Ramping Figure 03 Production",
   "url": "https://figure.ai/news/f-03-at-bmw",
   "grade": "spec",
-  "note": "BMW post: logistics sequencing at Plant Spartanburg Hall 52. Production post: robots go to internal R&D, data collection, end-to-end housework efforts and commercial use-case development. The Catalyst Brands announcement does not name the model."
+  "note": "BMW post: logistics sequencing at Spartanburg Hall 52; production post: robots go to internal R&D, data collection, housework; Catalyst Brands names no model."
  },
  "body": {
   "height_cm": {
@@ -100,13 +100,13 @@
    "source": "Figure, Introducing Figure 03; BotQ",
    "url": "https://www.figure.ai/news/introducing-figure-03",
    "grade": "spec",
-   "note": "Launch post: most modules vertically integrated and designed in-house; actuators run 2x faster with improved torque density versus the prior generation. BotQ post (2025-03-15, https://figure.ai/news/botq): actuators, hands, batteries and final assembly done in-house; outside vendors used for piece part manufacturing."
+   "note": "Launch post: modules vertically integrated, in-house, actuators 2x faster than prior generation; BotQ post says outside vendors make piece parts."
   },
   "count": {
    "status": "not_published",
    "checked": "2026-12-20",
    "checked_url": "https://www.figure.ai/news/introducing-figure-03",
-   "note": "Per-robot count not stated. The production post (https://www.figure.ai/news/ramping-figure-03-production, 2026-04-29) says over 9,000 actuators produced across more than 10 SKUs, which is a production total, not a per-robot count."
+   "note": "Per-robot count not stated; the production post's over 9,000 actuators across more than 10 SKUs is a production total, not per robot."
   },
   "groups": []
  },
@@ -191,7 +191,7 @@
    "source": "Figure, Introducing Figure 03",
    "url": "https://www.figure.ai/news/introducing-figure-03",
    "grade": "spec",
-   "note": "Launch post calls Helix Figure's proprietary model. Figure signed a data partnership with Brookfield (2025-09-17, https://figure.ai/news/figure-announces-strategic-partnership-with-brookfield) for pretraining data, not for the model."
+   "note": "Launch post calls Helix Figure's proprietary model; the Brookfield partnership (2025-09-17) is for pretraining data, not for the model."
   }
  },
  "battery": {
@@ -253,7 +253,7 @@
     "source": "Figure, Ramping Figure 03 Production",
     "url": "https://www.figure.ai/news/ramping-figure-03-production",
     "grade": "spec",
-    "note": "Page says over 350 Figure 03 delivered; lower bound. It counts robots out of BotQ, which go to Figure's internal R&D, data collection and housework efforts as well as commercial work. Customer split not given."
+    "note": "Over 350 Figure 03 delivered, a lower bound; counts robots out of BotQ, including those kept for Figure's own R&D, data collection and housework."
    },
    {
     "value": 1000,
@@ -276,7 +276,7 @@
    },
    {
     "name": "Catalyst Brands (Reno, Nevada distribution center)",
-    "note": "Commercial agreement; announcement says only Figure's next-generation humanoids and does not name Figure 03 or give a robot count. The Gadgeteer links it to Figure 03.",
+    "note": "Commercial agreement naming only Figure's next-generation humanoids, with no model or robot count; The Gadgeteer links it to Figure 03.",
     "as_of": "2026-05-26",
     "source": "Figure, Figure Signs Agreement with Catalyst Brands",
     "url": "https://figure.ai/news/figure-signs-agreement-with-catalyst-brands",
@@ -292,5 +292,13 @@
    "note": "Launch post: first line capable of up to 12,000 robots per year. Reached one robot per hour. Figure pages read do not give BotQ's location."
   }
  },
- "parts": []
+ "parts": [],
+ "image": {
+  "url": "https://images.ctfassets.net/qx5k8y1u9drj/6rREWE2DjWe7W3AFbZYSyH/21889f6a8f17464410b45c9ae12b718a/human-form-module-figure-3-image-v3.png",
+  "page": "https://www.figure.ai/figure",
+  "credit": "Figure",
+  "as_of": "2026-12-21",
+  "full_body": false
+ },
+ "measured": []
 }

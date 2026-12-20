@@ -1,0 +1,324 @@
+{
+ "id": "noetix-n2",
+ "company": "noetix",
+ "name": "N2",
+ "generation": "N2 (launched 2025-03; Bumi is the cheaper smaller model)",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 118 cm, 30 kg small biped with 18 DoF launched March 2025 from RMB 39,900; a European dealer lists it at EUR 22,715; the cheaper Bumi sells at RMB 9,998.",
+ "status": {
+  "value": "production",
+  "as_of": "2025-08-06",
+  "source": "Securities Times / CLS reports",
+  "url": "https://www.cls.cn/detail/2108123",
+  "grade": "trade",
+  "note": "CLS of 2025-08-06: 92 N2 delivered in July 2025. Dealer lists 6-8 week delivery."
+ },
+ "announced": {
+  "value": "2025-03-14",
+  "as_of": "2025-04-29",
+  "source": "Securities Times (21st Century Business Herald)",
+  "url": "https://www.stcn.com/article/detail/1733782.html",
+  "grade": "trade",
+  "note": "Article of 2025-04-29 says N2 launched 14 March 2025."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.noetixrobotics.com/detail/N2",
+  "note": "No delivery date on the maker pages. Press: mass production began under two months before July 2025."
+ },
+ "tasks": {
+  "value": [
+   "entertainment",
+   "education",
+   "research"
+  ],
+  "as_of": "2026-12-21",
+  "source": "Noetix N2 product page",
+  "url": "https://www.noetixrobotics.com/detail/N2",
+  "grade": "spec",
+  "note": "Maker lists performance, campus, university research and child companionship. Read on 2026-12-21."
+ },
+ "body": {
+  "height_cm": [
+   {
+    "value": 118,
+    "unit": "cm",
+    "as_of": "2026-12-21",
+    "source": "Noetix N2 spec page",
+    "url": "https://www.noetixrobotics.com/spec/N2",
+    "grade": "spec",
+    "note": "Maker lists 118 x 52 x 23 cm standing (H x W x D). Read on 2026-12-21."
+   },
+   {
+    "value": 120,
+    "unit": "cm",
+    "as_of": "2025-04-29",
+    "source": "Securities Times",
+    "url": "https://www.stcn.com/article/detail/1733782.html",
+    "grade": "trade",
+    "note": "Press says 1.2 m tall."
+   }
+  ],
+  "weight_kg": [
+   {
+    "value": 30,
+    "unit": "kg",
+    "as_of": "2026-12-21",
+    "source": "Noetix N2 spec page",
+    "url": "https://www.noetixrobotics.com/spec/N2",
+    "grade": "spec",
+    "note": "Maker lists about 30 kg. Read on 2026-12-21."
+   },
+   {
+    "value": 40,
+    "unit": "kg",
+    "as_of": "2026-12-21",
+    "source": "Robotics Center listing, NOETIX N2",
+    "url": "https://www.roboticscenter.ai/store/product/noetix-n2-robot/",
+    "grade": "trade",
+    "note": "Read on 2026-12-21. Page lists 40 kg net and 30 kg total; reading unclear."
+   }
+  ],
+  "dof_total": {
+   "value": 18,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "Noetix N2 spec page",
+   "url": "https://www.noetixrobotics.com/spec/N2",
+   "grade": "spec",
+   "note": "Maker lists 18 DoF. Read on 2026-12-21."
+  },
+  "dof_breakdown": {
+   "value": "legs 5x2, arms 4x2; end effector is a ball hand with no stated DoF",
+   "as_of": "2026-12-21",
+   "source": "Noetix N2 spec page",
+   "url": "https://www.noetixrobotics.com/spec/N2",
+   "grade": "spec",
+   "note": "Maker lists 5 DoF per leg and 4 per arm; sums to 18. Read on 2026-12-21."
+  },
+  "payload_kg": {
+   "value": 5,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Noetix N2 spec page",
+   "url": "https://www.noetixrobotics.com/spec/N2",
+   "grade": "spec",
+   "note": "Maker lists about 5 kg sustained walking load, lab-measured; arm payload not stated. Read on 2026-12-21."
+  },
+  "speed_m_s": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.noetixrobotics.com/spec/N2",
+    "note": "No speed on the maker page."
+   },
+   {
+    "value": 2,
+    "unit": "m/s",
+    "as_of": "2026-12-21",
+    "source": "rbtx dealer listing, NOETIX Robotics N2",
+    "url": "https://rbtx.de/en-GB/components/humanoid/noetix-robotics-n2",
+    "grade": "trade",
+    "note": "Read on 2026-12-21. Dealer lists 2 m/s."
+   }
+  ]
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.noetixrobotics.com/spec/N2",
+   "note": "Maker lists 150 N.m peak knee torque, crossed-roller bearings, dual encoders; type and maker not stated."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.noetixrobotics.com/spec/N2",
+   "note": "No actuator count on the maker page."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.noetixrobotics.com/spec/N2",
+   "note": "Maker lists a ball-shaped end effector with no DoF."
+  },
+  "type": {
+   "value": "Ball hand (end effector), not a dexterous hand",
+   "as_of": "2026-12-21",
+   "source": "Noetix N2 spec page",
+   "url": "https://www.noetixrobotics.com/spec/N2",
+   "grade": "spec",
+   "note": "Maker lists the end effector as a ball hand. Read on 2026-12-21."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.noetixrobotics.com/spec/N2",
+   "note": "Not stated on the maker page."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.noetixrobotics.com/spec/N2",
+   "note": "Not stated on the maker page."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "Depth camera, IMU",
+   "as_of": "2026-12-21",
+   "source": "Noetix N2 spec page",
+   "url": "https://www.noetixrobotics.com/spec/N2",
+   "grade": "spec",
+   "note": "Maker lists depth camera and IMU as perception sensors; camera model not stated. Read on 2026-12-21."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.noetixrobotics.com/spec/N2",
+   "note": "Not listed among the maker's sensors."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.noetixrobotics.com/spec/N2",
+   "note": "Not stated on the maker page."
+  }
+ },
+ "compute": {
+  "chip": [
+   {
+    "value": "6 TOPS base; N2 EDU adds NVIDIA Jetson Orin Nano Super module (6+67 TOPS)",
+    "as_of": "2026-12-21",
+    "source": "Noetix N2 spec page",
+    "url": "https://www.noetixrobotics.com/spec/N2",
+    "grade": "spec",
+    "note": "Maker names the Jetson module for the EDU version; base chip not named. Read on 2026-12-21."
+   },
+   {
+    "value": "Rockchip RK3588s, 6 TOPS base",
+    "as_of": "2026-12-21",
+    "source": "Robotics Center listing, NOETIX N2",
+    "url": "https://www.roboticscenter.ai/store/product/noetix-n2-robot/",
+    "grade": "trade",
+    "note": "Dealer names Rockchip RK3588s for the base; maker does not. Read on 2026-12-21."
+   }
+  ],
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.noetixrobotics.com/spec/N2",
+   "note": "Not stated on the maker page."
+  }
+ },
+ "ai": {
+  "model": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.noetixrobotics.com/spec/N2",
+   "note": "Not stated on the maker page."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.noetixrobotics.com/spec/N2",
+   "note": "Not stated on the maker page."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.noetixrobotics.com/spec/N2",
+   "note": "Maker states 48 V 7.5 Ah, no Wh figure; dealer says 7 Ah."
+  },
+  "runtime_h": {
+   "value": 1,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "Noetix N2 spec page",
+   "url": "https://www.noetixrobotics.com/spec/N2",
+   "grade": "spec",
+   "note": "From 1 h; maker states 1-2 h, measured in a lab. Read on 2026-12-21."
+  },
+  "charge": {
+   "value": "48 V 7.5 Ah quick-release smart battery; full charge in 1 hour",
+   "as_of": "2026-12-21",
+   "source": "Noetix N2 product page",
+   "url": "https://www.noetixrobotics.com/detail/N2",
+   "grade": "spec",
+   "note": "Maker states a full charge takes 1 hour. Read on 2026-12-21."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.noetixrobotics.com/detail/N2",
+    "note": "No price on the maker's N2 pages; purchase goes through a contact page. Launch price RMB 39,900; dealer rbtx EUR 22,715 excl. VAT."
+   },
+   {
+    "value": 18000,
+    "unit": "USD",
+    "as_of": "2026-12-21",
+    "source": "Robotics Center / AIFIT Lab, via web search",
+    "url": "https://www.roboticscenter.ai/store/product/noetix-n2-robot/",
+    "grade": "trade",
+    "note": "Seen second-hand only: search result says USD 18,000, backorder. The Robotics Center page itself says Contact for pricing."
+   }
+  ],
+  "availability": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.noetixrobotics.com/detail/N2",
+    "note": "Maker page gives no order terms."
+   },
+   {
+    "value": "Europe: rbtx lists it with 6-8 week delivery; US: Robotics Center lists it on backorder, quote on request",
+    "as_of": "2026-12-21",
+    "source": "rbtx dealer listing, NOETIX Robotics N2",
+    "url": "https://rbtx.de/en-GB/components/humanoid/noetix-robotics-n2",
+    "grade": "trade",
+    "note": "Read on 2026-12-21. rbtx page also says non-binding inquiry, no online purchase."
+   }
+  ],
+  "units_shipped": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.noetixrobotics.com/detail/N2",
+    "note": "Maker gives no cumulative count. Press: 92 N2 delivered in July 2025 (monthly, not cumulative)."
+   },
+   {
+    "value": 92,
+    "unit": "units",
+    "as_of": "2025-08-06",
+    "source": "CLS",
+    "url": "https://www.cls.cn/detail/2108123",
+    "grade": "trade",
+    "note": "Counts N2 delivered in July 2025 only, per company figure reported by press."
+   }
+  ],
+  "customers": [],
+  "manufacturer": {
+   "value": "Production bases in Beijing, Changzhou and Dongguan; N2 site not stated",
+   "as_of": "2025-08-06",
+   "source": "CLS",
+   "url": "https://www.cls.cn/detail/2108123",
+   "grade": "trade",
+   "note": "Company-level statement of 2025-08-06."
+  }
+ },
+ "parts": [],
+ "image": null,
+ "measured": []
+}

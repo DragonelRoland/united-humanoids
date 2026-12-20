@@ -1,0 +1,87 @@
+{
+ "id": "richtech",
+ "name": "Richtech Robotics",
+ "aka": [
+  "Richtech Robotics Inc.",
+  "Richtech"
+ ],
+ "region": "west",
+ "country": "USA",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Las Vegas",
+  "country": "USA",
+  "lat": 36.1699,
+  "lon": -115.1398,
+  "as_of": "2026-01-20",
+  "source": "Richtech Robotics, Form 10-K FY2025 cover",
+  "url": "https://www.sec.gov/Archives/edgar/data/1963685/000121390026005343/ea0272362-10k_richtech.htm",
+  "grade": "primary"
+ },
+ "founded": {
+  "value": 2016,
+  "as_of": "2026-01-20",
+  "source": "Richtech Robotics, Form 10-K FY2025",
+  "url": "https://www.sec.gov/Archives/edgar/data/1963685/000121390026005343/ea0272362-10k_richtech.htm",
+  "grade": "primary",
+  "note": "Founded as Richtech Creative Displays LLC in Nevada, July 2016; converted to Richtech Robotics Inc. in June 2022."
+ },
+ "ownership": {
+  "value": "listed (Nasdaq: RR)",
+  "as_of": "2026-01-20",
+  "source": "Richtech Robotics, Form 10-K FY2025 cover",
+  "url": "https://www.sec.gov/Archives/edgar/data/1963685/000121390026005343/ea0272362-10k_richtech.htm",
+  "grade": "primary",
+  "note": "Class B common stock; IPO November 2023."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.sec.gov/Archives/edgar/data/1963685/000121390026005343/ea0272362-10k_richtech.htm",
+  "note": "10-K lists at-the-market stock sales of about $225M to Sept 2025 (our sum of its figures); no single funding total stated."
+ },
+ "headcount": {
+  "value": 75,
+  "as_of": "2025-09-30",
+  "source": "Richtech Robotics, Form 10-K FY2025",
+  "url": "https://www.sec.gov/Archives/edgar/data/1963685/000121390026005343/ea0272362-10k_richtech.htm",
+  "grade": "primary",
+  "note": "55 full-time in the US plus 20 R&D staff in China via a third-party firm, as of 30 Sep 2025."
+ },
+ "factories": [
+  {
+   "name": "Las Vegas facility",
+   "city": "Las Vegas",
+   "lat": 36.1699,
+   "lon": -115.1398,
+   "capacity_per_year": null,
+   "status": "final assembly of some higher-complexity products",
+   "as_of": "2026-01-20",
+   "source": "Richtech Robotics, Form 10-K FY2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/1963685/000121390026005343/ea0272362-10k_richtech.htm",
+   "grade": "primary",
+   "note": "10-K: components come mainly from OEM/ODM partners in China; Dex assembly site not named."
+  }
+ ],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "Dex is expected to be officially launched in early 2026.",
+   "as_of": "2026-01-20",
+   "source": "Richtech Robotics, Form 10-K FY2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/1963685/000121390026005343/ea0272362-10k_richtech.htm",
+   "grade": "primary",
+   "note": "A planned date, not a launch; no later launch notice found."
+  }
+ ],
+ "links": {
+  "website": "https://www.richtechrobotics.com",
+  "careers": null,
+  "press": "https://www.richtechrobotics.com/resources"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Headquartered in Las Vegas, USA."
+ }
+}

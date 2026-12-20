@@ -1,0 +1,402 @@
+{
+ "id": "ubtech-walker-s2",
+ "company": "ubtech",
+ "name": "Walker S2",
+ "generation": "S2",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 1.76 m, 70 kg industrial biped with autonomous battery swapping; in series production at Liuzhou since 2025 and sold mainly to Chinese car plants.",
+ "status": {
+  "value": "production",
+  "as_of": "2026-03-31",
+  "source": "UBTECH, 2025 annual results announcement (HKEX)",
+  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033102607.pdf",
+  "grade": "primary",
+  "note": "Filing says Walker S2 series started mass production and delivery in 2025, with 1,000-unit-level small-scale mass production."
+ },
+ "announced": {
+  "value": "2025-07-17",
+  "as_of": "2025-07-17",
+  "source": "CnEVPost",
+  "url": "https://cnevpost.com/2025-07-17/ubtech-humanoid-robot-autonomous-battery-swap/",
+  "grade": "trade",
+  "note": "Article dated the day of the launch; the maker's product-page images are also dated 2025-07-17. Maker's own launch post not found."
+ },
+ "first_delivery": {
+  "value": "2025-11",
+  "as_of": "2025-11-17",
+  "source": "UBTECH press release via PR Newswire",
+  "url": "https://www.prnewswire.com/apac/news-releases/ubtech-humanoid-robot-walker-s2-begins-mass-production-and-delivery-with-orders-exceeding-800-million-yuan-302616942.html",
+  "grade": "claim",
+  "note": "Release of 2025-11-17 says delivery of a first batch of several hundred units has begun; HKEX says only 2025. Earlier pilot units not ruled out."
+ },
+ "tasks": {
+  "value": [
+   "manufacturing",
+   "automotive",
+   "logistics"
+  ],
+  "as_of": "2026-12-21",
+  "source": "UBTECH, Walker S2 product page",
+  "url": "https://www.ubtrobot.com/en/humanoid/products/WalkerS2",
+  "grade": "spec",
+  "note": "Maker's page labels: depalletizing, handling, palletizing, sorting, loading, assembly and inspection. Read on 2026-12-21."
+ },
+ "body": {
+  "height_cm": {
+   "value": 176,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "UBTECH, Walker S2 product page",
+   "url": "https://www.ubtrobot.com/en/humanoid/products/WalkerS2",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 176 cm in the spec image; the manual (V1.0, 2025-09-23) also says 176 cm."
+  },
+  "weight_kg": {
+   "value": 70,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "UBTECH, Walker S2 product page",
+   "url": "https://www.ubtrobot.com/en/humanoid/products/WalkerS2",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Spec image states 70 kg; the manual says 70 kg excluding the dexterous hands."
+  },
+  "dof_total": {
+   "value": 52,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "UBTECH, Walker S2 product page",
+   "url": "https://www.ubtrobot.com/en/humanoid/products/WalkerS2",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. HKEX annual results also state 52 DoF."
+  },
+  "dof_breakdown": {
+   "value": "legs 6x2, arms 7x2, waist 2, head 2; hands 11x2 counted in the 52",
+   "as_of": "2025-09-23",
+   "source": "UBTECH, Walker S2 product manual V1.0",
+   "url": "https://a.storyblok.com/f/298593/x/3ca9617eee/walker-s2-product-manual1011.pdf",
+   "grade": "spec",
+   "note": "Manual lists 6 per leg, 7 per arm, 2 waist, 2 head; hand DoF (11) from product page. 30 + 22 = 52. Manual hosted on a third-party CDN."
+  },
+  "payload_kg": {
+   "value": 15,
+   "unit": "kg",
+   "as_of": "2025-09-23",
+   "source": "UBTECH, Walker S2 product manual V1.0",
+   "url": "https://a.storyblok.com/f/298593/x/3ca9617eee/walker-s2-product-manual1011.pdf",
+   "grade": "spec",
+   "note": "Manual: maximum load of both arms is 15 kg. Product page says 15 kg within a 0 to 1.8 m workspace."
+  },
+  "speed_m_s": {
+   "value": 2,
+   "unit": "m/s",
+   "as_of": "2026-12-21",
+   "source": "UBTECH, Walker S2 product page",
+   "url": "https://www.ubtrobot.com/en/humanoid/products/WalkerS2",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Spec image states walking 2 m/s."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.ubtrobot.com/en/humanoid/products/WalkerS2",
+   "note": "Product page, manual and HKEX filing give no joint actuator type, transmission or supplier; page mentions only a high-torque waist servo, ±162 degrees."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.ubtrobot.com/en/humanoid/products/WalkerS2",
+   "note": "No actuator count in the product page, manual or HKEX filing."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "value": 11,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "UBTECH, Walker S2 product page",
+   "url": "https://www.ubtrobot.com/en/humanoid/products/WalkerS2",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Spec image: Gen-4 industrial hand, 11 DoF, per hand. HKEX also describes a fifth-generation 19-DoF hand; not stated as fitted to the S2."
+  },
+  "type": {
+   "value": "worm gear transmission; motor location not published",
+   "as_of": "2026-03-31",
+   "source": "UBTECH, 2025 annual results announcement (HKEX)",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033102607.pdf",
+   "grade": "primary",
+   "note": "Filing describes the fourth-generation 11-DoF hand as using a worm gear transmission and a 12.5 N fingertip payload."
+  },
+  "tactile": {
+   "value": "6 tactile sensors array per hand",
+   "as_of": "2026-12-21",
+   "source": "UBTECH, Walker S2 product page",
+   "url": "https://www.ubtrobot.com/en/humanoid/products/WalkerS2",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Spec image: single-hand grasp 7.5 kg, finger grasp 1 kg."
+  },
+  "made": {
+   "value": "in-house",
+   "as_of": "2026-03-31",
+   "source": "UBTECH, 2025 annual results announcement (HKEX)",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033102607.pdf",
+   "grade": "primary",
+   "note": "Filing says UBTECH released the fourth- and fifth-generation hands; it does not say who makes the motors or reducers."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "RGB binocular stereo camera in the head, plus fisheye cameras",
+   "as_of": "2026-12-21",
+   "source": "UBTECH, Walker S2 product page",
+   "url": "https://www.ubtrobot.com/en/humanoid/products/WalkerS2",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Manual lists depth camera and fisheye camera."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.ubtrobot.com/en/humanoid/products/WalkerS2",
+   "note": "Manual sensor list (depth camera, six-axis force sensor, IMU, fisheye camera) names no lidar."
+  },
+  "force_torque": {
+   "value": "six-axis force sensor, location not stated",
+   "as_of": "2025-09-23",
+   "source": "UBTECH, Walker S2 product manual V1.0",
+   "url": "https://a.storyblok.com/f/298593/x/3ca9617eee/walker-s2-product-manual1011.pdf",
+   "grade": "spec",
+   "note": "Manual sensor list; manual hosted on a third-party CDN."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "X86 + NVIDIA Jetson Orin",
+   "as_of": "2025-09-23",
+   "source": "UBTECH, Walker S2 product manual V1.0",
+   "url": "https://a.storyblok.com/f/298593/x/3ca9617eee/walker-s2-product-manual1011.pdf",
+   "grade": "spec",
+   "note": "Manual V1.0 specification table. Orin variant not stated. Manual hosted on a third-party CDN."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://a.storyblok.com/f/298593/x/3ca9617eee/walker-s2-product-manual1011.pdf",
+   "note": "Not in the manual specification table or on the product page."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "BrainNet 2.0 with Co-Agent and Thinker-VLM",
+   "as_of": "2026-03-31",
+   "source": "UBTECH, 2025 annual results announcement (HKEX)",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033102607.pdf",
+   "grade": "primary",
+   "note": "Filing describes Thinker-VLM as a dexterous-operation model combining reinforcement learning and VLA."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-03-31",
+   "source": "UBTECH, 2025 annual results announcement (HKEX)",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033102607.pdf",
+   "grade": "primary",
+   "note": "Filing calls Co-Agent and Thinker-VLM self-developed."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://a.storyblok.com/f/298593/x/3ca9617eee/walker-s2-product-manual1011.pdf",
+   "note": "Manual gives 48 V DC pack, charging 54 V / 8 A; no Wh figure on the product page or in the manual."
+  },
+  "runtime_h": {
+   "value": 2.5,
+   "unit": "h",
+   "as_of": "2025-09-23",
+   "source": "UBTECH, Walker S2 product manual V1.0",
+   "url": "https://a.storyblok.com/f/298593/x/3ca9617eee/walker-s2-product-manual1011.pdf",
+   "grade": "spec",
+   "note": "Manual lists comprehensive range 2.5 h per battery; maker also claims 24-hour operation using battery swaps."
+  },
+  "charge": {
+   "value": "autonomous hot swap in about 3 minutes; dual-battery design; charger 54 V DC, 8 A",
+   "as_of": "2026-12-21",
+   "source": "UBTECH, Walker S2 product page",
+   "url": "https://www.ubtrobot.com/en/humanoid/products/WalkerS2",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Robot chooses swap or charge by task priority; charge rating from manual V1.0."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.ubtrobot.com/en/humanoid/products/WalkerS2",
+    "note": "Product page asks buyers to contact UBTECH; no price. Orders are announced in yuan with no unit counts or per-unit prices."
+   },
+   {
+    "value": 246600,
+    "unit": "USD",
+    "as_of": "2026-12-21",
+    "source": "RobotShop listing",
+    "url": "https://www.robotshop.com/products/ubtech-walker-s2-industrial-humanoid-robot",
+    "grade": "trade",
+    "note": "Retailer lists USD 246,600 as special order; this is a reseller listing, not a maker price."
+   }
+  ],
+  "availability": {
+   "value": "Business buyers contact UBTECH; deliveries so far mainly to Chinese industrial customers; RobotShop lists it as special order",
+   "as_of": "2026-12-21",
+   "source": "UBTECH, Walker S2 product page",
+   "url": "https://www.ubtrobot.com/en/humanoid/products/WalkerS2",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page says to contact UBTECH for requests or partnerships."
+  },
+  "units_shipped": [
+   {
+    "value": "1,000-unit-level small-scale mass production and delivery of Walker S2",
+    "as_of": "2026-03-31",
+    "source": "UBTECH, 2025 annual results announcement (HKEX)",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033102607.pdf",
+    "grade": "primary",
+    "note": "Filing gives no exact S2 count; 2025 sales of 1,079 full-size humanoids cover all full-size models and scenarios."
+   },
+   {
+    "value": 1079,
+    "unit": "units",
+    "as_of": "2026-03-31",
+    "source": "UBTECH, 2025 annual results announcement (HKEX)",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033102607.pdf",
+    "grade": "primary",
+    "note": "Sales volume of all full-size embodied intelligent humanoids in 2025, not Walker S2 alone."
+   },
+   {
+    "value": 500,
+    "unit": "units",
+    "as_of": "2026-01-01",
+    "source": "VnExpress International",
+    "url": "https://e.vnexpress.net/news/tech/enterprises/china-s-ubtech-hits-milestone-of-producing-1-000-humanoid-robots-5001045.html",
+    "grade": "trade",
+    "note": "From 500: more than 500 Walker S2 delivered to customers as of early January 2026, attributed to the company."
+   },
+   {
+    "value": 1000,
+    "unit": "units",
+    "as_of": "2025-12-26",
+    "source": "Global Times, UBTECH press release",
+    "url": "https://www.globaltimes.cn/page/202512/1351863.shtml",
+    "grade": "claim",
+    "note": "Counts the 1,000th Walker S2 rolled off the Liuzhou line; this is production, not delivery."
+   }
+  ],
+  "customers": [
+   {
+    "name": "BYD",
+    "note": "Walker-series customer named by the maker; unit count not disclosed.",
+    "as_of": "2025-11-17",
+    "source": "UBTECH press release via PR Newswire",
+    "url": "https://www.prnewswire.com/apac/news-releases/ubtech-humanoid-robot-walker-s2-begins-mass-production-and-delivery-with-orders-exceeding-800-million-yuan-302616942.html",
+    "grade": "claim"
+   },
+   {
+    "name": "Geely Auto",
+    "note": "Walker-series customer named by the maker; unit count not disclosed.",
+    "as_of": "2025-11-17",
+    "source": "UBTECH press release via PR Newswire",
+    "url": "https://www.prnewswire.com/apac/news-releases/ubtech-humanoid-robot-walker-s2-begins-mass-production-and-delivery-with-orders-exceeding-800-million-yuan-302616942.html",
+    "grade": "claim"
+   },
+   {
+    "name": "FAW-Volkswagen Qingdao",
+    "note": "Walker-series customer named by the maker; unit count not disclosed.",
+    "as_of": "2025-11-17",
+    "source": "UBTECH press release via PR Newswire",
+    "url": "https://www.prnewswire.com/apac/news-releases/ubtech-humanoid-robot-walker-s2-begins-mass-production-and-delivery-with-orders-exceeding-800-million-yuan-302616942.html",
+    "grade": "claim"
+   },
+   {
+    "name": "Dongfeng Liuzhou Motor",
+    "note": "Walker-series customer named by the maker; unit count not disclosed.",
+    "as_of": "2025-11-17",
+    "source": "UBTECH press release via PR Newswire",
+    "url": "https://www.prnewswire.com/apac/news-releases/ubtech-humanoid-robot-walker-s2-begins-mass-production-and-delivery-with-orders-exceeding-800-million-yuan-302616942.html",
+    "grade": "claim"
+   },
+   {
+    "name": "Audi FAW",
+    "note": "Walker-series customer named by the maker; unit count not disclosed.",
+    "as_of": "2025-11-17",
+    "source": "UBTECH press release via PR Newswire",
+    "url": "https://www.prnewswire.com/apac/news-releases/ubtech-humanoid-robot-walker-s2-begins-mass-production-and-delivery-with-orders-exceeding-800-million-yuan-302616942.html",
+    "grade": "claim"
+   },
+   {
+    "name": "BAIC New Energy",
+    "note": "Walker-series customer named by the maker; unit count not disclosed.",
+    "as_of": "2025-11-17",
+    "source": "UBTECH press release via PR Newswire",
+    "url": "https://www.prnewswire.com/apac/news-releases/ubtech-humanoid-robot-walker-s2-begins-mass-production-and-delivery-with-orders-exceeding-800-million-yuan-302616942.html",
+    "grade": "claim"
+   },
+   {
+    "name": "Foxconn",
+    "note": "Walker-series customer named by the maker; VnExpress also names it as a Walker S2 customer.",
+    "as_of": "2025-11-17",
+    "source": "UBTECH press release via PR Newswire",
+    "url": "https://www.prnewswire.com/apac/news-releases/ubtech-humanoid-robot-walker-s2-begins-mass-production-and-delivery-with-orders-exceeding-800-million-yuan-302616942.html",
+    "grade": "claim"
+   },
+   {
+    "name": "SF Express",
+    "note": "Walker-series customer named by the maker; unit count not disclosed.",
+    "as_of": "2025-11-17",
+    "source": "UBTECH press release via PR Newswire",
+    "url": "https://www.prnewswire.com/apac/news-releases/ubtech-humanoid-robot-walker-s2-begins-mass-production-and-delivery-with-orders-exceeding-800-million-yuan-302616942.html",
+    "grade": "claim"
+   },
+   {
+    "name": "Airbus",
+    "note": "Bought Walker S2 robots for aircraft plants per UBTECH statement of 2026-01-18; quantity and terms not disclosed, so a one-unit order is unverified.",
+    "as_of": "2026-01-21",
+    "source": "VnExpress International",
+    "url": "https://e.vnexpress.net/news/tech/tech-news/airbus-buys-china-s-humanoid-robots-for-aircraft-manufacturing-5008084.html",
+    "grade": "trade"
+   }
+  ],
+  "manufacturer": {
+   "value": "own factory, Liuzhou, Guangxi",
+   "as_of": "2025-12-30",
+   "source": "Global Times, UBTECH press release",
+   "url": "https://www.globaltimes.cn/page/202512/1351863.shtml",
+   "grade": "claim",
+   "note": "Release says the 1,000th Walker S2 rolled off the line at UBTECH's Liuzhou facility."
+  }
+ },
+ "image": {
+  "url": "https://owebsite-cdn.ubtrobot.com/resources/image/2025/07/17/698771297820741.jpg",
+  "page": "https://www.ubtrobot.com/en/humanoid/products/WalkerS2",
+  "credit": "UBTECH",
+  "as_of": "2026-12-21",
+  "full_body": true
+ },
+ "measured": [],
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "NVIDIA",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2025-09-23",
+   "source": "UBTECH, Walker S2 product manual V1.0",
+   "url": "https://a.storyblok.com/f/298593/x/3ca9617eee/walker-s2-product-manual1011.pdf",
+   "grade": "spec",
+   "note": "Manual lists X86 + NVIDIA Jetson Orin; manual hosted on a third-party CDN."
+  }
+ ]
+}

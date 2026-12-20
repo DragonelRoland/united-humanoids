@@ -1,0 +1,111 @@
+{
+ "id": "persona",
+ "name": "Persona AI",
+ "aka": [
+  "Persona",
+  "Persona AI Inc."
+ ],
+ "region": "west",
+ "country": "United States",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Houston, Texas",
+  "country": "United States",
+  "lat": 29.7604,
+  "lon": -95.3698,
+  "as_of": "2026-12-21",
+  "source": "Persona AI, About Us page",
+  "url": "https://persona.ai/about-us/",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2024,
+  "as_of": "2026-12-21",
+  "source": "Persona AI, About Us page",
+  "url": "https://persona.ai/about-us/",
+  "grade": "spec",
+  "note": "FAQ says founded at the beginning of 2024; founders Nic Radford, Jerry Pratt, Jide Akinyode."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-12-21",
+  "source": "Persona AI, About Us page",
+  "url": "https://persona.ai/about-us/",
+  "grade": "spec",
+  "note": "Venture-backed; no listing found."
+ },
+ "funding": {
+  "value": 27000000,
+  "unit": "USD",
+  "as_of": "2025-05-14",
+  "source": "Persona AI, $27M pre-seed press release",
+  "url": "https://www.prnewswire.com/news-releases/persona-ai-raises-27m-oversubscribed-pre-seed-to-deliver-the-future-of-humanoid-robotics-302455330.html",
+  "grade": "spec",
+  "note": "Oversubscribed pre-seed co-led by Unity Growth and Tides Ventures; no later round found; POSCO $3M equity per Korea Herald, not added."
+ },
+ "headcount": {
+  "value": 100,
+  "as_of": "2026-12-21",
+  "source": "Persona AI, About Us page",
+  "url": "https://persona.ai/about-us/",
+  "grade": "spec",
+  "note": "FAQ says nearing 100 employees, about double planned in 2027."
+ },
+ "factories": [
+  {
+   "name": "Houston assembly",
+   "city": "Houston, Texas",
+   "lat": 29.7604,
+   "lon": -95.3698,
+   "capacity_per_year": null,
+   "status": "building prototypes",
+   "as_of": "2026-12-21",
+   "source": "Persona AI, Humanoid page",
+   "url": "https://persona.ai/humanoid/",
+   "grade": "spec",
+   "note": "Maker says assembled in Houston and Pensacola; no capacity or site address for assembly."
+  },
+  {
+   "name": "Pensacola assembly",
+   "city": "Pensacola, Florida",
+   "lat": 30.4213,
+   "lon": -87.2169,
+   "capacity_per_year": null,
+   "status": "building prototypes",
+   "as_of": "2026-12-21",
+   "source": "Persona AI, Humanoid page",
+   "url": "https://persona.ai/humanoid/",
+   "grade": "spec",
+   "note": "Same source; no capacity stated."
+  }
+ ],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "Prototype humanoid test in a HD Hyundai shipyard in 2026, field testing in 2027.",
+   "as_of": "2026-09-23",
+   "source": "Korea Herald, interview with Persona AI exec",
+   "url": "https://www.koreaherald.com/article/10883355",
+   "grade": "trade",
+   "note": "Plan, not a result; seen in one article."
+  },
+  {
+   "value": "Initial delivery to HD Hyundai expected within 18 months of May 2025.",
+   "as_of": "2025-05-14",
+   "source": "Persona AI, $27M pre-seed press release",
+   "url": "https://www.prnewswire.com/news-releases/persona-ai-raises-27m-oversubscribed-pre-seed-to-deliver-the-future-of-humanoid-robotics-302455330.html",
+   "grade": "spec",
+   "note": "Planned date, not a delivery."
+  }
+ ],
+ "links": {
+  "website": "https://persona.ai",
+  "careers": "https://persona.ai/careers/",
+  "press": "https://persona.ai/news-articles/"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in Houston, Texas, United States."
+ }
+}

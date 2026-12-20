@@ -1,0 +1,61 @@
+{
+ "id": "dexmate",
+ "name": "Dexmate",
+ "aka": [
+  "Dexmate Inc."
+ ],
+ "region": "west",
+ "country": "United States",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Fremont",
+  "country": "United States",
+  "lat": 37.5485,
+  "lon": -121.9886,
+  "as_of": "2026-11-13",
+  "source": "Dexmate blog, Foxglove teleoperation post (Vega at 'Dexmate's Fremont office')",
+  "url": "https://www.dexmate.com/blog/remote-robot-teleoperation-with-foxglove",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2024,
+  "as_of": "2026-08-25",
+  "source": "The AI Insider, NEC investment",
+  "url": "https://theaiinsider.tech/2026/08/25/nec-orchestrating-future-fund-invests-in-u-s-based-humanoid-robot-physical-ai-developer-dexmate/",
+  "grade": "trade",
+  "note": "Article says founded in 2024; maker's About page gives no year."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-12-21",
+  "source": "Dexmate, About us",
+  "url": "https://www.dexmate.com/about-us",
+  "grade": "spec",
+  "note": "Footer reads 'Dexmate Inc.'; ownership not otherwise stated. Read on 2026-12-21."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.dexmate.com/about-us",
+  "note": "No amount on maker pages; NEC Orchestrating Future Fund invested an undisclosed sum (announced 2026-08-25)."
+ },
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.dexmate.com/about-us",
+  "note": "No headcount on the About page."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [],
+ "links": {
+  "website": "https://www.dexmate.com",
+  "careers": "https://jobs.ashbyhq.com/dexmate",
+  "press": "https://www.dexmate.com/blog"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in California, USA. Maker pages name Fremont; the Santa Clara lead was not verified; dexmate.ai redirects to dexmate.com."
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "id": "oversonic",
+ "name": "Oversonic Robotics",
+ "aka": [
+  "Oversonic Robotics Srl Societa Benefit",
+  "Oversonic"
+ ],
+ "region": "west",
+ "country": "Italy",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Carate Brianza",
+  "country": "Italy",
+  "lat": 45.6772,
+  "lon": 9.2397,
+  "as_of": "2026-12-21",
+  "source": "Oversonic, Who we are page (read on 2026-12-21)",
+  "url": "https://www.oversonicrobotics.com/who-we-are/",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2020,
+  "unit": "year",
+  "as_of": "2025-12-22",
+  "source": "Oversonic press release (PR Newswire)",
+  "url": "https://tools.prnewswire.com/en-us/live/20813/release/20251222EN52198",
+  "grade": "claim",
+  "note": "Release says founded in 2020 in Besana Brianza; Who we are page also gives 2020."
+ },
+ "ownership": {
+  "value": "private (Srl Societa Benefit); shareholders include STMicroelectronics, Angelini Technologies, Datalogic, Comat, AVM SGR (Cysero)",
+  "as_of": "2026-12-21",
+  "source": "Oversonic, Who we are page; 2026 releases",
+  "url": "https://www.oversonicrobotics.com/who-we-are/",
+  "grade": "claim",
+  "note": "Legal form from the page; shareholders from the 2026-06-23 release and press; no listing found."
+ },
+ "funding": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.oversonicrobotics.com/",
+   "note": "No funding total on maker pages; the 2026-06 and 2026-11 rounds had no amount disclosed."
+  },
+  {
+   "value": "EUR 4.5M (2021, Fin.Tel, EUR 14M post-money) plus EUR 5M (2023, Cysero); not a total",
+   "as_of": "2026-06-24",
+   "source": "Inforcapital",
+   "url": "https://inforcapital.com/news/stmicroelectronics-fondazione-enea-tech-e-biomedical-mimit-e-spotinvest-entrano-nel-capitale-della-scaleup-brianzola-oversonic-robotics/",
+   "grade": "trade",
+   "note": "No 2025 round found; June 2026 (ST, ENEA Tech, SpotInvest) and Nov 2026 (Angelini) rounds undisclosed."
+  }
+ ],
+ "headcount": [
+  {
+   "value": 65,
+   "as_of": "2026-12-21",
+   "source": "Oversonic, Who we are page",
+   "url": "https://www.oversonicrobotics.com/who-we-are/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21; page says a team of 65."
+  },
+  {
+   "value": 70,
+   "as_of": "2026-06-23",
+   "source": "Oversonic press release (PR Newswire)",
+   "url": "https://tools.prnewswire.com/en-us/live/20813/release/20260623EN88931",
+   "grade": "claim",
+   "note": "Release says about 70."
+  },
+  {
+   "value": 110,
+   "as_of": "2026-11-25",
+   "source": "Robotics and Automation News",
+   "url": "https://roboticsandautomationnews.com/2026/11/25/angelini-technologies-acquires-stake-in-oversonic-robotics-to-support-international-expansion/107696/",
+   "grade": "trade",
+   "note": "Article says more than 110 employees."
+  }
+ ],
+ "factories": [
+  {
+   "name": "Technology and production center",
+   "city": "Carate Brianza",
+   "lat": 45.6772,
+   "lon": 9.2397,
+   "capacity_per_year": null,
+   "status": "operating",
+   "as_of": "2025-12-22",
+   "source": "Oversonic press release (PR Newswire)",
+   "url": "https://tools.prnewswire.com/en-us/live/20813/release/20251222EN52198",
+   "grade": "claim",
+   "note": "Capacity not stated; release also lists an operational site in Rovereto."
+  }
+ ],
+ "shipments": [],
+ "plans": [],
+ "links": {
+  "website": "https://www.oversonicrobotics.com",
+  "careers": "https://www.oversonicrobotics.com/careers/",
+  "press": "https://www.oversonicrobotics.com/media/"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in Carate Brianza, Italy, in Europe."
+ }
+}

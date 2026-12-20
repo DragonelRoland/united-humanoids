@@ -1,7 +1,7 @@
 {
  "id": "unitree-g1",
  "company": "unitree",
- "name": "Unitree G1",
+ "name": "G1",
  "generation": "G1",
  "predecessor": null,
  "form": "biped",
@@ -22,7 +22,7 @@
   "source": "Maginative",
   "url": "https://www.maginative.com/article/unitree-launches-production-version-of-g1-humanoid-robot/",
   "grade": "trade",
-  "note": "Maginative (opened) says the price launch preceded this article by three months. May 2024, ICRA 2024 and a CNY 99,000 China price were seen second-hand only in search results (Digitimes, Robot Report; Robot Report page refused to load). Earlier teaser videos not checked."
+  "note": "Maginative says the price launch came about three months before this article; the May 2024 date and CNY 99,000 China price were seen second-hand only."
  },
  "first_delivery": {
   "status": "not_published",
@@ -39,7 +39,7 @@
   "source": "Counterpoint Research, H1 2026 humanoid shipments",
   "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026",
   "grade": "broker",
-  "note": "Counterpoint says the G1 keeps Unitree's edge in the research and education segment. Maker's own task wording not found on the product page (it describes an open developer platform only for EDU, as secondary development)."
+  "note": "Counterpoint says the G1 keeps Unitree's edge in research and education; the product page gives no task wording, only an open developer platform for EDU."
  },
  "body": {
   "height_cm": {
@@ -75,7 +75,7 @@
    "source": "Unitree, G1 product page",
    "url": "https://www.unitree.com/g1",
    "grade": "spec",
-   "note": "Read on 2026-12-20. Maker lists 6 per leg, 5 per arm, 1 waist, no hand DoF in the base version. EDU: waist can add 2 DoF, wrist can add 2 DoF (as the page words it), each optional Dex3-1 hand adds 7 DoF."
+   "note": "Maker lists 6 per leg, 5 per arm, 1 waist, no hand DoF in the base; EDU can add 2 waist, 2 wrist and 7 per optional Dex3-1 hand."
   },
   "payload_kg": {
    "value": 2,
@@ -100,7 +100,7 @@
    "source": "humanoid.guide (Munro Live teardown); 36Kr on prospectus",
    "url": "https://humanoid.guide/unitree-g1-teardown-reveals-actuator-and-cooling-tradeoffs/",
    "grade": "teardown",
-   "note": "Transmission from teardown. In-house claim is from 36Kr (2026-08-19, https://eu.36kr.com/en/p/3947320384208256), which reports the prospectus as saying core components are self-developed and self-manufactured; the figure is not broken down by part. Maker page names only the motor type: low-inertia high-speed internal-rotor PMSM."
+   "note": "Transmission is from a teardown; 'in-house' rests on 36Kr's report of the prospectus, not broken down by part; the maker page names only the motor type."
   },
   "count": {
    "status": "not_published",
@@ -122,7 +122,7 @@
     "source": "humanoid.guide (Munro Live teardown)",
     "url": "https://humanoid.guide/unitree-g1-teardown-reveals-actuator-and-cooling-tradeoffs/",
     "grade": "teardown",
-    "note": "Munro Live teardown (Munro & Associates, with Schaeffler representatives on the panel), reported by humanoid.guide, published 2026-09-13. Describes hips, knees, shoulders and elbows as rotary actuators with a two-stage planetary gearbox at roughly 15:1. Ankle motors sit remotely and drive the ankle through two tie rods. Other write-ups give 22.5:1 and about 20.58 (seen second-hand only, not opened). Torque, encoder type and supplier names are not given in the article. Peak knee torque and motor type are from the maker page https://www.unitree.com/g1 (read 2026-12-20). 'in-house' rests on 36Kr's report of the prospectus, not on the teardown."
+    "note": "From the Munro Live teardown (humanoid.guide, 2026-09-13): two-stage planetary gearbox at roughly 15:1, other write-ups say 22.5:1; 'in-house' rests on 36Kr."
    },
    {
     "group": "arms",
@@ -137,7 +137,7 @@
     "source": "humanoid.guide (Munro Live teardown)",
     "url": "https://humanoid.guide/unitree-g1-teardown-reveals-actuator-and-cooling-tradeoffs/",
     "grade": "teardown",
-    "note": "Shoulders and elbows are described as the same rotary design, scaled. 'in-house' rests on 36Kr's report of the prospectus. Arm torque not published on the product page."
+    "note": "Same rotary design as the legs, scaled; 'in-house' rests on 36Kr's report of the prospectus; arm torque is not on the product page."
    }
   ]
  },
@@ -148,7 +148,7 @@
    "source": "Unitree, G1 product page",
    "url": "https://www.unitree.com/g1",
    "grade": "spec",
-   "note": "Read on 2026-12-20. Base G1 lists no hand ('/'). The EDU lists an optional force-controlled three-fingered hand (Dex3-1) with 7 DoF per hand. Unitree's page does not say whether the base can be upgraded."
+   "note": "Base G1 lists no hand; the EDU lists an optional force-controlled Dex3-1 hand with 7 DoF each; the page does not say if the base can be upgraded."
   },
   "type": {
    "status": "not_published",
@@ -301,7 +301,7 @@
     "source": "Unitree, G1 product page",
     "url": "https://www.unitree.com/g1",
     "grade": "spec",
-    "note": "Read on 2026-12-20. Maker lists 'US $13.5K', tax and shipping excluded; EDU 'Contact sales'. Both unitree.com/g1 and /mobile/g1 showed $13.5K when read. A search snippet showed a $16K figure on a Unitree page (seen second-hand only). China price CNY 99,000 per TechBuzz China (2026-03-24). No EU price found on a maker page."
+    "note": "Maker lists 'US $13.5K', tax and shipping excluded; EDU 'Contact sales'; a search snippet showed $16K (second-hand); China price CNY 99,000."
    },
    {
     "value": 16000,
@@ -334,14 +334,14 @@
    "status": "not_published",
    "checked": "2026-12-20",
    "checked_url": "https://www.unitree.com/g1",
-   "note": "No G1-only shipment count found. Unitree's company-wide humanoid figure (more than 5,500 in 2025) is in the company file. Counterpoint calls the G1 series the main driver of H1 2026 shipments, with no number."
+   "note": "No G1-only count; Unitree's company-wide humanoid figure is in the company file, and Counterpoint calls the G1 series the main H1 2026 driver, with no number."
   },
   "customers": [],
   "manufacturer": {
    "status": "not_published",
    "checked": "2026-12-20",
    "checked_url": "https://www.unitree.com/g1",
-   "note": "Maker pages do not say where the G1 is built. Press mentions a Hangzhou factory (about 10,000 square metres, opened 2025) and a Wuxi base; neither is tied to the G1 in a source I opened. See company file."
+   "note": "Maker pages do not say where the G1 is built; press mentions a Hangzhou factory and a Wuxi base, neither tied to the G1 in a source opened."
   }
  },
  "parts": [
@@ -389,5 +389,19 @@
    "grade": "trade",
    "note": "Dexterous hands listed as made in-house. Optional on G1."
   }
- ]
+ ],
+ "image": {
+  "url": "https://www.unitree.com/images/773f6a21c6764bc8bfd9da5f9d714ecf_3840x3600.jpg",
+  "page": "https://www.unitree.com/g1",
+  "credit": "Unitree Robotics",
+  "as_of": "2026-12-21",
+  "full_body": true,
+  "crop": [
+   0.36,
+   0.04,
+   0.66,
+   0.96
+  ]
+ },
+ "measured": []
 }

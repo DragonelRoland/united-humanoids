@@ -1,0 +1,83 @@
+{
+ "id": "weave",
+ "name": "Weave Robotics",
+ "aka": [
+  "Weave"
+ ],
+ "region": "west",
+ "country": "USA",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "San Francisco",
+  "country": "USA",
+  "lat": 37.7749,
+  "lon": -122.4194,
+  "as_of": "2026-12-21",
+  "source": "Y Combinator company page (San Francisco, CA); Isaac 1 page says built in San Francisco",
+  "url": "https://www.ycombinator.com/companies/weave-robotics",
+  "grade": "trade"
+ },
+ "founded": {
+  "value": 2024,
+  "as_of": "2026-12-21",
+  "source": "Weave Robotics, about page",
+  "url": "https://weaverobotics.com/about",
+  "grade": "spec",
+  "note": "Maker says it began building in a living room in 2024. Read on 2026-12-21."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-12-21",
+  "source": "Y Combinator company page",
+  "url": "https://www.ycombinator.com/companies/weave-robotics",
+  "grade": "trade",
+  "note": "Summer 2024 batch; listed as active. Read on 2026-12-21."
+ },
+ "funding": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://weaverobotics.com/about",
+   "note": "Maker pages give no funding."
+  },
+  {
+   "value": 500000,
+   "unit": "USD",
+   "as_of": "2024-10",
+   "source": "Sacra (via search result)",
+   "url": "https://sacra.com/c/weave-robotics",
+   "grade": "trade",
+   "note": "Seen second-hand only: $500K pre-seed Oct 2024; another site calls it seed, Sep 2024."
+  }
+ ],
+ "headcount": {
+  "value": 26,
+  "as_of": "2026-12-21",
+  "source": "Y Combinator company page",
+  "url": "https://www.ycombinator.com/companies/weave-robotics",
+  "grade": "trade",
+  "note": "Team size as listed; page date not shown. Read on 2026-12-21."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "Isaac 1 first shipments in fall 2026 in California, broader US availability through 2027.",
+   "as_of": "2026-12-21",
+   "source": "Weave Robotics, Isaac 1 page",
+   "url": "https://weaverobotics.com/isaac-1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Planned, not delivered."
+  }
+ ],
+ "links": {
+  "website": "https://weaverobotics.com",
+  "careers": "https://weaverobotics.com/careers",
+  "press": "https://weaverobotics.com/stories"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in San Francisco, USA."
+ }
+}

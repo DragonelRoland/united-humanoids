@@ -1,0 +1,70 @@
+{
+ "id": "kinisi",
+ "name": "Kinisi Robotics",
+ "aka": [
+  "Kinisi"
+ ],
+ "region": "west",
+ "country": "United Kingdom",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Bristol",
+  "country": "United Kingdom",
+  "lat": 51.4545,
+  "lon": -2.5879,
+  "as_of": "2026-06-22",
+  "source": "Bear Robotics, Kinisi acquisition release",
+  "url": "https://www.bearrobotics.ai/blog/bear-robotics-to-acquire-kinisi-robotics",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2024,
+  "as_of": "2025-08-13",
+  "source": "Tech.eu, Kinisi profile",
+  "url": "https://tech.eu/2025/08/13/past-robotics-booms-offer-a-cautionary-tale-for-todays-humanoid-hype/",
+  "grade": "trade",
+  "note": "Article calls it a 'UK-US startup' founded in 2024; other directories say 2023 (not cited)."
+ },
+ "ownership": {
+  "value": "private; acquisition by Bear Robotics signed 2026-06-22, closing 'expected in the coming days'",
+  "as_of": "2026-06-22",
+  "source": "Bear Robotics, Kinisi acquisition release",
+  "url": "https://www.bearrobotics.ai/blog/bear-robotics-to-acquire-kinisi-robotics",
+  "grade": "spec",
+  "note": "Closing not confirmed in sources opened."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+  "note": "No funding figure on pages read; directories list $2 million seed, seen second-hand only. Terms of the deal undisclosed."
+ },
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+  "note": "Not stated on pages read."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "Founder Bren Pierce becomes Bear's Chief Robotics Officer on closing; Bristol stays an engineering hub.",
+   "as_of": "2026-06-22",
+   "source": "Bear Robotics, Kinisi acquisition release",
+   "url": "https://www.bearrobotics.ai/blog/bear-robotics-to-acquire-kinisi-robotics",
+   "grade": "spec",
+   "note": "Plan stated in the release, not yet confirmed done."
+  }
+ ],
+ "links": {
+  "website": "https://kinisi.com",
+  "careers": null,
+  "press": "https://www.bearrobotics.ai/blog/bear-robotics-to-acquire-kinisi-robotics"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in Bristol, UK, with a reported US office."
+ }
+}

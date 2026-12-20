@@ -1,0 +1,290 @@
+{
+ "id": "robot-com-r-noid",
+ "company": "robot-com",
+ "name": "R-noid",
+ "generation": "R-noid",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 170 cm, 90 kg wheeled humanoid with two 7-DoF arms and a 4-DoF torso, sold as a service since June 2026; fewer than 40 units at about a dozen customers.",
+ "status": {
+  "value": "production",
+  "as_of": "2026-06-22",
+  "source": "ROBOT.COM, launch release",
+  "url": "https://robot.com/blog/robot-com-launches-r-noid-humanoid",
+  "grade": "spec",
+  "note": "Maker calls it a commercial launch with live lighthouse deployments; units are in customer use under a service model."
+ },
+ "announced": {
+  "value": "2026-06-22",
+  "as_of": "2026-06-22",
+  "source": "ROBOT.COM, launch release",
+  "url": "https://robot.com/blog/robot-com-launches-r-noid-humanoid",
+  "grade": "spec",
+  "note": "Commercial launch at Automate 2026, Chicago; no earlier reveal found."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://robot.com/blog/robot-com-launches-r-noid-humanoid",
+  "note": "Launch release names a live Packer at a golf course but no delivery date."
+ },
+ "tasks": {
+  "value": [
+   "logistics",
+   "hospitality",
+   "manufacturing",
+   "healthcare",
+   "retail"
+  ],
+  "as_of": "2026-06-22",
+  "source": "ROBOT.COM, launch release",
+  "url": "https://robot.com/blog/robot-com-launches-r-noid-humanoid",
+  "grade": "spec",
+  "note": "Maker: restaurant assistant, packer, picker, folder, host; verticals industrial, logistics, healthcare, food services, lodging, experiential."
+ },
+ "body": {
+  "height_cm": {
+   "value": 170,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "ROBOT.COM, R-noid product page",
+   "url": "https://robot.com/r-noid",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 1.7 m."
+  },
+  "weight_kg": {
+   "value": 90,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "ROBOT.COM, R-noid product page",
+   "url": "https://robot.com/r-noid",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. "
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robot.com/r-noid",
+   "note": "Page gives arm DoF only; launch release adds a 4-DoF torso; no total stated."
+  },
+  "dof_breakdown": {
+   "value": "arms 7x2, torso 4; holonomic base and hands not counted",
+   "as_of": "2026-06-22",
+   "source": "ROBOT.COM, launch release",
+   "url": "https://robot.com/blog/robot-com-launches-r-noid-humanoid",
+   "grade": "spec",
+   "note": "Assembled from 'dual 7-DoF arms' and '4-DoF articulated torso'; maker gives no total."
+  },
+  "payload_kg": {
+   "value": 4,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "ROBOT.COM, R-noid product page",
+   "url": "https://robot.com/r-noid",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 4 kg per arm."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robot.com/r-noid",
+   "note": "Not on the product page or in the launch release; a wiki-style site's ~6 km/h was not verified."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robot.com/r-noid",
+   "note": "Actuator type and origin not stated on the product page or launch release."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robot.com/r-noid",
+   "note": "No actuator count published."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robot.com/r-noid",
+   "note": "Page says 'modular end effector' only."
+  },
+  "type": {
+   "value": "modular end effector",
+   "as_of": "2026-12-21",
+   "source": "ROBOT.COM, R-noid product page",
+   "url": "https://robot.com/r-noid",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. No hand design given."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robot.com/r-noid",
+   "note": "Not stated."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robot.com/r-noid",
+   "note": "Not stated."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robot.com/r-noid",
+   "note": "Not stated on pages read."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robot.com/r-noid",
+   "note": "Not stated on pages read."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robot.com/r-noid",
+   "note": "Not stated on pages read."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "NVIDIA Jetson modules (onboard)",
+   "as_of": "2026-06-22",
+   "source": "ROBOT.COM, launch release",
+   "url": "https://robot.com/blog/robot-com-launches-r-noid-humanoid",
+   "grade": "spec",
+   "note": "Module generation not stated."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robot.com/blog/robot-com-launches-r-noid-humanoid",
+   "note": "Not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Physical Intelligence pi0.7 vision-language-action model for manipulation; FieldAI Field Foundation Models for autonomy",
+   "as_of": "2026-06-22",
+   "source": "ROBOT.COM, launch release",
+   "url": "https://robot.com/blog/robot-com-launches-r-noid-humanoid",
+   "grade": "spec",
+   "note": "Maker says early deployments run at about 70% autonomy (Unite.AI, seen on page opened)."
+  },
+  "partner": {
+   "value": "Physical Intelligence",
+   "as_of": "2026-06-22",
+   "source": "ROBOT.COM, launch release",
+   "url": "https://robot.com/blog/robot-com-launches-r-noid-humanoid",
+   "grade": "spec",
+   "note": "FieldAI and NVIDIA are also named; Unite.AI lists the same split."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robot.com/r-noid",
+   "note": "Capacity not stated."
+  },
+  "runtime_h": {
+   "value": 3,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "ROBOT.COM, R-noid product page",
+   "url": "https://robot.com/r-noid",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 3 hours."
+  },
+  "charge": {
+   "value": "Plug-in charging",
+   "as_of": "2026-12-21",
+   "source": "ROBOT.COM, R-noid product page",
+   "url": "https://robot.com/r-noid",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page says it 'supports plug-in'; no charge time given."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robot.com/r-noid",
+   "note": "No price; sold as robot-as-a-service; quote on request."
+  },
+  "availability": {
+   "value": "Robot-as-a-service; orders via site visit, operational in 8 to 12 weeks, US customers",
+   "as_of": "2026-06-22",
+   "source": "ROBOT.COM, launch release",
+   "url": "https://robot.com/blog/robot-com-launches-r-noid-humanoid",
+   "grade": "spec",
+   "note": "Region limits for orders not stated."
+  },
+  "units_shipped": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://robot.com/blog/robot-com-launches-r-noid-humanoid",
+    "note": "Maker pages give no unit count."
+   },
+   {
+    "value": 39,
+    "unit": "units",
+    "as_of": "2026-06-23",
+    "source": "Digital Today, citing the company",
+    "url": "https://www.digitaltoday.co.kr/en/view/73975/robot-com-expands-commercial-deployment-of-workplace-humanoid-robots-in-us",
+    "grade": "trade",
+    "note": "Company said fewer than 40 deployed at about a dozen customers; value is an upper bound, not a count."
+   }
+  ],
+  "customers": [
+   {
+    "name": "Harbor Links Golf Course (New York)",
+    "note": "R-noid loads food onto delivery robots and packs orders; maker calls it an award-winning golf course.",
+    "as_of": "2026-06-23",
+    "source": "Digital Today",
+    "url": "https://www.digitaltoday.co.kr/en/view/73975/robot-com-expands-commercial-deployment-of-workplace-humanoid-robots-in-us",
+    "grade": "trade"
+   },
+   {
+    "name": "Unnamed major food manufacturing facility",
+    "note": "Packer moving toward production; customer not named.",
+    "as_of": "2026-06-22",
+    "source": "ROBOT.COM, launch release",
+    "url": "https://robot.com/blog/robot-com-launches-r-noid-humanoid",
+    "grade": "spec"
+   }
+  ],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robot.com/blog/robot-com-launches-r-noid-humanoid",
+   "note": "Build location not stated on maker pages or in four press pieces read; Astribot is named as a launch partner, role unstated."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "NVIDIA",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-06-22",
+   "source": "ROBOT.COM, launch release",
+   "url": "https://robot.com/blog/robot-com-launches-r-noid-humanoid",
+   "grade": "spec",
+   "note": "Jetson modules named by the maker; count per robot not stated."
+  }
+ ],
+ "image": null,
+ "measured": []
+}

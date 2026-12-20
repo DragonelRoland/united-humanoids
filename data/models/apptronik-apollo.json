@@ -1,0 +1,350 @@
+{
+ "id": "apptronik-apollo",
+ "company": "apptronik",
+ "name": "Apollo 2",
+ "generation": "Apollo 2",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "Apollo 2 is Apptronik's current humanoid, in bipedal and wheeled versions, unveiled 30 June 2026 as a data-collection platform and in customer pilots; the first Apollo was shown in 2023.",
+ "status": {
+  "value": "pilot",
+  "as_of": "2026-06-30",
+  "source": "Apptronik, Welcome to Robot Park",
+  "url": "https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work",
+  "grade": "spec",
+  "note": "Maker calls Apollo 2 a data collection and training platform; Apollo 3 is named as the next commercial product. No sales or price published."
+ },
+ "announced": {
+  "value": "2026-06-30",
+  "as_of": "2026-06-30",
+  "source": "Apptronik, Welcome to Robot Park",
+  "url": "https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work",
+  "grade": "spec",
+  "note": "Maker unveils Apollo 2 as its current platform and says it was the workhorse behind Robot Park for more than a year. First Apollo unveiled 2023-08-23."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://apptronik.com/apollo/apollo-2",
+  "note": "No delivery date for Apollo 2 on the product page or in the Robot Park release."
+ },
+ "tasks": {
+  "value": [
+   "logistics",
+   "manufacturing",
+   "retail"
+  ],
+  "as_of": "2026-12-21",
+  "source": "Apptronik, Apollo page",
+  "url": "https://apptronik.com",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Maker lists manufacturing (material handling, line-side, inspection), warehousing (picking, packing) and retail (inventory, replenishment)."
+ },
+ "body": {
+  "height_cm": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://apptronik.com/apollo/apollo-2",
+   "note": "No height for Apollo 2. The 2023 Apollo launch gave 5 ft 8 in; that is an earlier generation and not entered."
+  },
+  "weight_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://apptronik.com/apollo/apollo-2",
+   "note": "No weight for Apollo 2 on the product page or the Robot Park release."
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://apptronik.com/apollo/apollo-2",
+   "note": "No joint count for Apollo 2."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://apptronik.com/apollo/apollo-2",
+   "note": "No per-joint breakdown for Apollo 2."
+  },
+  "payload_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://apptronik.com/apollo/apollo-2",
+   "note": "No payload for Apollo 2. The 2023 Apollo launch gave 55 lb; that is an earlier generation and not entered."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://apptronik.com/apollo/apollo-2",
+   "note": "No speed for Apollo 2."
+  }
+ },
+ "actuators": {
+  "summary": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://apptronik.com/apollo/apollo-2",
+    "note": "Page says only 'patented actuator technology', 90%+ energy efficiency and designed for mass manufacturability; linear or rotary not stated for Apollo 2."
+   },
+   {
+    "value": "Custom linear and rotary actuators, designed in-house by Apptronik.",
+    "as_of": "2025-01-06",
+    "source": "Texas Instruments, Apptronik case study",
+    "url": "https://www.ti.com/about-ti/company/case-study/apptronik.html",
+    "grade": "trade",
+    "note": "TI wording for Apollo, generation not stated; the maker's page says Valkyrie 'incorporated Apptronik's novel linear actuator technology'."
+   },
+   {
+    "value": "A combination of linear and rotary actuators throughout the system.",
+    "as_of": "2023-08-23",
+    "source": "IEEE Spectrum, quoting CTO Nick Paine",
+    "url": "https://spectrum.ieee.org/apptronik-apollo-humanoid-robot",
+    "grade": "claim",
+    "note": "Said of the first Apollo in 2023. Cardenas there says new actuators have a third fewer parts and take a third of the assembly time."
+   }
+  ],
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://apptronik.com/apollo/apollo-2",
+   "note": "No actuator count for Apollo 2."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://apptronik.com/apollo/apollo-2",
+    "note": "Apptronik's pages say 'dexterous manipulation' only and give no hand specification."
+   },
+   {
+    "value": 22,
+    "unit": "DoF",
+    "as_of": "2026-11-10",
+    "source": "Google DeepMind, Gemini Robotics 2.5 post",
+    "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+    "grade": "claim",
+    "note": "DeepMind (partner, not Apptronik) describes Apollo 2 with a five-finger, 22 degree-of-freedom SharpaWave hand; active versus passive not stated."
+   }
+  ],
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://apptronik.com/apollo/apollo-2",
+   "note": "Hand mechanism not described on Apptronik's pages."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://apptronik.com/apollo/apollo-2",
+   "note": "No tactile sensing stated by Apptronik for Apollo 2."
+  },
+  "made": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://apptronik.com/apollo/apollo-2",
+    "note": "Apptronik's pages do not name the hand or its maker."
+   },
+   {
+    "value": "Sharpa (SharpaWave)",
+    "as_of": "2026-11-10",
+    "source": "Google DeepMind, Gemini Robotics 2.5 post",
+    "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+    "grade": "claim",
+    "note": "DeepMind names the hand as SharpaWave; the maker's name Sharpa is not stated on the page, so it is inferred from the product name."
+   }
+  ]
+ },
+ "sensors": {
+  "cameras": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://apptronik.com/apollo/apollo-2",
+   "note": "Page mentions 'perception systems' with no camera detail."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://apptronik.com/apollo/apollo-2",
+   "note": "Not stated."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://apptronik.com/apollo/apollo-2",
+   "note": "Not stated."
+  }
+ },
+ "compute": {
+  "chip": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://apptronik.com/apollo/apollo-2",
+    "note": "Apollo 2 page names no compute."
+   },
+   {
+    "value": "NVIDIA Jetson AGX Orin and Jetson Orin NX modules",
+    "as_of": "2024-03-18",
+    "source": "Apptronik, Apptronik Collaborates with NVIDIA",
+    "url": "https://apptronik.com/news-collection/apptronik-collaborates-with-nvidia",
+    "grade": "claim",
+    "note": "Maker wording is 'Apollo's main computing system'; generation not stated, so this may not be Apollo 2."
+   }
+  ],
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://apptronik.com/apollo/apollo-2",
+   "note": "Not stated."
+  }
+ },
+ "ai": {
+  "model": [
+   {
+    "value": "Artemis (Apptronik stack for perception, planning, controls and task execution), with Gemini Robotics foundation models",
+    "as_of": "2026-12-21",
+    "source": "Apptronik, Apollo 2 page",
+    "url": "https://apptronik.com/apollo/apollo-2",
+    "grade": "spec",
+    "note": "Read on 2026-12-21."
+   },
+   {
+    "value": "Gemini Robotics 2.5",
+    "as_of": "2026-11-10",
+    "source": "Google DeepMind, Gemini Robotics 2.5 post",
+    "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+    "grade": "claim",
+    "note": "DeepMind says Apollo 2 ran this model in a kitting proof of concept at Mercedes-Benz."
+   }
+  ],
+  "partner": {
+   "value": "Google DeepMind",
+   "as_of": "2026-06-30",
+   "source": "Apptronik, Welcome to Robot Park",
+   "url": "https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work",
+   "grade": "claim",
+   "note": "Research partner; Apollo 2 data trains Gemini Robotics. Partnership announced 2024-12-19."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://apptronik.com/apollo/apollo-2",
+   "note": "No capacity stated."
+  },
+  "runtime_h": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://apptronik.com/apollo/apollo-2",
+   "note": "Page says swappable batteries enable '7x22 operation'; no hours. The 2023 Apollo launch gave 4 h per battery, an earlier generation."
+  },
+  "charge": {
+   "value": "Swappable batteries; opportunity charging or tethered power",
+   "as_of": "2026-12-21",
+   "source": "Apptronik, Apollo 2 page",
+   "url": "https://apptronik.com/apollo/apollo-2",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Charge time not stated."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://apptronik.com/apollo/apollo-2",
+   "note": "No price. GXO release says the commercial framework is expected to be robotics-as-a-service."
+  },
+  "availability": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://apptronik.com/apollo/apollo-2",
+   "note": "No order route stated; page offers a contact form only. Deployment is through pilots with named customers."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work",
+   "note": "No unit count for Apollo 2 in any Apptronik release read."
+  },
+  "customers": [
+   {
+    "name": "Mercedes-Benz",
+    "note": "Apollo 2 kitting proof of concept on live lines in Kecskemet and Sindelfingen; 2024 agreement to pilot Apollo. Maker names it a customer.",
+    "as_of": "2026-06-30",
+    "source": "Apptronik, Welcome to Robot Park; DeepMind post 2026-11-10",
+    "url": "https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work",
+    "grade": "claim"
+   },
+   {
+    "name": "GXO",
+    "note": "Letter of intent signed 2026-11-12: trials from 2027, conditional path to up to 1,000 Apollo over four years; 50+ logistics tasks tested at Robot Park.",
+    "as_of": "2026-11-12",
+    "source": "Apptronik, GXO and Apptronik Expand Partnership",
+    "url": "https://apptronik.com/news-collection/gxo-and-apptronik-expand-partnership-to-scale-humanoid-deployment",
+    "grade": "claim"
+   },
+   {
+    "name": "Jabil",
+    "note": "Pilot user in its own factory (inspection, sorting, kitting) and contract manufacturer; the 2025 release does not state the Apollo generation.",
+    "as_of": "2025-02-25",
+    "source": "Apptronik, Apptronik and Jabil Collaborate to Scale Production",
+    "url": "https://apptronik.com/news-collection/apptronik-and-jabil-collaborate-to-scale-production",
+    "grade": "claim"
+   }
+  ],
+  "manufacturer": {
+   "value": "Jabil is the worldwide manufacturing partner for Apollo; Apptronik names no factory of its own",
+   "as_of": "2025-02-25",
+   "source": "Apptronik, Apptronik and Jabil Collaborate to Scale Production",
+   "url": "https://apptronik.com/news-collection/apptronik-and-jabil-collaborate-to-scale-production",
+   "grade": "claim",
+   "note": "Release says Jabil will build Apollo on production lines; it does not say which generation or where. No later source confirms units built there."
+  }
+ },
+ "parts": [
+  {
+   "part": "hands",
+   "supplier": "Sharpa",
+   "relation": "reported",
+   "qty_per_robot": null,
+   "as_of": "2026-11-10",
+   "source": "Google DeepMind, Gemini Robotics 2.5 post",
+   "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+   "grade": "claim",
+   "note": "DeepMind names the SharpaWave hand on Apollo 2; not stated by Apptronik or Sharpa."
+  },
+  {
+   "part": "compute",
+   "supplier": "NVIDIA",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2024-03-18",
+   "source": "Apptronik, Apptronik Collaborates with NVIDIA",
+   "url": "https://apptronik.com/news-collection/apptronik-collaborates-with-nvidia",
+   "grade": "claim",
+   "note": "Jetson AGX Orin and Orin NX in Apollo's main computing system; 2024 wording, generation not stated."
+  }
+ ],
+ "image": null,
+ "measured": [
+  {
+   "what": "automotive kitting success rate",
+   "value": 96,
+   "unit": "%",
+   "kind": "maker",
+   "event": "Apollo 2 proof of concept, Mercedes-Benz lines in Kecskemet and Sindelfingen",
+   "as_of": "2026-11-10",
+   "source": "Google DeepMind, Gemini Robotics 2.5 post",
+   "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+   "grade": "claim",
+   "note": "Reported by DeepMind, not independent; robot count and trial length not given. cio.de adds 20 to 30 percent faster than a baseline."
+  }
+ ]
+}

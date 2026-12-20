@@ -34,17 +34,25 @@ mark{background:var(--mark);color:inherit;padding:2px 3px;margin:0 -3px}
 .dim{color:var(--ink2)}
 
 /* line-up */
-.lineup{position:relative;margin:54px 0 0;height:286px;overflow-x:auto;overflow-y:hidden}
+.lineup{position:relative;margin:40px 0 0;height:336px;overflow-x:auto;overflow-y:hidden}
 .lineup .axis{position:absolute;left:0;right:0;border-top:1px solid var(--rule);height:0}
 .lineup .axis span{position:absolute;left:0;top:-19px;color:var(--ink2);font-size:11px}
 .lineup .row{position:absolute;left:clamp(46px,13vw,190px);bottom:0;display:flex;align-items:flex-end;gap:6px;height:100%}
 .lineup .fig{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;width:104px;height:100%;color:var(--ink2);transition:color .15s}
 .lineup .fig svg{display:block;overflow:visible}
-.lineup .fig .cap{height:44px;padding-top:8px;font-size:11px;line-height:1.45;text-align:center;white-space:nowrap}
+.lineup .fig .cap{height:60px;width:100%;padding-top:8px;font-size:11px;line-height:1.45;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lineup .fig .cap b{font-weight:400;color:var(--ink)}
 .lineup .fig:hover,.lineup .fig.on{color:var(--ink)}
 .lineup .fig svg *{stroke:currentColor;fill:none;stroke-width:1.15;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}
 .lineup .fig svg .j{fill:var(--page)}
 .lineup .fig.unknown svg *{stroke-dasharray:3 3}
+.lineup .fig img{display:block;filter:grayscale(1) contrast(1.04);opacity:.82;transition:filter .15s,opacity .15s}
+.lineup .fig:hover img,.lineup .fig.on img{filter:none;opacity:1}
+.top{display:flex;gap:28px;align-items:flex-start;margin:6px 0 26px}
+.top .one{margin:0}
+.shot{flex:none;margin:0;width:150px}
+.shot img{display:block;max-width:150px;max-height:250px;margin:0 auto}
+.shot figcaption{margin-top:8px;font-size:11px;line-height:1.45;color:var(--ink2)}
 
 /* controls */
 .bar{display:flex;gap:22px;align-items:baseline;margin:40px 0 6px;color:var(--ink2);flex-wrap:wrap}
@@ -93,10 +101,14 @@ tr.m.open td{border-bottom-color:transparent}
 #map text{fill:var(--ink);font:inherit}
 #map .places{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:4px 40px}
 #map .places div.on{background:var(--mark)}
+.watch{margin:64px 0 0 clamp(0px,13vw,190px);max-width:760px;color:var(--ink2)}
+.watch h3{margin:0 0 12px;font:inherit;color:var(--ink)}
+.watch p{margin:0 0 8px}
+.watch b{font-weight:400;color:var(--ink)}
 footer{margin:70px 0 0 clamp(0px,13vw,190px);max-width:640px;color:var(--ink2)}
 footer p{margin:0 0 10px}
 .corner{color:var(--ink2);margin:-64px 0 40px calc(28px + clamp(0px,13vw,190px))}
-@media (max-width:820px){header,main{padding-left:16px;padding-right:16px}.intro{margin-top:44px}.f{grid-template-columns:112px 1fr}.sheet{grid-template-columns:1fr}}
+@media (max-width:820px){header,main{padding-left:16px;padding-right:16px}.intro{margin-top:44px}.f{grid-template-columns:112px 1fr}.sheet{grid-template-columns:1fr}.top{flex-direction:column}}
 </style>
 </head>
 <body>
@@ -127,6 +139,8 @@ footer p{margin:0 0 10px}
     <div id="mapbox"></div>
     <div class="places" id="places"></div>
   </section>
+
+  <section id="watch" class="watch"></section>
 
   <footer>
     <p>Every figure has a date and a link to its source. A dotted dash means the maker publishes nothing; what others report is listed next to it, never instead of it.</p>
@@ -249,7 +263,8 @@ function sub(title, o, body) {
 }
 function sheet(m) {
   const c = D.companies[m.company] || {};
-  let h = `<p class="one">${esc(m.one_line)} <span class="dim">Reviewed ${esc(day(m.last_reviewed))}.${m.confirmed_by_maker ? ' Confirmed by the maker ' + esc(day(m.confirmed_by_maker.date)) + '.' : ' Not yet confirmed by the maker.'}</span></p><div class="sheet">`;
+  const im = m.image && m.image.file ? m.image : null;
+  let h = `<div class="top">${im ? `<figure class="shot"><img src="${esc(im.file)}" alt="${esc(m.name)}" loading="lazy"><figcaption>image: <a href="${esc(im.page)}" target="_blank" rel="noopener">${esc(im.credit)}</a>, cut out, read ${esc(day(im.as_of))}</figcaption></figure>` : ''}<p class="one">${esc(m.one_line)} <span class="dim">Reviewed ${esc(day(m.last_reviewed))}.${m.confirmed_by_maker ? ' Confirmed by the maker ' + esc(day(m.confirmed_by_maker.date)) + '.' : ' Not yet confirmed by the maker.'}${im ? '' : ' No maker image of the whole robot found.'}</span></p></div><div class="sheet">`;
   for (const [name, fields] of SECTIONS) {
     h += `<div class="sec"><h3>${name}</h3>` + fields.map(([p, l]) => line(l, get(m, p), p)).join('');
     if (name === 'actuators') {
@@ -260,6 +275,7 @@ function sheet(m) {
     if (name === 'commercial') h += (get(m, 'commercial.customers') || []).map(x => sub('customer: ' + esc(x.name), x, '')).join('');
     h += '</div>';
   }
+  if ((m.measured || []).length) h += `<div class="sec"><h3>measured, not claimed</h3>` + m.measured.map(r => sub(esc(r.what) + ': ' + esc(num(r.value)) + (r.unit ? ' ' + esc(r.unit) : ''), r, esc(r.event) + ' · ' + esc({lab: 'independent lab', competition: 'competition', maker: "maker's own run"}[r.kind] || r.kind))).join('') + '</div>';
   h += `<div class="sec"><h3>parts it depends on</h3>` + ((m.parts || []).map(p => {
     const part = D.parts[p.part] || {name: p.part, label: ''};
     return sub(`<a href="parts.html#${esc(p.part)}">${esc(part.name.toLowerCase())}</a> <span class="dim">· ${esc(part.label.toLowerCase())}</span>`, p,
@@ -286,11 +302,11 @@ function figure(hm, form) {
   return `<svg width="${Wd.toFixed(1)}" height="${H.toFixed(1)}" viewBox="-.21 -.005 .42 1.01" aria-hidden="true"><rect x="-.045" y="0" width=".09" height=".115" rx=".032"/><path d="M0 .115V.15"/><path d="M-.12 .17H.12L.085 .47H-.085Z"/>${arms}${legs}</svg>`;
 }
 function drawLineup(rows) {
-  let h = [1, 1.5, 2].map(mt => `<div class="axis" style="bottom:${44 + mt * PX}px"><span>${mt.toFixed(1)} m</span></div>`).join('') + `<div class="axis" style="bottom:44px"></div><div class="row">`;
+  let h = [1, 1.5, 2].map(mt => `<div class="axis" style="bottom:${60 + mt * PX}px"><span>${mt.toFixed(1)} m</span></div>`).join('') + `<div class="axis" style="bottom:60px"></div><div class="row">`;
   for (const m of rows) {
     const f = get(m, 'body.height_cm'), known = pub(f) && typeof first(f).value === 'number';
     const hm = known ? first(f).value / 100 : 1.7;
-    h += `<button class="fig${known ? '' : ' unknown'}${open === m.id ? ' on' : ''}" data-id="${esc(m.id)}" title="${known ? '' : 'Height not published. Drawn at 1.70 m.'}">${figure(hm, m.form)}<span class="cap">${esc(m.name)}<br>${known ? (hm).toFixed(2) + ' m' : 'height —'}</span></button>`;
+    h += `<button class="fig${known ? '' : ' unknown'}${open === m.id ? ' on' : ''}" data-id="${esc(m.id)}" title="${known ? '' : 'Height not published. Drawn at 1.70 m.'}">${known && m.image && m.image.file && m.image.full_body ? `<img src="${esc(m.image.file)}" height="${(hm * PX).toFixed(0)}" alt="" loading="lazy">` : figure(hm, m.form)}<span class="cap"><b>${esc(m.name)}</b><br>${esc((D.companies[m.company] || {}).short || (D.companies[m.company] || {}).name || '')}<br>${known ? (hm).toFixed(2) + ' m' : 'height —'}</span></button>`;
   }
   $('#lineup').innerHTML = h + '</div>';
 }
@@ -307,7 +323,7 @@ function rows() {
 function draw() {
   const rs = rows();
   drawLineup(rs);
-  $('#bar').innerHTML = ['all', 'west', 'china'].map(r => `<button data-r="${r}" class="${region === r ? 'on' : ''}">${r}</button>`).join('')
+  $('#bar').innerHTML = ['all', 'west', 'china'].concat(Object.values(D.companies).some(c => c.region === 'other') ? ['other'] : []).map(r => `<button data-r="${r}" class="${region === r ? 'on' : ''}">${r}</button>`).join('')
     + `<span class="sp"></span><span>click a column to sort · click a row for the full sheet</span>`;
   let h = '<thead><tr>' + COLS.map(c => { const k = c.k || c.p; return `<th data-k="${k}" class="${c.t ? 't' : ''}">${c.label}<span class="ar">${sortKey === k ? (sortDir > 0 ? '↑' : '↓') : ''}</span></th>`; }).join('') + '</tr></thead><tbody>';
   for (const m of rs) {
@@ -352,9 +368,17 @@ function drawMap() {
     const hit = cl.find(g => Math.hypot(g.x - q.p[0], g.y - q.p[1]) * k < 18);
     if (hit) hit.cs.push(q.c); else cl.push({x: q.p[0], y: q.p[1], cs: [q.c]});
   }
+  // a label is drawn only if it does not run into one already placed; bigger clusters go first
+  const placed = [], shown = new Set();
+  cl.map((g, i) => i).sort((a, b) => cl[b].cs.length - cl[a].cs.length).forEach(i => {
+    const g = cl[i], text = g.cs.length > 2 ? g.cs.length + ' makers' : g.cs.map(c => c.name).join(', ');
+    const b = [g.x * k - 8, g.y * k - 7, g.x * k + 14 + text.length * 7.3, g.y * k + 7];
+    if (placed.every(o => b[0] > o[2] || b[2] < o[0] || b[1] > o[3] || b[3] < o[1])) { placed.push(b); shown.add(i); }
+    else placed.push([g.x * k - 10, g.y * k - 9, g.x * k + 10, g.y * k + 9]);
+  });
   $('#dots').innerHTML = cl.map((g, i) => {
     const label = g.cs.length > 2 ? g.cs.length + ' makers' : g.cs.map(c => c.name).join(', ');
-    return `<g data-i="${i}"><circle class="halo" cx="${g.x}" cy="${g.y}" r="${(picked === i ? 11 : 0) / k}"/><circle class="dot" cx="${g.x}" cy="${g.y}" r="${(3 + Math.min(g.cs.length, 6)) / k}"/><text x="${g.x + 11 / k}" y="${g.y + 4 / k}" style="font-size:${12 / k}px">${esc(label)}</text></g>`;
+    return `<g data-i="${i}"><title>${esc(g.cs.map(c => c.name).join(', '))}</title><circle class="halo" cx="${g.x}" cy="${g.y}" r="${(picked === i ? 11 : 0) / k}"/><circle class="dot" cx="${g.x}" cy="${g.y}" r="${(3 + Math.min(g.cs.length, 6)) / k}"/>${shown.has(i) || picked === i ? `<text x="${g.x + 11 / k}" y="${g.y + 4 / k}" style="font-size:${12 / k}px">${esc(label)}</text>` : ''}</g>`;
   }).join('');
   $('#places').innerHTML = cl.map((g, i) => g.cs.map(c => `<div class="${picked === i ? 'on' : ''}">${esc(c.name)} <span class="dim">· ${esc(c.hq.city)}, ${esc(c.hq.country || c.country)} · ${D.models.filter(m => m.company === c.id).map(m => `<a href="#${esc(m.id)}" data-open="${esc(m.id)}">${esc(m.name)}</a>`).join(', ')}</span></div>`).join('')).join('');
   $('#dots').querySelectorAll('g').forEach(g => g.onclick = () => { picked = picked === +g.dataset.i ? null : +g.dataset.i; drawMap(); });
@@ -413,6 +437,7 @@ fetch('data/directory.json').then(r => r.json()).then(d => {
     figs += m._pub + (get(m, 'actuators.groups') || []).length + (m.parts || []).length + (get(m, 'commercial.customers') || []).length;
   }
   const nc = Object.keys(D.companies).length;
+  $('#watch').innerHTML = (D.watchlist || []).length ? `<h3>checked, not listed</h3>` + D.watchlist.map(w => `<p><b>${esc(w.name.startsWith(w.maker) ? w.name : w.maker + ' ' + w.name)}</b>, ${esc(w.country)}. ${esc(w.why)} <span class="dim">Checked ${esc(day(w.checked))}${w.url ? `, <a href="${esc(w.url)}" target="_blank" rel="noopener">source</a>` : ''}.</span></p>`).join('') : '';
   $('#stats').innerHTML = `${D.models.length} models from ${nc} makers. ${figs} figures, each with a date and a source. Makers publish <mark>${pubd} of ${total}</mark> fields; the rest is marked, not guessed.`;
   $('#grades').innerHTML = Object.entries(D.grades).map(([k, v]) => `<span class="g">${k}</span> ${esc(v.charAt(0).toLowerCase() + v.slice(1))}`).join(' · ');
   $('#corner').textContent = `updated ${day(D.built).toLowerCase()} · sample`;

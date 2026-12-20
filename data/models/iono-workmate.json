@@ -1,0 +1,286 @@
+{
+ "id": "iono-workmate",
+ "company": "iono",
+ "name": "WORKMATE",
+ "generation": "First model (shown 2026-05)",
+ "predecessor": null,
+ "form": "other",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "An Austrian industrial humanoid that walks and drives (hybrid locomotion) with a drone in its head, shown publicly in May 2026 and sold only as pilot projects, with series production planned for 2028.",
+ "status": {
+  "value": "pilot",
+  "as_of": "2026-06-24",
+  "source": "Industriemagazin, IONO Robotics article",
+  "url": "https://industriemagazin.at/maschinenbau/iono-robotics-roboter-hoffnung-linz-industrie/",
+  "grade": "trade",
+  "note": "Article: IONO sells pilot projects, not series products; first on-site pilot customer due to start in June (2026 per article date)."
+ },
+ "announced": {
+  "value": "2026-05-27",
+  "as_of": "2026-05-27",
+  "source": "IONO, press release on WORKMATE first public presentation",
+  "url": "https://www.iono.tech/press/austrian-humanoid-robot-%E2%80%9Cworkmate%E2%80%9D-presented-publicly-for-the-first-time",
+  "grade": "spec",
+  "note": "Press release dated 2026-05-27; launch event at Tabakfabrik Linz the day before."
+ },
+ "first_delivery": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.iono.tech",
+   "note": "No delivery to a customer reported by the maker."
+  },
+  {
+   "value": "2026-06",
+   "as_of": "2026-06-24",
+   "source": "Industriemagazin, IONO Robotics article",
+   "url": "https://industriemagazin.at/maschinenbau/iono-robotics-roboter-hoffnung-linz-industrie/",
+   "grade": "trade",
+   "note": "Planned start of first on-site pilot, not a confirmed delivery; year inferred from article date 2026-06-18."
+  }
+ ],
+ "tasks": {
+  "value": [
+   "manufacturing",
+   "logistics",
+   "retail"
+  ],
+  "as_of": "2026-05-27",
+  "source": "IONO, press release on WORKMATE first public presentation",
+  "url": "https://www.iono.tech/press/austrian-humanoid-robot-%E2%80%9Cworkmate%E2%80%9D-presented-publicly-for-the-first-time",
+  "grade": "spec",
+  "note": "Maker: repetitive, physically demanding, simple tasks in industry, logistics, retail and service; first uses pick-and-place."
+ },
+ "body": {
+  "height_cm": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.iono.tech",
+    "note": "Height not given on the WORKMATE page or in the press release."
+   },
+   {
+    "value": 177,
+    "unit": "cm",
+    "as_of": "2026-01-23",
+    "source": "Industriemagazin, article on IONO V1",
+    "url": "https://industriemagazin.at/maschinen/humanoide-roboter-oesterreich-industrieeinsatz/",
+    "grade": "trade",
+    "note": "Interview calls the robot IONO V1; unclear if it is the WORKMATE shown in May 2026. Maker-side figure not found; interview states 177 cm."
+   }
+  ],
+  "weight_kg": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.iono.tech",
+    "note": "Weight not given on the WORKMATE page or in the press release."
+   },
+   {
+    "value": 70,
+    "unit": "kg",
+    "as_of": "2026-01-23",
+    "source": "Industriemagazin, article on IONO V1",
+    "url": "https://industriemagazin.at/maschinen/humanoide-roboter-oesterreich-industrieeinsatz/",
+    "grade": "trade",
+    "note": "Interview calls the robot IONO V1; unclear if it is the WORKMATE shown in May 2026. Interview says about 70 kg."
+   }
+  ],
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.iono.tech",
+   "note": "Degrees of freedom not published."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.iono.tech",
+   "note": "Not published."
+  },
+  "payload_kg": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.iono.tech",
+    "note": "Payload not given on the WORKMATE page or in the press release."
+   },
+   {
+    "value": 30,
+    "unit": "kg",
+    "as_of": "2026-01-23",
+    "source": "Industriemagazin, article on IONO V1",
+    "url": "https://industriemagazin.at/maschinen/humanoide-roboter-oesterreich-industrieeinsatz/",
+    "grade": "trade",
+    "note": "Interview calls the robot IONO V1; unclear if it is the WORKMATE shown in May 2026. Interview states 30 kg payload."
+   }
+  ],
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.iono.tech",
+   "note": "Speed not published."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.iono.tech",
+   "note": "Actuator type and source not published; Industriemagazin says hardware comes from several international suppliers."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.iono.tech",
+   "note": "Not published."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.iono.tech",
+   "note": "Hands not described on the WORKMATE page or in the press release."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.iono.tech",
+   "note": "Hands not described on the WORKMATE page or in the press release."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.iono.tech",
+   "note": "Hands not described on the WORKMATE page or in the press release."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.iono.tech",
+   "note": "Hands not described on the WORKMATE page or in the press release."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.iono.tech",
+   "note": "Camera count and model not published."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.iono.tech",
+   "note": "Not published."
+  },
+  "force_torque": {
+   "value": "IonoSkin sensor suit measuring temperature, movement and speed",
+   "as_of": "2026-06-24",
+   "source": "Industriemagazin, IONO Robotics article",
+   "url": "https://industriemagazin.at/maschinenbau/iono-robotics-roboter-hoffnung-linz-industrie/",
+   "grade": "trade",
+   "note": "Not a force-torque sensor; press release does not say IonoSkin is part of WORKMATE. Page lists 20+ sensors."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.iono.tech",
+   "note": "Compute hardware not published."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.iono.tech",
+   "note": "Not published."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "IONOSPHERE: closed system of robot AI, control systems, server and software infrastructure",
+   "as_of": "2026-05-27",
+   "source": "IONO, press release on WORKMATE first public presentation",
+   "url": "https://www.iono.tech/press/austrian-humanoid-robot-%E2%80%9Cworkmate%E2%80%9D-presented-publicly-for-the-first-time",
+   "grade": "spec",
+   "note": "No model name for the control policy; Industriemagazin mentions a skill store for loading skills."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-06-24",
+   "source": "Industriemagazin, IONO Robotics article",
+   "url": "https://industriemagazin.at/maschinenbau/iono-robotics-roboter-hoffnung-linz-industrie/",
+   "grade": "trade",
+   "note": "Article: hardware, on-robot AI, software and platform are to be developed or controlled in-house."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.iono.tech",
+   "note": "Not published."
+  },
+  "runtime_h": {
+   "value": "24/7 continuous operation (maker claim, no hours given)",
+   "as_of": "2026-12-21",
+   "source": "IONO, WORKMATE page",
+   "url": "https://www.iono.tech",
+   "grade": "spec",
+   "note": "Read on 2026-12-21 from the page spec list; no runtime in hours, so no numeric value."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.iono.tech",
+   "note": "Charging method not published."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.iono.tech",
+   "note": "No price published; pilot projects only."
+  },
+  "availability": {
+   "value": "Pilot projects only, with industrial partners in Austria, Germany and Italy; no series product sold",
+   "as_of": "2026-06-24",
+   "source": "Industriemagazin, IONO Robotics article",
+   "url": "https://industriemagazin.at/maschinenbau/iono-robotics-roboter-hoffnung-linz-industrie/",
+   "grade": "trade",
+   "note": "Pilots last two weeks to two months; series production planned for 2028. Maker page says delivery 2026."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.iono.tech",
+   "note": "No unit count published; no customer deployment confirmed by the maker."
+  },
+  "customers": [
+   {
+    "name": "Unnamed pilot customers (Austria, Germany, Italy)",
+    "note": "Sectors named: meat processing, pharma, metalworking, beverages; no company named; no Upper Austrian partner named.",
+    "as_of": "2026-06-24",
+    "source": "Industriemagazin, IONO Robotics article",
+    "url": "https://industriemagazin.at/maschinenbau/iono-robotics-roboter-hoffnung-linz-industrie/",
+    "grade": "trade"
+   }
+  ],
+  "manufacturer": {
+   "value": "Not stated; development in Linz, hardware from several international suppliers",
+   "as_of": "2026-01-23",
+   "source": "Industriemagazin, article on IONO V1",
+   "url": "https://industriemagazin.at/maschinen/humanoide-roboter-oesterreich-industrieeinsatz/",
+   "grade": "trade",
+   "note": "Long-term aim is production in Austria; planned Linz centre (about 2,000 m2) is for development and testing."
+  }
+ },
+ "parts": [],
+ "image": null,
+ "measured": []
+}

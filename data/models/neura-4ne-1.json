@@ -1,0 +1,328 @@
+{
+ "id": "neura-4ne-1",
+ "company": "neura",
+ "name": "4NE1",
+ "generation": "Gen 4",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 1.8 m full-size humanoid shown in its fourth generation on 22 October 2026, running in NEURA's gyms and being prepared for series production; Gen 3 and 3.5 came before it.",
+ "status": {
+  "value": "pilot",
+  "as_of": "2026-12-21",
+  "source": "NEURA, 4NE1 product page",
+  "url": "https://neura-robotics.com/products/4ne1/",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Page says Gen 4 is running in the NEURA Gyms and being prepared for series production."
+ },
+ "announced": {
+  "value": "2026-10-22",
+  "as_of": "2026-10-26",
+  "source": "i-scoop",
+  "url": "https://www.i-scoop.eu/neura-4ne1-gen-4/",
+  "grade": "trade",
+  "note": "Gen 4 unveiling at the TUM RoboGym opening. Earlier generations were shown before; not dated here."
+ },
+ "first_delivery": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/products/4ne1/",
+   "note": "No Gen 4 delivery date. Reservation page says Gen 3.5 expected end of 2026 (read 2026-12-21)."
+  },
+  {
+   "value": "2026-06",
+   "as_of": "2026-01",
+   "source": "Robohorizon",
+   "url": "https://robohorizon.com/en-us/news/2026/01/neura-robotics-opens-preorders-for-98k-porsche-designed-humanoid",
+   "grade": "trade",
+   "note": "CEO said first Gen 3.5 units could ship as early as June 2026. A plan, not a delivery."
+  }
+ ],
+ "tasks": {
+  "value": [
+   "manufacturing",
+   "logistics"
+  ],
+  "as_of": "2026-12-21",
+  "source": "NEURA, 4NE1 product page",
+  "url": "https://neura-robotics.com/products/4ne1/",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Reservation page (Gen 3.5) says multi-modal interaction, manipulation and transportation tasks; tags are my reading."
+ },
+ "body": {
+  "height_cm": {
+   "value": 180,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "NEURA, 4NE1 product page",
+   "url": "https://neura-robotics.com/products/4ne1/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 180 cm."
+  },
+  "weight_kg": [
+   {
+    "value": 80,
+    "unit": "kg",
+    "as_of": "2026-12-21",
+    "source": "NEURA, 4NE1 product page",
+    "url": "https://neura-robotics.com/products/4ne1/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Maker states 80 kg and about 20% lighter than the generation before."
+   },
+   {
+    "value": 64,
+    "unit": "kg",
+    "as_of": "2026-10-26",
+    "source": "Heise",
+    "url": "https://www.heise.de/en/news/Neura-Robotics-unveils-lighter-humanoid-robot-for-mass-production-11500236.html",
+    "grade": "trade",
+    "note": "Heise says it now weighs just about 64 kg. Conflicts with the maker page."
+   }
+  ],
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/products/4ne1/",
+   "note": "Not on the product page."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/products/4ne1/",
+   "note": "Not on the product page."
+  },
+  "payload_kg": {
+   "value": 10,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "NEURA, 4NE1 product page",
+   "url": "https://neura-robotics.com/products/4ne1/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. From: maker states 10-20 kg; per arm or both not stated."
+  },
+  "speed_m_s": {
+   "value": 1.39,
+   "unit": "m/s",
+   "as_of": "2026-12-21",
+   "source": "NEURA, 4NE1 product page",
+   "url": "https://neura-robotics.com/products/4ne1/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 5 km/h; converted."
+  }
+ },
+ "actuators": {
+  "summary": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://neura-robotics.com/products/4ne1/",
+    "note": "Page names no actuator type, supplier or torque."
+   },
+   {
+    "value": "Schaeffler to develop and supply actuators (planetary gear, up to 250 Nm) for NEURA humanoids.",
+    "as_of": "2025-11-04",
+    "source": "Schaeffler and NEURA, partnership announcement (via Robotics & Automation News)",
+    "url": "https://roboticsandautomationnews.com/2025/11/04/schaeffler-and-neura-robotics-agree-future-oriented-technology-partnership/96211/",
+    "grade": "claim",
+    "note": "Nov 2025. Not tied to Gen 4 in any source I opened."
+   }
+  ],
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/products/4ne1/",
+   "note": "Not on the product page."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/products/4ne1/",
+   "note": "Page says advanced hands for more accurate grip; no DoF."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/products/4ne1/",
+   "note": "Not stated."
+  },
+  "tactile": {
+   "value": "Contact and force sensing; sensor skin",
+   "as_of": "2026-12-21",
+   "source": "NEURA, 4NE1 product page",
+   "url": "https://neura-robotics.com/products/4ne1/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page does not say these are in the hands."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/products/4ne1/",
+   "note": "Not stated."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "3D vision, 360-degree perception (no camera model named)",
+   "as_of": "2026-12-21",
+   "source": "NEURA, 4NE1 product page",
+   "url": "https://neura-robotics.com/products/4ne1/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. "
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/products/4ne1/",
+   "note": "Not listed."
+  },
+  "force_torque": {
+   "value": "Contact and force sensing; sensor skin",
+   "as_of": "2026-12-21",
+   "source": "NEURA, 4NE1 product page",
+   "url": "https://neura-robotics.com/products/4ne1/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. No sensor model named."
+  }
+ },
+ "compute": {
+  "chip": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://neura-robotics.com/products/4ne1/",
+    "note": "Not on the product page."
+   },
+   {
+    "value": "Qualcomm Dragonwing Robotics processors at joint level",
+    "as_of": "2026-10-27",
+    "source": "Tech Times",
+    "url": "https://www.techtimes.com/articles/329515/20261027/neura-robotics-launches-gen-4-humanoid-each-arm-makes-its-own-millisecond-decisions.htm",
+    "grade": "trade",
+    "note": "Tech Times quote; i-scoop says NEURA has not confirmed the chips."
+   },
+   {
+    "value": "Nvidia Thor T5000 (Gen 3.5)",
+    "as_of": "2026-01",
+    "source": "Robohorizon",
+    "url": "https://robohorizon.com/en-us/news/2026/01/neura-robotics-opens-preorders-for-98k-porsche-designed-humanoid",
+    "grade": "trade",
+    "note": "Gen 3.5, not Gen 4; with water cooling."
+   }
+  ],
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/products/4ne1/",
+   "note": "Not on the product page."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Neuron AI (perception-language-action model, runs locally)",
+   "as_of": "2026-12-21",
+   "source": "NEURA, 4NE1 product page",
+   "url": "https://neura-robotics.com/products/4ne1/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page lists language model, vision and reinforcement learning."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-12-21",
+   "source": "NEURA, 4NE1 product page",
+   "url": "https://neura-robotics.com/products/4ne1/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page presents Neuron AI as NEURA's own foundation model."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/product/4ne1-reservation/",
+   "note": "Reservation page says high-capacity battery included, no number."
+  },
+  "runtime_h": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/products/4ne1/",
+   "note": "Not on the product page."
+  },
+  "charge": {
+   "value": "Dedicated charging station included",
+   "as_of": "2026-12-21",
+   "source": "NEURA, 4NE1 reservation page",
+   "url": "https://neura-robotics.com/product/4ne1-reservation/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page is for Gen 3.5."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://neura-robotics.com/products/4ne1/",
+    "note": "No Gen 4 price. Reservation page lists an estimated price in EUR for Gen 3.5."
+   },
+   {
+    "value": 98000,
+    "unit": "EUR",
+    "as_of": "2026-12-21",
+    "source": "NEURA, 4NE1 reservation page",
+    "url": "https://neura-robotics.com/product/4ne1-reservation/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Estimated, EUR, excl. taxes and shipping, Gen 3.5, EUR 100 refundable deposit."
+   }
+  ],
+  "availability": {
+   "value": "Reservations open on NEURA's site for Gen 3.5; Gen 4 shown in NEURA Gyms",
+   "as_of": "2026-12-21",
+   "source": "NEURA, 4NE1 reservation page",
+   "url": "https://neura-robotics.com/product/4ne1-reservation/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page expects Gen 3.5 to be available end of 2026."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/products/4ne1/",
+   "note": "No unit count found."
+  },
+  "customers": [
+   {
+    "name": "Schaeffler",
+    "note": "Plans a mid-four-digit number of NEURA humanoids in its plants by 2035; not tied to Gen 4.",
+    "as_of": "2025-11-04",
+    "source": "Schaeffler and NEURA, via Robotics & Automation News",
+    "url": "https://roboticsandautomationnews.com/2025/11/04/schaeffler-and-neura-robotics-agree-future-oriented-technology-partnership/96211/",
+    "grade": "claim"
+   }
+  ],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/products/4ne1/",
+   "note": "Where it is built is not stated."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "Qualcomm",
+   "relation": "reported",
+   "qty_per_robot": null,
+   "as_of": "2026-10-27",
+   "source": "Tech Times",
+   "url": "https://www.techtimes.com/articles/329515/20261027/neura-robotics-launches-gen-4-humanoid-each-arm-makes-its-own-millisecond-decisions.htm",
+   "grade": "trade",
+   "note": "Dragonwing processors at joint level; i-scoop says NEURA has not confirmed."
+  }
+ ],
+ "image": null,
+ "measured": []
+}

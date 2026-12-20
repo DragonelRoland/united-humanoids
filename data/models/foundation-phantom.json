@@ -1,0 +1,293 @@
+{
+ "id": "foundation-phantom",
+ "company": "foundation",
+ "name": "Phantom MKII",
+ "generation": "MKII (second generation, launched November 2026)",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 6 ft, 195 lb bipedal humanoid for heavy industry and defence, launched in November 2026 with production planned from 2027; the earlier Phantom MK-1 went to Ukraine for evaluation.",
+ "status": {
+  "value": "prototype",
+  "as_of": "2026-12-19",
+  "source": "Foundation, Phantom MKII page",
+  "url": "https://foundation.bot/phantom",
+  "grade": "spec",
+  "note": "Page says 'Scaling 2027'; no MKII delivery or customer is reported, so status is a judgement, not a stated fact."
+ },
+ "announced": {
+  "value": "2026-11",
+  "as_of": "2026-12-07",
+  "source": "Foundation press release on PR Newswire, via Webull",
+  "url": "https://www.webull.com/news/16053663266833408",
+  "grade": "claim",
+  "note": "Release says 'Phantom MK2 launched in November'; day not found."
+ },
+ "first_delivery": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://foundation.bot/phantom",
+   "note": "No MKII delivery is stated on the Phantom, press or manifesto pages."
+  },
+  {
+   "value": "2027-Q1",
+   "as_of": "2026-11-20",
+   "source": "Interesting Engineering",
+   "url": "https://interestingengineering.com/ai-robotics/us-foundation-phantom-mkii-humanoid-robot",
+   "grade": "trade",
+   "note": "Planned, not a delivery: early production in the San Francisco Bay Area from early 2027."
+  }
+ ],
+ "tasks": {
+  "value": [
+   "manufacturing",
+   "logistics",
+   "hazardous"
+  ],
+  "as_of": "2026-12-19",
+  "source": "Foundation, Phantom MKII page (read on 2026-12-21)",
+  "url": "https://foundation.bot/phantom",
+  "grade": "spec",
+  "note": "Maker wording: built for heavy industry and defence, in mines, ports, construction sites and frontlines."
+ },
+ "body": {
+  "height_cm": {
+   "value": 182.9,
+   "unit": "cm",
+   "as_of": "2026-12-19",
+   "source": "Foundation, Phantom MKII page (read on 2026-12-21)",
+   "url": "https://foundation.bot/phantom",
+   "grade": "spec",
+   "note": "Maker states 6.0 ft; converted."
+  },
+  "weight_kg": {
+   "value": 88.5,
+   "unit": "kg",
+   "as_of": "2026-12-19",
+   "source": "Foundation, Phantom MKII page (read on 2026-12-21)",
+   "url": "https://foundation.bot/phantom",
+   "grade": "spec",
+   "note": "Maker states 195 lbs; converted."
+  },
+  "dof_total": {
+   "value": 29,
+   "as_of": "2026-12-19",
+   "source": "Foundation, Phantom MKII page (read on 2026-12-21)",
+   "url": "https://foundation.bot/phantom",
+   "grade": "spec",
+   "note": "Maker states 29 DoF; breakdown not given."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://foundation.bot/phantom",
+   "note": "Page gives 29 DoF in total and no split by joint group."
+  },
+  "payload_kg": {
+   "value": 90,
+   "as_of": "2026-12-19",
+   "source": "Foundation, Phantom MKII page (read on 2026-12-21)",
+   "url": "https://foundation.bot/phantom",
+   "grade": "spec",
+   "note": "Maker states 200 lb / 90 kg 'close carry payload'; Foundation release says sustained 200 lb."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://foundation.bot/phantom",
+   "note": "No walking speed on the Phantom page."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://foundation.bot/phantom",
+   "note": "Maker says only 'modular joints' that swap out; MK-1 used cycloidal actuators (TNW, Assembly), MKII type not stated."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://foundation.bot/phantom",
+   "note": "Number of actuators not given."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://foundation.bot/phantom",
+   "note": "Hands not described on the Phantom page."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://foundation.bot/phantom",
+   "note": "Hands not described on the Phantom page."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://foundation.bot/phantom",
+   "note": "No tactile sensing stated."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://foundation.bot/phantom",
+   "note": "Hand maker not stated."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://foundation.bot/phantom",
+   "note": "No camera details on the Phantom page."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://foundation.bot/phantom",
+   "note": "No lidar information on the Phantom page."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://foundation.bot/phantom",
+   "note": "No force-torque sensor information on the Phantom page."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://foundation.bot/phantom",
+   "note": "No compute chip named."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://foundation.bot/phantom",
+   "note": "Not given."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Cortex II",
+   "as_of": "2026-12-19",
+   "source": "Foundation, Phantom MKII page (read on 2026-12-21)",
+   "url": "https://foundation.bot/phantom",
+   "grade": "spec",
+   "note": "Page says Phantom MKII ships with Cortex II, which learns tasks from human demonstrations; the Cortex page says 'Coming soon'."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-12-19",
+   "source": "Foundation, Phantom MKII page (read on 2026-12-21)",
+   "url": "https://foundation.bot/phantom",
+   "grade": "spec",
+   "note": "Presented as Foundation's own product; no outside partner is named on the page."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "value": 3000,
+   "unit": "Wh",
+   "as_of": "2026-12-19",
+   "source": "Foundation, Phantom MKII page (read on 2026-12-21)",
+   "url": "https://foundation.bot/phantom",
+   "grade": "spec",
+   "note": "Maker states '3 kWh battery'; the page meta text says '3 kW', so the unit is inconsistent."
+  },
+  "runtime_h": {
+   "value": 4,
+   "unit": "h",
+   "as_of": "2026-12-19",
+   "source": "Foundation, Phantom MKII page (read on 2026-12-21)",
+   "url": "https://foundation.bot/phantom",
+   "grade": "spec",
+   "note": "From; maker states 4-6 hrs, 'power for a full working shift'."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://foundation.bot/phantom",
+   "note": "Charging time and method not given."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://foundation.bot/phantom",
+    "note": "No price published; page offers 'Schedule a call'."
+   },
+   {
+    "value": 150000,
+    "unit": "USD",
+    "as_of": "2026-04-26",
+    "source": "The Next Web",
+    "url": "https://thenextweb.com/news/foundation-humanoid-robot-soldiers-pentagon",
+    "grade": "trade",
+    "note": "Reported unit cost, before MKII launch; may refer to MK-1. Seen at The Next Web only."
+   },
+   {
+    "value": 100000,
+    "unit": "USD per year",
+    "as_of": "2026-03-16",
+    "source": "Interesting Engineering, citing Time",
+    "url": "https://interestingengineering.com/military/humanoid-soldier-robots-arrive-in-ukraine",
+    "grade": "trade",
+    "note": "Reported lease price per unit per year, for MK-1 era; company plans to lease, not sell."
+   }
+  ],
+  "availability": {
+   "value": "Not orderable online; 'Schedule a call'. Maker states 'Built for mass production. Scaling 2027.'",
+   "as_of": "2026-12-19",
+   "source": "Foundation, Phantom MKII page (read on 2026-12-21)",
+   "url": "https://foundation.bot/phantom",
+   "grade": "spec",
+   "note": "No order process or price on the page."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://foundation.bot/phantom",
+   "note": "No MKII delivery is stated; two MK-1 units went to Ukraine in February 2026 (see customers)."
+  },
+  "customers": [
+   {
+    "name": "Ukraine (evaluation, MK-1 not MKII)",
+    "note": "Company says two Phantom MK-1 were sent in February 2026 for reconnaissance and logistics testing; independent reports question the extent of use.",
+    "as_of": "2026-03-16",
+    "source": "Interesting Engineering, citing Time",
+    "url": "https://interestingengineering.com/military/humanoid-soldier-robots-arrive-in-ukraine",
+    "grade": "claim"
+   },
+   {
+    "name": "US Army, Navy and Air Force (research contracts)",
+    "note": "TNW reports $24 million in research contracts in total; not orders of MKII and not confirmed by a contract record.",
+    "as_of": "2026-04-26",
+    "source": "The Next Web",
+    "url": "https://thenextweb.com/news/foundation-humanoid-robot-soldiers-pentagon",
+    "grade": "trade"
+   }
+  ],
+  "manufacturer": {
+   "value": "Made in the USA; designed in California; no factory named. Early production planned in the San Francisco Bay Area from early 2027.",
+   "as_of": "2026-12-19",
+   "source": "Foundation, Phantom MKII page (read on 2026-12-21)",
+   "url": "https://foundation.bot/phantom",
+   "grade": "spec",
+   "note": "Factory location comes from Interesting Engineering (trade, 2026-11-20), not the maker."
+  }
+ },
+ "parts": [],
+ "image": null,
+ "measured": []
+}

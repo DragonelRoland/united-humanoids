@@ -1,0 +1,79 @@
+{
+ "id": "embodied-ai",
+ "name": "Embodied AI",
+ "aka": [
+  "Embodied AI SA"
+ ],
+ "region": "west",
+ "country": "Switzerland",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Lausanne",
+  "country": "Switzerland",
+  "lat": 46.5197,
+  "lon": 6.6323,
+  "as_of": "2026-11-06",
+  "source": "ingenieur.de, Schweizer Start-up will humanoide Roboter sicher machen",
+  "url": "https://www.ingenieur.de/schweizer-start-up-will-humanoide-roboter-sicher-machen-der-trick-sitzt-in-der-schulter-b1214473-27b7-4f19-921d-0bffd2ebb3e2/",
+  "grade": "trade"
+ },
+ "founded": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/careers",
+   "note": "No founding date on the maker's pages; footer reads 2025 copyright."
+  },
+  {
+   "value": 2026,
+   "unit": "year",
+   "as_of": "2026-11-06",
+   "source": "ingenieur.de, Schweizer Start-up will humanoide Roboter sicher machen",
+   "url": "https://www.ingenieur.de/schweizer-start-up-will-humanoide-roboter-sicher-machen-der-trick-sitzt-in-der-schulter-b1214473-27b7-4f19-921d-0bffd2ebb3e2/",
+   "grade": "trade",
+   "note": "Article says the company was founded 'this year'; legal name and registration not verified."
+  }
+ ],
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-11-06",
+  "source": "ingenieur.de, Schweizer Start-up will humanoide Roboter sicher machen",
+  "url": "https://www.ingenieur.de/schweizer-start-up-will-humanoide-roboter-sicher-machen-der-trick-sitzt-in-der-schulter-b1214473-27b7-4f19-921d-0bffd2ebb3e2/",
+  "grade": "trade",
+  "note": "Start-up with named venture backers Faber VC, Look AI Ventures and TechShop."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.embodiedai.ch/",
+  "note": "No amount on the maker's site; article names backers but gives no sum."
+ },
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.embodiedai.ch/careers",
+  "note": "Careers page lists five founders and about 20 further team members; no headcount stated."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "Maker plans a robotics hub in Rome alongside its Lausanne and Amsterdam teams.",
+   "as_of": "2026-12-21",
+   "source": "Embodied AI, careers page",
+   "url": "https://www.embodiedai.ch/careers",
+   "grade": "spec",
+   "note": "Read on 2026-12-21; from a job description, no date given."
+  }
+ ],
+ "links": {
+  "website": "https://www.embodiedai.ch",
+  "careers": "https://www.embodiedai.ch/careers",
+  "press": "https://cdn.prod.website-files.com/696e4d2b681829764d29ce1c/6aed7eac45a2f3ef02919537_2026%20Press%20Release%20-%20Embodied%20AI%20AIR%20Launch_v2%20LOOK%20AI.pdf"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Swiss start-up based in Lausanne, Switzerland, in Europe."
+ }
+}

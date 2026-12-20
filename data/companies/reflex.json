@@ -1,0 +1,72 @@
+{
+ "id": "reflex",
+ "name": "Reflex Robotics",
+ "aka": [
+  "Reflex"
+ ],
+ "region": "west",
+ "country": "USA",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "New York",
+  "country": "USA",
+  "lat": 40.7128,
+  "lon": -74.006,
+  "as_of": "2024-03-13",
+  "source": "TechCrunch, Reflex Robotics wheeled humanoid",
+  "url": "https://techcrunch.com/2024/03/13/reflex-robotics-wheeled-humanoid-is-here-to-grab-you-a-snack/",
+  "grade": "trade"
+ },
+ "founded": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://reflexrobotics.com/",
+  "note": "Founding year not on the maker's site or in the TechCrunch article."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-12-21",
+  "source": "Reflex Robotics, home page",
+  "url": "https://reflexrobotics.com/",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Page lists backers and no listing."
+ },
+ "funding": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://reflexrobotics.com/",
+   "note": "No amount on the maker's site; page lists backers Khosla Ventures, Liquid 2 Ventures, Collab Fund, 8090 Industries, Tishman Speyer, SNR."
+  },
+  {
+   "value": 7000000,
+   "unit": "USD",
+   "as_of": "2024-03",
+   "source": "Search-result summary of CB Insights and The Robot Report",
+   "url": "https://techcrunch.com/2024/03/13/reflex-robotics-wheeled-humanoid-is-here-to-grab-you-a-snack/",
+   "grade": "trade",
+   "note": "Seed round of $7M led by Khosla Ventures; amount seen second-hand only, TechCrunch confirms Khosla-led seed. No 2025-2026 round found."
+  }
+ ],
+ "headcount": {
+  "value": 5,
+  "as_of": "2024-03-13",
+  "source": "TechCrunch, Reflex Robotics wheeled humanoid",
+  "url": "https://techcrunch.com/2024/03/13/reflex-robotics-wheeled-humanoid-is-here-to-grab-you-a-snack/",
+  "grade": "trade",
+  "note": "Five people at debut; a listing shows 13 in June 2026, seen second-hand only."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [],
+ "links": {
+  "website": "https://reflexrobotics.com",
+  "careers": "https://reflexrobotics.com/careers",
+  "press": null
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in New York, USA."
+ }
+}

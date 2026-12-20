@@ -1,0 +1,303 @@
+{
+ "id": "wandercraft-calvin",
+ "company": "wandercraft",
+ "name": "Calvin-40",
+ "generation": "Calvin-40 (first of the Calvin family)",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A headless, voice-operated industrial humanoid for heavy lifting, announced June 2025 and tested at Renault's Douai factory, with first series delivery planned for H1 2027.",
+ "status": {
+  "value": "pilot",
+  "as_of": "2026-06-26",
+  "source": "Renault Group, Calvin magazine article",
+  "url": "https://www.renaultgroup.com/en/magazine/technology/calvin-a-new-generation-robot-is-born/",
+  "grade": "trade",
+  "note": "Renault says Calvin is tested at Douai and about 10 robots are planned in place by end of 2026; series delivery is still planned."
+ },
+ "announced": {
+  "value": "2025-06-06",
+  "as_of": "2025-06-06",
+  "source": "Wandercraft, Introducing Calvin-40 / Renault partnership release",
+  "url": "https://wandercraft.eu/articles/renault-group-finalises-a-strategic-partnership-with-wandercraft",
+  "grade": "spec",
+  "note": "Release dated 2025-06-06; says Calvin-40 was developed in 40 days. Lead said April or June; June confirmed."
+ },
+ "first_delivery": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://wandercraft.eu/calvin",
+   "note": "No delivery of a series Calvin-40 to a customer is stated; Renault tests it at Douai."
+  },
+  {
+   "value": "2027-H1",
+   "as_of": "2026-12-21",
+   "source": "Wandercraft, Calvin-40 product page",
+   "url": "https://wandercraft.eu/calvin",
+   "grade": "spec",
+   "note": "Planned date, not a delivery: page says first series delivery expected in H1 2027; read on 2026-12-21."
+  }
+ ],
+ "tasks": {
+  "value": [
+   "automotive",
+   "manufacturing",
+   "logistics"
+  ],
+  "as_of": "2026-12-21",
+  "source": "Wandercraft, Calvin-40 product page",
+  "url": "https://wandercraft.eu/calvin",
+  "grade": "spec",
+  "note": "Page lists part handling, flow logistics, picking and kitting, production operations; Renault tests tire handling."
+ },
+ "body": {
+  "height_cm": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://wandercraft.eu/calvin",
+   "note": "Height not given on the Calvin-40 page or in Wandercraft's launch and customer releases."
+  },
+  "weight_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://wandercraft.eu/calvin",
+   "note": "Weight not given on the Calvin-40 page or in Wandercraft's releases."
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://wandercraft.eu/calvin",
+   "note": "Degrees of freedom not given on the Calvin-40 page."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://wandercraft.eu/calvin",
+   "note": "Joint layout not given on the Calvin-40 page."
+  },
+  "payload_kg": [
+   {
+    "value": 40,
+    "unit": "kg",
+    "as_of": "2026-06-26",
+    "source": "Renault Group, Calvin magazine article",
+    "url": "https://www.renaultgroup.com/en/magazine/technology/calvin-a-new-generation-robot-is-born/",
+    "grade": "trade",
+    "note": "Renault states a payload of 40 to 50 kg; value is the lower bound (from). Handles two tires, about 30 kg, at Douai."
+   },
+   {
+    "value": 40,
+    "unit": "kg",
+    "as_of": "2026-10-20",
+    "source": "Intelligent CIO, interview report",
+    "url": "https://www.intelligentcio.com/eu/2026/10/20/wandercraft-targets-global-humanoid-robotics-leadership-with-350-robots-planned-for-renault/",
+    "grade": "trade",
+    "note": "Lifts up to 40 kg now; a future version is expected to handle 50 kg. Press report of CEO statement."
+   }
+  ],
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://wandercraft.eu/calvin",
+   "note": "Walking speed not given on the Calvin-40 page."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "High-torque motors; Wandercraft says it designs hardware, electronics and embedded software in-house; actuator type not stated.",
+   "as_of": "2026-04-23",
+   "source": "Journal du Net, interview with CEO Matthieu Masselin",
+   "url": "https://www.journaldunet.com/intelligence-artificielle/1549839-renault-produira-les-robots-humanoides-de-wandercraft-a-echelle-industrielle/",
+   "grade": "claim",
+   "note": "Page itself says only high-torque motors; Renault said to be a motor maker useful for actuators."
+  },
+  "count": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://wandercraft.eu/calvin",
+    "note": "Actuator count not given."
+   },
+   {
+    "value": 20,
+    "as_of": "2026-04-23",
+    "source": "Journal du Net, interview with CEO Matthieu Masselin",
+    "url": "https://www.journaldunet.com/intelligence-artificielle/1549839-renault-produira-les-robots-humanoides-de-wandercraft-a-echelle-industrielle/",
+    "grade": "claim",
+    "note": "Illustrative: article cites 1,000 robots with 20 identical motors each; an example, not a spec."
+   }
+  ],
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://wandercraft.eu/calvin",
+   "note": "Hand degrees of freedom not given."
+  },
+  "type": {
+   "value": "gripper: large circular end effectors without fingers; motor location not stated",
+   "as_of": "2026-03-22",
+   "source": "Carscoops, report on Calvin-40",
+   "url": "https://www.carscoops.com/2026/03/meet-calvin-40-renaults-headless-heavy-lifting-robot",
+   "grade": "trade",
+   "note": "JDN says CEO and Renault judged a five-finger hand unnecessary; Renault plans more dexterous hands later."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://wandercraft.eu/calvin",
+   "note": "No tactile sensing stated."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://wandercraft.eu/calvin",
+   "note": "Hand maker not stated; CEO says hardware is designed in-house overall."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "RGBD camera; page also names a 3D sensor and vision stack",
+   "as_of": "2026-06-26",
+   "source": "Renault Group, Calvin magazine article",
+   "url": "https://www.renaultgroup.com/en/magazine/technology/calvin-a-new-generation-robot-is-born/",
+   "grade": "trade",
+   "note": "Wandercraft's builder post says the camera moved to between the shoulders; JDN says vision sensors sit at several places."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://wandercraft.eu/calvin",
+   "note": "No lidar stated."
+  },
+  "force_torque": {
+   "value": "Force sensors under the feet; inertial measurement units in each limb",
+   "as_of": "2026-06-26",
+   "source": "Renault Group, Calvin magazine article",
+   "url": "https://www.renaultgroup.com/en/magazine/technology/calvin-a-new-generation-robot-is-born/",
+   "grade": "trade",
+   "note": "No force-torque sensors in arms or hands stated."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://wandercraft.eu/calvin",
+   "note": "Onboard compute not named. NVIDIA fellowship gives resources, not a stated Calvin chip."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://wandercraft.eu/calvin",
+   "note": "Not given."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Full-body control algorithm that adapts to the load; built on Wandercraft's neural network trained on real-world movement data",
+   "as_of": "2026-12-21",
+   "source": "Wandercraft, Calvin-40 product page",
+   "url": "https://wandercraft.eu/calvin",
+   "grade": "spec",
+   "note": "Release of 2025-06-06 describes the neural network; no model name published."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-04-23",
+   "source": "Journal du Net, interview with CEO Matthieu Masselin",
+   "url": "https://www.journaldunet.com/intelligence-artificielle/1549839-renault-produira-les-robots-humanoides-de-wandercraft-a-echelle-industrielle/",
+   "grade": "claim",
+   "note": "CEO says onboard software is in-house but partnerships are considered; Wandercraft joined an NVIDIA/AWS fellowship (2025-09-25)."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://wandercraft.eu/calvin",
+   "note": "Not given."
+  },
+  "runtime_h": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://wandercraft.eu/calvin",
+   "note": "Not given."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://wandercraft.eu/calvin",
+   "note": "Not given."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://wandercraft.eu/calvin",
+   "note": "No price published; page offers a demo request."
+  },
+  "availability": {
+   "value": "Not publicly orderable; demo requests and customer proofs of concept; first series delivery planned H1 2027",
+   "as_of": "2026-12-21",
+   "source": "Wandercraft, Calvin-40 product page",
+   "url": "https://wandercraft.eu/calvin",
+   "grade": "spec",
+   "note": "Wandercraft says 12 customers signed by 2026-09-04."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://wandercraft.eu/calvin",
+   "note": "No count of delivered Calvin-40 units; Renault plans about 10 in place by end of 2026 and 350 by end of 2027."
+  },
+  "customers": [
+   {
+    "name": "Renault Group",
+    "note": "First commercial partner and customer; also minority shareholder; plans 350 robots in French and Spanish factories by end of 2027.",
+    "as_of": "2026-06-26",
+    "source": "Renault Group, Calvin magazine article",
+    "url": "https://www.renaultgroup.com/en/magazine/technology/calvin-a-new-generation-robot-is-born/",
+    "grade": "trade"
+   },
+   {
+    "name": "SAPA",
+    "note": "Italian Tier 1 automotive supplier; deployment partnership, robot count not stated.",
+    "as_of": "2025-11-12",
+    "source": "Wandercraft, SAPA partnership release",
+    "url": "https://wandercraft.eu/articles/wandercraft-and-sapa-announce-deployment-partnership-in-industrial-manufacturing-cementing-europes-emerging-championship-in-the-humanoids-race",
+    "grade": "spec"
+   },
+   {
+    "name": "12 unnamed customers",
+    "note": "Automotive, logistics, retail, healthcare and defense; none named.",
+    "as_of": "2026-09-04",
+    "source": "Wandercraft, 12 Calvin-40 customers release",
+    "url": "https://wandercraft.eu/articles/wandercraft-secures-12-calvin-40-customers-as-it-accelerates-commercial-dominance-in-industrial-humanoids",
+    "grade": "spec"
+   }
+  ],
+  "manufacturer": {
+   "value": "Own site: new Paris headquarters (4,300 m2, inaugurated 2026-10-05) with R&D and assembly; Renault to build at higher volume",
+   "as_of": "2026-10-20",
+   "source": "Intelligent CIO, interview report",
+   "url": "https://www.intelligentcio.com/eu/2026/10/20/wandercraft-targets-global-humanoid-robotics-leadership-with-350-robots-planned-for-renault/",
+   "grade": "trade",
+   "note": "Stated capacity one robot per hour; JDN (2026-04-23): Renault takes over manufacturing from a certain volume."
+  }
+ },
+ "parts": [],
+ "image": {
+  "url": "https://cdn.prod.website-files.com/6a5e1730e4dc3d8a81f2d73d/6a5e1a62e73bc247efda6671_calvin-05-front-no-end-effector-3434-ligthroom-1.png",
+  "page": "https://wandercraft.eu/calvin",
+  "credit": "Wandercraft",
+  "as_of": "2026-12-21",
+  "full_body": true
+ },
+ "measured": []
+}

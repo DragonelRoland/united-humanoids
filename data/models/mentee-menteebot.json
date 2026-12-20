@@ -1,0 +1,308 @@
+{
+ "id": "mentee-menteebot",
+ "company": "mentee",
+ "name": "MenteeBot V3",
+ "generation": "V3",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 1.75 m, 70 kg humanoid shown in V3 form since February 2025, still pre-commercial; customer pilots are planned for 2026 and series production for 2027 to 2028.",
+ "status": {
+  "value": "prototype",
+  "as_of": "2026-01-22",
+  "source": "Mobileye Q4 2025 earnings call (Motley Fool transcript)",
+  "url": "https://www.fool.com/earnings/call-transcripts/2026/01/22/mobileye-mbly-q4-2025-earnings-call-transcript/",
+  "grade": "claim",
+  "note": "Mobileye says Mentee is in customer proofs of concept and pilots; no units delivered found. Series production targeted 2028."
+ },
+ "announced": {
+  "value": "2025-02",
+  "as_of": "2025-02-12",
+  "source": "Globes",
+  "url": "https://en.globes.co.il/en/article-amnon-shashuas-mentee-mobotics-launches-new-robot-1001501983",
+  "grade": "trade",
+  "note": "Globes reports Shashua unveiled V3.0 via a clip and LinkedIn post. V1 and V2 dates not checked."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.menteebot.com/bot/",
+  "note": "No delivery date on maker pages. Mobileye release (2026-01-06) only expects first on-site proofs of concept with customers in 2026."
+ },
+ "tasks": {
+  "value": [
+   "logistics",
+   "manufacturing",
+   "household"
+  ],
+  "as_of": "2026-01-06",
+  "source": "Mobileye, acquisition release",
+  "url": "https://mobileye.com/news/mobileye-to-acquire-mentee-robotics-to-accelerate-physical-ai-leadership/",
+  "grade": "claim",
+  "note": "Release shows two MenteeBots moving boxes between racks; Globes: built for heavy manual work. Household goal seen second-hand only."
+ },
+ "body": {
+  "height_cm": {
+   "value": 175,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "MenteeBot, bot page",
+   "url": "https://www.menteebot.com/bot/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker lists 175cm."
+  },
+  "weight_kg": {
+   "value": 70,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "MenteeBot, bot page",
+   "url": "https://www.menteebot.com/bot/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker lists 70kg."
+  },
+  "dof_total": [
+   {
+    "value": 40,
+    "unit": "DoF",
+    "as_of": "2026-12-21",
+    "source": "MenteeBot, bot page",
+    "url": "https://www.menteebot.com/bot/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Maker lists DoF 40; breakdown not given."
+   },
+   {
+    "value": 31,
+    "unit": "DoF",
+    "as_of": "2025-11-26",
+    "source": "Ynet",
+    "url": "https://www.ynetnews.com/tech-and-digital/article/hkwyqhezbg",
+    "grade": "trade",
+    "note": "Ynet says four limbs with 31 joints; unclear whether hands or head are counted. Conflicts with the maker's 40."
+   }
+  ],
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.menteebot.com/bot/",
+   "note": "Maker gives 40 DoF with no breakdown by limb, waist or neck."
+  },
+  "payload_kg": {
+   "value": 25,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "MenteeBot, bot page",
+   "url": "https://www.menteebot.com/bot/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 'Can carry up to 25kg'; not stated per arm or both arms."
+  },
+  "speed_m_s": {
+   "value": 1.5,
+   "unit": "m/s",
+   "as_of": "2026-12-21",
+   "source": "MenteeBot, bot page",
+   "url": "https://www.menteebot.com/bot/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker lists 1.5m/s."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Rotary joints with self-made actuators, drivers and on-board sensors; Mentee says proprietary actuators and motor drivers are developed in-house.",
+   "as_of": "2026-12-21",
+   "source": "MenteeBot, bot page; Mobileye, acquisition release",
+   "url": "https://www.menteebot.com/bot/",
+   "grade": "spec",
+   "note": "Bot page: 'Self-made actuators fully integrated on-board sensors and drivers'. Rotary not stated; no torque given. Read on 2026-12-21."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.menteebot.com/bot/",
+   "note": "Maker gives 40 DoF but no actuator count. Ynet reports 31 joints (second source, not the maker)."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.menteebot.com/bot/",
+   "note": "Hand DoF not on bot page, Mobileye Mentee page or in Interesting Engineering (2025-02-17)."
+  },
+  "type": {
+   "value": "Fully backdrivable hands, motor-based tactile sensing; mechanism (tendon, linkage, direct drive) not stated",
+   "as_of": "2026-12-21",
+   "source": "Mobileye, Mentee product page",
+   "url": "https://www.mobileye.com/products/mentee/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Release (2026-01-06) lists 'robotic hands with motor-based tactile sensing' as in-house."
+  },
+  "tactile": {
+   "value": "Motor-based tactile sensing; native haptic feedback",
+   "as_of": "2026-01-06",
+   "source": "Mobileye, acquisition release",
+   "url": "https://mobileye.com/news/mobileye-to-acquire-mentee-robotics-to-accelerate-physical-ai-leadership/",
+   "grade": "spec",
+   "note": "Mobileye Mentee page (read 2026-12-21) says native haptic feedback. No sensor type or taxel count given."
+  },
+  "made": {
+   "value": "in-house",
+   "as_of": "2026-01-06",
+   "source": "Mobileye, acquisition release",
+   "url": "https://mobileye.com/news/mobileye-to-acquire-mentee-robotics-to-accelerate-physical-ai-leadership/",
+   "grade": "spec",
+   "note": "Release lists robotic hands among in-house hardware."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "360-degree vision with head-mounted sensors, a back camera and fisheye side cameras; five cameras per Ynet",
+   "as_of": "2025-02-17",
+   "source": "Interesting Engineering",
+   "url": "https://interestingengineering.com/innovation/israel-humanoid-robot-with-360-vision",
+   "grade": "trade",
+   "note": "Interesting Engineering gives no count. Ynet (2025-11-26, opened) says five cameras. Maker bot page gives no camera count."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.menteebot.com/bot/",
+   "note": "No lidar listed on the bot page, Mobileye Mentee page or in the V3 coverage opened."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.menteebot.com/bot/",
+   "note": "No force-torque sensors listed by the maker."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "Two Nvidia Jetson Orin AGX",
+   "as_of": "2025-11-26",
+   "source": "Ynet",
+   "url": "https://www.ynetnews.com/tech-and-digital/article/hkwyqhezbg",
+   "grade": "trade",
+   "note": "Interesting Engineering (2025-02-17) says dual Jetson Orin AGX. Maker bot page says only 'advanced, redundant, reliable, fail-safe compute'."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.menteebot.com/bot/",
+   "note": "Memory not published."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Hybrid stack: pre-trained perception and language models, RL control policies, LLM-powered robotic API; simulation-first training",
+   "as_of": "2025-11-26",
+   "source": "Calcalist (ctech)",
+   "url": "https://www.calcalistech.com/ctechnews/article/skctzanwzg",
+   "grade": "trade",
+   "note": "Interesting Engineering (2025-02-17) calls it a Foundation Model trained with RL in simulation and Sim2Real. No model name published."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-12-21",
+   "source": "Mobileye, Mentee product page",
+   "url": "https://www.mobileye.com/products/mentee/",
+   "grade": "spec",
+   "note": "Page says AI, software, electronics, actuators, control and hands are in-house. Read on 2026-12-21."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.menteebot.com/bot/",
+   "note": "Capacity not published. Globes (2025-02-12) describes a large, backpack-sized pack."
+  },
+  "runtime_h": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.menteebot.com/bot/",
+    "note": "Maker pages give no runtime."
+   },
+   {
+    "value": 3,
+    "unit": "h",
+    "as_of": "2025-02-17",
+    "source": "Interesting Engineering",
+    "url": "https://interestingengineering.com/innovation/israel-humanoid-robot-with-360-vision",
+    "grade": "trade",
+    "note": "Article says up to 3 hours before recharge, and 'more than three hours' elsewhere; a V3 launch claim."
+   }
+  ],
+  "charge": {
+   "value": "Hot-swappable battery, replaced while the robot keeps running",
+   "as_of": "2026-01-06",
+   "source": "Mobileye, acquisition release",
+   "url": "https://mobileye.com/news/mobileye-to-acquire-mentee-robotics-to-accelerate-physical-ai-leadership/",
+   "grade": "spec",
+   "note": "Release lists hot-swappable batteries as in-house hardware. Charge time not stated."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.menteebot.com/bot/",
+    "note": "No price published; the pages opened show no order path."
+   },
+   {
+    "value": 30000,
+    "unit": "USD",
+    "as_of": "2025-04-21",
+    "source": "Globes",
+    "url": "https://en.globes.co.il/en/article-1001508274",
+    "grade": "trade",
+    "note": "Estimate, not a price: about $30,000 per robot at 1,000 units, about $17,000 at 10,000 units. Ynet (2025-11-26) says leasing target under $10 an hour."
+   }
+  ],
+  "availability": {
+   "value": "Not orderable; pre-commercial, with on-site proofs of concept with customers planned for 2026",
+   "as_of": "2026-01-06",
+   "source": "Mobileye, acquisition release",
+   "url": "https://mobileye.com/news/mobileye-to-acquire-mentee-robotics-to-accelerate-physical-ai-leadership/",
+   "grade": "claim",
+   "note": "Release expects first autonomous on-site proofs of concept in 2026; series production and commercialization targeted 2028."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.menteebot.com/bot/",
+   "note": "No delivered units found. Shashua said on 2026-01-22 'high tens of units' in 2026 for proofs of concept and Mobileye experiments; a plan, not a count."
+  },
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.menteebot.com/bot/",
+   "note": "No factory named. Mobileye (2026-01-22) says a production partner in 2027, unnamed on the call (Aumovio seen second-hand only)."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "Nvidia",
+   "relation": "reported",
+   "qty_per_robot": 2,
+   "as_of": "2025-11-26",
+   "source": "Ynet",
+   "url": "https://www.ynetnews.com/tech-and-digital/article/hkwyqhezbg",
+   "grade": "trade",
+   "note": "Two Jetson Orin AGX; Interesting Engineering (2025-02-17) says the same. Nvidia named MenteeBot V3 in its CES 2025 keynote per the maker's news page."
+  }
+ ],
+ "image": {
+  "url": "https://www.menteebot.com/demo-videos/MenteeBot_v3.png",
+  "page": "https://www.menteebot.com/bot/",
+  "credit": "Mentee Robotics",
+  "as_of": "2026-12-21",
+  "full_body": true
+ },
+ "measured": []
+}

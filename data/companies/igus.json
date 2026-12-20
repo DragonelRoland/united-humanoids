@@ -1,0 +1,78 @@
+{
+ "id": "igus",
+ "name": "igus",
+ "aka": [
+  "igus GmbH",
+  "igus SE & Co. KG"
+ ],
+ "region": "west",
+ "country": "Germany",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Cologne",
+  "country": "Germany",
+  "lat": 50.9375,
+  "lon": 6.9603,
+  "as_of": "2026-12-21",
+  "source": "igus company page",
+  "url": "https://www.igus.eu/company",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 1964,
+  "as_of": "2026-12-21",
+  "source": "igus company page",
+  "url": "https://www.igus.eu/company",
+  "grade": "spec",
+  "note": "Founded 15 October 1964 by Margret and Guenter Blase in Cologne."
+ },
+ "ownership": {
+  "value": "private, 100% family owned",
+  "as_of": "2026-12-21",
+  "source": "igus company page",
+  "url": "https://www.igus.eu/company",
+  "grade": "spec",
+  "note": "Read on 2026-12-21."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.igus.eu/company",
+  "note": "Family-owned motion plastics maker; no funding rounds. Turnover 2025 stated as EUR 1.155 billion."
+ },
+ "headcount": {
+  "value": 5423,
+  "as_of": "2026-12-21",
+  "source": "igus company page",
+  "url": "https://www.igus.eu/company",
+  "grade": "spec",
+  "note": "Employees worldwide, '2026 facts and figures'; all igus, not the robotics unit."
+ },
+ "factories": [
+  {
+   "name": "igus factory Cologne Porz-Lind",
+   "city": "Cologne",
+   "lat": 50.883,
+   "lon": 7.06,
+   "capacity_per_year": null,
+   "status": "operating",
+   "as_of": "2026-12-21",
+   "source": "igus company page",
+   "url": "https://www.igus.eu/company",
+   "grade": "spec",
+   "note": "Named as 'Our factory in Cologne Porz-Lind'; whether Iggy Rob is built there is not stated."
+  }
+ ],
+ "shipments": [],
+ "plans": [],
+ "links": {
+  "website": "https://www.igus.eu",
+  "careers": "https://www.igus.eu",
+  "press": "https://press.igus.eu/cost-effective-automation-igus-presents-the-worlds-lightest-cobot/"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Maker is based in Cologne, Germany, in Europe."
+ }
+}

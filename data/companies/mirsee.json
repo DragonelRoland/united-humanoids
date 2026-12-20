@@ -1,0 +1,66 @@
+{
+ "id": "mirsee",
+ "name": "Mirsee Robotics",
+ "aka": [
+  "Mirsee"
+ ],
+ "region": "west",
+ "country": "Canada",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Cambridge",
+  "country": "Canada",
+  "lat": 43.3616,
+  "lon": -80.3144,
+  "as_of": "2026-12-21",
+  "source": "Mirsee Robotics, About page (485 Pinebush Road, Cambridge, Ontario)",
+  "url": "https://mirsee.com/about",
+  "grade": "spec"
+ },
+ "founded": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://mirsee.com/about",
+  "note": "Not stated on the About page."
+ },
+ "ownership": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://mirsee.com/about",
+  "note": "Not stated."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://mirsee.com/about",
+  "note": "Not stated."
+ },
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://mirsee.com/about",
+  "note": "Not stated; page names four leaders."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "Mirsee plans MH3 mass production in 2027 and thousands of units over the next three years.",
+   "as_of": "2026-07-03",
+   "source": "Interesting Engineering, Mirsee MH3 report",
+   "url": "https://interestingengineering.com/ai-robotics/canada-firms-humanoid-robot-hazardous",
+   "grade": "trade",
+   "note": "A plan pending testing, not an order."
+  }
+ ],
+ "links": {
+  "website": "https://mirsee.com",
+  "careers": "https://mirsee.com/careers",
+  "press": "https://mirsee.com"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in Cambridge, Ontario, Canada."
+ }
+}

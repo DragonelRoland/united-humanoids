@@ -1,0 +1,334 @@
+{
+ "id": "enchanted-tools-mirokai",
+ "company": "enchanted-tools",
+ "name": "Mirokaï",
+ "generation": "Mirokaï (Miroki and Miroka)",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A roughly 115 to 130 cm, 30 kg ball base humanoid with a face display; about 50 sold, but its maker Enchanted Tools entered judicial liquidation in December 2026.",
+ "status": {
+  "value": "pilot",
+  "as_of": "2026-12-02",
+  "source": "FrenchWeb on the liquidation",
+  "url": "https://frenchweb.fr/breaking-news/enchanted-tools-annonce-sa-liquidation-judiciaire-et-cherche-un-repreneur-pour-ses-robots-mirokai/2050fca1-422e-4bfe-8120-69d45681840c",
+  "grade": "trade",
+  "note": "Maker site says first commercial deployments are open, but CE certification is still in progress and the company is in liquidation seeking a buyer."
+ },
+ "announced": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://enchanted.tools/",
+  "note": "No unveiling date found on maker pages read; ICRA 2024 event page exists but was not read."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://enchanted.tools/",
+  "note": "Not on maker pages. A first delivery to the ISIR research institute in July 2024 was seen second-hand only in search results."
+ },
+ "tasks": {
+  "value": [
+   "healthcare",
+   "hospitality",
+   "retail"
+  ],
+  "as_of": "2026-12-21",
+  "source": "Enchanted Tools, home page",
+  "url": "https://enchanted.tools/",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Maker lists hospitals, clinics, nursing homes, supported living, retail, hotels, restaurants and airports."
+ },
+ "body": {
+  "height_cm": [
+   {
+    "value": 115,
+    "unit": "cm",
+    "as_of": "2025-03-28",
+    "source": "Electronic Design, Mirokaï video article",
+    "url": "https://www.electronicdesign.com/technologies/embedded/video/55278100/enchanted-tools-mirokai-cobot-is-designed-to-interact-with-people",
+    "grade": "trade",
+    "note": "Article says about 115 cm."
+   },
+   {
+    "value": 130,
+    "unit": "cm",
+    "as_of": "2024-09-30",
+    "source": "Mike Kalil blog on Mirokaï",
+    "url": "https://mikekalil.com/blog/mirokai-robot/",
+    "grade": "trade",
+    "note": "Blog says 1.3 m. Page also shows 2026-05-04 in header."
+   }
+  ],
+  "weight_kg": [
+   {
+    "value": 30,
+    "unit": "kg",
+    "as_of": "2025-03-28",
+    "source": "Electronic Design, Mirokaï video article",
+    "url": "https://www.electronicdesign.com/technologies/embedded/video/55278100/enchanted-tools-mirokai-cobot-is-designed-to-interact-with-people",
+    "grade": "trade",
+    "note": "Article says about 30 kg."
+   },
+   {
+    "value": 30,
+    "unit": "kg",
+    "as_of": "2024-09-30",
+    "source": "Mike Kalil blog on Mirokaï",
+    "url": "https://mikekalil.com/blog/mirokai-robot/",
+    "grade": "trade",
+    "note": "Blog says about 30 kg (66 lb). Page also shows 2026-05-04 in header."
+   }
+  ],
+  "dof_total": {
+   "value": 28,
+   "unit": "DoF",
+   "as_of": "2025-03-28",
+   "source": "Electronic Design, Mirokaï video article",
+   "url": "https://www.electronicdesign.com/technologies/embedded/video/55278100/enchanted-tools-mirokai-cobot-is-designed-to-interact-with-people",
+   "grade": "trade",
+   "note": "Article says 28 DoF; Mike Kalil blog says 28 'in the arms', so the two do not agree on what is counted."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://enchanted.tools/robot",
+   "note": "Maker robot page gives no DoF breakdown."
+  },
+  "payload_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://enchanted.tools/robot",
+   "note": "Maker robot page names AI-assisted grasping and carrying but gives no payload."
+  },
+  "speed_m_s": {
+   "value": 0.89,
+   "unit": "m/s",
+   "as_of": "2025-03-28",
+   "source": "Electronic Design, Mirokaï video article",
+   "url": "https://www.electronicdesign.com/technologies/embedded/video/55278100/enchanted-tools-mirokai-cobot-is-designed-to-interact-with-people",
+   "grade": "trade",
+   "note": "Article says maximum 3.2 km/h; converted."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://enchanted.tools/robot",
+   "note": "Actuator type and maker not stated; about page says Pollen Robotics supplies robot arm development."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://enchanted.tools/robot",
+   "note": "Not stated."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://enchanted.tools/robot",
+   "note": "Not stated by the maker; Fox News (2025-05-14) says opposable thumbs."
+  },
+  "type": {
+   "value": "Articulated hands with opposable thumbs; designed to grip handles on trays or boxes",
+   "as_of": "2025-03-28",
+   "source": "Electronic Design, Mirokaï video article",
+   "url": "https://www.electronicdesign.com/technologies/embedded/video/55278100/enchanted-tools-mirokai-cobot-is-designed-to-interact-with-people",
+   "grade": "trade",
+   "note": "Press description; motor placement not stated."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://enchanted.tools/robot",
+   "note": "Not stated."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://enchanted.tools/about",
+   "note": "About page names Pollen Robotics for robot arm development; hands not named."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "Two colour/infrared cameras, a dozen time-of-flight cameras, 3D camera above the faceplate",
+   "as_of": "2025-03-28",
+   "source": "Electronic Design, Mirokaï video article",
+   "url": "https://www.electronicdesign.com/technologies/embedded/video/55278100/enchanted-tools-mirokai-cobot-is-designed-to-interact-with-people",
+   "grade": "trade",
+   "note": "Mike Kalil blog lists two RGBD, two infrared, 12 time-of-flight cameras and four microphones; also six ultrasound sensors, three IMUs."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://enchanted.tools/robot",
+   "note": "No lidar named; press lists time-of-flight cameras and ultrasound sensors instead."
+  },
+  "force_torque": {
+   "value": "One six-axis torque sensor",
+   "as_of": "2025-03-28",
+   "source": "Electronic Design, Mirokaï video article",
+   "url": "https://www.electronicdesign.com/technologies/embedded/video/55278100/enchanted-tools-mirokai-cobot-is-designed-to-interact-with-people",
+   "grade": "trade",
+   "note": "Article does not say where it is mounted."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "Dual CPUs and GPUs",
+   "as_of": "2024-09-30",
+   "source": "Mike Kalil blog on Mirokaï",
+   "url": "https://mikekalil.com/blog/mirokai-robot/",
+   "grade": "trade",
+   "note": "No chip names given. Page also shows 2026-05-04 in header."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://enchanted.tools/robot",
+   "note": "Not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Multimodal conversational AI with scene understanding and AI-assisted grasping",
+   "as_of": "2026-12-21",
+   "source": "Enchanted Tools, robot page",
+   "url": "https://enchanted.tools/robot",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. No model name given."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://enchanted.tools/robot",
+   "note": "No AI partner named."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://enchanted.tools/robot",
+   "note": "Not stated."
+  },
+  "runtime_h": [
+   {
+    "value": 8,
+    "unit": "h",
+    "as_of": "2025-03-28",
+    "source": "Electronic Design, Mirokaï video article",
+    "url": "https://www.electronicdesign.com/technologies/embedded/video/55278100/enchanted-tools-mirokai-cobot-is-designed-to-interact-with-people",
+    "grade": "trade",
+    "note": "Article says about eight hours."
+   },
+   {
+    "value": 8,
+    "unit": "h",
+    "as_of": "2024-09-30",
+    "source": "Mike Kalil blog on Mirokaï",
+    "url": "https://mikekalil.com/blog/mirokai-robot/",
+    "grade": "trade",
+    "note": "Blog says about 8 hours per charge. Page also shows 2026-05-04 in header."
+   }
+  ],
+  "charge": {
+   "value": "Self-aligning charging station for autonomous docking",
+   "as_of": "2026-12-21",
+   "source": "Enchanted Tools, robot page",
+   "url": "https://enchanted.tools/robot",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Buy page says self-recharging is expected by Q4 2026."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://enchanted.tools/buy-mirokai",
+   "note": "Pricing and subscription are FAQ headings only; no figure. Reported EUR 30,000 to 40,000 not found in an opened source."
+  },
+  "availability": {
+   "value": "Order by request form; local partners listed for USA, Peru, France, Germany, Italy, Saudi Arabia, Japan; company in liquidation",
+   "as_of": "2026-12-21",
+   "source": "Enchanted Tools, buy page",
+   "url": "https://enchanted.tools/buy-mirokai",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Liquidation reported 2026-12-02; bids were due 2026-12-11; sale outcome unknown."
+  },
+  "units_shipped": {
+   "value": 50,
+   "unit": "units",
+   "as_of": "2026-12-01",
+   "source": "FrenchWeb, citing ASPAJ takeover file",
+   "url": "https://frenchweb.fr/breaking-news/enchanted-tools-annonce-sa-liquidation-judiciaire-et-cherche-un-repreneur-pour-ses-robots-mirokai/2050fca1-422e-4bfe-8120-69d45681840c",
+   "grade": "trade",
+   "note": "Counts robots sold per the sale file; deliveries not confirmed. Unite.ai says over 140 staff and gives no units."
+  },
+  "customers": [
+   {
+    "name": "Institut du Cancer de Montpellier",
+    "note": "Paediatric radiotherapy companionship, ages 4 to 18; since mid-2025; robot count not stated.",
+    "as_of": "2026-12-21",
+    "source": "Enchanted Tools, ICM page",
+    "url": "https://enchanted.tools/events/icm",
+    "grade": "spec"
+   },
+   {
+    "name": "Annie Girardot nursing home",
+    "note": "Caregiving routines, June to July 2025; FrenchWeb calls it an AP-HP nursing home.",
+    "as_of": "2025-07",
+    "source": "Enchanted Tools, home page",
+    "url": "https://enchanted.tools/",
+    "grade": "spec"
+   },
+   {
+    "name": "Lyon-Saint Exupery Airport",
+    "note": "Concierge role, Nov to Dec 2025.",
+    "as_of": "2025-12",
+    "source": "Enchanted Tools, home page",
+    "url": "https://enchanted.tools/",
+    "grade": "spec"
+   },
+   {
+    "name": "APREH",
+    "note": "Care partnership, Dec 2025.",
+    "as_of": "2025-12",
+    "source": "Enchanted Tools, home page",
+    "url": "https://enchanted.tools/",
+    "grade": "spec"
+   },
+   {
+    "name": "Mather Institute (Evanston, Illinois)",
+    "note": "Pilot with senior living residents, Jan 2026.",
+    "as_of": "2026-01",
+    "source": "Enchanted Tools, home page",
+    "url": "https://enchanted.tools/",
+    "grade": "spec"
+   },
+   {
+    "name": "LiveOak Day Care (San Jose)",
+    "note": "Seniors with cognitive decline, Jan 2026.",
+    "as_of": "2026-01",
+    "source": "Enchanted Tools, home page",
+    "url": "https://enchanted.tools/",
+    "grade": "spec"
+   }
+  ],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://enchanted.tools/about",
+   "note": "Build location not stated; HQ is in Paris."
+  }
+ },
+ "parts": [],
+ "image": null,
+ "measured": []
+}

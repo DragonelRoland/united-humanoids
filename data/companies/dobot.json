@@ -1,0 +1,53 @@
+{
+ "id": "dobot",
+ "name": "Dobot (Shenzhen Yuejiang Technology)",
+ "aka": [
+  "Dobot",
+  "Shenzhen Dobot",
+  "越疆科技",
+  "Shenzhen Yuejiang Technology"
+ ],
+ "region": "china",
+ "country": "China",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Shenzhen",
+  "country": "China",
+  "lat": 22.5431,
+  "lon": 114.0579,
+  "as_of": "2025-03-19",
+  "source": "Yicai Global",
+  "url": "https://www.yicaiglobal.com/news/chinas-dobot-gains-as-pre-sales-begin-for-first-humanoid-robot-atom",
+  "grade": "trade"
+ },
+ "founded": {
+  "status": "not_researched"
+ },
+ "ownership": {
+  "value": "listed (Hong Kong Stock Exchange: 2432)",
+  "as_of": "2026-03-30",
+  "source": "HKEX filing list (search result)",
+  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033001834.pdf",
+  "grade": "trade",
+  "note": "Seen second-hand only: PDF opened but text not readable; ticker 2432 from search result."
+ },
+ "funding": {
+  "status": "not_researched"
+ },
+ "headcount": {
+  "status": "not_researched"
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [],
+ "links": {
+  "website": "https://www.dobot-robots.com",
+  "careers": "https://dobot1.zhiye.com/",
+  "press": "https://www.dobot-robots.com/insights/news"
+ },
+ "inclusion": {
+  "rule": "reach",
+  "note": "RobotShop EU lists Dobot Atom Max at EUR 94,600 incl. VAT, special order (https://eu.robotshop.com/products/dobot-atom-max-advanced-humanoid-ai-research-robot-41-dof, 2026-10-19)."
+ }
+}

@@ -1,0 +1,296 @@
+{
+ "id": "unitree-r1",
+ "company": "unitree",
+ "name": "R1",
+ "generation": "R1",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 1.23 m, about 29 kg low-price biped launched in July 2025, sold in Air, standard and EDU versions; orderable now.",
+ "status": {
+  "value": "production",
+  "as_of": "2026-12-21",
+  "source": "Unitree, R1 product page",
+  "url": "https://www.unitree.com/R1",
+  "grade": "spec",
+  "note": "Inferred from the page listing prices for Air and standard and 'Contact Sales' for EDU; the page has no status wording."
+ },
+ "announced": {
+  "value": "2025-07",
+  "as_of": "2025-07-26",
+  "source": "The Decoder",
+  "url": "https://the-decoder.com/unitrees-cheap-r1-impresses-with-acrobatics-but-might-stumble-over-the-moravec-paradox/",
+  "grade": "trade",
+  "note": "Article dated 2025-07-26 reports the launch; Bloomberg and Reuters dates (2025-07-25) seen second-hand only. Unitree page has no date."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.unitree.com/R1",
+  "note": "Product page gives no delivery date."
+ },
+ "tasks": {
+  "value": [
+   "research",
+   "education",
+   "entertainment"
+  ],
+  "as_of": "2026-12-21",
+  "source": "Unitree, R1 product page",
+  "url": "https://www.unitree.com/R1",
+  "grade": "spec",
+  "note": "Page says movement diversity is the foundation for completing tasks; secondary development is EDU only. Tags are my reading, not the maker's."
+ },
+ "body": {
+  "height_cm": {
+   "value": 123,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "Unitree, R1 product page",
+   "url": "https://www.unitree.com/R1",
+   "grade": "spec",
+   "note": "Read 2026-12-21. Table: 1230x357x190 mm standing, all versions; The Decoder says 121 cm (2025-07-26)."
+  },
+  "weight_kg": [
+   {
+    "value": 29,
+    "unit": "kg",
+    "as_of": "2026-12-21",
+    "source": "Unitree, R1 product page",
+    "url": "https://www.unitree.com/R1",
+    "grade": "spec",
+    "note": "Read 2026-12-21. Maker: about 29 kg with battery for R1 and EDU; R1 Air about 27 kg."
+   },
+   {
+    "value": 25,
+    "unit": "kg",
+    "as_of": "2025-07-26",
+    "source": "The Decoder",
+    "url": "https://the-decoder.com/unitrees-cheap-r1-impresses-with-acrobatics-but-might-stumble-over-the-moravec-paradox/",
+    "grade": "trade",
+    "note": "Launch-time press figure, version not stated; conflicts with the maker's 29 kg."
+   }
+  ],
+  "dof_total": {
+   "value": 26,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "Unitree, R1 product page",
+   "url": "https://www.unitree.com/R1",
+   "grade": "spec",
+   "note": "Read 2026-12-21. Standard R1 is 26; Air 20; EDU 26 to 40 depending on options."
+  },
+  "dof_breakdown": {
+   "value": "legs 6x2, arms 5x2, waist 2, head 2; hands not counted",
+   "as_of": "2026-12-21",
+   "source": "Unitree, R1 product page",
+   "url": "https://www.unitree.com/R1",
+   "grade": "spec",
+   "note": "Read 2026-12-21. Standard R1. Air has arms 4x2, no waist or head DoF."
+  },
+  "payload_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/R1",
+   "note": "Page gives arm joint torque 'about 3~5 kg' and says arm load varies greatly with posture; no payload figure."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/R1",
+   "note": "Walking speed is not on the product page."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Rotary joints with low-inertia high-speed internal-rotor PMSM motors, crossed roller output bearings and dual-plus-single encoders; make not stated.",
+   "as_of": "2026-12-21",
+   "source": "Unitree, R1 product page",
+   "url": "https://www.unitree.com/R1",
+   "grade": "spec",
+   "note": "Read 2026-12-21. Page does not say in-house or supplier, or the gearbox type."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/R1",
+   "note": "Maker gives joints per version but no actuator count."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "value": 0,
+   "as_of": "2026-12-21",
+   "source": "Unitree, R1 product page",
+   "url": "https://www.unitree.com/R1",
+   "grade": "spec",
+   "note": "Read 2026-12-21. Dexterous hand is '/' for Air and standard, 'Optional' for EDU; DoF of the optional hand not stated."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/R1",
+   "note": "No hand mechanism is stated on the page."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/R1",
+   "note": "No tactile data on the page."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/R1",
+   "note": "Optional EDU hand maker not named on the page."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "Binocular camera (standard, EDU); monocular camera (Air); 4-mic array",
+   "as_of": "2026-12-21",
+   "source": "Unitree, R1 product page",
+   "url": "https://www.unitree.com/R1",
+   "grade": "spec",
+   "note": "Read 2026-12-21. Camera models not named."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/R1",
+   "note": "No lidar is listed in the spec table."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/R1",
+   "note": "No force-torque sensor is listed."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "8-core high-performance processor (not named)",
+   "as_of": "2026-12-21",
+   "source": "Unitree, R1 product page",
+   "url": "https://www.unitree.com/R1",
+   "grade": "spec",
+   "note": "Read 2026-12-21. EDU can add a high-power module, example 'Orin (40-100 TOPS)'."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/R1",
+   "note": "Memory not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Integrated large multimodal model for voice and images (not named)",
+   "as_of": "2026-12-21",
+   "source": "Unitree, R1 product page",
+   "url": "https://www.unitree.com/R1",
+   "grade": "spec",
+   "note": "Read 2026-12-21. Page also says some sample functions are still being developed and tested."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/R1",
+   "note": "No AI partner named on the page."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/R1",
+   "note": "Page gives runtime only; no capacity or voltage."
+  },
+  "runtime_h": {
+   "value": 1,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "Unitree, R1 product page",
+   "url": "https://www.unitree.com/R1",
+   "grade": "spec",
+   "note": "Read 2026-12-21. Maker states about 1 h, all versions."
+  },
+  "charge": {
+   "value": "Quick-release smart battery; charger included",
+   "as_of": "2026-12-21",
+   "source": "Unitree, R1 product page",
+   "url": "https://www.unitree.com/R1",
+   "grade": "spec",
+   "note": "Read 2026-12-21. Charge time not stated."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "value": 5900,
+    "unit": "USD",
+    "as_of": "2026-12-21",
+    "source": "Unitree, R1 product page",
+    "url": "https://www.unitree.com/R1",
+    "grade": "spec",
+    "note": "Read 2026-12-21. Standard R1, excl. tax and shipping; Air $4,900; EDU 'Contact Sales'."
+   },
+   {
+    "value": 4900,
+    "unit": "USD",
+    "as_of": "2026-12-21",
+    "source": "Unitree, R1 product page",
+    "url": "https://www.unitree.com/R1",
+    "grade": "spec",
+    "note": "R1 Air, excl. tax and shipping. Read 2026-12-21."
+   },
+   {
+    "value": 5566,
+    "unit": "USD",
+    "as_of": "2025-07-25",
+    "source": "Reuters via AOL",
+    "url": "https://www.aol.com/chinas-unitree-prices-humanoid-robot-094805849.html",
+    "grade": "trade",
+    "note": "Launch price 39,900 yuan, seen second-hand only in search results; version not stated."
+   }
+  ],
+  "availability": {
+   "value": "Orderable from Unitree; Air and standard have list prices, EDU via sales contact",
+   "as_of": "2026-12-21",
+   "source": "Unitree, R1 product page",
+   "url": "https://www.unitree.com/R1",
+   "grade": "spec",
+   "note": "Read 2026-12-21. Hangzhou government page (2026-06-26) says price cut to 29,900 yuan and immediate delivery, version not stated."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/R1",
+   "note": "No R1 shipment count on the page; the Hangzhou page (opened) gives no volumes."
+  },
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/R1",
+   "note": "Maker pages do not say where the R1 is built."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "Nvidia",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-12-21",
+   "source": "Unitree, R1 product page",
+   "url": "https://www.unitree.com/R1",
+   "grade": "spec",
+   "note": "EDU only, optional high-power module, example 'Orin (40-100 TOPS)'."
+  }
+ ],
+ "image": null,
+ "measured": []
+}

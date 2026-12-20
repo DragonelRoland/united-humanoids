@@ -1,0 +1,256 @@
+{
+ "id": "sunday-memo",
+ "company": "sunday",
+ "name": "Memo",
+ "generation": "Beta (Founding Family)",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A wheeled home robot with two 7-DoF arms, a torso and a telescoping spine, in a Founding Family home beta since Fall 2026; no price, not yet for sale.",
+ "status": {
+  "value": "pilot",
+  "as_of": "2026-12-21",
+  "source": "Sunday, home page",
+  "url": "https://www.sunday.ai/",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Page says the Founding Family beta started in Fall 2026 and is ongoing; general sale comes after beta learnings are built in."
+ },
+ "announced": {
+  "value": "2025-11-20",
+  "as_of": "2025-11-20",
+  "source": "SiliconANGLE, Sunday launch report",
+  "url": "https://siliconangle.com/2025/11/20/sunday-wants-put-robot-every-home-beginning-launch-memo/",
+  "grade": "trade",
+  "note": "Article dated 20 Nov 2025 says Memo launched that day; beta applications opened 19 Nov."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.sunday.ai/",
+  "note": "No delivery date stated. Beta 'began in Fall 2026'; home page does not say units were delivered to households."
+ },
+ "tasks": {
+  "value": [
+   "household"
+  ],
+  "as_of": "2025-11-20",
+  "source": "SiliconANGLE, Sunday launch report",
+  "url": "https://siliconangle.com/2025/11/20/sunday-wants-put-robot-every-home-beginning-launch-memo/",
+  "grade": "trade",
+  "note": "Article describes training data as household routines; maker's own task list not read."
+ },
+ "body": {
+  "height_cm": [
+   {
+    "value": 170,
+    "unit": "cm",
+    "as_of": "2026-12-21",
+    "source": "Sunday, Technology page",
+    "url": "https://www.sunday.ai/technology",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Maker lists 'Height: 1.7 meters' in Hardware Specs."
+   },
+   {
+    "value": 122,
+    "unit": "cm",
+    "as_of": "2026-12-21",
+    "source": "Sunday, home page",
+    "url": "https://www.sunday.ai/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Maker says it rests at about 4 ft for most tasks, lowers to the floor and reaches 7 ft; converted from 4 ft."
+   }
+  ],
+  "weight_kg": {
+   "value": 77.1,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Sunday, Technology page",
+   "url": "https://www.sunday.ai/technology",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker lists 'Weight: 170 pounds'; converted."
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.sunday.ai/technology",
+   "note": "Maker lists groups only; no total given, none computed here."
+  },
+  "dof_breakdown": {
+   "value": "arms 2x7, hands 2x4, torso 1, lower body 4",
+   "as_of": "2026-12-21",
+   "source": "Sunday, Technology page",
+   "url": "https://www.sunday.ai/technology",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker lists 'Arms: 2×7, Hands: 2×4, Torso: 1, Lower Body: 4'; hand figure read as per-hand count, unconfirmed."
+  },
+  "payload_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.sunday.ai/technology",
+   "note": "Payload not listed on the Technology or home page. Maker gives reach: 0.8 m horizontal, 2.1 m vertical."
+  },
+  "speed_m_s": {
+   "value": 1,
+   "unit": "m/s",
+   "as_of": "2026-12-21",
+   "source": "Sunday, Technology page",
+   "url": "https://www.sunday.ai/technology",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker lists 'Navigation Max: 1 meter/s'; home page says it moves at 50% of human pace for most tasks."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.sunday.ai/technology",
+   "note": "No actuator type, supplier or transmission stated for Memo."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.sunday.ai/technology",
+   "note": "No actuator count stated."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "value": 4,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "Sunday, Technology page",
+   "url": "https://www.sunday.ai/technology",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Hardware Specs lists 'Hands: 2×4'; read as 4 per hand. Maker's other posts not checked."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.sunday.ai/technology",
+   "note": "Maker says the hand was co-designed to mirror the Skill Capture Glove's shape and sensors; drive type not given."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.sunday.ai/technology",
+   "note": "Maker says hand mirrors the glove's shape and sensors; tactile sensing of the hand not specified."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.sunday.ai/technology",
+   "note": "Hand maker not named; maker says it co-designed the hand with the glove."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.sunday.ai/technology",
+   "note": "Not listed in Hardware Specs."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.sunday.ai/technology",
+   "note": "Not listed in Hardware Specs."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.sunday.ai/technology",
+   "note": "Not listed in Hardware Specs."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.sunday.ai/technology",
+   "note": "Not listed."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.sunday.ai/technology",
+   "note": "Not listed."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "ACT-1 (2025); ACT-2 Preview (2026)",
+   "as_of": "2026-12-21",
+   "source": "Sunday, Technology page",
+   "url": "https://www.sunday.ai/technology",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page headlines: 'A Robot Foundation Model Trained on Zero Robot Data' and 'Generalizing Reliability'; posts themselves not read."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-12-21",
+   "source": "Sunday, Technology page",
+   "url": "https://www.sunday.ai/technology",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker presents the models as its own work; no partner named on the page."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.sunday.ai/technology",
+   "note": "Capacity not stated."
+  },
+  "runtime_h": {
+   "value": 4,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "Sunday, Technology page",
+   "url": "https://www.sunday.ai/technology",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker lists battery '4 hours'; load conditions not given."
+  },
+  "charge": {
+   "value": "1 hour charge time; self-charging planned for the beta",
+   "as_of": "2026-12-21",
+   "source": "Sunday, Technology page",
+   "url": "https://www.sunday.ai/technology",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker lists 'Charge time: 1 hour' and says self-charging will be available for the Beta Program."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.sunday.ai/",
+   "note": "No price on maker pages. Sacra lists a target below $10,000 (seen second-hand only); a target, not a price."
+  },
+  "availability": {
+   "value": "Founding Family beta applications open; limited numbered units; not yet for general sale",
+   "as_of": "2026-12-21",
+   "source": "Sunday, beta page",
+   "url": "https://www.sunday.ai/beta-program",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Beta began Fall 2026; first 50 members receive a 3D printed Mini Memo; location limits not read."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.sunday.ai/",
+   "note": "No unit count on maker pages. Earlier plan was 50 beta households in late 2026."
+  },
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.sunday.ai/",
+   "note": "Build location not stated on pages read."
+  }
+ },
+ "parts": [],
+ "image": null,
+ "measured": []
+}

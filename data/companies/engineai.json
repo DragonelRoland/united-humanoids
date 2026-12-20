@@ -1,0 +1,86 @@
+{
+ "id": "engineai",
+ "name": "EngineAI",
+ "aka": [
+  "ENGINEAI",
+  "众擎机器人",
+  "Shenzhen EngineAI Robotics Technology"
+ ],
+ "region": "china",
+ "country": "China",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Shenzhen",
+  "country": "China",
+  "lat": 22.5431,
+  "lon": 114.0579,
+  "as_of": "2026-12-21",
+  "source": "EngineAI, About page",
+  "url": "https://www.engineai.com.cn/about-us.html",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2023,
+  "as_of": "2026-12-21",
+  "source": "EngineAI, About page",
+  "url": "https://www.engineai.com.cn/about-us.html",
+  "grade": "spec",
+  "note": "Page says established October 2023. Read on 2026-12-21."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-12-21",
+  "source": "EngineAI, About page",
+  "url": "https://www.engineai.com.cn/about-us.html",
+  "grade": "spec",
+  "note": "Registered as a joint-stock company (股份有限公司); no listing found."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.engineai.com.cn/about-us.html",
+  "note": "Funding not on the About page."
+ },
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.engineai.com.cn/about-us.html",
+  "note": "Not on the About page."
+ },
+ "factories": [
+  {
+   "name": "EngineAI Intelligent Manufacturing Base (Honghualing)",
+   "city": "Shenzhen",
+   "lat": 22.5431,
+   "lon": 114.0579,
+   "capacity_per_year": 10000,
+   "status": "opened May 2026; first T800 batch off the line",
+   "as_of": "2026-05-29",
+   "source": "EngineAI press release, PR Newswire",
+   "url": "https://www.prnewswire.com/il/news-releases/engineai-launches-shenzhen-intelligent-manufacturing-base-as-first-batch-of-t800-humanoid-robots-roll-off-the-production-line-to-begin-mass-delivery-302785446.html",
+   "grade": "claim",
+   "note": "About 12,000 sq m; maker states 10,000-unit scalable delivery capability. Coordinates are city level."
+  }
+ ],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "10,000-unit scalable delivery capability at the Shenzhen base; one robot every 15 minutes",
+   "as_of": "2026-05-29",
+   "source": "EngineAI press release, PR Newswire",
+   "url": "https://www.prnewswire.com/il/news-releases/engineai-launches-shenzhen-intelligent-manufacturing-base-as-first-batch-of-t800-humanoid-robots-roll-off-the-production-line-to-begin-mass-delivery-302785446.html",
+   "grade": "claim",
+   "note": "Stated capacity, not units shipped."
+  }
+ ],
+ "links": {
+  "website": "https://www.engineai.com.cn",
+  "careers": "https://www.engineai.com.cn/career.html",
+  "press": "https://www.engineai.com.cn/about-us.html"
+ },
+ "inclusion": {
+  "rule": "reach",
+  "note": "4GLTEMall lists PM01 at USD 31,588 with worldwide shipping, out of stock; AIFITLAB ships to US and Europe. Weak: no 1,000-unit source (2025: hundreds)."
+ }
+}

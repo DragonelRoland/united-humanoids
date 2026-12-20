@@ -1,0 +1,291 @@
+{
+ "id": "agile-one",
+ "company": "agile-robots",
+ "name": "Agile ONE",
+ "generation": "Agile ONE",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "An industrial humanoid from Munich with in-house hands, shown in November 2025 and built in Germany; a customer pilot with Audi is at proof-of-concept stage.",
+ "status": {
+  "value": "pilot",
+  "as_of": "2026-10-21",
+  "source": "Agile Robots, Audi announcement",
+  "url": "https://www.agile-robots.com/en/news/detail/agile-robots-and-audi-to-transform-automotive-logistics/",
+  "grade": "spec",
+  "note": "Audi Ingolstadt project is a proof of concept; the article does not name the Agile ONE model. No page gives a production status for this model."
+ },
+ "announced": {
+  "value": "2025-11-19",
+  "as_of": "2025-11-19",
+  "source": "Agile Robots, Agile ONE press release",
+  "url": "https://www.agile-robots.com/en/news/detail/agile-robots-launches-humanoid-robot-for-industry-agile-one/",
+  "grade": "spec",
+  "note": "Page dateline Munich, 19.11.2025; heise reported it on 2025-11-21."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+  "note": "No delivery date on the product page or in the press release. Production start in early 2026 was planned, not a delivery."
+ },
+ "tasks": {
+  "value": [
+   "logistics",
+   "manufacturing"
+  ],
+  "as_of": "2025-11-19",
+  "source": "Agile Robots, Agile ONE press release",
+  "url": "https://www.agile-robots.com/en/news/detail/agile-robots-launches-humanoid-robot-for-industry-agile-one/",
+  "grade": "spec",
+  "note": "Maker lists material gathering and transport, pick-and-place, machine tending, tool use, fine manipulation."
+ },
+ "body": {
+  "height_cm": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+    "note": "Height not on the product page."
+   },
+   {
+    "value": 174,
+    "unit": "cm",
+    "as_of": "2025-11-21",
+    "source": "heise online",
+    "url": "https://heise.de/-11087280",
+    "grade": "trade",
+    "note": "Seen in heise (opened); not on any maker page I read."
+   }
+  ],
+  "weight_kg": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+    "note": "Weight not on the product page."
+   },
+   {
+    "value": 69,
+    "unit": "kg",
+    "as_of": "2025-11-21",
+    "source": "heise online",
+    "url": "https://heise.de/-11087280",
+    "grade": "trade",
+    "note": "Seen in heise (opened); not on any maker page I read."
+   }
+  ],
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+   "note": "Only the 21 hand joints are stated. The smaller Agile ONE SN lists 31 body DoF plus 20 hand DoF."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+   "note": "Not stated."
+  },
+  "payload_kg": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+    "note": "Page has a payload heading but no figure."
+   },
+   {
+    "value": 20,
+    "unit": "kg",
+    "as_of": "2025-11-21",
+    "source": "heise online",
+    "url": "https://heise.de/-11087280",
+    "grade": "trade",
+    "note": "Heise says up to 20 kg; does not say per arm or both. Smaller Agile ONE SN: up to 3 kg per arm (maker)."
+   }
+  ],
+  "speed_m_s": {
+   "value": 2,
+   "unit": "m/s",
+   "as_of": "2026-12-21",
+   "source": "Agile Robots, Agile ONE product page",
+   "url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states walking speed of 2 m/s."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+   "note": "Actuators not described on the product page, press release or the factory post."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+   "note": "Not published."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "value": 21,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "Agile Robots, Agile ONE product page",
+   "url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states modular fingers with 21 joints; whether all are active is not said. Agile ONE SN hands: 20 DoF each (Wuji)."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+   "note": "Drive and mechanism not stated."
+  },
+  "tactile": {
+   "value": "Integrated force and tactile sensors; fingertip and force-torque sensors in every joint",
+   "as_of": "2026-12-21",
+   "source": "Agile Robots, Agile ONE product page",
+   "url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Product page and press release (2025-11-19) wording."
+  },
+  "made": {
+   "value": "in-house",
+   "as_of": "2026-09-16",
+   "source": "Agile Robots, From lab to line",
+   "url": "https://www.agile-robots.com/en/news/detail/from-lab-to-line-six-months-to-a-humanoid-factory/",
+   "grade": "spec",
+   "note": "Maker says the Agile Hand is its own design and no supplier sells the part; the post does not name Agile ONE. Agile ONE SN uses Wuji hands."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "Cameras (type and count not stated)",
+   "as_of": "2026-12-21",
+   "source": "Agile Robots, Agile ONE product page",
+   "url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker says intelligent cameras."
+  },
+  "lidar": {
+   "value": "LiDARs (model and count not stated)",
+   "as_of": "2026-12-21",
+   "source": "Agile Robots, Agile ONE product page",
+   "url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker says LiDARs."
+  },
+  "force_torque": {
+   "value": "Force and torque sensor in every joint, in-house",
+   "as_of": "2026-09-16",
+   "source": "Agile Robots, From lab to line",
+   "url": "https://www.agile-robots.com/en/news/detail/from-lab-to-line-six-months-to-a-humanoid-factory/",
+   "grade": "spec",
+   "note": "Post describes it for the humanoids in general, not Agile ONE by name."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+   "note": "Not stated. The Agile ONE SN uses NVIDIA Jetson Thor per the maker's launch post."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+   "note": "Not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Robot Foundation Model, layered: reasoning and planning, fast reaction, fine motor control",
+   "as_of": "2026-12-21",
+   "source": "Agile Robots, Agile ONE product page",
+   "url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Trained on industrial, simulated and teleoperation data; training runs on Telekom Industrial AI Cloud."
+  },
+  "partner": {
+   "value": "in-house, trained on Deutsche Telekom and NVIDIA Industrial AI Cloud",
+   "as_of": "2026-02-04",
+   "source": "Agile Robots, Agile ONE powers up AI factory",
+   "url": "https://www.agile-robots.com/en/news/detail/agile-one-powers-up-europes-largest-ai-factory/",
+   "grade": "spec",
+   "note": "Telekom and NVIDIA supply the cloud compute, not the model."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+   "note": "Not stated."
+  },
+  "runtime_h": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+   "note": "Not stated; heise also says runtime is undisclosed."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+   "note": "Not stated."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+   "note": "No price on maker pages. A $100,000 figure on humanoid.guide was seen second-hand only and is not cited."
+  },
+  "availability": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+   "note": "Product page gives no ordering terms. The research variant Agile ONE SN is scheduled for beginning of 2027 (maker)."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agile-robots.com/en/news/detail/agile-robots-launches-humanoid-robot-for-industry-agile-one/",
+   "note": "No count of Agile ONE units. Company-wide 20,000 deployed solutions are not humanoids."
+  },
+  "customers": [
+   {
+    "name": "Audi (Ingolstadt)",
+    "note": "Proof of concept for parts sequencing with mobile humanoids; the article does not name Agile ONE.",
+    "as_of": "2026-10-21",
+    "source": "Agile Robots, Audi announcement",
+    "url": "https://www.agile-robots.com/en/news/detail/agile-robots-and-audi-to-transform-automotive-logistics/",
+    "grade": "spec"
+   }
+  ],
+  "manufacturer": {
+   "value": "Own production in Germany: Fürstenfeldbruck near Munich (Bavaria), not a contract manufacturer",
+   "as_of": "2026-09-16",
+   "source": "Agile Robots, From lab to line",
+   "url": "https://www.agile-robots.com/en/news/detail/from-lab-to-line-six-months-to-a-humanoid-factory/",
+   "grade": "spec",
+   "note": "Press release (2025-11-19) says built in-house in Germany, Bavaria, from early 2026. No Agile ONE page names China."
+  }
+ },
+ "parts": [],
+ "image": {
+  "url": "https://www.agile-robots.com/media/_processed_/3/6/csm_AgileRobots-AgileONE-Content-Pose-Front_66a5404261.png",
+  "page": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+  "credit": "Agile Robots",
+  "as_of": "2026-12-21",
+  "full_body": true
+ },
+ "measured": []
+}

@@ -1,0 +1,111 @@
+{
+ "id": "wandercraft",
+ "name": "Wandercraft",
+ "aka": [
+  "Wandercraft SAS"
+ ],
+ "region": "west",
+ "country": "France",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.8566,
+  "lon": 2.3522,
+  "as_of": "2026-10-20",
+  "source": "Intelligent CIO, interview report",
+  "url": "https://www.intelligentcio.com/eu/2026/10/20/wandercraft-targets-global-humanoid-robotics-leadership-with-350-robots-planned-for-renault/",
+  "grade": "trade"
+ },
+ "founded": {
+  "value": 2012,
+  "as_of": "2025-06-11",
+  "source": "Wandercraft, Series D release (via National Law Review)",
+  "url": "https://natlawreview.com/press-releases/wandercraft-announces-series-d-round-bringing-75m-total-funding-secured",
+  "grade": "claim",
+  "note": "Release gives 2012 as founding year."
+ },
+ "ownership": {
+  "value": "private; Renault Group is a minority shareholder",
+  "as_of": "2025-06-06",
+  "source": "Wandercraft, Renault partnership release",
+  "url": "https://wandercraft.eu/articles/renault-group-finalises-a-strategic-partnership-with-wandercraft",
+  "grade": "spec",
+  "note": "Stake size not disclosed."
+ },
+ "funding": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://wandercraft.eu/news",
+   "note": "Wandercraft pages give no total raised."
+  },
+  {
+   "value": 75000000,
+   "unit": "USD",
+   "as_of": "2025-06-11",
+   "source": "Wandercraft, Series D release (via National Law Review)",
+   "url": "https://natlawreview.com/press-releases/wandercraft-announces-series-d-round-bringing-75m-total-funding-secured",
+   "grade": "claim",
+   "note": "Series D only, June 2025, equity and financing; Renault among investors; Series C was $45M; no valuation; total raised not stated."
+  }
+ ],
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://wandercraft.eu/news",
+  "note": "Headcount not given on the pages read."
+ },
+ "factories": [
+  {
+   "name": "Paris headquarters (R&D, production, maintenance)",
+   "city": "Paris",
+   "lat": 48.8566,
+   "lon": 2.3522,
+   "capacity_per_year": null,
+   "status": "inaugurated 2026-10-05; 800 m2 for assembly, storage and maintenance",
+   "as_of": "2026-10-20",
+   "source": "Intelligent CIO, interview report",
+   "url": "https://www.intelligentcio.com/eu/2026/10/20/wandercraft-targets-global-humanoid-robotics-leadership-with-350-robots-planned-for-renault/",
+   "grade": "trade",
+   "note": "Stated capacity one robot per hour; no annual figure."
+  }
+ ],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "Renault to deploy 350 Calvin humanoids in French and Spanish factories by end of 2027, about 10 by end of 2026.",
+   "as_of": "2026-06-26",
+   "source": "Renault Group, Calvin magazine article",
+   "url": "https://www.renaultgroup.com/en/magazine/technology/calvin-a-new-generation-robot-is-born/",
+   "grade": "trade",
+   "note": "Plan, not deliveries."
+  },
+  {
+   "value": "First series delivery of Calvin-40 expected in H1 2027.",
+   "as_of": "2026-12-21",
+   "source": "Wandercraft, Calvin-40 product page",
+   "url": "https://wandercraft.eu/calvin",
+   "grade": "spec",
+   "note": "Planned date."
+  },
+  {
+   "value": "Long-term target of one million robots a year from a largely European production base.",
+   "as_of": "2026-10-20",
+   "source": "Intelligent CIO, interview report",
+   "url": "https://www.intelligentcio.com/eu/2026/10/20/wandercraft-targets-global-humanoid-robotics-leadership-with-350-robots-planned-for-renault/",
+   "grade": "trade",
+   "note": "Target stated by the CEO, not a result."
+  }
+ ],
+ "links": {
+  "website": "https://wandercraft.eu",
+  "careers": null,
+  "press": "https://wandercraft.eu/news"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in Paris, France."
+ }
+}

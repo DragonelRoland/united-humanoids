@@ -1,0 +1,256 @@
+{
+ "id": "kinisi-kr1",
+ "company": "kinisi",
+ "name": "KR1",
+ "generation": "KR1",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A wheeled humanoid for warehouse pick-and-place from Kinisi, in pilots and live deployments, with Kinisi being acquired by Bear Robotics (announced 2026-06-22).",
+ "status": {
+  "value": "pilot",
+  "as_of": "2026-06-22",
+  "source": "Bear Robotics, Kinisi acquisition release",
+  "url": "https://www.bearrobotics.ai/blog/bear-robotics-to-acquire-kinisi-robotics",
+  "grade": "spec",
+  "note": "Release says Kinisi's 'in-flight pilots continue'; Bear's Kinisi page says it is 'already sorting glass in live deployments'."
+ },
+ "announced": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.bearrobotics.ai/kinisi",
+  "note": "Maker launch date not found on pages read; first press seen is Fox News, 2025-07-21, and an Automate win on 2025-05-16."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+  "note": "No delivery date or unit hand-over stated on pages read."
+ },
+ "tasks": {
+  "value": [
+   "logistics",
+   "manufacturing",
+   "retail",
+   "hospitality"
+  ],
+  "as_of": "2026-06-22",
+  "source": "Bear Robotics, Kinisi acquisition release",
+  "url": "https://www.bearrobotics.ai/blog/bear-robotics-to-acquire-kinisi-robotics",
+  "grade": "spec",
+  "note": "Maker: 'pick, place, sort, and move objects' across industrial, logistics and hospitality; Fox 2025 adds retail stocking, light manufacturing, maintenance."
+ },
+ "body": {
+  "height_cm": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+   "note": "Not stated on Bear's Kinisi page or other pages read; a directory lists 162 cm, seen second-hand only."
+  },
+  "weight_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+   "note": "Not stated on pages read."
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+   "note": "Not stated on pages read."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+   "note": "Not stated on pages read."
+  },
+  "payload_kg": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+    "note": "Bear's Kinisi page lists payload as 'To be confirmed at launch'."
+   },
+   {
+    "value": 10,
+    "unit": "kg",
+    "as_of": "2025-08-13",
+    "source": "Tech.eu, Kinisi profile",
+    "url": "https://tech.eu/2025/08/13/past-robotics-booms-offer-a-cautionary-tale-for-todays-humanoid-hype/",
+    "grade": "trade",
+    "note": "Article says 'up to 10 kg'; Fox (2025-07-21) says 22 pounds; not stated per arm or both."
+   }
+  ],
+  "speed_m_s": {
+   "value": 4,
+   "unit": "m/s",
+   "as_of": "2026-12-21",
+   "source": "Bear Robotics, Kinisi page",
+   "url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page says 'up to 14.4 km/h' (4.0 m/s) in the Warehousing section; unclear if the robot or the base."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+   "note": "Actuators not described on pages read; founder says 'We don't need 14 motors if two will do' (droids.substack.com, 2025-12-06)."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+   "note": "Not stated on pages read."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+   "note": "Not stated on pages read."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+   "note": "Not stated on pages read."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+   "note": "Not stated on pages read."
+  },
+  "made": {
+   "value": "in-house",
+   "as_of": "2026-06-22",
+   "source": "Bear Robotics, Kinisi acquisition release",
+   "url": "https://www.bearrobotics.ai/blog/bear-robotics-to-acquire-kinisi-robotics",
+   "grade": "spec",
+   "note": "Release lists Kinisi's 'in-house grippers' and a low-cost data-capture glove; hand design not given."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+   "note": "Not named on pages read."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+   "note": "Not named on pages read."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+   "note": "Founder cites 'soft-force control systems' (droids.substack.com, 2025-12-06); no sensor named."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+   "note": "Not stated on pages read; a directory lists Nvidia Jetson, seen second-hand only."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+   "note": "Not stated on pages read."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Kinisi VLA model and Robot Foundation Model (RFM), trained by demonstration",
+   "as_of": "2026-06-22",
+   "source": "Bear Robotics, Kinisi acquisition release",
+   "url": "https://www.bearrobotics.ai/blog/bear-robotics-to-acquire-kinisi-robotics",
+   "grade": "spec",
+   "note": "Release names 'a Vision-Language-Action model and a Robot Foundation Model'; demonstration teaching is from Tech.eu 2025-08-13."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-06-22",
+   "source": "Bear Robotics, Kinisi acquisition release",
+   "url": "https://www.bearrobotics.ai/blog/bear-robotics-to-acquire-kinisi-robotics",
+   "grade": "spec",
+   "note": "Models are Kinisi's own; navigation stack is Bear's, in use since Kinisi began."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+   "note": "Not stated on pages read."
+  },
+  "runtime_h": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+    "note": "Bear's Kinisi page says only 'a full shift per charge'."
+   },
+   {
+    "value": 8,
+    "unit": "h",
+    "as_of": "2025-07-21",
+    "source": "Fox News, CyberGuy report",
+    "url": "https://www.foxnews.com/tech/autonomous-robot-muscles-smarts-zero-sick-days",
+    "grade": "claim",
+    "note": "Article says 'up to eight hours on a single charge'; Tech.eu 2025-08-13 says the same."
+   }
+  ],
+  "charge": {
+   "value": "Hot-swappable batteries and self-docking",
+   "as_of": "2025-08-13",
+   "source": "Tech.eu, Kinisi profile",
+   "url": "https://tech.eu/2025/08/13/past-robotics-booms-offer-a-cautionary-tale-for-todays-humanoid-hype/",
+   "grade": "trade",
+   "note": "Article says 'swappable batteries and self-docking'."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+   "note": "No list price on Bear's Kinisi page; CEO said at Automate 2025 it 'costs around $4,000 per month' (Fox, 2025-07-21), a rental figure not a list price."
+  },
+  "availability": {
+   "value": "Pilots only; Bear's page invites customers to start with a pilot",
+   "as_of": "2026-06-22",
+   "source": "Bear Robotics, Kinisi page",
+   "url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. No public order route or price found."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+   "note": "No unit count on pages read."
+  },
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.bearrobotics.ai/kinisi?utm_source=kinisi&utm_medium=301",
+   "note": "Build location not stated on pages read; reports of a move to US manufacturing not found in sources opened."
+  }
+ },
+ "parts": [],
+ "image": null,
+ "measured": []
+}

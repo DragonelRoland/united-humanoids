@@ -1,0 +1,160 @@
+{
+ "id": "agile-robots",
+ "name": "Agile Robots",
+ "aka": [
+  "Agile Robots SE"
+ ],
+ "region": "west",
+ "country": "Germany",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Munich",
+  "country": "Germany",
+  "lat": 48.1351,
+  "lon": 11.582,
+  "as_of": "2026-12-21",
+  "source": "Agile Robots, About us (read on 2026-12-21)",
+  "url": "https://www.agile-robots.com/en/about-us/",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2018,
+  "as_of": "2026-12-21",
+  "source": "Agile Robots, About us",
+  "url": "https://www.agile-robots.com/en/about-us/",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Founded by Zhaopeng Chen and Peter Meusel, both from DLR."
+ },
+ "ownership": {
+  "value": "private (Agile Robots SE; SoftBank anchor investor)",
+  "as_of": "2026-12-21",
+  "source": "Agile Robots, About us",
+  "url": "https://www.agile-robots.com/en/about-us/",
+  "grade": "spec",
+  "note": "Read on 2026-12-21."
+ },
+ "funding": {
+  "value": 2000000000,
+  "unit": "USD",
+  "as_of": "2026-11-10",
+  "source": "Agile Robots, Series F announcement",
+  "url": "https://www.agile-robots.com/en/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/",
+  "grade": "spec",
+  "note": "Maker states $2 billion total invested capital. Series F: $500 million at $8.5 billion, led by SoftBank, dated 10 or 12 Nov 2026."
+ },
+ "headcount": {
+  "value": 3500,
+  "as_of": "2026-11-10",
+  "source": "Agile Robots, Series F announcement",
+  "url": "https://www.agile-robots.com/en/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/",
+  "grade": "spec",
+  "note": "Maker says more than 3,500 staff from almost 60 countries."
+ },
+ "factories": [
+  {
+   "name": "Fürstenfeldbruck humanoid hall",
+   "city": "Fürstenfeldbruck",
+   "lat": 48.1786,
+   "lon": 11.2553,
+   "capacity_per_year": 10000,
+   "status": "series production since late summer 2026",
+   "as_of": "2026-09-16",
+   "source": "Agile Robots, From lab to line",
+   "url": "https://www.agile-robots.com/en/news/detail/from-lab-to-line-six-months-to-a-humanoid-factory/",
+   "grade": "spec",
+   "note": "10,000 m2 hall; builds legged and wheeled humanoids; production began in January. Series F post says up to 10,000 humanoids a year."
+  },
+  {
+   "name": "Kaufbeuren",
+   "city": "Kaufbeuren",
+   "lat": 47.882,
+   "lon": 10.622,
+   "capacity_per_year": null,
+   "status": "opened 2022",
+   "as_of": "2026-12-21",
+   "source": "Agile Robots, About us",
+   "url": "https://www.agile-robots.com/en/about-us/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. 2,700 m2 site; arms and cobots are built here per the factory post."
+  },
+  {
+   "name": "Beijing",
+   "city": "Beijing",
+   "lat": 39.9042,
+   "lon": 116.4074,
+   "capacity_per_year": null,
+   "status": "production and R&D, regional headquarters",
+   "as_of": "2026-12-21",
+   "source": "Agile Robots, About us",
+   "url": "https://www.agile-robots.com/en/about-us/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. First Chinese production facility opened 2019. No page ties Agile ONE to China."
+  },
+  {
+   "name": "Shanghai",
+   "city": "Shanghai",
+   "lat": 31.2304,
+   "lon": 121.4737,
+   "capacity_per_year": null,
+   "status": "office and production",
+   "as_of": "2026-12-21",
+   "source": "Agile Robots, About us",
+   "url": "https://www.agile-robots.com/en/about-us/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Products built there not stated."
+  },
+  {
+   "name": "Shenzhen",
+   "city": "Shenzhen",
+   "lat": 22.5431,
+   "lon": 114.0579,
+   "capacity_per_year": null,
+   "status": "production",
+   "as_of": "2026-12-21",
+   "source": "Agile Robots, About us",
+   "url": "https://www.agile-robots.com/en/about-us/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page spells it Shenzen. Products built there not stated."
+  }
+ ],
+ "shipments": [
+  {
+   "period": "cumulative to 2026",
+   "units": 20000,
+   "scope": "industrial robotic solutions deployed or installed worldwide; arms, mobile robots and others, not humanoids only",
+   "as_of": "2026-11-10",
+   "source": "Agile Robots, Series F announcement",
+   "url": "https://www.agile-robots.com/en/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/",
+   "grade": "claim",
+   "note": "Not a humanoid count; no humanoid shipment figure published."
+  }
+ ],
+ "plans": [
+  {
+   "value": "Fürstenfeldbruck can produce up to 10,000 legged and wheeled humanoids a year; Series F funds more capacity, including in Germany.",
+   "as_of": "2026-11-10",
+   "source": "Agile Robots, Series F announcement",
+   "url": "https://www.agile-robots.com/en/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/",
+   "grade": "claim",
+   "note": "Capacity statement, not output."
+  },
+  {
+   "value": "Research humanoid Agile ONE SN (31 body DoF, 20 per hand, Jetson Thor) scheduled for beginning of 2027.",
+   "as_of": "2026-10-21",
+   "source": "Agile Robots, Agile ONE SN launch",
+   "url": "https://www.agile-robots.com/en/news/detail/agile-robots-launches-agile-one-sn/",
+   "grade": "spec",
+   "note": "Price not stated."
+  }
+ ],
+ "links": {
+  "website": "https://www.agile-robots.com",
+  "careers": "https://www.agile-robots.com/en/career/",
+  "press": "https://www.agile-robots.com/en/news/"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Headquartered in Munich, Germany."
+ }
+}

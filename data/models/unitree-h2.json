@@ -1,0 +1,337 @@
+{
+ "id": "unitree-h2",
+ "company": "unitree",
+ "name": "H2",
+ "generation": "H2",
+ "predecessor": "unitree-h1",
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 1.82 m, 70 kg full-size biped with 31 DoF, announced in October 2025 and listed at $29,900 without hands; successor to the H1.",
+ "status": {
+  "value": "production",
+  "as_of": "2026-12-21",
+  "source": "Unitree, H2 product page",
+  "url": "https://www.unitree.com/H2",
+  "grade": "spec",
+  "note": "Page shows a price and a store link; no delivery date or unit count is given, and RobotShop says phased deliveries from Q3 2026."
+ },
+ "announced": {
+  "value": "2025-10",
+  "as_of": "2025-10-27",
+  "source": "KrASIA",
+  "url": "https://kr-asia.com/unitrees-new-h2-brings-streamlined-elegance-to-humanoid-robotics",
+  "grade": "trade",
+  "note": "KrASIA (opened) reports the unveiling on 27 Oct 2025; the maker page gives no release date."
+ },
+ "first_delivery": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/H2",
+   "note": "Product page gives no delivery date."
+  },
+  {
+   "value": "2026-Q3",
+   "as_of": "2026-10-14",
+   "source": "RobotShop (dealer)",
+   "url": "https://www.robotshop.com/products/unitree-h2-humanoid-robot",
+   "grade": "trade",
+   "note": "Dealer page says phased deliveries begin in Q3 2026 and is dated 2026-10-14; a plan, not a confirmed delivery."
+  }
+ ],
+ "tasks": {
+  "value": [
+   "research",
+   "entertainment"
+  ],
+  "as_of": "2026-12-21",
+  "source": "Unitree, H2 product page",
+  "url": "https://www.unitree.com/H2",
+  "grade": "spec",
+  "note": "Maker says it supports diverse models for multiple work scenarios; names no task. Launch video shows dance and catwalk; EDU for development."
+ },
+ "body": {
+  "height_cm": {
+   "value": 182,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "Unitree, H2 product page",
+   "url": "https://www.unitree.com/H2",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 1820 x 456 x 218 mm standing."
+  },
+  "weight_kg": {
+   "value": 70,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Unitree, H2 product page",
+   "url": "https://www.unitree.com/H2",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states approx. 70 kg with battery."
+  },
+  "dof_total": {
+   "value": 31,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "Unitree, H2 product page",
+   "url": "https://www.unitree.com/H2",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker lists 31 DoF; hands not included."
+  },
+  "dof_breakdown": {
+   "value": "legs 6x2, arms 7x2, waist 3, head 2; hands not counted",
+   "as_of": "2026-12-21",
+   "source": "Unitree, H2 product page",
+   "url": "https://www.unitree.com/H2",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker lists 6 per leg, 7 per arm, 3 waist, 2 head."
+  },
+  "payload_kg": {
+   "value": 7,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Unitree, H2 product page",
+   "url": "https://www.unitree.com/H2",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states arm payload rated approx. 7 kg, peak approx. 15 kg; per arm or both not stated."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/H2",
+   "note": "Walking or running speed is not on the product page."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Rotary joints with low-inertia, high-speed internal-rotor PMSM motors and crossed roller output bearings; reducer type and maker not stated.",
+   "as_of": "2026-12-21",
+   "source": "Unitree, H2 product page",
+   "url": "https://www.unitree.com/H2",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page names no reducer; in-house status for H2 not sourced."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/H2",
+   "note": "Maker gives 31 DoF but no actuator count."
+  },
+  "groups": [
+   {
+    "group": "legs",
+    "type": "rotary",
+    "transmission": "unknown",
+    "motor": "low-inertia high-speed internal-rotor PMSM",
+    "made": "unknown",
+    "supplier": null,
+    "count": null,
+    "peak": "360 N·m",
+    "as_of": "2026-12-21",
+    "source": "Unitree, H2 product page",
+    "url": "https://www.unitree.com/H2",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Maker states leg joint max torque 360 N·m; not split by joint."
+   },
+   {
+    "group": "arms",
+    "type": "rotary",
+    "transmission": "unknown",
+    "motor": "low-inertia high-speed internal-rotor PMSM",
+    "made": "unknown",
+    "supplier": null,
+    "count": null,
+    "peak": "120 N·m",
+    "as_of": "2026-12-21",
+    "source": "Unitree, H2 product page",
+    "url": "https://www.unitree.com/H2",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Maker states arm joint max torque 120 N·m; not split by joint."
+   }
+  ]
+ },
+ "hands": {
+  "dof": {
+   "value": 0,
+   "as_of": "2026-12-21",
+   "source": "Unitree, H2 product page",
+   "url": "https://www.unitree.com/H2",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Base H2 lists no hand; H2 EDU lists a dexterous hand with multiple model options, DoF not given."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/H2",
+   "note": "Base H2 has no hands; the EDU hand options are not described on the page."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/H2",
+   "note": "Not stated on the product page."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/H2",
+   "note": "Hand maker for the EDU options is not named on the product page."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "Humanoid binocular camera with wide field of view",
+   "as_of": "2026-12-21",
+   "source": "Unitree, H2 product page",
+   "url": "https://www.unitree.com/H2",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Model and count not stated; array microphone also listed."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/H2",
+   "note": "No lidar listed on the product page."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/H2",
+   "note": "No force-torque sensor listed on the product page."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "Intel Core i5 (PC1); Intel Core i7 (PC2, EDU custom development)",
+   "as_of": "2026-12-21",
+   "source": "Unitree, H2 product page",
+   "url": "https://www.unitree.com/H2",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Optional high-power module (such as Thor) for EDU; page headline 2070 TFLOPS sparse FP4."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/H2",
+   "note": "Memory is not on the product page."
+  }
+ },
+ "ai": {
+  "model": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/H2",
+   "note": "No control model or stack is named on the product page."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/H2",
+   "note": "No AI partner is named on the product page."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "value": 972,
+   "unit": "Wh",
+   "as_of": "2026-12-21",
+   "source": "Unitree, H2 product page",
+   "url": "https://www.unitree.com/H2",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 15 Ah, 0.972 kWh, max 75.6 V."
+  },
+  "runtime_h": {
+   "value": 3,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "Unitree, H2 product page",
+   "url": "https://www.unitree.com/H2",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states battery life approx. 3 h."
+  },
+  "charge": {
+   "value": "Quick-release smart battery with charger",
+   "as_of": "2026-12-21",
+   "source": "Unitree, H2 product page",
+   "url": "https://www.unitree.com/H2",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Charge time and charger rating not stated."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "value": 29900,
+    "unit": "USD",
+    "as_of": "2026-12-21",
+    "source": "Unitree, H2 product page",
+    "url": "https://www.unitree.com/H2",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Maker lists $29,900 excluding tax and shipping; H2 EDU is Contact Sales."
+   },
+   {
+    "value": 40500,
+    "unit": "USD",
+    "as_of": "2026-10-14",
+    "source": "RobotShop (dealer)",
+    "url": "https://www.robotshop.com/products/unitree-h2-humanoid-robot",
+    "grade": "trade",
+    "note": "US dealer price including tariffs, special order; page dated 2026-10-14."
+   }
+  ],
+  "availability": {
+   "value": "Orderable from Unitree store and dealers; EDU through sales contact",
+   "as_of": "2026-12-21",
+   "source": "Unitree, H2 product page",
+   "url": "https://www.unitree.com/H2",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Footnote says some sample functions are still being developed and tested."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/H2",
+   "note": "No H2-only shipment count found; company-wide figures are in the company file."
+  },
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/H2",
+   "note": "Product page does not say where the H2 is built."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "Intel",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-12-21",
+   "source": "Unitree, H2 product page",
+   "url": "https://www.unitree.com/H2",
+   "grade": "spec",
+   "note": "Core i5 (PC1) and Core i7 (PC2, EDU) listed on the maker page."
+  },
+  {
+   "part": "compute",
+   "supplier": "Nvidia",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-12-21",
+   "source": "Unitree, H2 product page",
+   "url": "https://www.unitree.com/H2",
+   "grade": "spec",
+   "note": "EDU optional high-power module such as Thor; not part of the base H2."
+  }
+ ],
+ "image": {
+  "url": "https://www.unitree.com/images/79e391f0b0734789bb89bb2d5484bf98_1920x1877.png?x-oss-process=image/format,webp",
+  "page": "https://www.unitree.com/H2",
+  "credit": "Unitree Robotics",
+  "as_of": "2026-12-21",
+  "full_body": false
+ },
+ "measured": []
+}

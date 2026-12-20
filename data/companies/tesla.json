@@ -25,7 +25,7 @@
   "source": "Wikipedia, Tesla, Inc.",
   "url": "https://en.wikipedia.org/wiki/Tesla,_Inc.",
   "grade": "trade",
-  "note": "Tesla was founded on 2003-07-01 as Tesla Motors. The Optimus programme was first shown at AI Day on 2021-08-19 (Wikipedia, Optimus (robot), https://en.wikipedia.org/wiki/Optimus_(robot)). Read on 2026-12-20."
+  "note": "Founded 2003-07-01 as Tesla Motors; the Optimus programme was first shown at AI Day on 2021-08-19 (Wikipedia)."
  },
  "ownership": {
   "value": "listed (Nasdaq: TSLA)",
@@ -39,7 +39,7 @@
   "status": "not_published",
   "checked": "2026-12-20",
   "checked_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q2-2026-Update.pdf",
-  "note": "Listed company; Optimus spending is not broken out. Q2 2026 total capex was $5,789 million with no Optimus split (Q2 update, slide 29). On the Q3 2026 call the CFO said capex would rise partly to expand Optimus capacity and Musk said Optimus capex would become more meaningful next year; no figure given."
+  "note": "Listed company, Optimus spending not broken out; Q2 2026 capex was $5,789 million with no Optimus split; the Q3 call CFO said capex rises partly for Optimus."
  },
  "headcount": {
   "status": "not_published",
@@ -59,7 +59,7 @@
    "source": "Tesla Q3 2026 update, slides 5-6",
    "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
    "grade": "primary",
-   "note": "1,000,000 is the design capacity of the first-generation line (Q1 2026 update, slide 6), not output. Replaced the Model S and X lines. Musk (Q3 call): at least a year, maybe longer, to reach 20,000 units a week."
+   "note": "1,000,000 is the first-generation line's design capacity (Q1 2026 update), not output; Musk (Q3 call): at least a year to reach 20,000 units a week."
   },
   {
    "name": "Gigafactory Texas, Optimus line",
@@ -72,7 +72,7 @@
    "source": "Tesla Q3 2026 update, slide 6; Q1 2026 update, slide 6",
    "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
    "grade": "primary",
-   "note": "10,000,000 is the long-term design capacity stated in the Q1 2026 update (https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q1-2026-Update.pdf). Electrek (2026-04-22) reports production around summer 2027; seen second-hand."
+   "note": "10,000,000 is the long-term design capacity in the Q1 2026 update, not output; Electrek reports production around summer 2027, seen second-hand."
   }
  ],
  "shipments": [],

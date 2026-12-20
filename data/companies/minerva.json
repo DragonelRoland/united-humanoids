@@ -1,0 +1,96 @@
+{
+ "id": "minerva",
+ "name": "Minerva Humanoids",
+ "aka": [
+  "Minerva",
+  "Minerva Humanoids, Inc."
+ ],
+ "region": "west",
+ "country": "United States",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "San Francisco",
+  "country": "United States",
+  "lat": 37.7749,
+  "lon": -122.4194,
+  "as_of": "2026-10-06",
+  "source": "Minerva Humanoids, pre-seed press release",
+  "url": "https://minervahumanoids.com/press/minerva-humanoids-raises-10m-pre-seed-led-by-general-catalyst",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2025,
+  "as_of": "2026-10-06",
+  "source": "Humanoids Daily",
+  "url": "https://www.humanoidsdaily.com/news/minerva-roger-humanoid-10-million-hazardous-work",
+  "grade": "trade",
+  "note": "Seen in trade press only; maker's pages give no founding year."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-10-06",
+  "source": "Minerva Humanoids, pre-seed press release",
+  "url": "https://minervahumanoids.com/press/minerva-humanoids-raises-10m-pre-seed-led-by-general-catalyst",
+  "grade": "spec",
+  "note": "Venture-backed; Minerva Humanoids, Inc. per site footer, Minerva Humanoids GmbH in Germany per careers page."
+ },
+ "funding": {
+  "value": 10000000,
+  "unit": "USD",
+  "as_of": "2026-10-06",
+  "source": "Minerva Humanoids, pre-seed press release",
+  "url": "https://minervahumanoids.com/press/minerva-humanoids-raises-10m-pre-seed-led-by-general-catalyst",
+  "grade": "spec",
+  "note": "Approximately $10M pre-seed led by General Catalyst, with Long Journey Ventures and Credo Ventures; valuation not disclosed."
+ },
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://minervahumanoids.com/careers",
+  "note": "Headcount not stated; site says small team."
+ },
+ "factories": [
+  {
+   "name": "Prototype build and assembly",
+   "city": "Sindelfingen, Germany",
+   "lat": 48.7133,
+   "lon": 9.003,
+   "capacity_per_year": null,
+   "status": "prototype assembly; production planned in Germany and the US",
+   "as_of": "2026-10-06",
+   "source": "Humanoids Daily",
+   "url": "https://www.humanoidsdaily.com/news/minerva-roger-humanoid-10-million-hazardous-work",
+   "grade": "trade",
+   "note": "City from trade press; press release says Germany. Careers page lists Munich and London instead of Cambridge."
+  }
+ ],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "First paid pilot in oil and gas planned for fall 2026, with operational contracts targeted for 2027.",
+   "as_of": "2026-10-06",
+   "source": "Humanoids Daily",
+   "url": "https://www.humanoidsdaily.com/news/minerva-roger-humanoid-10-million-hazardous-work",
+   "grade": "trade",
+   "note": "Planned dates, not deliveries."
+  },
+  {
+   "value": "Production planned in both Germany and the United States.",
+   "as_of": "2026-10-06",
+   "source": "Minerva Humanoids, pre-seed press release",
+   "url": "https://minervahumanoids.com/press/minerva-humanoids-raises-10m-pre-seed-led-by-general-catalyst",
+   "grade": "spec",
+   "note": ""
+  }
+ ],
+ "links": {
+  "website": "https://minervahumanoids.com",
+  "careers": "https://minervahumanoids.com/careers",
+  "press": "https://minervahumanoids.com/press"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in San Francisco, United States."
+ }
+}

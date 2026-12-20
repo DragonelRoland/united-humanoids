@@ -1,0 +1,323 @@
+{
+ "id": "generative-bionics-gene-01",
+ "company": "generative-bionics",
+ "name": "GENE.01",
+ "generation": "First generation",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A sensorized industrial humanoid with full-body tactile skin, shown as a concept at CES in January 2026 and as a working platform in July 2026; no customer deliveries yet.",
+ "status": {
+  "value": "prototype",
+  "as_of": "2026-07-20",
+  "source": "Generative Bionics, GENE.01 launch release (PR Newswire)",
+  "url": "https://www.prnewswire.com/apac/news-releases/generative-bionics-introduces-gene01-a-fully-functional-smart-skin-humanoid-robot-platform-designed-for-safe-human-collaboration-302829069.html",
+  "grade": "spec",
+  "note": "Maker calls it a fully functional platform; CES 2026 called it a concept; robot launch was targeted for Q4 2026."
+ },
+ "announced": {
+  "value": "2026-01-05",
+  "as_of": "2026-01-05",
+  "source": "Generative Bionics, CES 2026 press release",
+  "url": "https://news.gbionics.ai/?article=ces-2026&lang=en",
+  "grade": "spec",
+  "note": "Concept unveiled in the AMD opening keynote at CES, Las Vegas."
+ },
+ "first_delivery": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://gbionics.ai/gene01/",
+   "note": "No delivery of GENE.01 reported; maker pages give no delivery date."
+  },
+  {
+   "value": "2026-Q4",
+   "as_of": "2026-01-05",
+   "source": "Generative Bionics, CES 2026 press release",
+   "url": "https://news.gbionics.ai/?article=ces-2026&lang=en",
+   "grade": "claim",
+   "note": "Planned date for the robot launch per CEO quote, not a delivery; later pre-orders expected Q2 2027 (Il Sole 24 Ore, 2026-10-01)."
+  }
+ ],
+ "tasks": {
+  "value": [
+   "manufacturing",
+   "logistics",
+   "hazardous",
+   "healthcare"
+  ],
+  "as_of": "2026-07-20",
+  "source": "Generative Bionics, GENE.01 launch release (PR Newswire)",
+  "url": "https://www.prnewswire.com/apac/news-releases/generative-bionics-introduces-gene01-a-fully-functional-smart-skin-humanoid-robot-platform-designed-for-safe-human-collaboration-302829069.html",
+  "grade": "spec",
+  "note": "Maker lists logistics, manufacturing, public safety and inspection, healthcare; first case is shipyard welding."
+ },
+ "body": {
+  "height_cm": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://gbionics.ai/gene01/",
+    "note": "Height not on the maker's GENE.01 page or in its releases."
+   },
+   {
+    "value": 170,
+    "unit": "cm",
+    "as_of": "2026-01",
+    "source": "Origin of Bots, GENE.01 article",
+    "url": "https://www.originofbots.com/news/generative-bionics-ignites-physical-ai-era-with-amd-powered-gene01",
+    "grade": "trade",
+    "note": "Seen second-hand only; no source given and no maker figure found; page says about 170 cm."
+   }
+  ],
+  "weight_kg": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://gbionics.ai/gene01/",
+    "note": "Weight not on the maker's GENE.01 page or in its releases."
+   },
+   {
+    "value": 60,
+    "unit": "kg",
+    "as_of": "2026-01",
+    "source": "Origin of Bots, GENE.01 article",
+    "url": "https://www.originofbots.com/news/generative-bionics-ignites-physical-ai-era-with-amd-powered-gene01",
+    "grade": "trade",
+    "note": "Seen second-hand only; no source given and no maker figure found; page says about 60 kg."
+   }
+  ],
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://gbionics.ai/gene01/",
+   "note": "Degrees of freedom not given by the maker."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://gbionics.ai/gene01/",
+   "note": "No joint breakdown published."
+  },
+  "payload_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://gbionics.ai/gene01/",
+   "note": "Payload not given by the maker."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://gbionics.ai/gene01/",
+   "note": "Walking speed not given by the maker."
+  }
+ },
+ "actuators": {
+  "summary": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://gbionics.ai/gene01/",
+    "note": "Maker gives no actuator type, transmission or count for GENE.01."
+   },
+   {
+    "value": "Integrated actuators (motor, drive, encoder, safety) co-developed with Synapticon, Germany",
+    "as_of": "2026-06-16",
+    "source": "Generative Bionics, Synapticon partnership release",
+    "url": "https://news.gbionics.ai/?article=synapticon&lang=en",
+    "grade": "spec",
+    "note": "Partnership announced as planned co-development; release does not say the current prototype uses them."
+   }
+  ],
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://gbionics.ai/gene01/",
+   "note": "Number of actuators not given."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://gbionics.ai/gene01/",
+   "note": "Hand degrees of freedom not given; maker says end effectors are customised per use case."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://gbionics.ai/gene01/",
+   "note": "Hand design not described; maker says hands and feet are swapped per application."
+  },
+  "tactile": {
+   "value": "Full-body distributed tactile skin sensing touch, proximity, force and temperature; coverage of the hands not stated",
+   "as_of": "2026-07-20",
+   "source": "Generative Bionics, GENE.01 launch release (PR Newswire)",
+   "url": "https://www.prnewswire.com/apac/news-releases/generative-bionics-introduces-gene01-a-fully-functional-smart-skin-humanoid-robot-platform-designed-for-safe-human-collaboration-302829069.html",
+   "grade": "spec",
+   "note": "Skin is described for the whole body; no separate hand sensor spec."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://gbionics.ai/gene01/",
+   "note": "Hand maker not stated; Fincantieri release says a specialised welding hand is being designed."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://gbionics.ai/gene01/",
+   "note": "Camera count and model not given; maker only says vision is fused with touch and force."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://gbionics.ai/gene01/",
+   "note": "No lidar listed."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://gbionics.ai/gene01/",
+   "note": "No joint or wrist force-torque sensor named; force sensing comes via the tactile skin."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "AMD CPUs, GPUs and FPGA-based embedded vision and sensor platforms; exact parts not named",
+   "as_of": "2026-01-05",
+   "source": "Generative Bionics, CES 2026 press release",
+   "url": "https://news.gbionics.ai/?article=ces-2026&lang=en",
+   "grade": "spec",
+   "note": "Maker says AMD supplies and designs the onboard computing."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://gbionics.ai/gene01/",
+   "note": "Memory not given."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Proprietary physics-native Physical AI co-optimising body, mechanics and motion; no model name published",
+   "as_of": "2026-07-20",
+   "source": "Generative Bionics, GENE.01 launch release (PR Newswire)",
+   "url": "https://www.prnewswire.com/apac/news-releases/generative-bionics-introduces-gene01-a-fully-functional-smart-skin-humanoid-robot-platform-designed-for-safe-human-collaboration-302829069.html",
+   "grade": "spec",
+   "note": "Builds on IIT ergoCub research published in Nature Machine Intelligence, 2026-07-13."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-07-20",
+   "source": "Generative Bionics, GENE.01 launch release (PR Newswire)",
+   "url": "https://www.prnewswire.com/apac/news-releases/generative-bionics-introduces-gene01-a-fully-functional-smart-skin-humanoid-robot-platform-designed-for-safe-human-collaboration-302829069.html",
+   "grade": "spec",
+   "note": "Described as proprietary; AMD is named as compute partner, not as AI partner."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://gbionics.ai/gene01/",
+   "note": "Battery capacity not given."
+  },
+  "runtime_h": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://gbionics.ai/gene01/",
+   "note": "Runtime not given."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://gbionics.ai/gene01/",
+   "note": "Charging not described."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://gbionics.ai/gene01/",
+    "note": "No price published; maker releases give none."
+   },
+   {
+    "value": 140000,
+    "unit": "EUR",
+    "as_of": "2026-10-01",
+    "source": "Il Sole 24 Ore interview report",
+    "url": "https://en.ilsole24ore.com/art/generative-bionics-a-start-up-that-has-been-in-existence-for-less-than-a-year-has-entered-into-agreements-with-eni-and-fincantieri-AJUssFVB",
+    "grade": "claim",
+    "note": "From; reported EUR 140,000-150,000 for high-value-task robots; pricing intent, not a list price."
+   }
+  ],
+  "availability": {
+   "value": "Not yet orderable; pre-orders expected to open in Q2 2027",
+   "as_of": "2026-10-01",
+   "source": "Il Sole 24 Ore, report on Generative Bionics",
+   "url": "https://en.ilsole24ore.com/art/generative-bionics-a-start-up-that-has-been-in-existence-for-less-than-a-year-has-entered-into-agreements-with-eni-and-fincantieri-AJUssFVB",
+   "grade": "claim",
+   "note": "Statement reported by press; maker's own pages give no order terms."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://gbionics.ai/gene01/",
+   "note": "No units delivered reported; maker gives no unit count."
+  },
+  "customers": [
+   {
+    "name": "Fincantieri",
+    "note": "Partnership for a welding humanoid at Sestri Ponente shipyard; on-site tests by end of 2026, four-year program; no purchase stated.",
+    "as_of": "2026-02-11",
+    "source": "Generative Bionics, Fincantieri press release",
+    "url": "https://news.gbionics.ai/?article=fincantieri&lang=en",
+    "grade": "spec"
+   },
+   {
+    "name": "Eni",
+    "note": "MoU to assess inspection use cases and foot system with Versalis; Eni is also an investor via Eni Next; no purchase stated.",
+    "as_of": "2026-09-30",
+    "source": "Generative Bionics, Eni press release",
+    "url": "https://news.gbionics.ai/?article=eni&lang=en",
+    "grade": "spec"
+   },
+   {
+    "name": "Istituto Giannina Gaslini and Policlinico San Martino",
+    "note": "MoU and research agreement to test humanoids in Genoa hospitals; seen as a headline on the news page only.",
+    "as_of": "2026-12-16",
+    "source": "Generative Bionics, news portal",
+    "url": "https://news.gbionics.ai/",
+    "grade": "claim"
+   }
+  ],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://gbionics.ai/gene01/",
+   "note": "No factory named; the 2025 funding release says a first production plant is planned, with no site. Synapticon assembly is for actuators."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "AMD",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-01-05",
+   "source": "Generative Bionics, CES 2026 press release",
+   "url": "https://news.gbionics.ai/?article=ces-2026&lang=en",
+   "grade": "spec",
+   "note": "AMD CPUs, GPUs and FPGA-based platforms named; AMD is also an investor via AMD Ventures."
+  }
+ ],
+ "image": null,
+ "measured": []
+}

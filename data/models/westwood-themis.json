@@ -1,0 +1,281 @@
+{
+ "id": "westwood-themis",
+ "company": "westwood",
+ "name": "THEMIS",
+ "generation": "Gen2.5 (TH02)",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 1.6 m, 36.5 kg full-size legged humanoid with in-house BEAR actuators, announced as Gen2.5 in January 2026 and sold on request with no public price.",
+ "status": {
+  "value": "production",
+  "as_of": "2026-12-21",
+  "source": "Westwood Robotics, THEMIS 2.5 brochure",
+  "url": "https://www.westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf",
+  "grade": "spec",
+  "note": "Brochure offers it with tech support and says jumping may follow 'after the robot is shipped'; no delivery count given."
+ },
+ "announced": {
+  "value": "2026-01-29",
+  "as_of": "2026-01-29",
+  "source": "Robohorizon, on Westwood THEMIS Gen2.5",
+  "url": "https://robohorizon.com/en-us/news/2026/01/westwood-robotics-themis-can-now-walk-and-work-simultaneously",
+  "grade": "trade",
+  "note": "Date of trade coverage of the Gen2.5 launch video; maker's own post not opened."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.westwoodrobotics.io/themis",
+  "note": "No delivery date or first customer published."
+ },
+ "tasks": {
+  "value": [
+   "household",
+   "hazardous"
+  ],
+  "as_of": "2026-12-21",
+  "source": "Westwood Robotics, THEMIS page",
+  "url": "https://www.westwoodrobotics.io/themis",
+  "grade": "spec",
+  "note": "Product page shows housekeeping and hazardous waste handling; brochure says general-purpose, real-world workflows. Read on 2026-12-21."
+ },
+ "body": {
+  "height_cm": {
+   "value": 160,
+   "unit": "cm",
+   "as_of": "2026-05",
+   "source": "Westwood Robotics, THEMIS 2.5 brochure",
+   "url": "https://www.westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf",
+   "grade": "spec",
+   "note": "Maker states 1.6 m."
+  },
+  "weight_kg": {
+   "value": 36.5,
+   "unit": "kg",
+   "as_of": "2026-05",
+   "source": "Westwood Robotics, THEMIS 2.5 brochure",
+   "url": "https://www.westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf",
+   "grade": "spec",
+   "note": "Maker states 36.5 kg."
+  },
+  "dof_total": {
+   "value": 42,
+   "unit": "DoF",
+   "as_of": "2026-05",
+   "source": "Westwood Robotics, THEMIS 2.5 brochure",
+   "url": "https://www.westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf",
+   "grade": "spec",
+   "note": "Maker states 42 total DoF, hands included."
+  },
+  "dof_breakdown": {
+   "value": "legs 6x2, arms 7x2, hands 7x2, head 2; no waist joint listed",
+   "as_of": "2026-05",
+   "source": "Westwood Robotics, THEMIS 2.5 brochure",
+   "url": "https://www.westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf",
+   "grade": "spec",
+   "note": "Maker's table; hands are counted in the 42."
+  },
+  "payload_kg": {
+   "value": 15,
+   "unit": "kg",
+   "as_of": "2026-05",
+   "source": "Westwood Robotics, THEMIS 2.5 brochure",
+   "url": "https://www.westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf",
+   "grade": "spec",
+   "note": "Maker states 15 kg maximum carried; dynamic model adjustments may be needed."
+  },
+  "speed_m_s": {
+   "value": 1.39,
+   "unit": "m/s",
+   "as_of": "2026-05",
+   "source": "Westwood Robotics, THEMIS 2.5 brochure",
+   "url": "https://www.westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf",
+   "grade": "spec",
+   "note": "Maker states 5 km/h max walking speed on flat non-slippery ground."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Proprietary BEAR actuators, developed in-house; optional liquid cooling on hip and knee actuators.",
+   "as_of": "2026-05",
+   "source": "Westwood Robotics, THEMIS 2.5 brochure",
+   "url": "https://www.westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf",
+   "grade": "spec",
+   "note": "Brochure says in-house BEAR series; rotary type and transmission not stated."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.westwoodrobotics.io/themis",
+   "note": "Number of actuators not stated in the brochure or on the THEMIS page."
+  },
+  "groups": [
+   {
+    "group": "legs",
+    "type": "unknown",
+    "transmission": "unknown",
+    "motor": null,
+    "made": "in-house",
+    "supplier": null,
+    "count": null,
+    "peak": null,
+    "as_of": "2026-05",
+    "source": "Westwood Robotics, THEMIS 2.5 brochure",
+    "url": "https://www.westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf",
+    "grade": "spec",
+    "note": "Optional liquid cooling on hip yaw, roll, pitch and knee pitch; trade press says hips use Mountain BEAR (peak not tied to THEMIS)."
+   }
+  ]
+ },
+ "hands": {
+  "dof": {
+   "value": 7,
+   "unit": "DoF",
+   "as_of": "2026-05",
+   "source": "Westwood Robotics, THEMIS 2.5 brochure",
+   "url": "https://www.westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf",
+   "grade": "spec",
+   "note": "Maker states 7-DoF adaptive three-finger hands, two of them."
+  },
+  "type": {
+   "value": "Three-finger adaptive hand with force control and configurable grasping; motor location not stated",
+   "as_of": "2026-05",
+   "source": "Westwood Robotics, THEMIS 2.5 brochure",
+   "url": "https://www.westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf",
+   "grade": "spec",
+   "note": "Brochure wording."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.westwoodrobotics.io/themis",
+   "note": "No tactile sensing stated."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.westwoodrobotics.io/themis",
+   "note": "Brochure does not say who makes the hands."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "Head: ZED 2i stereo camera (RGB-D); body: ZED X Mini stereo camera (optional)",
+   "as_of": "2026-05",
+   "source": "Westwood Robotics, THEMIS 2.5 brochure",
+   "url": "https://www.westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf",
+   "grade": "spec",
+   "note": "Both are Stereolabs cameras; brochure lists them in the spec table."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.westwoodrobotics.io/themis",
+   "note": "No lidar listed in the brochure."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.westwoodrobotics.io/themis",
+   "note": "No force-torque sensor listed; brochure mentions force-controlled hands and arms only."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "AMD Ryzen 7 7840HS main computer (1 kHz control); two NVIDIA Jetson Orin NX 16GB for vision, up to 314 TOPS combined",
+   "as_of": "2026-05",
+   "source": "Westwood Robotics, THEMIS 2.5 brochure",
+   "url": "https://www.westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf",
+   "grade": "spec",
+   "note": "Table lists the CPU as 'AMD Ryzen 7840' with Radeon 780M; body vision unit is optional."
+  },
+  "memory": {
+   "value": "32 GB DDR5 and 512 GB SSD (main computer)",
+   "as_of": "2026-05",
+   "source": "Westwood Robotics, THEMIS 2.5 brochure",
+   "url": "https://www.westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf",
+   "grade": "spec",
+   "note": "Upgrades to 1 TB or 2 TB SSD; Jetson units 16 GB each."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "AOS (AI-Augmented Humanoid OS): whole-body loco-manipulation controller, navigation, and an object-centric vision-action model (OC-VAM)",
+   "as_of": "2026-01-29",
+   "source": "Robohorizon, on Westwood THEMIS Gen2.5",
+   "url": "https://robohorizon.com/en-us/news/2026/01/westwood-robotics-themis-can-now-walk-and-work-simultaneously",
+   "grade": "trade",
+   "note": "Brochure says only that its OS is controlled by LLMs, pseudo-code and AI-assisted teleoperation."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-05",
+   "source": "Westwood Robotics, THEMIS 2.5 brochure",
+   "url": "https://www.westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf",
+   "grade": "spec",
+   "note": "Brochure calls it 'our innovative OS'."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "value": 518.4,
+   "unit": "Wh",
+   "as_of": "2026-05",
+   "source": "Westwood Robotics, THEMIS 2.5 brochure",
+   "url": "https://www.westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf",
+   "grade": "spec",
+   "note": "Maker states dual 259.2 Wh Li-ion packs, hot-swappable; 302 Wh extended pack optional."
+  },
+  "runtime_h": {
+   "value": 2,
+   "unit": "h",
+   "as_of": "2026-05",
+   "source": "Westwood Robotics, THEMIS 2.5 brochure",
+   "url": "https://www.westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf",
+   "grade": "spec",
+   "note": "Maker states up to 120 min walking, no payload, room temperature; up to 180 min with extended pack."
+  },
+  "charge": {
+   "value": "Hot-swappable packs; charge time not stated",
+   "as_of": "2026-05",
+   "source": "Westwood Robotics, THEMIS 2.5 brochure",
+   "url": "https://www.westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf",
+   "grade": "spec",
+   "note": "Brochure gives 180 A max discharge and a BMS."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.westwoodrobotics.io/themis",
+   "note": "Page says 'CONTACT US to order your THEMIS'; no price stated."
+  },
+  "availability": {
+   "value": "Orderable by contacting Westwood; standard 6 months tech support, optional extensions",
+   "as_of": "2026-12-21",
+   "source": "Westwood Robotics, THEMIS page",
+   "url": "https://www.westwoodrobotics.io/themis",
+   "grade": "spec",
+   "note": "Read on 2026-12-21; shipping regions not stated."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.westwoodrobotics.io/themis",
+   "note": "No unit count published for THEMIS."
+  },
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.westwoodrobotics.io/themis",
+   "note": "Where THEMIS is built is not stated on the pages read."
+  }
+ },
+ "parts": [],
+ "image": null,
+ "measured": []
+}

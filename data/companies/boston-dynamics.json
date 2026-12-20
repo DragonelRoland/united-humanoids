@@ -1,0 +1,124 @@
+{
+ "id": "boston-dynamics",
+ "name": "Boston Dynamics",
+ "aka": [
+  "Boston Dynamics, Inc.",
+  "BD"
+ ],
+ "region": "west",
+ "country": "US",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Waltham",
+  "country": "US",
+  "lat": 42.3765,
+  "lon": -71.2356,
+  "as_of": "2026-06-24",
+  "source": "Boston.com",
+  "url": "https://www.boston.com/news/business/2026/06/24/boston-dynamics-seeks-to-double-local-headcount-with-greater-boston-expansion/",
+  "grade": "trade"
+ },
+ "founded": {
+  "value": 1992,
+  "as_of": "2026-12-21",
+  "source": "Boston Dynamics, About page",
+  "url": "https://bostondynamics.com/about/",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Page says Marc Raibert spun the company out of the MIT Leg Lab."
+ },
+ "ownership": {
+  "value": "subsidiary of Hyundai Motor Group (wholly owned)",
+  "as_of": "2026-11-18",
+  "source": "just-auto",
+  "url": "https://www.just-auto.com/newsletters/hyundai-acquires-full-ownership-of-boston-dynamics",
+  "grade": "trade",
+  "note": "Reports Hyundai took SoftBank's remaining 10%. Ward's (2026-09-22) says wholly owned since July; timing differs."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://bostondynamics.com/about/",
+  "note": "No total raised published. just-auto (2026-11-18) says Hyundai Glovis added $35 million; SoftBank stake price not given there."
+ },
+ "headcount": {
+  "value": 1300,
+  "as_of": "2026-06-24",
+  "source": "Boston.com, citing PitchBook",
+  "url": "https://www.boston.com/news/business/2026/06/24/boston-dynamics-seeks-to-double-local-headcount-with-greater-boston-expansion/",
+  "grade": "trade",
+  "note": "About 1,300 employees; the company expects to add 1,250 jobs by 2033."
+ },
+ "factories": [
+  {
+   "name": "Boston Dynamics headquarters (Atlas production)",
+   "city": "Waltham",
+   "lat": 42.3765,
+   "lon": -71.2356,
+   "capacity_per_year": null,
+   "status": "Atlas production began January 2026",
+   "as_of": "2026-01-05",
+   "source": "Boston Dynamics, CES launch post",
+   "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+   "grade": "spec",
+   "note": "Post says 'Boston headquarters'; capacity not stated."
+  },
+  {
+   "name": "New Waltham facility, 1601 Trapelo Road",
+   "city": "Waltham",
+   "lat": 42.3965,
+   "lon": -71.242,
+   "capacity_per_year": null,
+   "status": "planned; phased move-in from mid-2027",
+   "as_of": "2026-06-24",
+   "source": "Boston.com",
+   "url": "https://www.boston.com/news/business/2026/06/24/boston-dynamics-seeks-to-double-local-headcount-with-greater-boston-expansion/",
+   "grade": "trade",
+   "note": "$100 million, 323,000 sq ft; article does not say Atlas will be built there. Coordinates are approximate."
+  }
+ ],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "Hyundai plans to deploy 25,000 Atlas units at Hyundai and Kia global plants over the next few years.",
+   "as_of": "2026-09-21",
+   "source": "Boston Dynamics, RMAC opening release",
+   "url": "https://bostondynamics.com/news/boston-dynamics-opens-robotics-metaplant-application-center-to-train-humanoid-robots-for-manufacturing-tasks/",
+   "grade": "claim",
+   "note": "A deployment plan, not deliveries; the release gives no year for the 25,000."
+  },
+  {
+   "value": "Hyundai aims to build a production system for 30,000 robot units a year by 2028.",
+   "as_of": "2026-01-05",
+   "source": "Hyundai Motor Group, CES 2026 release",
+   "url": "https://www.hyundaimotorgroup.com/en/news/hyundai-motor-group-announces-ai-robotics-strategy--to-lead-human-centered-robotics-era-at-ces-2026",
+   "grade": "claim",
+   "note": "Covers robots generally, not Atlas alone; a new US facility, location undisclosed."
+  },
+  {
+   "value": "Atlas deployment at Hyundai's Georgia Metaplant begins in 2028 with parts sequencing; assembly tasks by 2030.",
+   "as_of": "2026-01-05",
+   "source": "Hyundai Motor Group, CES 2026 release",
+   "url": "https://www.hyundaimotorgroup.com/en/news/hyundai-motor-group-announces-ai-robotics-strategy--to-lead-human-centered-robotics-era-at-ces-2026",
+   "grade": "claim",
+   "note": "Other outlets give 2030 for the 30,000 figure; the Hyundai release says 2028."
+  },
+  {
+   "value": "Boston Dynamics plans to add customers beyond Hyundai and Google DeepMind in early 2027.",
+   "as_of": "2026-01-05",
+   "source": "Boston Dynamics, CES launch post",
+   "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+   "grade": "claim",
+   "note": "No further customers named."
+  }
+ ],
+ "links": {
+  "website": "https://bostondynamics.com",
+  "careers": null,
+  "press": null
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in Waltham, Massachusetts, US."
+ }
+}

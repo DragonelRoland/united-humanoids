@@ -1,0 +1,317 @@
+{
+ "id": "persona-humanoid",
+ "company": "persona",
+ "name": "Humanoid",
+ "generation": "Gen 3 (product page, target specs); Gen 1 and Gen 2 shown welding in 2026",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 1.73 m bipedal humanoid for shipyards and steel fabrication; Gen 1 and Gen 2 units were filmed welding under teleoperation in Houston in July 2026, and Gen 3 specs are targets.",
+ "status": {
+  "value": "prototype",
+  "as_of": "2026-07-08",
+  "source": "Persona AI, First Spark post",
+  "url": "https://persona.ai/robot-welding-in-a-real-industrial-environment/",
+  "grade": "spec",
+  "note": "Unedited video of a teleoperated robot welding at ARC Specialties, Houston; Humanoid page uses 'Target' for specs and no delivery is stated."
+ },
+ "announced": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://persona.ai/",
+  "note": "No launch post for the robot found; first public hardware footage is the 2026-07-08 welding post."
+ },
+ "first_delivery": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://persona.ai/humanoid/",
+   "note": "No delivery of a unit to a customer is reported by the maker."
+  },
+  {
+   "value": "2026-H2",
+   "as_of": "2026-01-22",
+   "source": "Persona AI, Louisiana pilot release (via GlobeNewswire headline, page opened on persona.ai)",
+   "url": "https://persona.ai/news/biz-new-orleans-persona-ai-humanoid-in-steel-facility/",
+   "grade": "claim",
+   "note": "Planned, not a delivery: robot to arrive at SSE Steel Fabrication 'later this year'; page gives no month or generation."
+  }
+ ],
+ "tasks": {
+  "value": [
+   "manufacturing",
+   "hazardous"
+  ],
+  "as_of": "2026-12-21",
+  "source": "Persona AI, home page",
+  "url": "https://persona.ai/",
+  "grade": "spec",
+  "note": "Maker names shipbuilding, steel fabrication and production, ports, energy, automotive, space and defense; welding is the first task shown."
+ },
+ "body": {
+  "height_cm": {
+   "value": 173,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "Persona AI, Humanoid page",
+   "url": "https://persona.ai/humanoid/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page labels specs 'Target'. Maker states 5'8\" (173 cm)."
+  },
+  "weight_kg": {
+   "value": 95,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Persona AI, Humanoid page",
+   "url": "https://persona.ai/humanoid/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page labels specs 'Target'. Maker states 209 lb (95 kg)."
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://persona.ai/humanoid/",
+   "note": "Whole-body degrees of freedom not given on the Humanoid page."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://persona.ai/humanoid/",
+   "note": "Not given."
+  },
+  "payload_kg": {
+   "value": 30,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Persona AI, Humanoid page",
+   "url": "https://persona.ai/humanoid/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page labels specs 'Target'. Maker states 66 lb (30 kg); not said whether per arm or both arms."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://persona.ai/humanoid/",
+   "note": "No walking speed given."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://persona.ai/humanoid/",
+   "note": "Page mentions no actuator type; Korea Herald (2026-09-23) only says high-torque, precision-controlled motors."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://persona.ai/humanoid/",
+   "note": "Not given."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "value": 16,
+   "as_of": "2026-12-21",
+   "source": "Persona AI, Humanoid page",
+   "url": "https://persona.ai/humanoid/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page labels specs 'Target'. Persona Dexterous Hand v1 (PDH01): 16 motor-driven joints plus 4 passive, 20 in total."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://persona.ai/humanoid/",
+   "note": "Drive type and motor location not stated; page says all Feix grasp types, over 200 N peak grip, 73 N continuous."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://persona.ai/humanoid/",
+   "note": "No tactile sensing stated."
+  },
+  "made": {
+   "value": "in-house",
+   "as_of": "2026-12-21",
+   "source": "Persona AI, Humanoid page",
+   "url": "https://persona.ai/humanoid/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page labels specs 'Target'. Hand is named as Persona's own product (Persona Dexterous Hand v1); page does not say who builds it."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "Vision sensors fitted; camera filters used against arc flash (count and model not stated)",
+   "as_of": "2026-07-08",
+   "source": "Persona AI, First Spark post",
+   "url": "https://persona.ai/robot-welding-in-a-real-industrial-environment/",
+   "grade": "spec",
+   "note": "Post says lens filters protected the vision sensors during welding."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://persona.ai/humanoid/",
+   "note": "Not listed."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://persona.ai/humanoid/",
+   "note": "Not listed."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "NVIDIA Jetson Thor",
+   "as_of": "2026-12-21",
+   "source": "Persona AI, Humanoid page",
+   "url": "https://persona.ai/humanoid/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page labels specs 'Target'. Page says perception, manipulation and reasoning run onboard."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://persona.ai/humanoid/",
+   "note": "Not given."
+  }
+ },
+ "ai": {
+  "model": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://persona.ai/humanoid/",
+   "note": "No model name; FS post says teleoperation data is collected to train neural networks for autonomous welding."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://persona.ai/humanoid/",
+   "note": "No AI partner stated on the Humanoid page."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "value": 3000,
+   "unit": "Wh",
+   "as_of": "2026-12-21",
+   "source": "Persona AI, Humanoid page",
+   "url": "https://persona.ai/humanoid/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page labels specs 'Target'. Maker states a swappable 3 kWh pack."
+  },
+  "runtime_h": {
+   "value": 4,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "Persona AI, Humanoid page",
+   "url": "https://persona.ai/humanoid/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page labels specs 'Target'. Maker states 4 hours."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://persona.ai/humanoid/",
+   "note": "Charging not described; pack is swappable."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://persona.ai/humanoid/",
+    "note": "No price published."
+   },
+   {
+    "value": "Robotics-as-a-service, no price",
+    "as_of": "2025-05-14",
+    "source": "Persona AI, $27M pre-seed press release",
+    "url": "https://www.prnewswire.com/news-releases/persona-ai-raises-27m-oversubscribed-pre-seed-to-deliver-the-future-of-humanoid-robotics-302455330.html",
+    "grade": "spec",
+    "note": "Company retains the robots and sells the labour; no fee stated."
+   }
+  ],
+  "availability": {
+   "value": "Not orderable at a public price; limited-enrollment Constructor Programme for commercial partners planning large humanoid deployments",
+   "as_of": "2026-12-21",
+   "source": "Persona AI, home page",
+   "url": "https://persona.ai/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Houston and Pensacola assembly; US shipyards and steel fabricators first."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://persona.ai/humanoid/",
+   "note": "No units delivered to a customer reported; SSE Steel unit is announced as arriving later in 2026."
+  },
+  "customers": [
+   {
+    "name": "HD Hyundai (HD Korea Shipbuilding & Offshore Engineering, HD Hyundai Robotics)",
+    "note": "Joint development of a welding humanoid for shipyards; prototype test planned 2026, field testing 2027. Not a delivery.",
+    "as_of": "2026-09-23",
+    "source": "Korea Herald, interview with Persona AI exec",
+    "url": "https://www.koreaherald.com/article/10883355",
+    "grade": "trade"
+   },
+   {
+    "name": "SSE Steel Fabrication (Louisiana)",
+    "note": "Pilot for fillet welding on a production floor; robot due 'later this year', generation not stated.",
+    "as_of": "2026-01-22",
+    "source": "Persona AI news page",
+    "url": "https://persona.ai/news/biz-new-orleans-persona-ai-humanoid-in-steel-facility/",
+    "grade": "claim"
+   },
+   {
+    "name": "POSCO",
+    "note": "Proof of concept with several robots moving 20 to 40 ton steel coils; POSCO invested $3 million per Korea Herald. Seen in article, not on a maker page.",
+    "as_of": "2026-09-23",
+    "source": "Korea Herald, interview with Persona AI exec",
+    "url": "https://www.koreaherald.com/article/10883355",
+    "grade": "trade"
+   },
+   {
+    "name": "ARC Specialties (Houston)",
+    "note": "Host site of the July 2026 teleoperated welding demo; not described as a customer.",
+    "as_of": "2026-07-08",
+    "source": "Persona AI, First Spark post",
+    "url": "https://persona.ai/robot-welding-in-a-real-industrial-environment/",
+    "grade": "spec"
+   }
+  ],
+  "manufacturer": {
+   "value": "Assembled in Houston, Texas and Pensacola, Florida",
+   "as_of": "2026-12-21",
+   "source": "Persona AI, Humanoid page",
+   "url": "https://persona.ai/humanoid/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker says designed, built and tested in Texas and Florida; no capacity given."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "NVIDIA",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-12-21",
+   "source": "Persona AI, Humanoid page",
+   "url": "https://persona.ai/humanoid/",
+   "grade": "spec",
+   "note": "Jetson Thor named as onboard compute; read on 2026-12-21."
+  }
+ ],
+ "image": {
+  "url": "https://persona.ai/wp-content/uploads/PAI-Gen3-Front-Full-01-%E2%80%94-Web-Carousel@2x.jpg",
+  "page": "https://persona.ai/humanoid/",
+  "credit": "Persona AI",
+  "as_of": "2026-12-21",
+  "full_body": true
+ },
+ "measured": []
+}

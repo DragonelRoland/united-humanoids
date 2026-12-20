@@ -1,0 +1,100 @@
+{
+ "id": "enchanted-tools",
+ "name": "Enchanted Tools",
+ "aka": [
+  "Enchanted Tools SAS"
+ ],
+ "region": "west",
+ "country": "France",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.8566,
+  "lon": 2.3522,
+  "as_of": "2026-12-21",
+  "source": "Enchanted Tools, about page (18 rue de la Fontaine au Roi, 75011)",
+  "url": "https://enchanted.tools/about",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2021,
+  "as_of": "2026-12-02",
+  "source": "FrenchWeb on the liquidation",
+  "url": "https://frenchweb.fr/breaking-news/enchanted-tools-annonce-sa-liquidation-judiciaire-et-cherche-un-repreneur-pour-ses-robots-mirokai/2050fca1-422e-4bfe-8120-69d45681840c",
+  "grade": "trade",
+  "note": "Founders Jerome Monceaux and Samuel Benveniste; maker's about page gives no year."
+ },
+ "ownership": {
+  "value": "private; in judicial liquidation, seeking a buyer",
+  "as_of": "2026-12-02",
+  "source": "FrenchWeb on the liquidation",
+  "url": "https://frenchweb.fr/breaking-news/enchanted-tools-annonce-sa-liquidation-judiciaire-et-cherche-un-repreneur-pour-ses-robots-mirokai/2050fca1-422e-4bfe-8120-69d45681840c",
+  "grade": "trade",
+  "note": "Bids were due 2026-12-11; outcome not found."
+ },
+ "funding": [
+  {
+   "value": 60,
+   "unit": "EUR million",
+   "as_of": "2026-12-02",
+   "source": "FrenchWeb, citing takeover file",
+   "url": "https://frenchweb.fr/breaking-news/enchanted-tools-annonce-sa-liquidation-judiciaire-et-cherche-un-repreneur-pour-ses-robots-mirokai/2050fca1-422e-4bfe-8120-69d45681840c",
+   "grade": "trade",
+   "note": "About EUR 60 million since founding, not converted to USD; includes EUR 15 million seed; a USD 17M figure on an aggregator was not used."
+  }
+ ],
+ "headcount": [
+  {
+   "value": 102,
+   "unit": "people",
+   "as_of": "2026-12-01",
+   "source": "FrenchWeb, citing takeover file",
+   "url": "https://frenchweb.fr/breaking-news/enchanted-tools-annonce-sa-liquidation-judiciaire-et-cherche-un-repreneur-pour-ses-robots-mirokai/2050fca1-422e-4bfe-8120-69d45681840c",
+   "grade": "trade",
+   "note": "As of 1 December 2026."
+  },
+  {
+   "value": 140,
+   "unit": "people",
+   "as_of": "2026-12-21",
+   "source": "Enchanted Tools, about page",
+   "url": "https://enchanted.tools/about",
+   "grade": "spec",
+   "note": "Page says '+140'; read on 2026-12-21, likely before layoffs."
+  }
+ ],
+ "factories": [],
+ "shipments": [
+  {
+   "period": "cumulative to 2026-12-01",
+   "units": 50,
+   "scope": "Mirokaï robots sold, per sale file",
+   "as_of": "2026-12-01",
+   "source": "FrenchWeb, citing ASPAJ takeover file",
+   "url": "https://frenchweb.fr/breaking-news/enchanted-tools-annonce-sa-liquidation-judiciaire-et-cherche-un-repreneur-pour-ses-robots-mirokai/2050fca1-422e-4bfe-8120-69d45681840c",
+   "grade": "trade",
+   "note": "Sold, not confirmed delivered."
+  }
+ ],
+ "plans": [
+  {
+   "value": "Maker's roadmap: self-recharging by Q4 2026, fleet management by early 2027, full autonomy in Q1 2027.",
+   "as_of": "2026-12-21",
+   "source": "Enchanted Tools, buy page",
+   "url": "https://enchanted.tools/buy-mirokai",
+   "grade": "spec",
+   "note": "Read on 2026-12-21; a plan that predates the liquidation."
+  }
+ ],
+ "links": {
+  "website": "https://enchanted.tools",
+  "careers": "https://enchanted.tools/jobs",
+  "press": "https://enchanted-tools.notion.site/Enchanted-Tools-media-kit-a402fd1610f14f33a7125421b70915f0"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in Paris, France, in Europe."
+ }
+}

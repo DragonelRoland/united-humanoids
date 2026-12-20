@@ -1,0 +1,302 @@
+{
+ "id": "dexmate-vega",
+ "company": "dexmate",
+ "name": "Vega",
+ "generation": "1 Pro",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 135 kg wheeled humanoid with two 7-DoF arms and a folding torso, sold to developers and researchers through Dexmate's online shop; the Vega 1 U is its upper body alone.",
+ "status": {
+  "value": "production",
+  "as_of": "2026-12-21",
+  "source": "Dexmate, Vega 1 Pro product page",
+  "url": "https://www.dexmate.com/product/vega-1-pro",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Maker: 'Vega 1 Pro is in production now'; shop shows a 4-week lead time."
+ },
+ "announced": {
+  "value": "2025-03-07",
+  "as_of": "2025-03-07",
+  "source": "Humanoid.guide, Introducing Vega",
+  "url": "https://humanoid.guide/introducing-vega/",
+  "grade": "trade",
+  "note": "Article date; maker launch post not found. Preorders were open then; seen on a third-party site only."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.dexmate.com/product/vega-1-pro",
+  "note": "No delivery date on maker pages; the 2025 article quoted about a 3-month lead time."
+ },
+ "tasks": {
+  "value": [
+   "research"
+  ],
+  "as_of": "2026-12-21",
+  "source": "Dexmate, Vega 1 Pro product page",
+  "url": "https://www.dexmate.com/product/vega-1-pro",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Maker's pages target developers and researchers; blogs cover teleoperation and physical AI data collection."
+ },
+ "body": {
+  "height_cm": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.dexmate.com/product/vega-1-pro",
+    "note": "Maker gives reach, not body height: floor to 2.2 m (7 ft 2 in), 2.50 m with arms raised; adjustable torso."
+   },
+   {
+    "value": 66,
+    "unit": "cm",
+    "as_of": "2025-03-07",
+    "source": "Humanoid.guide, Introducing Vega",
+    "url": "https://humanoid.guide/introducing-vega/",
+    "grade": "trade",
+    "note": "From: article says 0.66 m folded to 2.2 m extended; 2025 article, not on maker pages read."
+   }
+  ],
+  "weight_kg": {
+   "value": 135,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Dexmate, Vega 1 Pro product page",
+   "url": "https://www.dexmate.com/product/vega-1-pro",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 298 lbs (135 kg)."
+  },
+  "dof_total": {
+   "value": 24,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "Dexmate, Vega 1 Pro product page",
+   "url": "https://www.dexmate.com/product/vega-1-pro",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker lists 24; homepage says '24+'. Hands and end effectors not included."
+  },
+  "dof_breakdown": {
+   "value": "arms 7x2, torso 3, head 3, base 4; grippers sold separately",
+   "as_of": "2026-12-21",
+   "source": "Dexmate, Vega 1 Pro product page",
+   "url": "https://www.dexmate.com/product/vega-1-pro",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker: 14 in the arms, 3 torso, 3 head, 4 base."
+  },
+  "payload_kg": [
+   {
+    "value": 5,
+    "unit": "kg",
+    "as_of": "2026-12-21",
+    "source": "Dexmate, Vega 1 Pro product page",
+    "url": "https://www.dexmate.com/product/vega-1-pro",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Maker states 10+ lbs (5 kg) per arm, any pose."
+   },
+   {
+    "value": 6.8,
+    "unit": "kg",
+    "as_of": "2026-08-25",
+    "source": "The AI Insider, NEC investment",
+    "url": "https://theaiinsider.tech/2026/08/25/nec-orchestrating-future-fund-invests-in-u-s-based-humanoid-robot-physical-ai-developer-dexmate/",
+    "grade": "trade",
+    "note": "Article says arms carry 15 lbs each; converted. Differs from maker's 10+ lbs."
+   }
+  ],
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.dexmate.com/product/vega-1-pro",
+   "note": "No driving speed on the Vega 1 Pro page."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.dexmate.com/product/vega-1-pro",
+   "note": "Actuator type and supplier not listed on maker pages read; docs.dexmate.ai returns 401."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.dexmate.com/product/vega-1-pro",
+   "note": "Not listed; 24 DoF given."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.dexmate.com/product/vega-1-pro",
+   "note": "Hands not included; DexGripper S and D are separate parallel grippers, DoF not stated."
+  },
+  "type": {
+   "value": "gripper",
+   "as_of": "2026-12-21",
+   "source": "Dexmate, Vega 1 Pro product page",
+   "url": "https://www.dexmate.com/product/vega-1-pro",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Sold separately: DexGripper S and D, 60 N grasp force, 55 degree opening, per homepage."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.dexmate.com/",
+   "note": "Not stated for the DexGripper models on the homepage."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.dexmate.com/",
+   "note": "Grippers are sold under Dexmate's name; maker does not say who builds them."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "Stereo RGB camera on head, four RGB cameras on base; detachable close-range manipulation camera",
+   "as_of": "2026-12-21",
+   "source": "Dexmate, Vega 1 Pro product page",
+   "url": "https://www.dexmate.com/product/vega-1-pro",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. "
+  },
+  "lidar": {
+   "value": "Two LiDAR units, one front and one rear",
+   "as_of": "2026-12-21",
+   "source": "Dexmate, Vega 1 Pro product page",
+   "url": "https://www.dexmate.com/product/vega-1-pro",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. "
+  },
+  "force_torque": {
+   "value": "Optional F/T add-on for admittance control; arms otherwise position-controlled",
+   "as_of": "2026-12-21",
+   "source": "Dexmate, Vega 1 Pro product page",
+   "url": "https://www.dexmate.com/product/vega-1-pro",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. "
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "NVIDIA Jetson AGX Thor",
+   "as_of": "2026-12-21",
+   "source": "Dexmate, Vega 1 Pro product page",
+   "url": "https://www.dexmate.com/product/vega-1-pro",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. "
+  },
+  "memory": {
+   "value": "128 GB",
+   "as_of": "2026-08-25",
+   "source": "The AI Insider, NEC investment",
+   "url": "https://theaiinsider.tech/2026/08/25/nec-orchestrating-future-fund-invests-in-u-s-based-humanoid-robot-physical-ai-developer-dexmate/",
+   "grade": "trade",
+   "note": "Article attributes Thor, 128 GB and about 2,070 AI TFLOPS to Dexmate; not on the Pro page."
+  }
+ },
+ "ai": {
+  "model": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.dexmate.com/product/vega-1-pro",
+   "note": "No control model named on the product page."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.dexmate.com/product/vega-1-pro",
+   "note": "No AI partner named; blogs show Viam and Foxglove integrations only."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "value": 4800,
+   "unit": "Wh",
+   "as_of": "2026-08-25",
+   "source": "The AI Insider, NEC investment",
+   "url": "https://theaiinsider.tech/2026/08/25/nec-orchestrating-future-fund-invests-in-u-s-based-humanoid-robot-physical-ai-developer-dexmate/",
+   "grade": "trade",
+   "note": "Article says 4.8 kWh; not on the Pro page."
+  },
+  "runtime_h": {
+   "value": 20,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "Dexmate, Vega 1 Pro product page",
+   "url": "https://www.dexmate.com/product/vega-1-pro",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states '20 hrs of operation'; article says more than 16 h at full AI compute."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.dexmate.com/product/vega-1-pro",
+   "note": "Charging method not stated on the product page."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.dexmate.com/product/vega-1-pro",
+    "note": "No price on the product pages or the shop; ordering through shop.dexmate.com or contact."
+   },
+   {
+    "value": 89999,
+    "unit": "USD",
+    "as_of": "2025-03-07",
+    "source": "Humanoid.guide, Introducing Vega",
+    "url": "https://humanoid.guide/introducing-vega/",
+    "grade": "trade",
+    "note": "Starts at; $999 deposit; March 2025 launch coverage, third-party, may not match the 1 Pro."
+   }
+  ],
+  "availability": {
+   "value": "Orderable by anyone through shop.dexmate.com; 4-week lead time; shipping by country at checkout",
+   "as_of": "2026-12-21",
+   "source": "Dexmate shop",
+   "url": "https://shop.dexmate.com",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Price not shown in the page text read."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.dexmate.com/product/vega-1-pro",
+   "note": "No unit count on maker pages or the NEC article."
+  },
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.dexmate.com/product/vega-1-pro",
+   "note": "Maker does not say where Vega is built; China manufacturing not established or ruled out; no source found. Third-party sites claim US-built."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "NVIDIA",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-12-21",
+   "source": "Dexmate, Vega 1 Pro product page",
+   "url": "https://www.dexmate.com/product/vega-1-pro",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page names Jetson AGX Thor; quantity not stated."
+  }
+ ],
+ "image": {
+  "url": "https://cdn.sanity.io/images/b8xzly2c/production/7d097f1b1ed9720af355dc41753f85d2cef16466-630x630.png",
+  "page": "https://www.dexmate.com/",
+  "credit": "Dexmate",
+  "as_of": "2026-12-21",
+  "full_body": false
+ },
+ "measured": []
+}

@@ -1,0 +1,335 @@
+{
+ "id": "noble-moby",
+ "company": "noble-machines",
+ "name": "Moby",
+ "generation": "Next generation (announced December 2026)",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "An industrial general-purpose humanoid for construction, logistics and manufacturing, with next-generation pre-orders open since December 2026 and customer shipments planned for Q2 2027; earlier Moby units are in customer pilots.",
+ "status": {
+  "value": "pilot",
+  "as_of": "2026-12-09",
+  "source": "Noble Machines, next-generation Moby press release",
+  "url": "https://www.noblemachines.ai/blog/noble-machines-launches-next-generation-moby",
+  "grade": "spec",
+  "note": "Earlier Moby units went to a customer (NVIDIA case study); next generation is on pre-order, not yet shipping."
+ },
+ "announced": [
+  {
+   "value": "2026-12-09",
+   "as_of": "2026-12-09",
+   "source": "Noble Machines, next-generation Moby press release",
+   "url": "https://www.noblemachines.ai/blog/noble-machines-launches-next-generation-moby",
+   "grade": "spec",
+   "note": "Next generation announced; the first Moby was shown as Under Control Robotics on 2025-03-18 (blog)."
+  }
+ ],
+ "first_delivery": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.noblemachines.ai/blog/noble-machines-launches-next-generation-moby",
+   "note": "No delivery date published for the next generation."
+  },
+  {
+   "value": "2027-Q2",
+   "as_of": "2026-12-09",
+   "source": "Noble Machines, next-generation Moby press release",
+   "url": "https://www.noblemachines.ai/blog/noble-machines-launches-next-generation-moby",
+   "grade": "spec",
+   "note": "Planned date, not a delivery: customer shipments begin in Q2 2027."
+  }
+ ],
+ "tasks": {
+  "value": [
+   "manufacturing",
+   "logistics"
+  ],
+  "as_of": "2026-12-09",
+  "source": "Noble Machines, next-generation Moby press release",
+  "url": "https://www.noblemachines.ai/blog/noble-machines-launches-next-generation-moby",
+  "grade": "spec",
+  "note": "Maker: material handling in construction, logistics and manufacturing; home page also lists semiconductor, energy, mining; no construction tag exists."
+ },
+ "body": {
+  "height_cm": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://noblemachines.ai",
+   "note": "No height on the home page, Moby page or launch release; press gives conflicting heights (seen second-hand only)."
+  },
+  "weight_kg": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://noblemachines.ai",
+    "note": "No weight on the current pages."
+   },
+   {
+    "value": 72,
+    "unit": "kg",
+    "as_of": "2025-03-18",
+    "source": "Under Control Robotics, NVIDIA Isaac blog post",
+    "url": "https://www.noblemachines.ai/blog/real-world-world-building-ucr-develops-versatile-ai-driven-robots-for-heavy-industries-built-on",
+    "grade": "claim",
+    "note": "Maker states 72 kg for the first Moby platform in 2025; not the next generation."
+   }
+  ],
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://noblemachines.ai",
+   "note": "Not given."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://noblemachines.ai",
+   "note": "Not given."
+  },
+  "payload_kg": [
+   {
+    "value": 23,
+    "unit": "kg",
+    "as_of": "2026-12-21",
+    "source": "Noble Machines, home page",
+    "url": "https://noblemachines.ai",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Maker states 23 kg / 50 lb; payload per arm or both not stated."
+   },
+   {
+    "value": 27,
+    "unit": "kg",
+    "as_of": "2025-03-18",
+    "source": "Under Control Robotics, NVIDIA Isaac blog post",
+    "url": "https://www.noblemachines.ai/blog/real-world-world-building-ucr-develops-versatile-ai-driven-robots-for-heavy-industries-built-on",
+    "grade": "claim",
+    "note": "Maker stated 60 lb (27 kg) for the first Moby platform in 2025."
+   }
+  ],
+  "speed_m_s": {
+   "value": 0.8,
+   "unit": "m/s",
+   "as_of": "2026-12-21",
+   "source": "Noble Machines, home page",
+   "url": "https://noblemachines.ai",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 0.8 m/s walking speed."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Actuators co-developed with Schaeffler, which designs and integrates them; type and transmission not stated.",
+   "as_of": "2026-03-16",
+   "source": "Noble Machines, Schaeffler collaboration post",
+   "url": "https://www.noblemachines.ai/blog/noble-machines-and-schaeffler-collaborate-to-advance-general-purpose-robots-realism-with-newton",
+   "grade": "spec",
+   "note": "Post says Schaeffler designs and integrates high-performance actuators using Texas Instruments chipsets; NVIDIA case study says co-developed."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://noblemachines.ai",
+   "note": "Number of actuators not given."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://noblemachines.ai",
+   "note": "Not given."
+  },
+  "type": {
+   "value": "gripper: modular end-effectors; motor location not stated",
+   "as_of": "2026-12-21",
+   "source": "Noble Machines, home page",
+   "url": "https://noblemachines.ai",
+   "grade": "spec",
+   "note": "Read on 2026-12-21."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://noblemachines.ai",
+   "note": "Not given."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://noblemachines.ai",
+   "note": "Hand maker not stated."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://noblemachines.ai",
+   "note": "No camera spec given."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://noblemachines.ai",
+   "note": "Not given."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://noblemachines.ai",
+   "note": "Not given."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "NVIDIA Jetson Thor (development kit)",
+   "as_of": "2026-12-21",
+   "source": "NVIDIA, Noble Machines case study",
+   "url": "https://www.nvidia.com/en-us/case-studies/noble-machines/",
+   "grade": "trade",
+   "note": "NVIDIA page; ruggedized Jetson Thor with ADLINK in development. Earlier 2025 Moby used Jetson Orin. Page undated, read on 2026-12-21."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://noblemachines.ai",
+   "note": "Not given."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "NVIDIA Isaac GR00T 1.7 vision-language-action model plus proprietary AI-driven whole-body control",
+   "as_of": "2026-12-21",
+   "source": "NVIDIA, Noble Machines case study",
+   "url": "https://www.nvidia.com/en-us/case-studies/noble-machines/",
+   "grade": "trade",
+   "note": "Foundation model refined with VR teleoperation data; whole-body control trained in Isaac Lab. Page undated, read on 2026-12-21."
+  },
+  "partner": {
+   "value": "in-house control and skills; NVIDIA (GR00T, Isaac)",
+   "as_of": "2026-12-21",
+   "source": "NVIDIA, Noble Machines case study",
+   "url": "https://www.nvidia.com/en-us/case-studies/noble-machines/",
+   "grade": "trade",
+   "note": "NVIDIA is named platform partner; page undated, read on 2026-12-21."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://noblemachines.ai",
+   "note": "Not given."
+  },
+  "runtime_h": {
+   "value": 5,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "Noble Machines, home page",
+   "url": "https://noblemachines.ai",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 5 hours battery life."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://noblemachines.ai",
+   "note": "Not given."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://noblemachines.ai",
+    "note": "No price published; moby page offers pre-order options only."
+   }
+  ],
+  "availability": {
+   "value": "Early-access pre-orders open since 2026-12-09, customer shipments planned for Q2 2027; limited robots-as-a-service pilots operated by Noble Machines",
+   "as_of": "2026-12-09",
+   "source": "Noble Machines, next-generation Moby press release",
+   "url": "https://www.noblemachines.ai/blog/noble-machines-launches-next-generation-moby",
+   "grade": "spec",
+   "note": "Home page (read 2026-12-21) also lists a software and hardware platform for teams building their own use cases."
+  },
+  "units_shipped": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://noblemachines.ai",
+    "note": "Maker gives no unit count."
+   },
+   {
+    "value": 2,
+    "as_of": "2026-12-21",
+    "source": "NVIDIA, Noble Machines case study",
+    "url": "https://www.nvidia.com/en-us/case-studies/noble-machines/",
+    "grade": "trade",
+    "note": "Two Moby3 units sent to a semiconductor facility in Asia; Moby3 may be an earlier generation. Page undated, read on 2026-12-21."
+   }
+  ],
+  "customers": [
+   {
+    "name": "Shimizu",
+    "note": "Construction firm, quoted on the Moby page about pilot-to-deployment; also a new investor.",
+    "as_of": "2026-12-21",
+    "source": "Noble Machines, Moby pre-order page",
+    "url": "https://moby.noblemachines.ai",
+    "grade": "spec"
+   },
+   {
+    "name": "Solomon",
+    "note": "Taiwan systems integrator adapting Moby for material handling in semiconductor facilities.",
+    "as_of": "2026-12-21",
+    "source": "NVIDIA, Noble Machines case study",
+    "url": "https://www.nvidia.com/en-us/case-studies/noble-machines/",
+    "grade": "trade"
+   },
+   {
+    "name": "Unnamed Fortune Global 500 industrial customer",
+    "note": "Quoted on home page that Noble is the only company shipping robots with its payload capacity.",
+    "as_of": "2026-12-21",
+    "source": "Noble Machines, home page",
+    "url": "https://noblemachines.ai",
+    "grade": "spec"
+   },
+   {
+    "name": "Unnamed logistics company",
+    "note": "Quoted on the Moby page as excited to work on humanoids; no deployment stated.",
+    "as_of": "2026-12-21",
+    "source": "Noble Machines, Moby pre-order page",
+    "url": "https://moby.noblemachines.ai",
+    "grade": "spec"
+   }
+  ],
+  "manufacturer": {
+   "value": "Being built in the U.S.; factory and city not stated",
+   "as_of": "2026-12-09",
+   "source": "Noble Machines, next-generation Moby press release",
+   "url": "https://www.noblemachines.ai/blog/noble-machines-launches-next-generation-moby",
+   "grade": "spec",
+   "note": "Release says 'being built in the U.S.'"
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "NVIDIA",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-12-21",
+   "source": "NVIDIA, Noble Machines case study",
+   "url": "https://www.nvidia.com/en-us/case-studies/noble-machines/",
+   "grade": "trade",
+   "note": "Jetson Thor named by NVIDIA for onboard inference; page undated, read on 2026-12-21."
+  }
+ ],
+ "image": null,
+ "measured": []
+}

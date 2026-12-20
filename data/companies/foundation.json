@@ -1,0 +1,101 @@
+{
+ "id": "foundation",
+ "name": "Foundation Future Industries",
+ "aka": [
+  "Foundation",
+  "Foundation Future Industries, Inc."
+ ],
+ "region": "west",
+ "country": "United States",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "San Francisco",
+  "country": "United States",
+  "lat": 37.7749,
+  "lon": -122.4194,
+  "as_of": "2026-12-21",
+  "source": "Foundation, careers page (all open roles in San Francisco)",
+  "url": "https://foundation.bot/careers",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2024,
+  "as_of": "2026-04-26",
+  "source": "The Next Web",
+  "url": "https://thenextweb.com/news/foundation-humanoid-robot-soldiers-pentagon",
+  "grade": "trade",
+  "note": "Article says founded April 2024; Sacra also says 2024."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-12-21",
+  "source": "Foundation, careers page",
+  "url": "https://foundation.bot/careers",
+  "grade": "spec",
+  "note": "Page names Foundation Future Industries, Inc. and offers stock options; no listing found."
+ },
+ "funding": {
+  "value": 21000000,
+  "unit": "USD",
+  "as_of": "2025-03",
+  "source": "Sacra",
+  "url": "https://sacra.com/research/foundation",
+  "grade": "trade",
+  "note": "Seen at Sacra only: $11M pre-seed Aug 2024 led by Tribe Capital, plus a Q1 2025 raise. TNW (2026-04) says it seeks $500M."
+ },
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://foundation.bot/careers",
+  "note": "Headcount not stated on the careers page."
+ },
+ "factories": [],
+ "shipments": [
+  {
+   "period": "2026-02",
+   "units": 2,
+   "scope": "Phantom MK-1 units sent to Ukraine for evaluation, not MKII; company claim",
+   "as_of": "2026-03-16",
+   "source": "Interesting Engineering, citing Time",
+   "url": "https://interestingengineering.com/military/humanoid-soldier-robots-arrive-in-ukraine",
+   "grade": "claim",
+   "note": "Sent for testing, not a commercial sale."
+  }
+ ],
+ "plans": [
+  {
+   "value": "Build 10,000 humanoids in 2026 and 50,000 by the end of 2027.",
+   "as_of": "2026-04-26",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/foundation-humanoid-robot-soldiers-pentagon",
+   "grade": "trade",
+   "note": "Plans, not shipments; MK-1 and 2026 targets from an earlier stage, no production figure published."
+  },
+  {
+   "value": "Phantom MKII 'Built for mass production. Scaling 2027.'",
+   "as_of": "2026-12-19",
+   "source": "Foundation, Phantom MKII page",
+   "url": "https://foundation.bot/phantom",
+   "grade": "spec",
+   "note": "No number given."
+  },
+  {
+   "value": "Early production in the San Francisco Bay Area from early 2027.",
+   "as_of": "2026-11-20",
+   "source": "Interesting Engineering",
+   "url": "https://interestingengineering.com/ai-robotics/us-foundation-phantom-mkii-humanoid-robot",
+   "grade": "trade",
+   "note": "Planned start, not output."
+  }
+ ],
+ "links": {
+  "website": "https://foundation.bot",
+  "careers": "https://foundation.bot/careers",
+  "press": "https://foundation.bot/press"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in San Francisco, United States."
+ }
+}

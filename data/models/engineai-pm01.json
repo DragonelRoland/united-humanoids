@@ -1,0 +1,304 @@
+{
+ "id": "engineai-pm01",
+ "company": "engineai",
+ "name": "PM01",
+ "generation": "PM01 (2026 Education and Navigation editions)",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 138 cm, about 44 kg, 24-joint biped for research and education, launched in 2024 at RMB 88,000; EngineAI also sells the full-size T800 and SE01.",
+ "status": {
+  "value": "production",
+  "as_of": "2026-05-29",
+  "source": "EngineAI press release, PR Newswire",
+  "url": "https://www.prnewswire.com/il/news-releases/engineai-launches-shenzhen-intelligent-manufacturing-base-as-first-batch-of-t800-humanoid-robots-roll-off-the-production-line-to-begin-mass-delivery-302785446.html",
+  "grade": "spec",
+  "note": "Release says small-scale production of hundreds of PM01 units in 2025; maker page has a buy-now link."
+ },
+ "announced": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.engineai.com.cn",
+  "note": "Maker pages give no launch date; launch was reported in late 2024 but only seen second-hand."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.engineai.com.cn",
+  "note": "Maker pages give no first-delivery date."
+ },
+ "tasks": {
+  "value": [
+   "research",
+   "education"
+  ],
+  "as_of": "2026-12-21",
+  "source": "EngineAI, PM01 product page",
+  "url": "https://www.engineai.com.cn/product-pm01.html",
+  "grade": "spec",
+  "note": "Maker lists Education and Navigation editions with secondary development; read on 2026-12-21."
+ },
+ "body": {
+  "height_cm": {
+   "value": 138,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "EngineAI, home page",
+   "url": "https://www.engineai.com.cn",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 138 cm; PM01 spec table gives 1400 mm overall."
+  },
+  "weight_kg": [
+   {
+    "value": 44.5,
+    "unit": "kg",
+    "as_of": "2026-12-21",
+    "source": "EngineAI, PM01 product page",
+    "url": "https://www.engineai.com.cn/product-pm01.html",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Maker states about 44.5 kg with battery."
+   },
+   {
+    "value": 44.0,
+    "unit": "kg",
+    "as_of": "2026-12-21",
+    "source": "EngineAI, PM01 English page",
+    "url": "https://en.engineai.com.cn/product-pm01.html",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. English page says about 44.0 kg for Education, 44.5 kg Navigation."
+   }
+  ],
+  "dof_total": {
+   "value": 24,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "EngineAI, PM01 product page",
+   "url": "https://www.engineai.com.cn/product-pm01.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker counts joint motors."
+  },
+  "dof_breakdown": {
+   "value": "neck 1, waist 1, legs 6x2, arms 5x2; hands not listed",
+   "as_of": "2026-12-21",
+   "source": "EngineAI, PM01 English page",
+   "url": "https://en.engineai.com.cn/product-pm01.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. "
+  },
+  "payload_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.engineai.com.cn/product-pm01.html",
+   "note": "Payload not listed on the PM01 pages."
+  },
+  "speed_m_s": {
+   "value": 2,
+   "unit": "m/s",
+   "as_of": "2026-12-21",
+   "source": "EngineAI, PM01 product page",
+   "url": "https://www.engineai.com.cn/product-pm01.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states over 2 m/s, hardware-supported; from."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Rotary joint motors: inner-rotor permanent-magnet synchronous motors, crossed roller bearings; maker of motors not stated",
+   "as_of": "2026-12-21",
+   "source": "EngineAI, PM01 product page",
+   "url": "https://www.engineai.com.cn/product-pm01.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Peak torque 164 N·m in table, 130 N·m in highlights; transmission not stated."
+  },
+  "count": {
+   "value": 24,
+   "as_of": "2026-12-21",
+   "source": "EngineAI, PM01 product page",
+   "url": "https://www.engineai.com.cn/product-pm01.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Table lists 24 DoF as joint motors."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.engineai.com.cn/product-pm01.html",
+   "note": "No hand specification; arms end at 5-DoF wrists, no hand listed."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.engineai.com.cn/product-pm01.html",
+   "note": "No hand specification; arms end at 5-DoF wrists, no hand listed."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.engineai.com.cn/product-pm01.html",
+   "note": "No hand specification; arms end at 5-DoF wrists, no hand listed."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.engineai.com.cn/product-pm01.html",
+   "note": "No hand specification; arms end at 5-DoF wrists, no hand listed."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "Two ultra-wide binocular cameras, head and waist",
+   "as_of": "2026-12-21",
+   "source": "EngineAI, PM01 English page",
+   "url": "https://en.engineai.com.cn/product-pm01.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. "
+  },
+  "lidar": {
+   "value": "3D LiDAR on Navigation edition only; none on Education",
+   "as_of": "2026-12-21",
+   "source": "EngineAI, PM01 English page",
+   "url": "https://en.engineai.com.cn/product-pm01.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. "
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.engineai.com.cn/product-pm01.html",
+   "note": "No force-torque sensor stated."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "8-core CPU; NVIDIA Jetson Orin NX",
+   "as_of": "2026-12-21",
+   "source": "EngineAI, PM01 product page",
+   "url": "https://www.engineai.com.cn/product-pm01.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. "
+  },
+  "memory": {
+   "value": "Jetson Orin NX 16 GB; CPU memory and storage not stated",
+   "as_of": "2026-12-21",
+   "source": "EngineAI, PM01 product page",
+   "url": "https://www.engineai.com.cn/product-pm01.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. "
+  }
+ },
+ "ai": {
+  "model": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.engineai.com.cn/product-pm01.html",
+   "note": "No control model named; page says secondary development supported."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.engineai.com.cn/product-pm01.html",
+   "note": "No AI partner named."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.engineai.com.cn/product-pm01.html",
+   "note": "Maker states 10,000 mAh; pack voltage not given, so Wh not converted."
+  },
+  "runtime_h": {
+   "value": 2,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "EngineAI, PM01 product page",
+   "url": "https://www.engineai.com.cn/product-pm01.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states about 2 h."
+  },
+  "charge": {
+   "value": "Quick-release battery; 54.6 V / 4.5 A charger, about 2 h to full",
+   "as_of": "2026-12-21",
+   "source": "EngineAI, PM01 product page",
+   "url": "https://www.engineai.com.cn/product-pm01.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. "
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.engineai.com.cn/product-pm01.html",
+    "note": "Maker shows no price; buy-now link only. Launch price RMB 88,000 to 31 Mar 2025 seen second-hand only."
+   },
+   {
+    "value": 31588,
+    "unit": "USD",
+    "as_of": "2026-12-21",
+    "source": "4GLTEMall listing",
+    "url": "https://www.4gltemall.com/engineai-pm01.html",
+    "grade": "trade",
+    "note": "Dealer, likely Hong Kong (+852 phone); marked out of stock; other dealer prices seen second-hand only."
+   }
+  ],
+  "availability": {
+   "value": "Maker buy-now link; dealers list it with worldwide shipping, some out of stock or on backorder",
+   "as_of": "2026-12-21",
+   "source": "EngineAI, PM01 English page; 4GLTEMall; AIFITLAB shipping page",
+   "url": "https://en.engineai.com.cn/product-pm01.html",
+   "grade": "trade",
+   "note": "AIFITLAB shipping page (read 2026-12-21) lists US and Europe from China, buyer pays duties."
+  },
+  "units_shipped": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.engineai.com.cn/about-us.html",
+    "note": "No unit count on maker pages."
+   },
+   {
+    "value": "hundreds (no number given)",
+    "as_of": "2026-05-29",
+    "source": "EngineAI press release, PR Newswire",
+    "url": "https://www.prnewswire.com/il/news-releases/engineai-launches-shenzhen-intelligent-manufacturing-base-as-first-batch-of-t800-humanoid-robots-roll-off-the-production-line-to-begin-mass-delivery-302785446.html",
+    "grade": "claim",
+    "note": "Counts small-scale production of PM01 in 2025, not confirmed deliveries."
+   }
+  ],
+  "customers": [],
+  "manufacturer": {
+   "value": "Own base: EngineAI Intelligent Manufacturing Base, Honghualing, Shenzhen",
+   "as_of": "2026-05-29",
+   "source": "EngineAI press release, PR Newswire",
+   "url": "https://www.prnewswire.com/il/news-releases/engineai-launches-shenzhen-intelligent-manufacturing-base-as-first-batch-of-t800-humanoid-robots-roll-off-the-production-line-to-begin-mass-delivery-302785446.html",
+   "grade": "claim",
+   "note": "Release is about T800 output; it does not say where PM01 is built."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "Nvidia",
+   "relation": "confirmed",
+   "qty_per_robot": 1,
+   "as_of": "2026-12-21",
+   "source": "EngineAI, PM01 product page",
+   "url": "https://www.engineai.com.cn/product-pm01.html",
+   "grade": "spec",
+   "note": "Jetson Orin NX 16G."
+  }
+ ],
+ "image": {
+  "url": "https://en-engineai-sv-1304599088.cos.na-siliconvalley.myqcloud.com/uploads/upload/images/20251201/514fba4aa34753f7c0b87ecb81fe6044.PNG",
+  "page": "https://en.engineai.com.cn/product-pm01.html",
+  "credit": "EngineAI",
+  "as_of": "2026-12-21",
+  "full_body": false
+ },
+ "measured": []
+}

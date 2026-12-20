@@ -1,0 +1,245 @@
+{
+ "id": "mirsee-mh3",
+ "company": "mirsee",
+ "name": "MH3",
+ "generation": "MH3",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A wheeled, teleoperated humanoid for hazardous work with 31 DoF and 10 h runtime; eight prototypes in testing, mass production planned for 2027, no published price.",
+ "status": {
+  "value": "prototype",
+  "as_of": "2026-07-03",
+  "source": "Interesting Engineering, Mirsee MH3 report",
+  "url": "https://interestingengineering.com/ai-robotics/canada-firms-humanoid-robot-hazardous",
+  "grade": "trade",
+  "note": "Eight prototypes in testing and validation; maker site says robots are in phased deployment with manufacturing partners."
+ },
+ "announced": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://mirsee.com",
+  "note": "Maker page shows only 'Year: 2025'; no announcement date found."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://mirsee.com",
+  "note": "No delivery date on the maker page; deployment described as phased."
+ },
+ "tasks": {
+  "value": [
+   "hazardous",
+   "manufacturing"
+  ],
+  "as_of": "2026-12-21",
+  "source": "Mirsee Robotics homepage; Interesting Engineering",
+  "url": "https://mirsee.com",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Hazardous work per press report; manufacturing from client Eclipse Automation on maker site."
+ },
+ "body": {
+  "height_cm": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://mirsee.com",
+   "note": ""
+  },
+  "weight_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://mirsee.com",
+   "note": "Not on maker page; aggregator sites give 75 and 125 kg, seen second-hand only, not cited."
+  },
+  "dof_total": {
+   "value": 31,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "Mirsee Robotics, homepage (MH3 section)",
+   "url": "https://mirsee.com",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page lists 'Degrees of freedom: 31'; press says it is for arm and hand movement."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://mirsee.com",
+   "note": "Total only; Interesting Engineering says the 31 cover arms and hands."
+  },
+  "payload_kg": {
+   "value": 30,
+   "unit": "kg",
+   "as_of": "2026-07-03",
+   "source": "Interesting Engineering, Mirsee MH3 report",
+   "url": "https://interestingengineering.com/ai-robotics/canada-firms-humanoid-robot-hazardous",
+   "grade": "trade",
+   "note": "Press says 66 lbs (30 kg) per arm; maker page gives no payload."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://mirsee.com",
+   "note": "No speed on the maker page or in the press report."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Maker sells a patented M-Drive actuator for fine haptic feedback; not stated that MH3 uses it.",
+   "as_of": "2026-12-21",
+   "source": "Mirsee Robotics, Innovations page",
+   "url": "https://mirsee.com/innovations",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Innovations page does not mention MH3."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://mirsee.com",
+   "note": ""
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://mirsee.com",
+   "note": "Maker says 'best-in-class hands and arms' without detail."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://mirsee.com",
+   "note": ""
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://mirsee.com",
+   "note": ""
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://mirsee.com",
+   "note": "Innovations page says Mirsee makes custom grippers; not tied to MH3."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://mirsee.com",
+   "note": "Hadron stereo vision is a Mirsee product; press mentions it as related technology, not as MH3 fitment."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://mirsee.com",
+   "note": ""
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://mirsee.com",
+   "note": ""
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://mirsee.com",
+   "note": "Hadron vision uses an Nvidia Jetson per maker Innovations page; MH3 compute not stated."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://mirsee.com",
+   "note": ""
+  }
+ },
+ "ai": {
+  "model": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://mirsee.com",
+   "note": "Maker page says 'remote teleop and AI control'; no model named."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://mirsee.com",
+   "note": ""
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://mirsee.com",
+   "note": ""
+  },
+  "runtime_h": {
+   "value": 10,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "Mirsee Robotics, homepage (MH3 section)",
+   "url": "https://mirsee.com",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 10 hours."
+  },
+  "charge": {
+   "value": "Wireless charging",
+   "as_of": "2026-12-21",
+   "source": "Mirsee Robotics, homepage (MH3 section)",
+   "url": "https://mirsee.com",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker lists wireless charging."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://mirsee.com",
+    "note": "No price on the maker page."
+   },
+   {
+    "value": 200000,
+    "unit": "USD",
+    "as_of": "2026-12-21",
+    "source": "Robozaps product listing (search result)",
+    "url": "https://www.robozaps.com/products/mh-3",
+    "grade": "trade",
+    "note": "Seen second-hand only in a search snippet; not opened; promotional aggregator."
+   }
+  ],
+  "availability": {
+   "value": "No public order route; phased deployment with manufacturing partners, selective new partnerships from mid-2026",
+   "as_of": "2026-12-21",
+   "source": "Mirsee Robotics, homepage (MH3 section)",
+   "url": "https://mirsee.com",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker wording: 'progressing through phased deployment with strategic manufacturing partners'."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://mirsee.com",
+   "note": "Eight prototypes built per press (Interesting Engineering, 2026-07-03); no deliveries stated."
+  },
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://mirsee.com",
+   "note": "Maker names 'strategic manufacturing partners' without names; mass production planned 2027 per press."
+  }
+ },
+ "parts": [],
+ "image": null,
+ "measured": []
+}

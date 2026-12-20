@@ -1,0 +1,310 @@
+{
+ "id": "booster-t1",
+ "company": "booster",
+ "name": "T1",
+ "generation": "T1",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 118 cm, 30 kg biped development platform used by RoboCup teams; dealers list it as discontinued ahead of the T2.",
+ "status": {
+  "value": "discontinued",
+  "as_of": "2026-12-21",
+  "source": "RobotShop, T1 Standard listing",
+  "url": "https://eu.robotshop.com/products/booster-t1-humanoid-robot-standard",
+  "grade": "trade",
+  "note": "Read on 2026-12-21. Dealer says T1 is discontinued ahead of the T2; booster.tech lists only T2 and K1, yet T1 played RoboCup 2026."
+ },
+ "announced": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.booster.tech/booster-t1?target=en",
+  "note": "T1 launch date not on maker pages read; August 2024 appears only in a robot directory, which is not a source."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.booster.tech/booster-t1?target=en",
+  "note": "No delivery date on maker pages. Origin of Bots (2026-12-11 update) says available worldwide from 2025-01-23, but also no public way to buy it."
+ },
+ "tasks": {
+  "value": [
+   "research",
+   "education"
+  ],
+  "as_of": "2026-12-11",
+  "source": "Origin of Bots, Booster T1",
+  "url": "https://www.originofbots.com/news/booster-t1-wins-robocup-secures-nvidia-endorsement-shipping-globally",
+  "grade": "trade",
+  "note": "Page describes users as research labs, universities and competition teams; maker wording not found."
+ },
+ "body": {
+  "height_cm": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.booster.tech/booster-t1?target=en",
+    "note": "Maker pages read (booster.tech) no longer list the T1; no spec page found."
+   },
+   {
+    "value": 118,
+    "unit": "cm",
+    "as_of": "2026-12-11",
+    "source": "Origin of Bots, Booster T1",
+    "url": "https://www.originofbots.com/news/booster-t1-wins-robocup-secures-nvidia-endorsement-shipping-globally",
+    "grade": "trade",
+    "note": "41-DoF version: 118 x 47 x 23 cm. RobotShop says about 1.2 m."
+   }
+  ],
+  "weight_kg": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.booster.tech/booster-t1?target=en",
+    "note": "Maker pages read (booster.tech) no longer list the T1; no spec page found."
+   },
+   {
+    "value": 30,
+    "unit": "kg",
+    "as_of": "2026-12-11",
+    "source": "Origin of Bots, Booster T1",
+    "url": "https://www.originofbots.com/news/booster-t1-wins-robocup-secures-nvidia-endorsement-shipping-globally",
+    "grade": "trade",
+    "note": "RobotShop also says about 30 kg."
+   }
+  ],
+  "dof_total": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.booster.tech/booster-t1?target=en",
+    "note": "Maker pages read (booster.tech) no longer list the T1; no spec page found."
+   },
+   {
+    "value": 23,
+    "unit": "DoF",
+    "as_of": "2026-12-21",
+    "source": "RobotShop, T1 Standard",
+    "url": "https://eu.robotshop.com/products/booster-t1-humanoid-robot-standard",
+    "grade": "trade",
+    "note": "Standard version without hands. Dexterous-hands version: 41 DoF."
+   }
+  ],
+  "dof_breakdown": {
+   "value": "head 2, arms 4x2, waist 1, legs 6x2; no hands (standard)",
+   "as_of": "2026-12-21",
+   "source": "RobotShop, T1 Standard",
+   "url": "https://eu.robotshop.com/products/booster-t1-humanoid-robot-standard",
+   "grade": "trade",
+   "note": "Dexterous version: arms 7x2 and two 6-DoF hands, per Origin of Bots and RobotShop."
+  },
+  "payload_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-t1?target=en",
+   "note": "No payload found in the sources opened."
+  },
+  "speed_m_s": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.booster.tech/booster-t1?target=en",
+    "note": "Maker pages read (booster.tech) no longer list the T1; no speed found."
+   },
+   {
+    "value": 0.97,
+    "unit": "m/s",
+    "as_of": "2026-12-11",
+    "source": "Origin of Bots, Booster T1",
+    "url": "https://www.originofbots.com/news/booster-t1-wins-robocup-secures-nvidia-endorsement-shipping-globally",
+    "grade": "trade",
+    "note": "Page says 3.5 km/h maximum. RobotShop says forward speed above 0.5 m/s."
+   }
+  ]
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-t1?target=en",
+   "note": "Actuator type and maker not found. RobotShop gives max joint torque 130 N·m and dual encoders."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-t1?target=en",
+   "note": "Number of actuators not stated."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "value": 0,
+   "as_of": "2026-12-21",
+   "source": "RobotShop, T1 Standard",
+   "url": "https://eu.robotshop.com/products/booster-t1-humanoid-robot-standard",
+   "grade": "trade",
+   "note": "Standard version has no end effector. Dexterous version: 6 DoF per hand, per RobotShop."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-t1?target=en",
+   "note": "Hand mechanism not found."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-t1?target=en",
+   "note": "Not found."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-t1?target=en",
+   "note": "Hand maker not named by RobotShop or Origin of Bots."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "RGB-D camera; model not named",
+   "as_of": "2026-12-21",
+   "source": "RobotShop, T1 Standard",
+   "url": "https://eu.robotshop.com/products/booster-t1-humanoid-robot-standard",
+   "grade": "trade",
+   "note": "Also microphone array, speaker and 9-axis IMU."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-t1?target=en",
+   "note": "No lidar listed in sources opened."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-t1?target=en",
+   "note": "No force-torque sensor listed; joints carry dual encoders."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "Intel i7-1370P CPU plus NVIDIA Jetson AGX Orin (200 TOPS)",
+   "as_of": "2026-12-21",
+   "source": "RobotShop, T1 Standard",
+   "url": "https://eu.robotshop.com/products/booster-t1-humanoid-robot-standard",
+   "grade": "trade",
+   "note": "Origin of Bots also names Jetson AGX Orin, with Linux and ROS 2."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-t1?target=en",
+   "note": "Memory not found."
+  }
+ },
+ "ai": {
+  "model": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-t1?target=en",
+   "note": "No control model or stack named."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-t1?target=en",
+   "note": "No AI partner named."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-t1?target=en",
+   "note": "Origin of Bots gives 10.5 Ah with no pack voltage, so Wh is not converted."
+  },
+  "runtime_h": {
+   "value": 2,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "RobotShop, T1 Standard",
+   "url": "https://eu.robotshop.com/products/booster-t1-humanoid-robot-standard",
+   "grade": "trade",
+   "note": "About 2 h walking, about 4 h standing."
+  },
+  "charge": {
+   "value": "About 2 h charge time",
+   "as_of": "2026-12-11",
+   "source": "Origin of Bots, Booster T1",
+   "url": "https://www.originofbots.com/news/booster-t1-wins-robocup-secures-nvidia-endorsement-shipping-globally",
+   "grade": "trade",
+   "note": "41-DoF version page."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.booster.tech/booster-t1?target=en",
+    "note": "Maker publishes no T1 price in pages read. Reported ~$30,000 or lower not found at a source I opened."
+   },
+   {
+    "value": 64868.75,
+    "unit": "USD",
+    "as_of": "2026-10-14",
+    "source": "RobotShop, T1 Dexterous Hands",
+    "url": "https://www.robotshop.com/products/booster-t1-humanoid-robot-dextrous-hands",
+    "grade": "trade",
+    "note": "Dexterous version, special order. Standard version listed at EUR 40,764.90 (EU site, 2026-12-21)."
+   }
+  ],
+  "availability": {
+   "value": "Dealers list it as special order and discontinued; no public maker purchase route found",
+   "as_of": "2026-12-21",
+   "source": "RobotShop, T1 Standard",
+   "url": "https://eu.robotshop.com/products/booster-t1-humanoid-robot-standard",
+   "grade": "trade",
+   "note": "Origin of Bots (2026-12-11) says no public way to buy it as of Nov 2026."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-t1?target=en",
+   "note": "No T1-only count found. Company-wide figures are in the company file."
+  },
+  "customers": [
+   {
+    "name": "Tsinghua Hephaestus (RoboCup team)",
+    "note": "Won the RoboCup 2026 Large Division on T1, per the maker's release.",
+    "as_of": "2026-07-09",
+    "source": "Booster press release via AAP/GlobeNewswire",
+    "url": "https://www.aap.com.au/aapreleases/globenewswire9759557/",
+    "grade": "claim"
+   }
+  ],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-t1?target=en",
+   "note": "Not stated."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "NVIDIA",
+   "relation": "reported",
+   "qty_per_robot": 1,
+   "as_of": "2026-12-21",
+   "source": "RobotShop, T1 Standard",
+   "url": "https://eu.robotshop.com/products/booster-t1-humanoid-robot-standard",
+   "grade": "trade",
+   "note": "Jetson AGX Orin, per the dealer and Origin of Bots."
+  }
+ ],
+ "image": null,
+ "measured": []
+}

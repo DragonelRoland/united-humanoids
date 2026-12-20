@@ -6,11 +6,12 @@ Standard library only. Prints only what needs attention.
   python3 pipeline/directory.py check          # structure; exit code 1 on a field problem
   python3 pipeline/directory.py check --links  # also request every source URL
   python3 pipeline/directory.py build          # check, then write data/directory.json
+  python3 pipeline/directory.py images [id ...]  # macOS only: fetch each maker image, cut the robot out to img/<id>.png
   python3 pipeline/directory.py map <ne_land.geojson>   # one-off: write data/land.json
 
 The schema is in data/SCHEMA.md.
 """
-import datetime, json, math, sys, urllib.request, urllib.error
+import datetime, json, math, subprocess, sys, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -46,6 +47,8 @@ def get(obj, path):
 
 
 def sourced(o, where, need_date=True):
+    if isinstance(o.get("note"), str) and len(o["note"]) > 160:
+        problems.append(f"{where}: note is {len(o['note'])} characters, limit 160")
     for k in ["source", "url", "grade"] + (["as_of"] if need_date else []):
         if o.get(k) in (None, ""):
             problems.append(f"{where}: missing {k}")
@@ -153,6 +156,23 @@ def check():
                 problems.append(f"{w}.actuators.groups[{i}]: group {g.get('group')!r}")
         for i, c in enumerate(get(m, "commercial.customers") or []):
             sourced(c, f"{w}.customers[{i}]")
+        img = m.get("image")
+        if img is not None:
+            for k in ("url", "page", "credit", "as_of"):
+                if not img.get(k):
+                    problems.append(f"{w}.image: missing {k}")
+            if "full_body" in img and not isinstance(img["full_body"], bool):
+                problems.append(f"{w}.image: full_body must be true or false")
+            c = img.get("crop")
+            if c is not None and not (isinstance(c, list) and len(c) == 4 and all(isinstance(x, (int, float)) and 0 <= x <= 1 for x in c)):
+                problems.append(f"{w}.image: crop must be four fractions [x0, y0, x1, y1]")
+        for i, r in enumerate(m.get("measured") or []):
+            sourced(r, f"{w}.measured[{i}]")
+            if r.get("kind") not in ("lab", "competition", "maker"):
+                problems.append(f"{w}.measured[{i}]: kind {r.get('kind')!r}")
+            for k in ("what", "event"):
+                if not r.get(k):
+                    problems.append(f"{w}.measured[{i}]: missing {k}")
         for i, p in enumerate(m.get("parts") or []):
             sourced(p, f"{w}.parts[{i}]")
             if p.get("part") not in parts:
@@ -199,11 +219,43 @@ def build(companies, models):
                   for c in comp["components"]},
         "companies": companies,
         "models": sorted(models.values(), key=lambda m: m["id"]),
+        "watchlist": json.loads((DATA / "watchlist.json").read_text())["entries"] if (DATA / "watchlist.json").exists() else [],
     }
+    for m in out["models"]:  # the page shows an image only when its cut-out exists
+        if m.get("image"):
+            f = ROOT / "img" / f"{m['id']}.png"
+            m["image"] = dict(m["image"], file=f"img/{m['id']}.png") if f.exists() else dict(m["image"], file=None)
     (DATA / "directory.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n")
     n = sum(len(FIELDS) for _ in models)
     pub = sum(published(get(m, k)) for m in models.values() for k in FIELDS)
     print(f"{len(models)} models, {len(companies)} companies, {pub} of {n} fields published")
+
+
+# --- images ------------------------------------------------------------------
+def images(models, only):
+    """Fetch each model's maker image and cut the robot out. The agent then looks at img/<id>.png
+    and sets image.full_body (and image.crop if the cut needs a box) in the model file."""
+    cache = ROOT / ".cache"
+    raw = cache / "img-raw"
+    raw.mkdir(parents=True, exist_ok=True)
+    (ROOT / "img").mkdir(exist_ok=True)
+    tool, code = cache / "cutout", ROOT / "pipeline" / "cutout.swift"
+    if not tool.exists() or tool.stat().st_mtime < code.stat().st_mtime:
+        subprocess.run(["swiftc", "-O", str(code), "-o", str(tool)], check=True, capture_output=True)
+    for m in sorted(models.values(), key=lambda m: m["id"]):
+        img, out = m.get("image"), ROOT / "img" / f"{m['id']}.png"
+        if not img or (only and m["id"] not in only) or (not only and out.exists()):
+            continue
+        src = raw / m["id"]
+        try:
+            req = urllib.request.Request(img["url"], headers={"User-Agent": UA, "Referer": img["page"]})
+            src.write_bytes(urllib.request.urlopen(req, timeout=40).read())
+        except Exception as e:
+            print(f"  {m['id']}: fetch failed: {e}")
+            continue
+        cmd = [str(tool), str(src), str(out), "720"] + ([",".join(str(x) for x in img["crop"])] if img.get("crop") else [])
+        r = subprocess.run(cmd, capture_output=True, text=True)
+        print(f"  {m['id']}: " + (f"img/{m['id']}.png" if r.returncode == 0 else (r.stdout.strip() or r.stderr.strip())[:200]))
 
 
 # --- map outline -------------------------------------------------------------
@@ -259,6 +311,9 @@ if __name__ == "__main__":
         make_map(sys.argv[2])
         sys.exit(0)
     companies, models = check()
+    if cmd == "images":
+        images(models, set(sys.argv[2:]))
+        sys.exit(0)
     for p in problems:
         print("  " + p)
     print(f"{len(problems)} field problems")

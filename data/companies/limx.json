@@ -1,0 +1,73 @@
+{
+ "id": "limx",
+ "name": "LimX Dynamics",
+ "aka": [
+  "LimX",
+  "逐际动力"
+ ],
+ "region": "china",
+ "country": "China",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Shenzhen",
+  "country": "China",
+  "lat": 22.5431,
+  "lon": 114.0579,
+  "as_of": "2026-12-21",
+  "source": "LimX, About page",
+  "url": "https://www.limxdynamics.com/en/about",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2022,
+  "as_of": "2026-12-21",
+  "source": "LimX, About page",
+  "url": "https://www.limxdynamics.com/en/about",
+  "grade": "spec",
+  "note": "Milestones timeline says January 2022. Read on 2026-12-21."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-12-21",
+  "source": "LimX, About page",
+  "url": "https://www.limxdynamics.com/en/about",
+  "grade": "spec",
+  "note": "Page lists investors and a Pre-IPO round (Jul 2026); no listing found."
+ },
+ "funding": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.limxdynamics.com/en/about",
+   "note": "No cumulative total stated."
+  },
+  {
+   "value": 400000000,
+   "unit": "USD",
+   "as_of": "2026-12-21",
+   "source": "LimX, About page",
+   "url": "https://www.limxdynamics.com/en/about",
+   "grade": "spec",
+   "note": "Two US$200M rounds in six months: Series B Feb 2026, Pre-IPO Jul 2026; earlier rounds excluded."
+  }
+ ],
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.limxdynamics.com/en/about",
+  "note": "Not on the About page."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [],
+ "links": {
+  "website": "https://www.limxdynamics.com/en",
+  "careers": "https://career.limxdynamics.com/index",
+  "press": "https://www.limxdynamics.com/en/news?tagId=WZYBQ002"
+ },
+ "inclusion": {
+  "rule": "reach",
+  "note": "RobotShop UK lists the Oli EDU at GBP 66,176.10, special order (read 2026-12-21); RobotShop Canada lists CAD 104,999.99. No 1,000-unit source."
+ }
+}

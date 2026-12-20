@@ -1,0 +1,79 @@
+{
+ "id": "tangible",
+ "name": "Tangible",
+ "aka": [
+  "Tangible Robots",
+  "Tangible Robotics"
+ ],
+ "region": "west",
+ "country": "USA",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Palo Alto",
+  "country": "USA",
+  "lat": 37.4419,
+  "lon": -122.143,
+  "as_of": "2025-11-17",
+  "source": "Humanoids Daily, Eggie article (Palo Alto offices)",
+  "url": "https://www.humanoidsdaily.com/news/meet-eggie-tangible-robotics-joins-the-wheeled-humanoid-race-betting-on-dexterous-hands",
+  "grade": "trade"
+ },
+ "founded": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://tangiblerobots.ai",
+  "note": "Founding year not on the maker's site; press says prototyping began at Founders, Inc. and a pre-seed closed late 2024."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2025-11-17",
+  "source": "Humanoids Daily, Eggie article",
+  "url": "https://www.humanoidsdaily.com/news/meet-eggie-tangible-robotics-joins-the-wheeled-humanoid-race-betting-on-dexterous-hands",
+  "grade": "trade",
+  "note": "Article names investor-backed startup; no listing found."
+ },
+ "funding": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://tangiblerobots.ai",
+   "note": "No funding stated on the maker's site."
+  },
+  {
+   "value": 4000000,
+   "unit": "USD",
+   "as_of": "2025-11-20",
+   "source": "Mike Kalil, citing Tracxn",
+   "url": "https://mikekalil.com/blog/tangible-robots-eggie/",
+   "grade": "trade",
+   "note": "About $4M over two seed rounds incl. $3M in 2025 led by Blume Ventures and Micelio; Tracxn not opened."
+  },
+  {
+   "value": "amount not stated",
+   "as_of": "2025-11-17",
+   "source": "Humanoids Daily, Eggie article",
+   "url": "https://www.humanoidsdaily.com/news/meet-eggie-tangible-robotics-joins-the-wheeled-humanoid-race-betting-on-dexterous-hands",
+   "grade": "trade",
+   "note": "Backers include Hubert Thieblot; no amount given."
+  }
+ ],
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://tangiblerobots.ai",
+  "note": "No headcount on the maker's site."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [],
+ "links": {
+  "website": "https://tangiblerobots.ai",
+  "careers": null,
+  "press": null
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in Palo Alto, USA; Mike Kalil's article says San Francisco, so the city is disputed."
+ }
+}

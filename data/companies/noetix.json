@@ -1,0 +1,126 @@
+{
+ "id": "noetix",
+ "name": "Noetix Robotics",
+ "aka": [
+  "Noetix",
+  "NOETIX",
+  "松延动力",
+  "Beijing Songyan Power Technology"
+ ],
+ "region": "china",
+ "country": "China",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Beijing",
+  "country": "China",
+  "lat": 39.9042,
+  "lon": 116.4074,
+  "as_of": "2026-12-21",
+  "source": "Noetix website title (Beijing Songyan Power Technology Group Co., Ltd.)",
+  "url": "http://www.noetixrobotics.com/about/",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2023,
+  "as_of": "2025-04-29",
+  "source": "Securities Times",
+  "url": "https://www.stcn.com/article/detail/1733782.html",
+  "grade": "trade",
+  "note": "Article says founder left his PhD to start the company in 2023."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-03-02",
+  "source": "Eastmoney",
+  "url": "https://finance.eastmoney.com/a/202603023658485479.html",
+  "grade": "trade",
+  "note": "Series B announced 2026-03-02; no listing found."
+ },
+ "funding": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "http://www.noetixrobotics.com/about/",
+   "note": "No USD total stated. Series B of about RMB 1 billion cumulative announced 2026-03-02, led by Chendao Capital; A++ round Aug 2025."
+  }
+ ],
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "http://www.noetixrobotics.com/about/",
+  "note": "Not found on maker pages."
+ },
+ "factories": [
+  {
+   "name": "Beijing",
+   "city": "Beijing",
+   "lat": 39.9042,
+   "lon": 116.4074,
+   "capacity_per_year": null,
+   "status": "production base (company statement via press)",
+   "as_of": "2025-08-06",
+   "source": "CLS",
+   "url": "https://www.cls.cn/detail/2108123",
+   "grade": "trade",
+   "note": "Capacity not stated; company said it was ramping up."
+  },
+  {
+   "name": "Changzhou",
+   "city": "Changzhou",
+   "lat": 31.8107,
+   "lon": 119.974,
+   "capacity_per_year": null,
+   "status": "production base (company statement via press)",
+   "as_of": "2025-08-06",
+   "source": "CLS",
+   "url": "https://www.cls.cn/detail/2108123",
+   "grade": "trade",
+   "note": "Capacity not stated; company said it was ramping up."
+  },
+  {
+   "name": "Dongguan",
+   "city": "Dongguan",
+   "lat": 23.0207,
+   "lon": 113.7518,
+   "capacity_per_year": null,
+   "status": "production base (company statement via press)",
+   "as_of": "2025-08-06",
+   "source": "CLS",
+   "url": "https://www.cls.cn/detail/2108123",
+   "grade": "trade",
+   "note": "Capacity not stated; company said it was ramping up."
+  }
+ ],
+ "shipments": [
+  {
+   "period": "2025-07",
+   "units": 105,
+   "scope": "all humanoids: 92 N2 and 13 E1, one month",
+   "as_of": "2025-08-06",
+   "source": "CLS",
+   "url": "https://www.cls.cn/detail/2108123",
+   "grade": "trade",
+   "note": "Company figure reported by press; no calendar-year total found."
+  }
+ ],
+ "plans": [
+  {
+   "value": "Aims for 1,000 Bumi per month by late 2025",
+   "as_of": "2025-10-30",
+   "source": "VnExpress",
+   "url": "https://e.vnexpress.net/news/tech/tech-news/how-china-s-noetix-builds-a-humanoid-robot-cheaper-than-an-iphone-4957922.html",
+   "grade": "claim",
+   "note": "Target, not a result."
+  }
+ ],
+ "links": {
+  "website": "http://www.noetixrobotics.com/",
+  "careers": null,
+  "press": null
+ },
+ "inclusion": {
+  "rule": "reach",
+  "note": "Dealer rbtx.de lists the N2 at EUR 22,715 excl. VAT, 6-8 week delivery, with Add to Cart (read 2026-12-21): https://rbtx.de/en-GB/components/humanoid/noetix-robotics-n2. No 1,000-unit year found."
+ }
+}

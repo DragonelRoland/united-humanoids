@@ -1,0 +1,345 @@
+{
+ "id": "hexagon-aeon",
+ "company": "hexagon",
+ "name": "AEON",
+ "generation": "AEON",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 165 cm, 60 kg humanoid that Hexagon describes as wheel-based (no walking stated), in pilots at BMW, Schaeffler, Volvo Cars and Fill; no price or public order route.",
+ "status": {
+  "value": "pilot",
+  "as_of": "2026-06-12",
+  "source": "Hexagon Robotics, BMW Leipzig release",
+  "url": "https://robotics.hexagon.com/new-milestone-with-bmw-group-industrial-humanoid-deployment/",
+  "grade": "spec",
+  "note": "AEON performs production tasks at BMW Plant Leipzig while being trained; Volvo Ghent factory pilot is planned for H1 2027."
+ },
+ "announced": {
+  "value": "2025-06-17",
+  "as_of": "2025-06-17",
+  "source": "Hexagon Robotics, launch release",
+  "url": "https://robotics.hexagon.com/?p=366",
+  "grade": "spec",
+  "note": "Unveiled at Hexagon LIVE Global, datelined Stockholm."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://robotics.hexagon.com/product/",
+  "note": "No delivery date on maker pages. BMW test deployment (Dec 2025) and Schaeffler pilot (2025) were tests, not deliveries."
+ },
+ "tasks": {
+  "value": [
+   "manufacturing",
+   "automotive",
+   "logistics"
+  ],
+  "as_of": "2025-06-17",
+  "source": "Hexagon Robotics, launch release",
+  "url": "https://robotics.hexagon.com/?p=366",
+  "grade": "spec",
+  "note": "Maker: pilots cover manipulation, machine tending, part inspection and reality capture; Nvidia blog adds aerospace and warehousing."
+ },
+ "body": {
+  "height_cm": {
+   "value": 165,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "Hexagon Robotics, AEON product page",
+   "url": "https://robotics.hexagon.com/product/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21."
+  },
+  "weight_kg": {
+   "value": 60,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Hexagon Robotics, AEON product page",
+   "url": "https://robotics.hexagon.com/product/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Whether this includes the battery is not stated."
+  },
+  "dof_total": {
+   "value": 34,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "Hexagon Robotics, AEON product page",
+   "url": "https://robotics.hexagon.com/product/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page lists 'Degrees of freedom: 34'; hand DoF inclusion not stated."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robotics.hexagon.com/product/",
+   "note": "Page gives the total of 34 only."
+  },
+  "payload_kg": [
+   {
+    "value": 8,
+    "unit": "kg",
+    "as_of": "2026-12-21",
+    "source": "Hexagon Robotics, AEON product page",
+    "url": "https://robotics.hexagon.com/product/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Maker states 8 kg constant carry; does not say per arm or both arms."
+   },
+   {
+    "value": 15,
+    "unit": "kg",
+    "as_of": "2026-12-21",
+    "source": "Hexagon Robotics, AEON product page",
+    "url": "https://robotics.hexagon.com/product/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Maker states 15 kg short-term; does not say per arm or both arms."
+   }
+  ],
+  "speed_m_s": {
+   "value": 2.4,
+   "unit": "m/s",
+   "as_of": "2026-12-21",
+   "source": "Hexagon Robotics, AEON product page",
+   "url": "https://robotics.hexagon.com/product/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states top speed 2.4 m/s; not stated whether on wheels or on stairs."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "maxon actuators power locomotion; Schaeffler supplies rotary actuators for shoulders and elbows; arms and wheels supplier split not detailed.",
+   "as_of": "2026-04-29",
+   "source": "Hannover Messe report on Schaeffler/Hexagon",
+   "url": "https://www.hannovermesse.de/en/news/news-articles/the-backbone-of-the-next-generation-of-humanoid-robotics",
+   "grade": "trade",
+   "note": "maxon claim is from Hexagon's launch release (robotics.hexagon.com/?p=366); Schaeffler supply is in Hexagon's 22 Apr 2026 release."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robotics.hexagon.com/product/",
+   "note": "Maker gives 34 DoF but no actuator count."
+  },
+  "groups": [
+   {
+    "group": "arms",
+    "type": "rotary",
+    "transmission": "unknown",
+    "motor": null,
+    "made": "supplier",
+    "supplier": "Schaeffler",
+    "count": null,
+    "peak": null,
+    "as_of": "2026-04-29",
+    "source": "Hannover Messe report on Schaeffler/Hexagon",
+    "url": "https://www.hannovermesse.de/en/news/news-articles/the-backbone-of-the-next-generation-of-humanoid-robotics",
+    "grade": "trade",
+    "note": "Report says shoulders and elbows; gearbox is planetary or shaft depending on application. Hexagon's own release names Schaeffler without joints."
+   }
+  ]
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robotics.hexagon.com/product/",
+   "note": "Product page gives no hand specification, only 'Mobile and dexterous'."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robotics.hexagon.com/product/",
+   "note": "BMW release (2026-02-27, opened) says a wide range of hand and gripping elements or scanning tools can be attached; no hand design given."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robotics.hexagon.com/product/",
+   "note": "Not stated on the product page or in the releases read."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robotics.hexagon.com/product/",
+   "note": "Hand maker not named on pages read."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robotics.hexagon.com/product/",
+   "note": "Maker says 'multimodal sensor suite' without naming cameras."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robotics.hexagon.com/product/",
+   "note": "Not named; maker says multimodal sensor suite and sensor fusion."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robotics.hexagon.com/product/",
+   "note": "Not named on pages read."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "Nvidia Jetson Orin (onboard)",
+   "as_of": "2025-06-17",
+   "source": "Nvidia blog on Hexagon AEON",
+   "url": "https://blogs.nvidia.com/blog/hexagon-robotics-ai-software-aeon-humanoid",
+   "grade": "claim",
+   "note": "Nvidia's post, not Hexagon's page. Nvidia says Hexagon plans to add IGX Thor for functional safety; no date given."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robotics.hexagon.com/product/",
+   "note": "Memory not stated on maker pages or the Nvidia blog."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Locomotion and manipulation skills trained in Nvidia Isaac Sim and Isaac Lab; Isaac GR00T N1.5 post-training being explored",
+   "as_of": "2025-06-17",
+   "source": "Nvidia blog on Hexagon AEON",
+   "url": "https://blogs.nvidia.com/blog/hexagon-robotics-ai-software-aeon-humanoid",
+   "grade": "claim",
+   "note": "Nvidia says 'exploring' GR00T N1.5; not a confirmed deployed model."
+  },
+  "partner": {
+   "value": "NVIDIA",
+   "as_of": "2026-12-21",
+   "source": "Hexagon Robotics, AEON product page",
+   "url": "https://robotics.hexagon.com/product/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page also lists maxon and Microsoft as partners."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robotics.hexagon.com/product/",
+   "note": "Capacity not stated."
+  },
+  "runtime_h": {
+   "value": 5,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "Hexagon Robotics, AEON product page",
+   "url": "https://robotics.hexagon.com/product/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states '5 hours of autonomous work on a single charge'; a robot directory lists 4 h (seen second-hand only)."
+  },
+  "charge": {
+   "value": "Self-swap battery mechanism, about 1 minute to change batteries",
+   "as_of": "2026-12-21",
+   "source": "Hexagon Robotics, AEON product page",
+   "url": "https://robotics.hexagon.com/product/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker: '1 minute to change its batteries using our unique self-swap mechanism'."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robotics.hexagon.com/product/",
+   "note": "Page shows only a 'Contact Us' link."
+  },
+  "availability": {
+   "value": "Pilot customers only; no public order route found; inquiries via contact form",
+   "as_of": "2026-12-21",
+   "source": "Hexagon Robotics, AEON product page",
+   "url": "https://robotics.hexagon.com/product/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Launch coverage said release was set for early 2026; no public sale found by Dec 2026."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robotics.hexagon.com/product/",
+   "note": "No unit count in maker releases read. Schaeffler's 1,000 is a deployment plan to 2032, not shipments."
+  },
+  "customers": [
+   {
+    "name": "BMW Group (Plant Leipzig)",
+    "note": "Production tasks at Leipzig since June 2026; test deployment Dec 2025; unit count not stated.",
+    "as_of": "2026-06-12",
+    "source": "Hexagon Robotics, BMW Leipzig release",
+    "url": "https://robotics.hexagon.com/new-milestone-with-bmw-group-industrial-humanoid-deployment/",
+    "grade": "spec"
+   },
+   {
+    "name": "Schaeffler",
+    "note": "2025 pilot; plans at least 1,000 AEON by 2032; also supplies actuators; Humanoid Gym since Aug 2026.",
+    "as_of": "2026-04-22",
+    "source": "Hexagon Robotics, Schaeffler release",
+    "url": "https://robotics.hexagon.com/hexagon-robotics-and-schaeffler-deploy-a-fleet-of-aeon-humanoids/",
+    "grade": "spec"
+   },
+   {
+    "name": "Volvo Cars (Ghent)",
+    "note": "Units in training since Nov 2026; factory pilot planned H1 2027; unit count not stated.",
+    "as_of": "2026-11-26",
+    "source": "Hexagon Robotics, Volvo Cars release",
+    "url": "https://robotics.hexagon.com/volvo-cars-aeon-humanoid-robots-for-manufacturing/",
+    "grade": "spec"
+   },
+   {
+    "name": "Fill Maschinenbau",
+    "note": "Pilot planned on a client use case in Gurten, Austria; partnership, not an order.",
+    "as_of": "2026-04-28",
+    "source": "Hexagon Robotics, Fill release",
+    "url": "https://robotics.hexagon.com/hexagon-robotics-and-fill-advance-manufacturing-autonomy-humanoids/",
+    "grade": "spec"
+   },
+   {
+    "name": "Pilatus",
+    "note": "Pilot announced at launch; no later Pilatus status found in sources opened.",
+    "as_of": "2025-06-17",
+    "source": "Hexagon Robotics, launch release",
+    "url": "https://robotics.hexagon.com/?p=366",
+    "grade": "spec"
+   }
+  ],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://robotics.hexagon.com/product/",
+   "note": "Build location not stated in the releases read; Robotics division is headquartered in Zurich."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "Nvidia",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2025-06-17",
+   "source": "Nvidia blog on Hexagon AEON",
+   "url": "https://blogs.nvidia.com/blog/hexagon-robotics-ai-software-aeon-humanoid",
+   "grade": "claim",
+   "note": "Jetson Orin onboard, said by the supplier; Hexagon's product page lists Nvidia as partner only."
+  }
+ ],
+ "image": null,
+ "measured": [
+  {
+   "what": "missions completed without interruption",
+   "value": 1600,
+   "unit": "missions",
+   "kind": "maker",
+   "event": "Microsoft Ignite 2025 demo",
+   "as_of": "2025-11",
+   "source": "Hexagon Robotics, AEON/Microsoft telemetry page",
+   "url": "https://robotics.hexagon.com/aeon/",
+   "grade": "claim",
+   "note": "Maker says 'more than 1,600'; value is the lower bound; page date not shown; mission definition not given."
+  }
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "id": "tangible-eggie",
+ "company": "tangible",
+ "name": "Eggie",
+ "generation": "Eggie",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A wheeled humanoid with five-fingered hands shown in a kitchen-cleaning video in November 2025; no specs, price or order route are published.",
+ "status": {
+  "value": "prototype",
+  "as_of": "2025-11-17",
+  "source": "Humanoids Daily, Eggie article",
+  "url": "https://www.humanoidsdaily.com/news/meet-eggie-tangible-robotics-joins-the-wheeled-humanoid-race-betting-on-dexterous-hands",
+  "grade": "trade",
+  "note": "Maker's site is a placeholder; Robotic Gizmos says Eggie is 'deployed in real environments' (opened), with no customer or count."
+ },
+ "announced": {
+  "value": "2025-11-17",
+  "as_of": "2025-11-17",
+  "source": "Humanoids Daily, Eggie article",
+  "url": "https://www.humanoidsdaily.com/news/meet-eggie-tangible-robotics-joins-the-wheeled-humanoid-race-betting-on-dexterous-hands",
+  "grade": "trade",
+  "note": "Humanoids Daily article date; Tangible's video post on X linked there, not opened."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://tangiblerobots.ai",
+  "note": "No delivery date; maker's site is a one-line placeholder with no product page."
+ },
+ "tasks": {
+  "value": [
+   "household"
+  ],
+  "as_of": "2025-11-17",
+  "source": "Humanoids Daily, Eggie article",
+  "url": "https://www.humanoidsdaily.com/news/meet-eggie-tangible-robotics-joins-the-wheeled-humanoid-race-betting-on-dexterous-hands",
+  "grade": "trade",
+  "note": "Video shows wiping a coffee spill while holding a mug; maker calls it 'contact-rich'; maker goal 'general-purpose manipulation' per Robotic Gizmos."
+ },
+ "body": {
+  "height_cm": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://tangiblerobots.ai",
+   "note": "No spec published."
+  },
+  "weight_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://tangiblerobots.ai",
+   "note": "No spec published."
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://tangiblerobots.ai",
+   "note": "No spec published."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://tangiblerobots.ai",
+   "note": "No spec published."
+  },
+  "payload_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://tangiblerobots.ai",
+   "note": "No spec published."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://tangiblerobots.ai",
+   "note": "No spec published."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://tangiblerobots.ai",
+   "note": "No actuator information on the maker's site."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://tangiblerobots.ai",
+   "note": "No spec published."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://tangiblerobots.ai",
+   "note": "No spec published; coverage describes five-fingered hands without a DoF count."
+  },
+  "type": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://tangiblerobots.ai",
+    "note": "No hand design published."
+   },
+   {
+    "value": "Anthropomorphic five-fingered hands",
+    "as_of": "2025-11-17",
+    "source": "Humanoids Daily, Eggie article",
+    "url": "https://www.humanoidsdaily.com/news/meet-eggie-tangible-robotics-joins-the-wheeled-humanoid-race-betting-on-dexterous-hands",
+    "grade": "trade",
+    "note": "Described in press only; drive and motor location not stated."
+   }
+  ],
+  "tactile": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://tangiblerobots.ai",
+    "note": "No tactile sensor spec published."
+   },
+   {
+    "value": "Engineers wear a sensor-packed partial exoskeleton to collect touch and force data",
+    "as_of": "2025-11-20",
+    "source": "Mike Kalil, Tangible Robots Eggie",
+    "url": "https://mikekalil.com/blog/tangible-robots-eggie/",
+    "grade": "trade",
+    "note": "Describes data collection, not sensors on the robot."
+   }
+  ],
+  "made": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://tangiblerobots.ai",
+    "note": "Hand maker not stated by the maker."
+   },
+   {
+    "value": "in-house",
+    "as_of": "2025-11-20",
+    "source": "Mike Kalil, Tangible Robots Eggie",
+    "url": "https://mikekalil.com/blog/tangible-robots-eggie/",
+    "grade": "trade",
+    "note": "Article says hardware, control and AI are built in-house; maker says 'Owning the stack' per Humanoids Daily."
+   }
+  ]
+ },
+ "sensors": {
+  "cameras": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://tangiblerobots.ai",
+    "note": "No spec published."
+   },
+   {
+    "value": "Two front-facing cameras serve as eyes",
+    "as_of": "2025-11-20",
+    "source": "Mike Kalil, Tangible Robots Eggie",
+    "url": "https://mikekalil.com/blog/tangible-robots-eggie/",
+    "grade": "trade",
+    "note": "Press description of the images; count seen second-hand only."
+   }
+  ],
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://tangiblerobots.ai",
+   "note": "No spec published."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://tangiblerobots.ai",
+   "note": "No spec published."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://tangiblerobots.ai",
+   "note": "No spec published."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://tangiblerobots.ai",
+   "note": "No spec published."
+  }
+ },
+ "ai": {
+  "model": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://tangiblerobots.ai",
+   "note": "No model name published; maker says it learns from real deployments using in-the-wild data."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2025-11-17",
+   "source": "Humanoids Daily, Eggie article",
+   "url": "https://www.humanoidsdaily.com/news/meet-eggie-tangible-robotics-joins-the-wheeled-humanoid-race-betting-on-dexterous-hands",
+   "grade": "trade",
+   "note": "Quotes the maker's site: 'Owning the stack'."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://tangiblerobots.ai",
+   "note": "No spec published."
+  },
+  "runtime_h": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://tangiblerobots.ai",
+   "note": "No spec published."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://tangiblerobots.ai",
+   "note": "No spec published."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://tangiblerobots.ai",
+   "note": "No price on the maker's site. A $32,000 figure appeared in a search snippet from a database; seen second-hand only, not opened."
+  },
+  "availability": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://tangiblerobots.ai",
+   "note": "Placeholder site gives only a contact email; no order route found."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://tangiblerobots.ai",
+   "note": "No unit count published."
+  },
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://tangiblerobots.ai",
+   "note": "Maker says only 'Built from scratch and with love in California' per Humanoids Daily; no factory named."
+  }
+ },
+ "parts": [],
+ "image": null,
+ "measured": []
+}

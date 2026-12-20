@@ -1,0 +1,391 @@
+{
+ "id": "unitree-h1",
+ "company": "unitree",
+ "name": "H1-2",
+ "generation": "H1-2",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 178 cm, 70 kg, 27-DoF full-size biped, the successor to the 47 kg H1 shown in 2023; still on Unitree's product page, now alongside the H2.",
+ "status": {
+  "value": "production",
+  "as_of": "2026-12-21",
+  "source": "Unitree, H1 / H1-2 product page",
+  "url": "https://www.unitree.com/h1",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Page shows H1-2 with a store link and no discontinued notice; humanoid.guide lists it 'In production'. No stock status given."
+ },
+ "announced": {
+  "value": "2023",
+  "as_of": "2023-12-29",
+  "source": "New Atlas",
+  "url": "https://newatlas.com/robotics/unitree-h1-humanoid-bipedal-robot",
+  "grade": "trade",
+  "note": "New Atlas, 2023-12-29, says Unitree announced the H1; exact month not found. H1-2 launch date not found."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.unitree.com/h1",
+  "note": "No delivery date for H1 or H1-2 on the product page or in pages opened."
+ },
+ "tasks": {
+  "value": [
+   "research",
+   "education"
+  ],
+  "as_of": "2026-12-21",
+  "source": "Unitree, H1 / H1-2 product page",
+  "url": "https://www.unitree.com/h1",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. No task wording on the page; tags rest on prospectus coverage (74% of humanoid sales to research and education), seen second-hand only."
+ },
+ "body": {
+  "height_cm": {
+   "value": 178,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "Unitree, H1 / H1-2 product page",
+   "url": "https://www.unitree.com/h1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states about 178 cm for H1-2 (original H1 about 180 cm)."
+  },
+  "weight_kg": {
+   "value": 70,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Unitree, H1 / H1-2 product page",
+   "url": "https://www.unitree.com/h1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states about 70 kg for H1-2 (original H1 about 47 kg)."
+  },
+  "dof_total": {
+   "value": 27,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "Unitree, H1 / H1-2 product page",
+   "url": "https://www.unitree.com/h1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 27 DoF for H1-2 without hands; original H1 total not stated."
+  },
+  "dof_breakdown": {
+   "value": "legs 6x2, arms 7x2; one more DoF not itemised on the page; hands not counted",
+   "as_of": "2026-12-21",
+   "source": "Unitree, H1 / H1-2 product page",
+   "url": "https://www.unitree.com/h1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker lists 6 per leg and 7 per arm and shows waist torque, but gives no waist DoF count."
+  },
+  "payload_kg": {
+   "value": 7,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Unitree, H1 / H1-2 product page",
+   "url": "https://www.unitree.com/h1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states arm payload rated about 7 kg and peak about 21 kg; page does not say per arm or both arms."
+  },
+  "speed_m_s": {
+   "value": "under 2 m/s",
+   "as_of": "2026-12-21",
+   "source": "Unitree, H1 / H1-2 product page",
+   "url": "https://www.unitree.com/h1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states under 2 m/s for H1-2; the 3.3 m/s record and over 5 m/s potential are listed for the original H1."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Rotary joints with low-inertia high-speed internal-rotor PMSM motors and crossed roller bearings; transmission and in-house status not stated on the page.",
+   "as_of": "2026-12-21",
+   "source": "Unitree, H1 / H1-2 product page",
+   "url": "https://www.unitree.com/h1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page names motor type and bearings only."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/h1",
+   "note": "Maker gives 27 DoF but no actuator count."
+  },
+  "groups": [
+   {
+    "group": "legs",
+    "type": "rotary",
+    "transmission": "unknown",
+    "motor": "low-inertia high-speed internal-rotor PMSM",
+    "made": "unknown",
+    "supplier": null,
+    "count": null,
+    "peak": "knee about 360 N·m, hip about 220 N·m, ankle about 75 N·m x2",
+    "as_of": "2026-12-21",
+    "source": "Unitree, H1 / H1-2 product page",
+    "url": "https://www.unitree.com/h1",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Maker lists these H1-2 peak torques; transmission and maker of the actuators not stated."
+   },
+   {
+    "group": "arms",
+    "type": "rotary",
+    "transmission": "unknown",
+    "motor": "low-inertia high-speed internal-rotor PMSM",
+    "made": "unknown",
+    "supplier": null,
+    "count": null,
+    "peak": "shoulder and elbow about 120 N·m, wrist about 30 N·m",
+    "as_of": "2026-12-21",
+    "source": "Unitree, H1 / H1-2 product page",
+    "url": "https://www.unitree.com/h1",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. H1-2 values."
+   },
+   {
+    "group": "waist",
+    "type": "rotary",
+    "transmission": "unknown",
+    "motor": "low-inertia high-speed internal-rotor PMSM",
+    "made": "unknown",
+    "supplier": null,
+    "count": null,
+    "peak": "about 220 N·m",
+    "as_of": "2026-12-21",
+    "source": "Unitree, H1 / H1-2 product page",
+    "url": "https://www.unitree.com/h1",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. H1-2 value; DoF count of the waist not stated."
+   }
+  ]
+ },
+ "hands": {
+  "dof": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.unitree.com/mobile/h1",
+    "note": "Hands are optional ('Dex5-1 or other ambidextrous hands'); the page gives no DoF."
+   },
+   {
+    "value": 7,
+    "unit": "DoF",
+    "as_of": "2026-12-21",
+    "source": "humanoid.guide, H1-2 page",
+    "url": "https://humanoid.guide/product/h1-2/",
+    "grade": "trade",
+    "note": "Directory lists 'Degrees of freedom, hands 7'; read on 2026-12-21, not Unitree's own figure; hand model not stated."
+   }
+  ],
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/mobile/h1",
+   "note": "Optional Dex5-1 or other hands; mechanism not stated on the page."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/mobile/h1",
+   "note": "No tactile sensing is stated for the optional hands on the page."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/mobile/h1",
+   "note": "Page names the Dex5-1 but does not say who makes it."
+  }
+ },
+ "sensors": {
+  "cameras": [
+   {
+    "value": "Depth camera (model not named)",
+    "as_of": "2026-12-21",
+    "source": "Unitree, H1 / H1-2 product page",
+    "url": "https://www.unitree.com/h1",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Page lists '3D LIDAR + Depth Camera'."
+   },
+   {
+    "value": "Intel RealSense D435i depth camera, head-mounted",
+    "as_of": "2023-12-29",
+    "source": "New Atlas",
+    "url": "https://newatlas.com/robotics/unitree-h1-humanoid-bipedal-robot",
+    "grade": "trade",
+    "note": "Stated for the original H1; H1-2 camera model not confirmed."
+   }
+  ],
+  "lidar": [
+   {
+    "value": "3D LiDAR (model not named)",
+    "as_of": "2026-12-21",
+    "source": "Unitree, H1 / H1-2 product page",
+    "url": "https://www.unitree.com/h1",
+    "grade": "spec",
+    "note": "Read on 2026-12-21."
+   },
+   {
+    "value": "Livox MID360",
+    "as_of": "2023-12-29",
+    "source": "New Atlas",
+    "url": "https://newatlas.com/robotics/unitree-h1-humanoid-bipedal-robot",
+    "grade": "trade",
+    "note": "Stated for the original H1; H1-2 not confirmed."
+   }
+  ],
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/h1",
+   "note": "No force-torque sensor listed on the product page."
+  }
+ },
+ "compute": {
+  "chip": [
+   {
+    "value": "Intel Core i5 standard; optional Intel Core i7 or Nvidia Orin NX, up to 3 devices",
+    "as_of": "2026-12-21",
+    "source": "Unitree, H1 / H1-2 product page",
+    "url": "https://www.unitree.com/h1",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Maker's wording: standard i5 platform, i7 for user development."
+   },
+   {
+    "value": "Intel i7-1265U",
+    "as_of": "2026-12-21",
+    "source": "humanoid.guide, H1-2 page",
+    "url": "https://humanoid.guide/product/h1-2/",
+    "grade": "trade",
+    "note": "Directory entry, read on 2026-12-21; New Atlas (2023-12-29) gives dual i7-1265U for the original H1."
+   }
+  ],
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/h1",
+   "note": "Memory not stated on the product page."
+  }
+ },
+ "ai": {
+  "model": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/h1",
+   "note": "No control model or stack named on the product page."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/h1",
+   "note": "No AI partner named on the product page."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "value": 864,
+   "unit": "Wh",
+   "as_of": "2026-12-21",
+   "source": "Unitree, H1 / H1-2 product page",
+   "url": "https://www.unitree.com/h1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 15 Ah (0.864 kWh), max 67.2 V; quick-release."
+  },
+  "runtime_h": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.unitree.com/mobile/h1",
+    "note": "Runtime not stated on the maker's page."
+   },
+   {
+    "value": 2,
+    "unit": "h",
+    "as_of": "2026-12-21",
+    "source": "humanoid.guide, H1-2 page",
+    "url": "https://humanoid.guide/product/h1-2/",
+    "grade": "trade",
+    "note": "Directory lists 'Runtime pr charge (hours) 2'; read on 2026-12-21; not from Unitree."
+   }
+  ],
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/h1",
+   "note": "Charger and charge time not stated on the product page."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.unitree.com/h1",
+    "note": "No price on unitree.com/h1 or its mobile page; the store link says contact sales. Unitree's shop page (original H1) was seen second-hand only, refused to load."
+   },
+   {
+    "value": 90000,
+    "unit": "USD",
+    "as_of": "2023-12-29",
+    "source": "New Atlas",
+    "url": "https://newatlas.com/robotics/unitree-h1-humanoid-bipedal-robot",
+    "grade": "trade",
+    "note": "Planned price 'under US$90,000' at the original H1 announcement; not a list price, not H1-2."
+   },
+   {
+    "value": 112000,
+    "unit": "USD",
+    "as_of": "2026-12-21",
+    "source": "humanoid.guide, H1-2 page",
+    "url": "https://humanoid.guide/product/h1-2/",
+    "grade": "trade",
+    "note": "Directory shows '112 000 USD' with 'Inquire about price'; read on 2026-12-21; resellers list higher, seen second-hand only."
+   }
+  ],
+  "availability": {
+   "value": "Orderable through Unitree's store or sales contact; no stock or shipping status",
+   "as_of": "2026-12-21",
+   "source": "Unitree, H1 / H1-2 product page",
+   "url": "https://www.unitree.com/h1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page links to 'Store/Cooperate'; it adds that the shipped version may differ from the website."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/h1",
+   "note": "No H1 or H1-2 count found. Prospectus coverage gives company-wide totals only (see company file); per-model split not seen."
+  },
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.unitree.com/h1",
+   "note": "Maker pages do not say where the H1-2 is built."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "Intel",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-12-21",
+   "source": "Unitree, H1 / H1-2 product page",
+   "url": "https://www.unitree.com/h1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Standard i5 platform; optional i7."
+  },
+  {
+   "part": "compute",
+   "supplier": "Nvidia",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-12-21",
+   "source": "Unitree, H1 / H1-2 product page",
+   "url": "https://www.unitree.com/h1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Orin NX listed as an option."
+  }
+ ],
+ "image": null,
+ "measured": []
+}

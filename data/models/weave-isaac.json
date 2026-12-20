@@ -1,0 +1,249 @@
+{
+ "id": "weave-isaac",
+ "company": "weave",
+ "name": "Isaac 1",
+ "generation": "1",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A wheeled home robot with two arms, a neck and a torso, taking $250 refundable deposits with first shipments planned for fall 2026; today only the stationary Isaac 0 laundry folder ships (California).",
+ "status": {
+  "value": "prototype",
+  "as_of": "2026-12-21",
+  "source": "Weave Robotics, Isaac 1 page",
+  "url": "https://weaverobotics.com/isaac-1",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Pre-orders open, shipments 'fall 2026'; no delivery of Isaac 1 confirmed on maker pages. Isaac 0 (stationary) is the shipping predecessor."
+ },
+ "announced": {
+  "value": "2026-07-05",
+  "as_of": "2026-07-05",
+  "source": "Weave Robotics, 'Our journey to Isaac 1' (dated on stories list)",
+  "url": "https://weaverobotics.com/about",
+  "grade": "spec",
+  "note": "Date from the maker's stories list; the about page itself shows no date."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://weaverobotics.com/isaac-1",
+  "note": "Maker says first shipments fall 2026, California first; a planned date, not a delivery."
+ },
+ "tasks": {
+  "value": [
+   "household"
+  ],
+  "as_of": "2026-12-21",
+  "source": "Weave Robotics, Isaac 1 page",
+  "url": "https://weaverobotics.com/isaac-1",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Maker: autonomous for Laundry Flow and Daily Reset by default, with teleoperation assistance when needed."
+ },
+ "body": {
+  "height_cm": {
+   "value": 91.4,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "Weave Robotics, Isaac 1 page",
+   "url": "https://weaverobotics.com/isaac-1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 3' to 5'9\" (adjustable range); value is the lower bound, upper about 175 cm."
+  },
+  "weight_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://weaverobotics.com/isaac-1",
+   "note": "Weight not stated."
+  },
+  "dof_total": {
+   "value": 21,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "Weave Robotics, Isaac 1 page",
+   "url": "https://weaverobotics.com/isaac-1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Sum of the page's breakdown (neck 2, arms 2x6, hands 2x1, torso 2, base 3); the page gives no total."
+  },
+  "dof_breakdown": {
+   "value": "neck 2, arms 6x2, hands 1x2, torso 2, wheeled base 3",
+   "as_of": "2026-12-21",
+   "source": "Weave Robotics, Isaac 1 page",
+   "url": "https://weaverobotics.com/isaac-1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker's spec list."
+  },
+  "payload_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://weaverobotics.com/isaac-1",
+   "note": "Payload not stated."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://weaverobotics.com/isaac-1",
+   "note": "Speed not stated."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://weaverobotics.com/isaac-1",
+   "note": "Actuator type and supplier not stated."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://weaverobotics.com/isaac-1",
+   "note": "Not stated."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "value": 1,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "Weave Robotics, Isaac 1 page",
+   "url": "https://weaverobotics.com/isaac-1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker lists 'hands 2 x 1', one degree of freedom per hand."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://weaverobotics.com/isaac-1",
+   "note": "Gripper type not named by the maker on the page read."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://weaverobotics.com/isaac-1",
+   "note": "Not stated."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://weaverobotics.com/isaac-1",
+   "note": "Not stated."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://weaverobotics.com/isaac-1",
+   "note": "Not stated."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://weaverobotics.com/isaac-1",
+   "note": "Not stated."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://weaverobotics.com/isaac-1",
+   "note": "Not stated."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://weaverobotics.com/isaac-1",
+   "note": "Not stated."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://weaverobotics.com/isaac-1",
+   "note": "Not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://weaverobotics.com/isaac-1",
+   "note": "Maker names 'Laundry Flow' and 'Daily Reset' task modes only."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://weaverobotics.com/isaac-1",
+   "note": "Not stated."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://weaverobotics.com/isaac-1",
+   "note": "Capacity not stated."
+  },
+  "runtime_h": {
+   "value": 8,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "Weave Robotics, Isaac 1 page",
+   "url": "https://weaverobotics.com/isaac-1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 'battery life 8 hours'; load not stated."
+  },
+  "charge": {
+   "value": "2 hours charge time",
+   "as_of": "2026-12-21",
+   "source": "Weave Robotics, Isaac 1 page",
+   "url": "https://weaverobotics.com/isaac-1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states charge time 2 hours; charging method not stated."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "value": 7999,
+   "unit": "USD",
+   "as_of": "2026-12-21",
+   "source": "Weave Robotics, Isaac 1 page",
+   "url": "https://weaverobotics.com/isaac-1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker: $7,999 up-front or $449/month subscription; $250 deposit, fully refundable until it ships."
+  },
+  "availability": {
+   "value": "Reservation with $250 refundable deposit; first shipments fall 2026 in California, broader US through 2027",
+   "as_of": "2026-12-21",
+   "source": "Weave Robotics, Isaac 1 page",
+   "url": "https://weaverobotics.com/isaac-1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Isaac 0 (stationary) ships now in California."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://weaverobotics.com/isaac-1",
+   "note": "No Isaac 1 delivery stated; Isaac 0 unit count also not stated."
+  },
+  "customers": [],
+  "manufacturer": {
+   "value": "Own build, San Francisco",
+   "as_of": "2026-12-21",
+   "source": "Weave Robotics, Isaac 1 page",
+   "url": "https://weaverobotics.com/isaac-1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker: 'designed and built from the ground up in San Francisco'; about page says 'Assembled in California'; no factory named."
+  }
+ },
+ "parts": [],
+ "image": {
+  "url": "https://weaverobotics.com/images/products/isaac-1-order/sage-narrow-v2.webp",
+  "page": "https://weaverobotics.com/isaac-1",
+  "credit": "Weave Robotics",
+  "as_of": "2026-12-21",
+  "full_body": true
+ },
+ "measured": []
+}

@@ -1,0 +1,62 @@
+{
+ "id": "pal",
+ "name": "PAL Robotics",
+ "aka": [
+  "PAL Robotics SL",
+  "PAL"
+ ],
+ "region": "west",
+ "country": "Spain",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Barcelona",
+  "country": "Spain",
+  "lat": 41.3874,
+  "lon": 2.1686,
+  "as_of": "2026-12-21",
+  "source": "PAL Robotics, Who we are",
+  "url": "https://pal-robotics.com/about-us/",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2004,
+  "as_of": "2026-12-21",
+  "source": "PAL Robotics, Who we are",
+  "url": "https://pal-robotics.com/about-us/",
+  "grade": "spec",
+  "note": "Page: since 2004; read on 2026-12-21."
+ },
+ "ownership": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://pal-robotics.com/about-us/",
+  "note": "Who we are page does not state ownership; no filing opened."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://pal-robotics.com/about-us/",
+  "note": "No funding total published; one aggregator figure was seen only in a search result and is not used."
+ },
+ "headcount": {
+  "value": 100,
+  "as_of": "2026-12-21",
+  "source": "PAL Robotics, Who we are",
+  "url": "https://pal-robotics.com/about-us/",
+  "grade": "spec",
+  "note": "Page states 100 team players, read on 2026-12-21; offices in Barcelona, Toulouse and Bari."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [],
+ "links": {
+  "website": "https://pal-robotics.com",
+  "careers": null,
+  "press": null
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in Barcelona, Spain."
+ }
+}

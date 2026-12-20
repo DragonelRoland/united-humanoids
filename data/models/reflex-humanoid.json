@@ -1,0 +1,248 @@
+{
+ "id": "reflex-humanoid",
+ "company": "reflex",
+ "name": "Reflex Robot",
+ "generation": "first shown 2024",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A wheeled humanoid with a vertical mast carrying head and two arms, mostly teleoperated, in a GXO warehouse pilot since 2024; no specs published by the maker.",
+ "status": {
+  "value": "pilot",
+  "as_of": "2024-09-20",
+  "source": "MH&L, GXO partners with Reflex Robotics",
+  "url": "https://www.mmh.com/article/gxo_partners_with_reflex_robotics_to_pilot_deploy_humanoid_bots/Reflex_Robotics",
+  "grade": "trade",
+  "note": "GXO piloting it in an omni-channel fulfilment operation for a Fortune 100 retailer; seen in trade report, GXO release not opened (403)."
+ },
+ "announced": {
+  "value": "2024-03-13",
+  "as_of": "2024-03-13",
+  "source": "TechCrunch, Reflex Robotics wheeled humanoid",
+  "url": "https://techcrunch.com/2024/03/13/reflex-robotics-wheeled-humanoid-is-here-to-grab-you-a-snack/",
+  "grade": "trade",
+  "note": "Date of the TechCrunch debut article; the maker's own launch post was not found."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://reflexrobotics.com/",
+  "note": "No delivery date on the maker's site; GXO pilot was announced 2024-09-19/20 with no unit delivery date."
+ },
+ "tasks": {
+  "value": [
+   "logistics"
+  ],
+  "as_of": "2024-09-20",
+  "source": "MH&L, GXO partners with Reflex Robotics",
+  "url": "https://www.mmh.com/article/gxo_partners_with_reflex_robotics_to_pilot_deploy_humanoid_bots/Reflex_Robotics",
+  "grade": "trade",
+  "note": "Tote transfers between automation systems, product picking; CEO adds shelf picking, replenishment, quality assurance."
+ },
+ "body": {
+  "height_cm": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://reflexrobotics.com/",
+   "note": "Maker's site names no specs."
+  },
+  "weight_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://reflexrobotics.com/",
+   "note": "Maker's site names no specs."
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://reflexrobotics.com/",
+   "note": "Maker's site names no specs."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://reflexrobotics.com/",
+   "note": "Maker's site names no specs."
+  },
+  "payload_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://reflexrobotics.com/",
+   "note": "Maker says only 'superhuman payload'; no number."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://reflexrobotics.com/",
+   "note": "Maker says only 'superhuman speed'; no number."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Arms and sensors ride up and down a vertical mast on a wheeled base; hardware designed in-house; actuator type not stated.",
+   "as_of": "2024-03-13",
+   "source": "TechCrunch, Reflex Robotics wheeled humanoid",
+   "url": "https://techcrunch.com/2024/03/13/reflex-robotics-wheeled-humanoid-is-here-to-grab-you-a-snack/",
+   "grade": "trade",
+   "note": "Article says torso lets arms and sensors move vertically and hardware is in-house; no actuator detail."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://reflexrobotics.com/",
+   "note": "Maker's site names no specs."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://reflexrobotics.com/",
+   "note": "No hand information on the maker's site."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://reflexrobotics.com/",
+   "note": "No hand information on the maker's site."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://reflexrobotics.com/",
+   "note": "No hand information on the maker's site."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://reflexrobotics.com/",
+   "note": "No hand information on the maker's site."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://reflexrobotics.com/",
+   "note": "Sensors not named on the maker's site."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://reflexrobotics.com/",
+   "note": "Sensors not named on the maker's site."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://reflexrobotics.com/",
+   "note": "Sensors not named on the maker's site."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://reflexrobotics.com/",
+   "note": "Not stated on the maker's site."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://reflexrobotics.com/",
+   "note": "Not stated on the maker's site."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Reflex Intelligence, with a supervised reliability layer",
+   "as_of": "2026-12-21",
+   "source": "Reflex Robotics, home page",
+   "url": "https://reflexrobotics.com/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker says robots learn from supervised work; TechCrunch says mainly teleoperated with a human in the loop."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-12-21",
+   "source": "Reflex Robotics, home page",
+   "url": "https://reflexrobotics.com/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Home page names no AI partner."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://reflexrobotics.com/",
+   "note": "Maker's site names no specs."
+  },
+  "runtime_h": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://reflexrobotics.com/",
+   "note": "Maker says only 'superhuman battery life'; no number."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://reflexrobotics.com/",
+   "note": "Not stated on the maker's site."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://reflexrobotics.com/",
+    "note": "Maker's site shows no price; contact form only."
+   },
+   {
+    "value": 50000,
+    "unit": "USD",
+    "as_of": "2024-03-13",
+    "source": "TechCrunch, Reflex Robotics wheeled humanoid",
+    "url": "https://techcrunch.com/2024/03/13/reflex-robotics-wheeled-humanoid-is-here-to-grab-you-a-snack/",
+    "grade": "trade",
+    "note": "TechCrunch: current price point 'below $50,000'; value is an upper bound, not a list price. Heise (opened) says hardware under $50,000 plus usage fees."
+   }
+  ],
+  "availability": {
+   "value": "No public order route; prospective customers use a contact form for their workflow",
+   "as_of": "2026-12-21",
+   "source": "Reflex Robotics, home page",
+   "url": "https://reflexrobotics.com/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. GXO deploys it under a Robots-as-a-Service agreement."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://reflexrobotics.com/",
+   "note": "No unit count on the maker's site; CEO said in 2024 it was 'rapidly accelerating' production (seen in MH&L)."
+  },
+  "customers": [
+   {
+    "name": "GXO Logistics",
+    "note": "Pilot in an omni-channel fulfilment operation for a Fortune 100 retailer; GXO's second humanoid RaaS deal after Agility Robotics.",
+    "as_of": "2024-09-20",
+    "source": "MH&L, GXO partners with Reflex Robotics",
+    "url": "https://www.mmh.com/article/gxo_partners_with_reflex_robotics_to_pilot_deploy_humanoid_bots/Reflex_Robotics",
+    "grade": "trade"
+   }
+  ],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://reflexrobotics.com/",
+   "note": "Build location not stated; TechCrunch says hardware is designed in-house."
+  }
+ },
+ "parts": [],
+ "image": null,
+ "measured": []
+}

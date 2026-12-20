@@ -1,0 +1,359 @@
+{
+ "id": "pollen-reachy-2",
+ "company": "pollen",
+ "name": "Reachy 2",
+ "generation": "Reachy 2",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "An open-source humanoid upper body with two 7-DoF arms on an omnidirectional base, sold to research labs since April 2025; the desktop Reachy Mini is a separate product.",
+ "status": {
+  "value": "production",
+  "as_of": "2025-04-14",
+  "source": "Hugging Face, Pollen acquisition post",
+  "url": "https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition",
+  "grade": "spec",
+  "note": "Post says Pollen sells Reachy 2 at $70,000; 'production' is inferred from sales, no maker status label."
+ },
+ "announced": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.pollen-robotics.com/reachy/",
+  "note": "No announcement date on the maker page; Reachy 2 was on sale by 14 Apr 2025."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.pollen-robotics.com/reachy/",
+  "note": "No delivery date published; Hugging Face's CEO said sales started the week of 16 Apr 2025 (Decrypt)."
+ },
+ "tasks": {
+  "value": [
+   "research",
+   "education"
+  ],
+  "as_of": "2025-04-23",
+  "source": "The Batch, Hugging Face acquires Pollen",
+  "url": "https://www.deeplearning.ai/the-batch/hugging-face-acquires-pollen-robotics-launches-reachy-2-robot-for-open-source-research",
+  "grade": "trade",
+  "note": "Article: intended mainly for education and research in human-robot interaction; maker page says AI and robotics labs."
+ },
+ "body": {
+  "height_cm": {
+   "value": "136-166",
+   "as_of": "2026-12-21",
+   "source": "Pollen Robotics, Reachy 2 page",
+   "url": "https://www.pollen-robotics.com/reachy/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 'Adjustable height' 136-166 cm (manual adjustment); range, so value is a string."
+  },
+  "weight_kg": {
+   "value": "up to 50",
+   "as_of": "2026-12-21",
+   "source": "Pollen Robotics, Reachy 2 page",
+   "url": "https://www.pollen-robotics.com/reachy/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 'Up to 50 kg' full robot weight; range, so value is a string."
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://docs.pollen-robotics.com/hardware-guide/specifications/general/",
+   "note": "Page lists parts: 2 arms x 7, neck 3, omnidirectional base; no total; hands not counted."
+  },
+  "dof_breakdown": {
+   "value": "arms 7x2 (shoulder 2, elbow 2, wrist 3 per arm), neck 3, omnidirectional base; gripper not counted",
+   "as_of": "2026-12-21",
+   "source": "Pollen docs, General specifications",
+   "url": "https://docs.pollen-robotics.com/hardware-guide/specifications/general/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Doc: 2x 7 DoF arms of parallel joints (2x 2DoF and 1x 3DoF), 1x 3 DoF neck."
+  },
+  "payload_kg": {
+   "value": 3,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Pollen Robotics, Reachy 2 page",
+   "url": "https://www.pollen-robotics.com/reachy/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states about 3 kg per arm."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://docs.pollen-robotics.com/hardware-guide/specifications/mobile-base/",
+   "note": "Base page gives no speed."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Rotary, parallel-mechanism Orbita actuators designed by Pollen with Maxon motors; grippers use Dynamixel servos.",
+   "as_of": "2026-12-21",
+   "source": "Pollen docs, Motors & Actuators",
+   "url": "https://docs.pollen-robotics.com/hardware-guide/specifications/motors-actuators/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Docs say custom FOC control electronics; Orbita 2D and 3D each use Maxon motors and gearboxes."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://docs.pollen-robotics.com/hardware-guide/specifications/general/",
+   "note": "Joint units are given (4 Orbita 2D, 2 Orbita 3D wrists, 1 Orbita 3D neck, from the DoF split) but no stated actuator count."
+  },
+  "groups": [
+   {
+    "group": "arms",
+    "type": "rotary",
+    "transmission": "planetary",
+    "motor": "Maxon EC45 Flat with Maxon GPX32UP 35.03:1 (Orbita 2D, shoulder and elbow); Maxon ECXT22L with GPX22C 1:28 (Orbita 3D, wrist)",
+    "made": "in-house",
+    "supplier": "Maxon",
+    "count": null,
+    "peak": "Orbita 2D 16.5 N.m max; Orbita 3D 15 N.m max (yaw)",
+    "as_of": "2026-12-21",
+    "source": "Pollen docs, Motors & Actuators",
+    "url": "https://docs.pollen-robotics.com/hardware-guide/specifications/motors-actuators/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Orbita is Pollen's parallel mechanism and electronics; motors and gearboxes by Maxon. Planetary read from the GPX gearbox name."
+   },
+   {
+    "group": "neck",
+    "type": "rotary",
+    "transmission": "planetary",
+    "motor": "Maxon ECXT22L with GPX22C 1:28 (Orbita 3D)",
+    "made": "in-house",
+    "supplier": "Maxon",
+    "count": 1,
+    "peak": "15 N.m max (yaw)",
+    "as_of": "2026-12-21",
+    "source": "Pollen docs, Motors & Actuators",
+    "url": "https://docs.pollen-robotics.com/hardware-guide/specifications/motors-actuators/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. General specs page: neck is one Orbita 3D actuator."
+   },
+   {
+    "group": "hands",
+    "type": "rotary",
+    "transmission": "unknown",
+    "motor": "Dynamixel XM430-W210-R",
+    "made": "supplier",
+    "supplier": "Robotis (Dynamixel)",
+    "count": 1,
+    "peak": "50 N peak grip force (10 N rated)",
+    "as_of": "2026-12-21",
+    "source": "Pollen docs, Grippers",
+    "url": "https://docs.pollen-robotics.com/hardware-guide/specifications/grippers/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Count of one motor per gripper is from the docs; the Robotis maker name is not on the page."
+   }
+  ]
+ },
+ "hands": {
+  "dof": {
+   "value": 1,
+   "as_of": "2026-12-21",
+   "source": "Pollen docs, Grippers",
+   "url": "https://docs.pollen-robotics.com/hardware-guide/specifications/grippers/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. DoF not stated; one motor drives the parallel-jaw gripper from 0 to 152 degrees."
+  },
+  "type": {
+   "value": "gripper: parallel-jaw, one Dynamixel motor",
+   "as_of": "2026-12-21",
+   "source": "Pollen docs, Grippers",
+   "url": "https://docs.pollen-robotics.com/hardware-guide/specifications/grippers/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Doc: parallel distal phalanx movement; 400 g."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://docs.pollen-robotics.com/hardware-guide/specifications/grippers/",
+   "note": "Tactile sensing not mentioned on the grippers page."
+  },
+  "made": {
+   "value": "in-house design with Dynamixel XM430 motor",
+   "as_of": "2026-12-21",
+   "source": "Pollen docs, Grippers",
+   "url": "https://docs.pollen-robotics.com/hardware-guide/specifications/grippers/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Gripper is in the Pollen docs; PincOpen on GitHub is derived from it."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "Head: Arducam RGB fish-eye pair and OAK-FFC ToF 33D between the eyes; torso: ORBBEC RGB-D (Gemini 336 per product link)",
+   "as_of": "2026-12-21",
+   "source": "Pollen docs, Vision specifications",
+   "url": "https://docs.pollen-robotics.com/hardware-guide/specifications/vision/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. "
+  },
+  "lidar": {
+   "value": "one lidar on the mobile base (model not stated)",
+   "as_of": "2026-12-21",
+   "source": "Pollen docs, Mobile base specifications",
+   "url": "https://docs.pollen-robotics.com/hardware-guide/specifications/mobile-base/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Base 'equipped with sensors and a LiDAR'."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://docs.pollen-robotics.com/hardware-guide/specifications/general/",
+   "note": "No force or torque sensor named on pages read."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "SolidRun Bedrock v3000 fanless industrial CPU computer",
+   "as_of": "2026-12-21",
+   "source": "Pollen docs, General specifications",
+   "url": "https://docs.pollen-robotics.com/hardware-guide/specifications/general/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Docs say AI processing currently runs on the customer's own computers."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://docs.pollen-robotics.com/hardware-guide/specifications/general/",
+   "note": "Memory not stated on pages read."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "No in-house model; ROS 2 Humble and a Python SDK; Hugging Face LeRobot supported",
+   "as_of": "2026-12-21",
+   "source": "Pollen Robotics, Reachy 2 page",
+   "url": "https://www.pollen-robotics.com/reachy/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. LeRobot mention is from Decrypt, 16 Apr 2025."
+  },
+  "partner": {
+   "value": "Hugging Face (parent)",
+   "as_of": "2025-04-14",
+   "source": "Hugging Face, Pollen acquisition post",
+   "url": "https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition",
+   "grade": "spec",
+   "note": "Pollen is part of Hugging Face since April 2025."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://docs.pollen-robotics.com/hardware-guide/specifications/mobile-base/",
+   "note": "Capacity not on pages read; a datasheet PDF listing it would not load (404)."
+  },
+  "runtime_h": [
+   {
+    "value": 8,
+    "unit": "h",
+    "as_of": "2026-12-21",
+    "source": "Pollen docs, Mobile base specifications",
+    "url": "https://docs.pollen-robotics.com/hardware-guide/specifications/mobile-base/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Maker states '8 hours battery life' on the base page."
+   },
+   {
+    "value": 10,
+    "unit": "h",
+    "as_of": "2025-04-23",
+    "source": "The Batch, Hugging Face acquires Pollen",
+    "url": "https://www.deeplearning.ai/the-batch/hugging-face-acquires-pollen-robotics-launches-reachy-2-robot-for-open-source-research",
+    "grade": "trade",
+    "note": "Article says about 10 hours; conflicts with the maker's 8 h."
+   }
+  ],
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://docs.pollen-robotics.com/hardware-guide/specifications/mobile-base/",
+   "note": "Charging method and time not stated."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "value": 70000,
+    "unit": "USD",
+    "as_of": "2025-04-14",
+    "source": "Hugging Face, Pollen acquisition post",
+    "url": "https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition",
+    "grade": "spec",
+    "note": "Post states Reachy 2 at $70,000; the Pollen page shows no price."
+   },
+   {
+    "value": 70000,
+    "unit": "USD",
+    "as_of": "2025-04-16",
+    "source": "Decrypt",
+    "url": "https://decrypt.co/315184/the-worlds-first-factory-ready-open-source-humanoid-robot",
+    "grade": "trade",
+    "note": "Reports $70,000 and sales starting the week of 16 Apr 2025."
+   }
+  ],
+  "availability": {
+   "value": "Research labs; orders via Pollen Robotics (France) and Hugging Face; no public price on Pollen's page",
+   "as_of": "2025-04-14",
+   "source": "Hugging Face, Pollen acquisition post",
+   "url": "https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition",
+   "grade": "spec",
+   "note": "Sales started April 2025; ordering route not read on the Pollen site."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.pollen-robotics.com/reachy/",
+   "note": "Not stated; HF post says hundreds of Pollen robots in 20+ countries, not split by model."
+  },
+  "customers": [
+   {
+    "name": "Cornell University",
+    "note": "Named as customer by Hugging Face; units not stated.",
+    "as_of": "2025-04-14",
+    "source": "Hugging Face, Pollen acquisition post",
+    "url": "https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition",
+    "grade": "spec"
+   },
+   {
+    "name": "Carnegie Mellon University",
+    "note": "Named as customer by Hugging Face; units not stated.",
+    "as_of": "2025-04-14",
+    "source": "Hugging Face, Pollen acquisition post",
+    "url": "https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition",
+    "grade": "spec"
+   },
+   {
+    "name": "Accenture, CEA, CNRS",
+    "note": "Named in the same post as Pollen customers; not stated whether for Reachy 2.",
+    "as_of": "2025-04-14",
+    "source": "Hugging Face, Pollen acquisition post",
+    "url": "https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition",
+    "grade": "spec"
+   }
+  ],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.pollen-robotics.com/reachy/",
+   "note": "Build location not stated on pages read."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "SolidRun",
+   "relation": "confirmed",
+   "qty_per_robot": 1,
+   "as_of": "2026-12-21",
+   "source": "Pollen docs, General specifications",
+   "url": "https://docs.pollen-robotics.com/hardware-guide/specifications/general/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Bedrock v3000."
+  }
+ ],
+ "image": null,
+ "measured": []
+}

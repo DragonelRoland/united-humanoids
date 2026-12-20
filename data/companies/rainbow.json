@@ -1,0 +1,62 @@
+{
+ "id": "rainbow",
+ "name": "Rainbow Robotics",
+ "aka": [
+  "Rainbow Robotics Inc.",
+  "레인보우로보틱스"
+ ],
+ "region": "other",
+ "country": "South Korea",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Daejeon",
+  "country": "South Korea",
+  "lat": 36.3504,
+  "lon": 127.3845,
+  "as_of": "2024-12-31",
+  "source": "Korea Times, Samsung stake report",
+  "url": "https://www.koreatimes.co.kr/business/tech-science/20241231/samsung-electronics-accelerates-robotics-business",
+  "grade": "trade"
+ },
+ "founded": {
+  "value": 2011,
+  "as_of": "2024-12-31",
+  "source": "SiliconANGLE, Samsung stake report",
+  "url": "https://siliconangle.com/2024/12/31/samsung-invests-180m-rainbow-robotics-become-largest-shareholder/",
+  "grade": "trade",
+  "note": "Korea Times gives 2011 as well; founded by researchers from KAIST's Humanoid Robot Research Center."
+ },
+ "ownership": {
+  "value": "subsidiary of Samsung Electronics (35% stake, largest shareholder)",
+  "as_of": "2024-12-31",
+  "source": "Korea Times, Samsung stake report",
+  "url": "https://www.koreatimes.co.kr/business/tech-science/20241231/samsung-electronics-accelerates-robotics-business",
+  "grade": "trade",
+  "note": "Samsung rose from 14.71% to 35% in Dec 2024; the company page read lists Sejong as its registered address, Daejeon is from the press."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://rainbow-robotics.com/company/",
+  "note": "Company page gives no funding total; Samsung paid about KRW 267 billion (about USD 181 million) for its extra stake in Dec 2024."
+ },
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://rainbow-robotics.com/company/",
+  "note": "Not stated on the company page."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [],
+ "links": {
+  "website": "https://www.rainbow-robotics.com",
+  "careers": null,
+  "press": "https://www.rainbow-robotics.com/press"
+ },
+ "inclusion": {
+  "rule": "reach",
+  "note": "Maker's May 2024 release prices RB-Y1 at USD 80,000 (research) and 120,000 (commercial) with an order route; current page shows no price, so borderline. No 1,000-unit source."
+ }
+}

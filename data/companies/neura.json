@@ -1,0 +1,104 @@
+{
+ "id": "neura",
+ "name": "NEURA Robotics",
+ "aka": [
+  "NEURA",
+  "NEURA Robotics GmbH"
+ ],
+ "region": "west",
+ "country": "Germany",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Metzingen",
+  "country": "Germany",
+  "lat": 48.5372,
+  "lon": 9.2889,
+  "as_of": "2025-11-06",
+  "source": "Schwaebische, Schaeffler order report",
+  "url": "https://www.schwaebische.de/regional/baden-wuerttemberg/neura-robotics-sichert-grossauftrag-ueber-300-millionen-euro-4069158",
+  "grade": "trade"
+ },
+ "founded": {
+  "value": 2019,
+  "as_of": "2026-12-21",
+  "source": "Wikipedia (founding year only)",
+  "url": "https://en.wikipedia.org/wiki/Neura_Robotics",
+  "grade": "trade",
+  "note": "Wikipedia gives 26 March 2019; not checked against a registry."
+ },
+ "ownership": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://neura-robotics.com/",
+  "note": "Not stated on the pages read; Series C is a private round."
+ },
+ "funding": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/",
+   "note": "Total raised not found."
+  },
+  {
+   "value": 1400000000,
+   "unit": "USD",
+   "as_of": "2026-06-10",
+   "source": "The Next Web, on Series C",
+   "url": "https://thenextweb.com/news/neura-robotics-1-4b-series-c-physical-ai",
+   "grade": "trade",
+   "note": "Series C of up to USD 1.4bn, 10 Jun 2026, led by Tether, about USD 7bn valuation per Bloomberg. Cap, not confirmed drawn."
+  }
+ ],
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://neura-robotics.com/",
+  "note": "No headcount on the pages read."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "Build capacity for 6,000 humanoids in 2026 and over 10,000 by 2027.",
+   "as_of": "2026-06",
+   "source": "eWeek, citing the Financial Times",
+   "url": "https://www.eweek.com/news/neura-robotics-funding-humanoid-robots-emea-germany/",
+   "grade": "trade",
+   "note": "Seen second-hand only: eWeek page refused to load (403); FT not opened."
+  },
+  {
+   "value": "Mass-produce millions of robots by 2030.",
+   "as_of": "2026-06-10",
+   "source": "The Next Web, on Series C",
+   "url": "https://thenextweb.com/news/neura-robotics-1-4b-series-c-physical-ai",
+   "grade": "trade",
+   "note": "Reported as a Series C goal."
+  },
+  {
+   "value": "Order book and deployment pipeline above USD 1 billion.",
+   "as_of": "2026-06-10",
+   "source": "Robotics 24/7, Series C release",
+   "url": "https://www.robotics247.com/article/neura-robotics-announces-series-c-of-up-to-1.4-billion/NVIDIA",
+   "grade": "trade",
+   "note": "Company statement as reported."
+  },
+  {
+   "value": "Schaeffler plans a mid-four-digit number of NEURA humanoids in its production by 2035 and will supply actuators.",
+   "as_of": "2025-11-04",
+   "source": "Schaeffler and NEURA, via Robotics & Automation News",
+   "url": "https://roboticsandautomationnews.com/2025/11/04/schaeffler-and-neura-robotics-agree-future-oriented-technology-partnership/96211/",
+   "grade": "claim",
+   "note": "Partnership announced 4 Nov 2025. Order value about EUR 300m per industry sources, unconfirmed."
+  }
+ ],
+ "links": {
+  "website": "https://neura-robotics.com",
+  "careers": null,
+  "press": null
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Headquartered in Metzingen, Germany (Europe)."
+ }
+}

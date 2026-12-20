@@ -1,0 +1,60 @@
+{
+ "id": "fourier",
+ "name": "Fourier",
+ "aka": [
+  "Fourier Intelligence",
+  "傅利叶",
+  "FFTAI"
+ ],
+ "region": "china",
+ "country": "China",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Shanghai",
+  "country": "China",
+  "lat": 31.2304,
+  "lon": 121.4737,
+  "as_of": "2026-12-21",
+  "source": "Sacra company page",
+  "url": "https://sacra.com/c/fourier",
+  "grade": "trade"
+ },
+ "founded": {
+  "value": 2015,
+  "as_of": "2026-12-21",
+  "source": "Sacra company page",
+  "url": "https://sacra.com/c/fourier",
+  "grade": "trade",
+  "note": "Read on 2026-12-21."
+ },
+ "ownership": {
+  "status": "not_researched",
+  "note": "Maker pages unreadable; no listing found."
+ },
+ "funding": {
+  "value": 246000000,
+  "unit": "USD",
+  "as_of": "2026-12-21",
+  "source": "Sacra company page",
+  "url": "https://sacra.com/c/fourier",
+  "grade": "trade",
+  "note": "Disclosed total; last round CNY 300M minority investment closed 2025-08-01. Read on 2026-12-21."
+ },
+ "headcount": {
+  "status": "not_researched",
+  "note": "Fourier product pages are script-rendered and returned no text; field not read from maker."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [],
+ "links": {
+  "website": "https://fftai.com",
+  "careers": null,
+  "press": "https://fftai.com/newsroom-humanoid/26"
+ },
+ "inclusion": {
+  "rule": "reach",
+  "note": "Robots USA lists the GR-3 at $99,870 with Add to Cart, in stock, ships 7-14 business days (read 2026-12-21). No 1,000-unit source found."
+ }
+}

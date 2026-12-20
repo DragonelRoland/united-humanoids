@@ -1,0 +1,297 @@
+{
+ "id": "booster-t2",
+ "company": "booster",
+ "name": "T2",
+ "generation": "T2",
+ "predecessor": "booster-t1",
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 1.4 m, 42 kg, 31-DoF biped development platform launched in July 2026 as the successor of the T1; sold through the maker's store and dealers.",
+ "status": {
+  "value": "production",
+  "as_of": "2026-12-21",
+  "source": "T2 product page, booster.tech",
+  "url": "https://www.booster.tech/",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Maker lists the T2 with a Buy now link to its store; dealers list it as special order."
+ },
+ "announced": {
+  "value": "2026-07-13",
+  "as_of": "2026-07-13",
+  "source": "Booster press release via FinanzNachrichten",
+  "url": "https://www.finanznachrichten.de/nachrichten-2026-07/69015210-global-news-booster-robotics-unveils-booster-t2-its-flagship-humanoid-platform-for-embodied-ai-development-296.htm",
+  "grade": "claim",
+  "note": "Press release datelined 13 July 2026, Santa Clara."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.booster.tech/booster-t2?target=en",
+  "note": "No delivery date on the maker pages read."
+ },
+ "tasks": {
+  "value": [
+   "research",
+   "education"
+  ],
+  "as_of": "2026-12-21",
+  "source": "T2 product page, booster.tech",
+  "url": "https://www.booster.tech/",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Maker calls it a flagship embodied development platform; Education and Professional editions."
+ },
+ "body": {
+  "height_cm": {
+   "value": 140,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "T2 product page, booster.tech",
+   "url": "https://www.booster.tech/booster-t2?target=en",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states about 1.4 m standing."
+  },
+  "weight_kg": {
+   "value": 42,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "T2 product page, booster.tech",
+   "url": "https://www.booster.tech/booster-t2?target=en",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states about 42 kg, varying by version and options."
+  },
+  "dof_total": {
+   "value": 31,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "T2 product page, booster.tech",
+   "url": "https://www.booster.tech/booster-t2?target=en",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Same for both editions."
+  },
+  "dof_breakdown": {
+   "value": "legs 6x2, arms 7x2, waist 3, head 2; hands not counted",
+   "as_of": "2026-12-21",
+   "source": "T2 product page, booster.tech",
+   "url": "https://www.booster.tech/booster-t2?target=en",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker lists 6 per leg, 7 per arm, 3 waist, 2 head."
+  },
+  "payload_kg": {
+   "value": 10,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "T2 product page, booster.tech",
+   "url": "https://www.booster.tech/booster-t2?target=en",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states maximum dual-arm payload 10 kg, varying significantly with arm posture."
+  },
+  "speed_m_s": {
+   "value": 3,
+   "unit": "m/s",
+   "as_of": "2026-12-21",
+   "source": "T2 product page, booster.tech",
+   "url": "https://www.booster.tech/booster-t2?target=en",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states walking speed 3 m/s."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Rotary joints with crossed roller bearings on the output and high-speed internal-rotor PMSM motors; in-house or supplier not stated",
+   "as_of": "2026-12-21",
+   "source": "T2 product page, booster.tech",
+   "url": "https://www.booster.tech/booster-t2?target=en",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Transmission and maker not named."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-t2?target=en",
+   "note": "Number of actuators not stated; page gives 31 DoF total."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-t2?target=en",
+   "note": "Hands are optional (standard, gripper or dexterous); the maker page names no DoF, drive, tactile sensing or maker."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-t2?target=en",
+   "note": "Hands are optional (standard, gripper or dexterous); the maker page names no DoF, drive, tactile sensing or maker."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-t2?target=en",
+   "note": "Hands are optional (standard, gripper or dexterous); the maker page names no DoF, drive, tactile sensing or maker."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-t2?target=en",
+   "note": "Hands are optional (standard, gripper or dexterous); the maker page names no DoF, drive, tactile sensing or maker."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "Binocular camera in head and in waist; wrist or end-of-arm camera supported with gripper or dexterous hand",
+   "as_of": "2026-12-21",
+   "source": "T2 product page, booster.tech",
+   "url": "https://www.booster.tech/booster-t2?target=en",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Resolution not stated. Also microphone array and speaker."
+  },
+  "lidar": {
+   "value": "Optional",
+   "as_of": "2026-12-21",
+   "source": "T2 product page, booster.tech",
+   "url": "https://www.booster.tech/booster-t2?target=en",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker lists LiDAR as optional; model not named. RobotShop sells a separate T2 3D LiDAR, price on request."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-t2?target=en",
+   "note": "No force-torque sensor listed on the maker page."
+  }
+ },
+ "compute": {
+  "chip": [
+   {
+    "value": "Education: high-performance ARM processor, 375 TOPS; Professional: NVIDIA Jetson Thor T5000, 2070 TFLOPS",
+    "as_of": "2026-12-21",
+    "source": "T2 product page, booster.tech",
+    "url": "https://www.booster.tech/booster-t2?target=en",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Maker does not name the Education chip."
+   }
+  ],
+  "memory": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.booster.tech/booster-t2?target=en",
+    "note": "Memory not on the maker page."
+   },
+   {
+    "value": "16 GB (Education E1)",
+    "as_of": "2026-12-07",
+    "source": "RobotShop, T2 Edu E1",
+    "url": "https://www.robotshop.com/products/booster-robotics-t2-edu-e1",
+    "grade": "trade",
+    "note": "Dealer listing, Education edition only."
+   }
+  ]
+ },
+ "ai": {
+  "model": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-t2?target=en",
+   "note": "Page says large-model support, firmware upgrades and secondary development; no model or stack named."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-t2?target=en",
+   "note": "No AI partner named on the maker page."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "value": 480,
+   "unit": "Wh",
+   "as_of": "2026-12-21",
+   "source": "T2 product page, booster.tech",
+   "url": "https://www.booster.tech/booster-t2?target=en",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 48 V, 10 Ah; 480 Wh is 48 x 10 calculated here."
+  },
+  "runtime_h": {
+   "value": 2,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "T2 product page, booster.tech",
+   "url": "https://www.booster.tech/booster-t2?target=en",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 2 hours of continuous walking."
+  },
+  "charge": {
+   "value": "Magnetic charging port, charges while in use",
+   "as_of": "2026-12-21",
+   "source": "T2 product page, booster.tech",
+   "url": "https://www.booster.tech/booster-t2?target=en",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Charge time not stated."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.booster.tech/",
+    "note": "Maker pages read show no price; the store link needs a click-through."
+   },
+   {
+    "value": 34706,
+    "unit": "USD",
+    "as_of": "2026-12-07",
+    "source": "RobotShop, T2 Edu E1",
+    "url": "https://www.robotshop.com/products/booster-robotics-t2-edu-e1",
+    "grade": "trade",
+    "note": "US dealer price for the base Education E1 (standard hands), special order. Professional P1 $40,066; with hands up to $132,660."
+   }
+  ],
+  "availability": {
+   "value": "Maker's site has a Buy now link; RobotShop lists nine T2 items as special order",
+   "as_of": "2026-12-21",
+   "source": "RobotShop, Booster humanoids",
+   "url": "https://www.robotshop.com/collections/booster-humanoids",
+   "grade": "trade",
+   "note": "Dealer listing read on 2026-12-21; other dealers' prices were seen second-hand only."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/",
+   "note": "No T2 unit count on the maker pages read."
+  },
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/",
+   "note": "Maker pages read do not say where the T2 is built."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "NVIDIA",
+   "relation": "confirmed",
+   "qty_per_robot": 1,
+   "as_of": "2026-12-21",
+   "source": "T2 product page, booster.tech",
+   "url": "https://www.booster.tech/booster-t2?target=en",
+   "grade": "spec",
+   "note": "Jetson Thor T5000 in the Professional edition."
+  }
+ ],
+ "image": {
+  "url": "https://fe-cdn.booster.tech/booster-official-website/release-0.1.31/_astro/robot-t2.DZUi1Dbz.webp",
+  "page": "https://www.booster.tech/",
+  "credit": "Booster Robotics",
+  "as_of": "2026-12-21",
+  "full_body": false
+ },
+ "measured": []
+}

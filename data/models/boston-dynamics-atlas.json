@@ -1,0 +1,375 @@
+{
+ "id": "boston-dynamics-atlas",
+ "company": "boston-dynamics",
+ "name": "Atlas",
+ "generation": "Atlas product version, shown at CES 2026",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 1.9 m, 90 kg electric biped for factory and warehouse work, in production since January 2026, with 2026 output committed to Hyundai and Google DeepMind; it replaces the hydraulic Atlas and earlier electric prototype.",
+ "status": {
+  "value": "production",
+  "as_of": "2026-01-05",
+  "source": "Boston Dynamics, CES launch post",
+  "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+  "grade": "spec",
+  "note": "Maker says production starts at its Boston headquarters immediately; delivery of the committed fleets is not confirmed."
+ },
+ "announced": {
+  "value": "2026-01-05",
+  "as_of": "2026-01-05",
+  "source": "Boston Dynamics, CES launch post",
+  "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+  "grade": "spec",
+  "note": "Product version unveiled at CES 2026. The electric prototype debuted earlier (date not checked); stage demos used a prototype."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+  "note": "Post says fleets ship to Hyundai RMAC and Google DeepMind 'in the coming months'; no delivery date found. A planned shipment is not a delivery."
+ },
+ "tasks": {
+  "value": [
+   "manufacturing",
+   "logistics",
+   "automotive"
+  ],
+  "as_of": "2026-01-05",
+  "source": "Boston Dynamics, CES launch post",
+  "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+  "grade": "spec",
+  "note": "Maker: material handling, order fulfilment; spec sheet adds part sequencing, machine tending; AI training begins in automotive."
+ },
+ "body": {
+  "height_cm": {
+   "value": 190,
+   "unit": "cm",
+   "as_of": "2026-10-15",
+   "source": "Boston Dynamics, Atlas spec sheet (rev 2026-10-15)",
+   "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+   "grade": "spec",
+   "note": "Maker states 1.9 m (6.2 ft)."
+  },
+  "weight_kg": {
+   "value": 90,
+   "unit": "kg",
+   "as_of": "2026-10-15",
+   "source": "Boston Dynamics, Atlas spec sheet (rev 2026-10-15)",
+   "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+   "grade": "spec",
+   "note": "Maker states 90 kg (198 lbs); does not say whether this includes the battery."
+  },
+  "dof_total": {
+   "value": 56,
+   "unit": "DoF",
+   "as_of": "2026-10-15",
+   "source": "Boston Dynamics, Atlas spec sheet (rev 2026-10-15)",
+   "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+   "grade": "spec",
+   "note": "Maker states 56; does not say whether hand joints are included."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+   "note": "Spec sheet, launch post and product page give only the total of 56 and 'fully rotational joints'."
+  },
+  "payload_kg": [
+   {
+    "value": 50,
+    "unit": "kg",
+    "as_of": "2026-10-15",
+    "source": "Boston Dynamics, Atlas spec sheet (rev 2026-10-15)",
+    "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+    "grade": "spec",
+    "note": "Maker 'instant' weight capacity 50 kg (110 lbs); not a carried-while-walking figure."
+   },
+   {
+    "value": 30,
+    "unit": "kg",
+    "as_of": "2026-10-15",
+    "source": "Boston Dynamics, Atlas spec sheet (rev 2026-10-15)",
+    "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+    "grade": "spec",
+    "note": "Maker 'sustained' weight capacity 30 kg (66 lbs)."
+   },
+   {
+    "value": 20,
+    "unit": "kg",
+    "as_of": "2026-10-15",
+    "source": "Boston Dynamics, Atlas spec sheet (rev 2026-10-15)",
+    "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+    "grade": "spec",
+    "note": "Maker 'one-handed' weight capacity 20 kg (44 lbs)."
+   }
+  ],
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+   "note": "Walking speed is not on the spec sheet or the product page."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Hyundai Mobis will supply the actuators; joints are fully rotational. Type, transmission and motor are not published.",
+   "as_of": "2026-01-07",
+   "source": "Boston Dynamics, Hyundai Mobis collaboration post",
+   "url": "https://bostondynamics.com/news/hyundai-mobis-forms-strategic-collaboration-framework-with-boston-dynamics/",
+   "grade": "spec",
+   "note": "Post gives no volumes or contract terms. 'Fully rotational joints' is from the launch post."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+   "note": "Number of actuators is not published; 56 DoF is a joint count, not an actuator count."
+  },
+  "groups": [
+   {
+    "group": "hands",
+    "type": "unknown",
+    "transmission": "unknown",
+    "motor": null,
+    "made": "in-house",
+    "supplier": null,
+    "count": null,
+    "peak": null,
+    "as_of": "2026-12-21",
+    "source": "Boston Dynamics, 'Robot hands for modern AI and real work'",
+    "url": "https://bostondynamics.com/blog/robot-hands-for-modern-ai-and-real-work/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Maker: directly actuated, one actuator type, encapsulated, no cables across joints; torque not given."
+   }
+  ]
+ },
+ "hands": {
+  "dof": {
+   "value": 13,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "Boston Dynamics, 'Robot hands for modern AI and real work'",
+   "url": "https://bostondynamics.com/blog/robot-hands-for-modern-ai-and-real-work/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker: 13 DoF, four fingers with thumb, no pinky. Page does not say the CES units carry this hand."
+  },
+  "type": {
+   "value": "direct drive; four fingers with thumb, actuators inside the hand, no cables across joints",
+   "as_of": "2026-12-21",
+   "source": "Boston Dynamics, 'Robot hands for modern AI and real work'",
+   "url": "https://bostondynamics.com/blog/robot-hands-for-modern-ai-and-real-work/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker says 'directly actuated' and 'completely encapsulated'."
+  },
+  "tactile": {
+   "value": "Tactile fingers and palm; dense pressure sensors on fingertips and palm",
+   "as_of": "2026-10-15",
+   "source": "Boston Dynamics, Atlas spec sheet (rev 2026-10-15)",
+   "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+   "grade": "spec",
+   "note": "Spec sheet gives 'tactile fingers and palm'; the pressure-sensor wording is from the maker hands post (read 2026-12-21)."
+  },
+  "made": {
+   "value": "in-house",
+   "as_of": "2026-12-21",
+   "source": "Boston Dynamics, 'Robot hands for modern AI and real work'",
+   "url": "https://bostondynamics.com/blog/robot-hands-for-modern-ai-and-real-work/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker calls it 'our solution' for Atlas; no hand supplier is named."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "360° camera view; camera models not published",
+   "as_of": "2026-10-15",
+   "source": "Boston Dynamics, Atlas spec sheet (rev 2026-10-15)",
+   "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+   "grade": "spec",
+   "note": "Spec sheet lists '360° camera view'."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+   "note": "No lidar is listed on the spec sheet or product page."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+   "note": "No force-torque sensor is listed; the spec sheet names tactile fingers and palm only."
+  }
+ },
+ "compute": {
+  "chip": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+    "note": "Spec sheet and product page do not name the production compute."
+   },
+   {
+    "value": "NVIDIA Jetson Thor (design-in)",
+    "as_of": "2025-03-18",
+    "source": "Boston Dynamics, Nvidia collaboration press release",
+    "url": "https://bostondynamics.com/news/boston-dynamics-expands-collaboration-with-nvidia/",
+    "grade": "claim",
+    "note": "Says Atlas is 'designing in' Jetson Thor; predates the product, so not confirmed for the CES version."
+   }
+  ],
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+   "note": "Memory is not published."
+  }
+ },
+ "ai": {
+  "model": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+    "note": "Maker says Atlas ships with physical intelligence out of the box but names no model for the product."
+   },
+   {
+    "value": "Large Behavior Model (single model controlling whole robot), shown on electric Atlas",
+    "as_of": "2025-08-20",
+    "source": "Toyota Research Institute and Boston Dynamics press release",
+    "url": "https://pressroom.toyota.com/ai-powered-robot-by-boston-dynamics-and-toyota-research-institute-takes-a-key-step-towards-general-purpose-humanoids/",
+    "grade": "claim",
+    "note": "A research demonstration; not stated to be the shipped stack."
+   },
+   {
+    "value": "Google DeepMind Gemini Robotics models, to be integrated",
+    "as_of": "2026-01-05",
+    "source": "Boston Dynamics, Google DeepMind partnership post",
+    "url": "https://bostondynamics.com/blog/boston-dynamics-google-deepmind-form-new-ai-partnership/",
+    "grade": "claim",
+    "note": "Planned integration; joint research to start 'in the coming months'."
+   }
+  ],
+  "partner": [
+   {
+    "value": "Google DeepMind",
+    "as_of": "2026-01-05",
+    "source": "Boston Dynamics, Google DeepMind partnership post",
+    "url": "https://bostondynamics.com/blog/boston-dynamics-google-deepmind-form-new-ai-partnership/",
+    "grade": "spec",
+    "note": "Foundation-model partner announced at CES 2026."
+   },
+   {
+    "value": "Toyota Research Institute",
+    "as_of": "2025-08-20",
+    "source": "Toyota Research Institute and Boston Dynamics press release",
+    "url": "https://pressroom.toyota.com/ai-powered-robot-by-boston-dynamics-and-toyota-research-institute-takes-a-key-step-towards-general-purpose-humanoids/",
+    "grade": "claim",
+    "note": "Joint research since October 2024; TRI supplies Large Behavior Models, Boston Dynamics the Atlas hardware."
+   },
+   {
+    "value": "Nvidia (Isaac GR00T, Isaac Lab, Jetson Thor)",
+    "as_of": "2025-03-18",
+    "source": "Boston Dynamics, Nvidia collaboration press release",
+    "url": "https://bostondynamics.com/news/boston-dynamics-expands-collaboration-with-nvidia/",
+    "grade": "claim",
+    "note": "Early adopter of Isaac GR00T; Isaac Lab used for learned dexterity and locomotion policies."
+   }
+  ]
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+   "note": "Battery capacity is not published."
+  },
+  "runtime_h": {
+   "value": 4,
+   "unit": "h",
+   "as_of": "2026-10-15",
+   "source": "Boston Dynamics, Atlas spec sheet (rev 2026-10-15)",
+   "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+   "grade": "spec",
+   "note": "Maker states 4 h; 2 h with heavy lifting."
+  },
+  "charge": {
+   "value": "Autonomous self-swap in 3 min; charge time 1.5 h; 110 V (220 V optional)",
+   "as_of": "2026-10-15",
+   "source": "Boston Dynamics, Atlas spec sheet (rev 2026-10-15)",
+   "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+   "grade": "spec",
+   "note": "Robot walks to a charging station and swaps its own battery."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://bostondynamics.com/products/atlas/",
+   "note": "No price on the product page or spec sheet; buyers contact sales."
+  },
+  "availability": {
+   "value": "Select early adopters only; 2026 output fully committed to Hyundai and Google DeepMind; more customers planned from early 2027",
+   "as_of": "2026-01-05",
+   "source": "Boston Dynamics, CES launch post",
+   "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+   "grade": "spec",
+   "note": "Product page (read 2026-12-21) still says Boston Dynamics is 'starting with a select number of early adopters'."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+   "note": "No count of Atlas units delivered found on maker pages; deliveries are described as scheduled."
+  },
+  "customers": [
+   {
+    "name": "Hyundai Motor Group (Robotics Metaplant Application Center, Georgia)",
+    "note": "Fleet scheduled to ship in 2026; Hyundai is also the parent company.",
+    "as_of": "2026-01-05",
+    "source": "Boston Dynamics, CES launch post",
+    "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+    "grade": "spec"
+   },
+   {
+    "name": "Google DeepMind",
+    "note": "Fleet scheduled to ship in 2026 for joint AI research.",
+    "as_of": "2026-01-05",
+    "source": "Boston Dynamics, CES launch post",
+    "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+    "grade": "spec"
+   }
+  ],
+  "manufacturer": {
+   "value": "Own production at Boston Dynamics' headquarters; spec sheet says made in the USA",
+   "as_of": "2026-01-05",
+   "source": "Boston Dynamics, CES launch post",
+   "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+   "grade": "spec",
+   "note": "Post says 'Boston headquarters'; Boston.com places the HQ in Waltham, MA. No capacity given."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "Nvidia",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2025-03-18",
+   "source": "Boston Dynamics, Nvidia collaboration press release",
+   "url": "https://bostondynamics.com/news/boston-dynamics-expands-collaboration-with-nvidia/",
+   "grade": "claim",
+   "note": "Jetson Thor 'designing in' statement from 2025; not confirmed for the CES product version."
+  }
+ ],
+ "image": {
+  "url": "https://bostondynamics.com/wp-content/uploads/2026/12/atlas-hero-2026-v2-scaled.jpg",
+  "page": "https://bostondynamics.com/products/atlas/",
+  "credit": "Boston Dynamics",
+  "as_of": "2026-12-21",
+  "full_body": false
+ },
+ "measured": []
+}

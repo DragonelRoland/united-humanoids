@@ -1,0 +1,298 @@
+{
+ "id": "limx-oli",
+ "company": "limx",
+ "name": "Oli",
+ "generation": "Oli (also written CL-3 Oli)",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 165 cm, up to 55 kg full-size biped for researchers and integrators, announced July 2025 from RMB 158,000; sold via maker sales contact and dealers.",
+ "status": {
+  "value": "production",
+  "as_of": "2026-11-03",
+  "source": "RobotShop Canada listing",
+  "url": "https://ca.robotshop.com/products/limx-dynamics-oli-edu-humanoid-robot",
+  "grade": "trade",
+  "note": "Dealer lists it in stock. Maker gives no status statement."
+ },
+ "announced": {
+  "value": "2025-07-30",
+  "as_of": "2025-07-31",
+  "source": "TechNode",
+  "url": "https://technode.com/2025/07/31/limx-dynamics-launches-humanoid-robot-limx-oli-starting-at-21800/",
+  "grade": "trade",
+  "note": "Article of 2025-07-31 says it was announced on a Wednesday; date inferred from that."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.limxdynamics.com/en/products/oli",
+  "note": "Maker pages give no delivery date."
+ },
+ "tasks": {
+  "value": [
+   "research"
+  ],
+  "as_of": "2025-07-31",
+  "source": "TechNode",
+  "url": "https://technode.com/2025/07/31/limx-dynamics-launches-humanoid-robot-limx-oli-starting-at-21800/",
+  "grade": "trade",
+  "note": "Target users: AI researchers, robotics developers and solution integrators."
+ },
+ "body": {
+  "height_cm": {
+   "value": 165,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "LimX, Oli spec page",
+   "url": "https://www.limxdynamics.com/en/products/oli/spec",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 165 cm."
+  },
+  "weight_kg": {
+   "value": 55,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "LimX, Oli spec page",
+   "url": "https://www.limxdynamics.com/en/products/oli/spec",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 55 kg or less, battery included."
+  },
+  "dof_total": [
+   {
+    "value": 31,
+    "unit": "DoF",
+    "as_of": "2026-12-21",
+    "source": "LimX, Oli spec page",
+    "url": "https://www.limxdynamics.com/en/products/oli/spec",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Maker lists 31 without end effectors."
+   },
+   {
+    "value": 33,
+    "unit": "DoF",
+    "as_of": "2026-12-18",
+    "source": "RobotShop UK listing",
+    "url": "https://uk.robotshop.com/products/full-size-general-purpose-humanoid-robot-limx-oli",
+    "grade": "trade",
+    "note": "Dealer says 33; same breakdown. Gap unexplained."
+   }
+  ],
+  "dof_breakdown": {
+   "value": "legs 6x2, arms 7x2, waist 3, neck 2; end effectors not counted",
+   "as_of": "2026-12-21",
+   "source": "LimX, Oli spec page",
+   "url": "https://www.limxdynamics.com/en/products/oli/spec",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. "
+  },
+  "payload_kg": {
+   "value": 3,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "LimX, Oli spec page",
+   "url": "https://www.limxdynamics.com/en/products/oli/spec",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 3 kg max per single arm."
+  },
+  "speed_m_s": {
+   "value": 1.39,
+   "unit": "m/s",
+   "as_of": "2026-12-21",
+   "source": "LimX, Oli spec page",
+   "url": "https://www.limxdynamics.com/en/products/oli/spec",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 5 km/h max; converted."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.limxdynamics.com/en/products/oli/spec",
+   "note": "Spec page gives only highest joint torque, 150 N·m; no actuator type or maker named."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.limxdynamics.com/en/products/oli/spec",
+   "note": "Actuator count not stated."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.limxdynamics.com/en/products/oli/spec",
+   "note": "Hands are optional; options listed: gripper 1 DoF, 3-finger 4 DoF, 5-finger 6 DoF."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.limxdynamics.com/en/products/oli/spec",
+   "note": "Mechanism of the optional hands is not stated."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.limxdynamics.com/en/products/oli/spec",
+   "note": "No tactile sensing stated."
+  },
+  "made": {
+   "value": "Optional end effectors; some listed as self-developed",
+   "as_of": "2026-12-21",
+   "source": "LimX, Oli spec page",
+   "url": "https://www.limxdynamics.com/en/products/oli/spec",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Two-finger and three-finger grippers are labelled self-developed."
+  }
+ },
+ "sensors": {
+  "cameras": [
+   {
+    "value": "Depth cameras at head and chest; wrist and hip mounts listed",
+    "as_of": "2026-12-21",
+    "source": "LimX, Oli spec page",
+    "url": "https://www.limxdynamics.com/en/products/oli/spec",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. "
+   },
+   {
+    "value": "Intel RealSense D435i, head and chest",
+    "as_of": "2026-12-18",
+    "source": "RobotShop UK listing",
+    "url": "https://uk.robotshop.com/products/full-size-general-purpose-humanoid-robot-limx-oli",
+    "grade": "trade",
+    "note": "Dealer wording."
+   }
+  ],
+  "lidar": {
+   "value": "LiDAR listed; unclear if standard",
+   "as_of": "2026-12-21",
+   "source": "LimX, Oli spec page",
+   "url": "https://www.limxdynamics.com/en/products/oli/spec",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Overview page: interfaces for external LiDAR."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.limxdynamics.com/en/products/oli/spec",
+   "note": "No force-torque sensor stated."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "Motion control RK3588; perception Nvidia Orin NX (157 TOPS); optional AGX Orin backpack 275 TOPS",
+   "as_of": "2026-12-21",
+   "source": "LimX, Oli spec page",
+   "url": "https://www.limxdynamics.com/en/products/oli/spec",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. "
+  },
+  "memory": {
+   "value": "RK3588 8 GB RAM, 64 GB storage; Orin NX 16 GB RAM, 1 TB storage",
+   "as_of": "2026-12-21",
+   "source": "LimX, Oli spec page",
+   "url": "https://www.limxdynamics.com/en/products/oli/spec",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Optional AGX Orin backpack: 64 GB RAM."
+  }
+ },
+ "ai": {
+  "model": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.limxdynamics.com/en/products/oli",
+   "note": "Page names bilingual voice control and an SDK, no control model."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.limxdynamics.com/en/products/oli",
+   "note": "No AI partner named."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.limxdynamics.com/en/products/oli/spec",
+   "note": "Maker states 9,500 mAh; pack voltage not given, so Wh not converted."
+  },
+  "runtime_h": {
+   "value": 1.5,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "LimX, Oli spec page",
+   "url": "https://www.limxdynamics.com/en/products/oli/spec",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states about 1.5 h."
+  },
+  "charge": {
+   "value": "Slide-out swappable module; 58.8V 10A charger",
+   "as_of": "2026-12-21",
+   "source": "LimX, Oli spec page",
+   "url": "https://www.limxdynamics.com/en/products/oli/spec",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Charge time not stated."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.limxdynamics.com/en/order",
+    "note": "Order page is a sales form with no price. Dealer: RobotShop UK EDU GBP 66,176.10; CA CAD 104,999.99."
+   },
+   {
+    "value": 21800,
+    "unit": "USD",
+    "as_of": "2025-07-31",
+    "source": "TechNode",
+    "url": "https://technode.com/2025/07/31/limx-dynamics-launches-humanoid-robot-limx-oli-starting-at-21800/",
+    "grade": "trade",
+    "note": "Starting price RMB 158,000 for the range of Lite, EDU, Super; version not stated."
+   }
+  ],
+  "availability": {
+   "value": "Ask maker sales (form lists US, UK, Germany, France); EDU via RobotShop UK, special order",
+   "as_of": "2026-12-21",
+   "source": "LimX order page; RobotShop UK",
+   "url": "https://uk.robotshop.com/products/full-size-general-purpose-humanoid-robot-limx-oli",
+   "grade": "trade",
+   "note": "Order page https://www.limxdynamics.com/en/order read 2026-12-21; no public maker price."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.limxdynamics.com/en/products/oli",
+   "note": "No units-shipped figure found on maker pages or in sources opened."
+  },
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.limxdynamics.com/en/products/oli",
+   "note": "Maker pages do not say where Oli is built."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "Nvidia",
+   "relation": "confirmed",
+   "qty_per_robot": 1,
+   "as_of": "2026-12-21",
+   "source": "LimX, Oli spec page",
+   "url": "https://www.limxdynamics.com/en/products/oli/spec",
+   "grade": "spec",
+   "note": "Orin NX for perception; optional AGX Orin backpack."
+  }
+ ],
+ "image": null,
+ "measured": []
+}

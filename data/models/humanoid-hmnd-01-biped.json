@@ -1,0 +1,297 @@
+{
+ "id": "humanoid-hmnd-01-biped",
+ "company": "humanoid",
+ "name": "HMND 01 Alpha Bipedal",
+ "generation": "Alpha",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 1.79 m, 90 kg biped shown in December 2025 as a research prototype; no customer deployment or delivery date found.",
+ "status": {
+  "value": "prototype",
+  "as_of": "2025-12-04",
+  "source": "Euronews",
+  "url": "https://www.euronews.com/2025/12/04/meet-alpha-the-humanoid-robot-that-learned-to-walk-in-48-hours",
+  "grade": "trade",
+  "note": "Euronews calls it a functioning prototype; figures are company claims. Maker page shows 'Early Access' label only."
+ },
+ "announced": {
+  "value": "2025-12-04",
+  "as_of": "2025-12-04",
+  "source": "Euronews",
+  "url": "https://www.euronews.com/2025/12/04/meet-alpha-the-humanoid-robot-that-learned-to-walk-in-48-hours",
+  "grade": "trade",
+  "note": "Euronews and Rocking Robots both dated 4 Dec 2025; Humanoid's own launch post not opened."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+  "note": "Product page gives no delivery date; no deployment of the biped confirmed in sources opened."
+ },
+ "tasks": {
+  "value": [
+   "logistics",
+   "household"
+  ],
+  "as_of": "2025-12-04",
+  "source": "Rocking Robots",
+  "url": "https://www.rockingrobots.com/humanoid-expands-alpha-platform-with-new-details-on-hmnd-01-alpha-bipedal/",
+  "grade": "trade",
+  "note": "Targets named: warehouse automation, picking, palletizing; home use for elderly people as a later goal. No deployments confirmed."
+ },
+ "body": {
+  "height_cm": {
+   "value": 179,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Bipedal page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 179 cm."
+  },
+  "weight_kg": {
+   "value": 90,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Bipedal page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 90 kg."
+  },
+  "dof_total": {
+   "value": 29,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Bipedal page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 29 DoF excluding end-effectors."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "note": "Page gives the 29 total only, no split by joint group."
+  },
+  "payload_kg": {
+   "value": 15,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Bipedal page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 15 kg; Euronews (2025-12-04) says payload is bimanual. Carried while walking not stated."
+  },
+  "speed_m_s": {
+   "value": 2,
+   "unit": "m/s",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Bipedal page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 2 m/s."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "note": "Actuators not on the page. The Schaeffler actuator agreement (2026-05-13) covers the wheeled platform only."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "note": "Actuator count not given; 29 DoF only."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "value": 12,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Bipedal page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Modular end effector: 12-DOF five-finger hand or 1-DOF parallel gripper."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "note": "Drive and motor placement not stated."
+  },
+  "tactile": {
+   "value": "haptic sensors, type not stated",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Bipedal page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page lists haptic sensors and feedback; no detail on fingertip sensing."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "note": "Hand maker not stated."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "head: RGB cameras, two depth sensors, 6-microphone array; wrist RGB cameras",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Bipedal page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. "
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "note": "No lidar listed."
+  },
+  "force_torque": {
+   "value": "6D F/T sensors in torso; F/T sensors in end effectors; haptic sensors",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Bipedal page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. "
+  }
+ },
+ "compute": {
+  "chip": [
+   {
+    "value": "NVIDIA compute, model not stated",
+    "as_of": "2026-12-21",
+    "source": "Humanoid, HMND 01 Alpha Bipedal page",
+    "url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. "
+   },
+   {
+    "value": "NVIDIA Jetson Orin AGX plus Intel i9",
+    "as_of": "2025-12-04",
+    "source": "Rocking Robots",
+    "url": "https://www.rockingrobots.com/humanoid-expands-alpha-platform-with-new-details-on-hmnd-01-alpha-bipedal/",
+    "grade": "trade",
+    "note": "Trade report of launch details. Maker's 2026-10-21 NVIDIA release says Jetson Thor is the core compute of its new architecture, model not stated."
+   }
+  ],
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "note": "Memory not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "KinetIQ, four-layer AI stack",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Bipedal page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. KinetIQ Ascend adds reinforcement learning for manipulation."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Bipedal page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker calls KinetIQ proprietary; built on NVIDIA compute, Isaac Sim and Isaac Lab."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "note": "Battery capacity not stated."
+  },
+  "runtime_h": [
+   {
+    "value": 4,
+    "unit": "h",
+    "as_of": "2026-12-21",
+    "source": "Humanoid, HMND 01 Alpha Bipedal page",
+    "url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Maker states average run time 4 hr."
+   },
+   {
+    "value": 3,
+    "unit": "h",
+    "as_of": "2025-12-04",
+    "source": "Rocking Robots",
+    "url": "https://www.rockingrobots.com/humanoid-expands-alpha-platform-with-new-details-on-hmnd-01-alpha-bipedal/",
+    "grade": "trade",
+    "note": "About three hours in testing."
+   }
+  ],
+  "charge": {
+   "value": "swappable battery",
+   "as_of": "2025-12-04",
+   "source": "Rocking Robots",
+   "url": "https://www.rockingrobots.com/humanoid-expands-alpha-platform-with-new-details-on-hmnd-01-alpha-bipedal/",
+   "grade": "trade",
+   "note": "Charging time and capacity not stated."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "note": "No price on the page or in launch and funding posts opened."
+  },
+  "availability": {
+   "value": "Early Access label only; no ordering terms.",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Bipedal page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. "
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "note": "No delivery count published."
+  },
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "note": "Not stated. Bosch contract manufacturing named in 2026 releases concerns wheeled robots."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "NVIDIA",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Bipedal page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+   "grade": "spec",
+   "note": "Page says AI stack is built on NVIDIA compute; model per robot in the compute field."
+  }
+ ],
+ "image": {
+  "url": "https://thehumanoid.ai/wp-content/themes/SKLTech/src/assets/images/redisign/product/bipedal/Copy%20of%20IMG_4611%201.png",
+  "page": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+  "credit": "Humanoid",
+  "as_of": "2026-12-21",
+  "full_body": false
+ },
+ "measured": []
+}

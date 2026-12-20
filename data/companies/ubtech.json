@@ -1,0 +1,125 @@
+{
+ "id": "ubtech",
+ "name": "UBTECH Robotics",
+ "aka": [
+  "UBTech",
+  "Shenzhen UBTECH Robotics",
+  "优必选"
+ ],
+ "region": "china",
+ "country": "China",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Shenzhen",
+  "country": "China",
+  "lat": 22.5431,
+  "lon": 114.0579,
+  "as_of": "2026-03-31",
+  "source": "UBTECH, 2025 annual results announcement (HKEX)",
+  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033102607.pdf",
+  "grade": "primary"
+ },
+ "founded": {
+  "value": 2012,
+  "as_of": "2026-12-21",
+  "source": "UBTECH, website footer",
+  "url": "https://www.ubtrobot.com/en/humanoid/products/WalkerS2",
+  "grade": "spec",
+  "note": "Copyright line reads 2012-2026; Wikipedia's lead also says 2012 (not cited as source). Read on 2026-12-21."
+ },
+ "ownership": {
+  "value": "listed (HKEX: 9880)",
+  "as_of": "2026-03-31",
+  "source": "UBTECH, 2025 annual results announcement (HKEX)",
+  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033102607.pdf",
+  "grade": "primary",
+  "note": "Filing says shares listed on the HKEX main board on 2023-12-29."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033102607.pdf",
+  "note": "Total raised not in filing. 2025 placings: RMB 807.9m (Feb), 2,194.6m (Jul), 2,777.4m (Dec) per HKEX."
+ },
+ "headcount": {
+  "value": 2550,
+  "as_of": "2025-12-31",
+  "source": "UBTECH, 2025 annual results announcement (HKEX)",
+  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033102607.pdf",
+  "grade": "primary",
+  "note": "Full-time employees at 2025-12-31; 2,545 in mainland China, most in Shenzhen."
+ },
+ "factories": [
+  {
+   "name": "Liuzhou facility",
+   "city": "Liuzhou",
+   "lat": 24.3255,
+   "lon": 109.4281,
+   "capacity_per_year": 6000,
+   "status": "producing",
+   "as_of": "2026-03-31",
+   "source": "UBTECH, 2025 annual results announcement (HKEX)",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033102607.pdf",
+   "grade": "primary",
+   "note": "6,000 is the company-wide annualised full-size humanoid capacity at end-2025; filing names no site. Global Times places the Walker S2 line in Liuzhou."
+  }
+ ],
+ "shipments": [
+  {
+   "period": "2025",
+   "units": 1079,
+   "scope": "all full-size humanoids sold, all models and scenarios",
+   "as_of": "2026-03-31",
+   "source": "UBTECH, 2025 annual results announcement (HKEX)",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033102607.pdf",
+   "grade": "primary",
+   "note": "Revenue RMB 820.6m; filing gives no split by model."
+  },
+  {
+   "period": "2025",
+   "units": 1000,
+   "scope": "humanoids shipped, Omdia count",
+   "as_of": "2026-01-09",
+   "source": "TechNode citing Omdia",
+   "url": "https://technode.com/2026/01/09/chinas-agibot-leads-global-humanoid-robot-shipments-in-2025-omdia-says/",
+   "grade": "broker",
+   "note": "Rounded figure, ranked third behind AgiBot and Unitree."
+  }
+ ],
+ "plans": [
+  {
+   "value": "Management raised 2026 Walker S shipment guidance from 2,000-3,000 to 5,000 units",
+   "as_of": "2026-12-03",
+   "source": "Counterpoint Research, Q3 2026 humanoid shipments",
+   "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+   "grade": "broker",
+   "note": "Counterpoint reports management guidance; earlier range from its H1 2026 report."
+  },
+  {
+   "value": "Aims to produce 10,000 robots by the end of 2026",
+   "as_of": "2026-01-26",
+   "source": "VnExpress International citing Financial Times interview",
+   "url": "https://e.vnexpress.net/news/tech/tech-news/humanoid-robots-only-half-as-efficient-as-humans-says-third-largest-global-maker-ubtech-5009929.html",
+   "grade": "claim",
+   "note": "Stated by UBTECH's chief brand officer; conflicts with the 5,000 guidance above."
+  },
+  {
+   "value": "Annual capacity of 5,000 industrial humanoids in 2026 and 10,000 in 2027",
+   "as_of": "2025-11-17",
+   "source": "UBTECH press release via PR Newswire",
+   "url": "https://www.prnewswire.com/apac/news-releases/ubtech-humanoid-robot-walker-s2-begins-mass-production-and-delivery-with-orders-exceeding-800-million-yuan-302616942.html",
+   "grade": "claim",
+   "note": "Filing of 2026-03-31 says capacity already exceeded 6,000 at end-2025."
+  }
+ ],
+ "links": {
+  "website": "https://www.ubtrobot.com",
+  "careers": null,
+  "press": null
+ },
+ "inclusion": {
+  "rule": "volume",
+  "note": "HKEX annual results report 1,079 full-size humanoids sold in calendar 2025; Omdia counts about 1,000."
+ }
+}

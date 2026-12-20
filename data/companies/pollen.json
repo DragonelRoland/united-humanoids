@@ -1,0 +1,61 @@
+{
+ "id": "pollen",
+ "name": "Pollen Robotics",
+ "aka": [
+  "Pollen"
+ ],
+ "region": "west",
+ "country": "France",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Bordeaux",
+  "country": "France",
+  "lat": 44.8378,
+  "lon": -0.5792,
+  "as_of": "2025-04-14",
+  "source": "GitHub, pollen-robotics organisation page",
+  "url": "https://github.com/pollen-robotics",
+  "grade": "claim"
+ },
+ "founded": {
+  "value": 2016,
+  "as_of": "2025-04-14",
+  "source": "Hugging Face, Pollen acquisition post",
+  "url": "https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition",
+  "grade": "spec",
+  "note": "Post says the company was founded in 2016."
+ },
+ "ownership": {
+  "value": "subsidiary of Hugging Face",
+  "as_of": "2025-04-23",
+  "source": "The Batch, Hugging Face acquires Pollen",
+  "url": "https://www.deeplearning.ai/the-batch/hugging-face-acquires-pollen-robotics-launches-reachy-2-robot-for-open-source-research",
+  "grade": "trade",
+  "note": "Acquisition reported April 2025; price not disclosed."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition",
+  "note": "Acquisition price undisclosed; no funding total stated."
+ },
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition",
+  "note": "Team size not stated."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [],
+ "links": {
+  "website": "https://www.pollen-robotics.com",
+  "careers": "https://github.com/pollen-robotics",
+  "press": "https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in Bordeaux, France, in Europe."
+ }
+}

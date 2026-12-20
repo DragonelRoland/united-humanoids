@@ -1,0 +1,93 @@
+{
+ "id": "apptronik",
+ "name": "Apptronik",
+ "aka": [
+  "Apptronik Inc."
+ ],
+ "region": "west",
+ "country": "US",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Austin",
+  "country": "US",
+  "lat": 30.2672,
+  "lon": -97.7431,
+  "as_of": "2026-02-11",
+  "source": "Apptronik, Series A release (dateline Austin, Texas)",
+  "url": "https://apptronik.com/news-collection/apptronik-closes-over-935-million-series-a",
+  "grade": "claim"
+ },
+ "founded": {
+  "value": 2016,
+  "as_of": "2026-01-06",
+  "source": "NASA Spinoff",
+  "url": "https://spinoff.nasa.gov/node/11613",
+  "grade": "trade",
+  "note": "NASA text: 'When they founded Apptronik in 2016 with CEO Jeff Cardenas'."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-02-11",
+  "source": "Apptronik, Series A release",
+  "url": "https://apptronik.com/news-collection/apptronik-closes-over-935-million-series-a",
+  "grade": "claim",
+  "note": "Venture-funded; investors named include B Capital, Google, Mercedes-Benz, PEAK6, AT&T Ventures, John Deere and Qatar Investment Authority."
+ },
+ "funding": {
+  "value": 935000000,
+  "unit": "USD",
+  "as_of": "2026-02-11",
+  "source": "Apptronik, Series A release",
+  "url": "https://apptronik.com/news-collection/apptronik-closes-over-935-million-series-a",
+  "grade": "claim",
+  "note": "From: Series A 'over $935 million' after a $520M A-X extension at 3x the Series A valuation; maker says total raised nearly $1 billion. No valuation given."
+ },
+ "headcount": [
+  {
+   "value": 350,
+   "as_of": "2026-04-28",
+   "source": "Apptronik, executive hires release",
+   "url": "https://apptronik.com/news-collection/apptronik-accelerates-commercialization-with-key-executive-hires",
+   "grade": "claim",
+   "note": "Maker states 'has 350 employees'."
+  },
+  {
+   "value": 300,
+   "as_of": "2026-02-11",
+   "source": "Apptronik, Series A release",
+   "url": "https://apptronik.com/news-collection/apptronik-closes-over-935-million-series-a",
+   "grade": "claim",
+   "note": "Maker states 'nearly 300 employees'."
+  }
+ ],
+ "factories": [],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "GXO letter of intent: up to 1,000 Apollo robots over four years, conditional on trial KPIs, first North American deployment in late 2027.",
+   "as_of": "2026-11-12",
+   "source": "Apptronik, GXO and Apptronik Expand Partnership",
+   "url": "https://apptronik.com/news-collection/gxo-and-apptronik-expand-partnership-to-scale-humanoid-deployment",
+   "grade": "claim",
+   "note": "A conditional target, not an order."
+  },
+  {
+   "value": "Apollo 2 data feeds Apollo 3, named as the next commercial product; no date given.",
+   "as_of": "2026-06-30",
+   "source": "Apptronik, Welcome to Robot Park",
+   "url": "https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work",
+   "grade": "claim",
+   "note": "Robot Park in Austin is nearly 90,000 sq ft, with more cities planned."
+  }
+ ],
+ "links": {
+  "website": "https://apptronik.com",
+  "careers": "https://apptronik.com/careers/job-listings",
+  "press": "https://apptronik.com/company/press-releases"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in Austin, US."
+ }
+}

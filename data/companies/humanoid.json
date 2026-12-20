@@ -1,0 +1,102 @@
+{
+ "id": "humanoid",
+ "name": "Humanoid",
+ "aka": [
+  "SKL Robotics Ltd",
+  "The Humanoid"
+ ],
+ "region": "west",
+ "country": "United Kingdom",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.5074,
+  "lon": -0.1278,
+  "as_of": "2026-07-21",
+  "source": "Humanoid, Series A release",
+  "url": "https://thehumanoid.ai/humanoid-raises-152-million-at-1-35-billion-post-money-valuation-becoming-europes-first-pure-play-humanoid-robotics-unicorn/",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2024,
+  "as_of": "2026-07-21",
+  "source": "Humanoid, Series A release",
+  "url": "https://thehumanoid.ai/humanoid-raises-152-million-at-1-35-billion-post-money-valuation-becoming-europes-first-pure-play-humanoid-robotics-unicorn/",
+  "grade": "spec",
+  "note": "Release says founded in 2024 by Artem Sokolov."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-07-21",
+  "source": "Humanoid, Series A release",
+  "url": "https://thehumanoid.ai/humanoid-raises-152-million-at-1-35-billion-post-money-valuation-becoming-europes-first-pure-play-humanoid-robotics-unicorn/",
+  "grade": "spec",
+  "note": "Venture-funded; site footer names SKL Robotics LTD as operator."
+ },
+ "funding": {
+  "value": 270000000,
+  "unit": "USD",
+  "as_of": "2026-07-21",
+  "source": "Humanoid, Series A release",
+  "url": "https://thehumanoid.ai/humanoid-raises-152-million-at-1-35-billion-post-money-valuation-becoming-europes-first-pure-play-humanoid-robotics-unicorn/",
+  "grade": "spec",
+  "note": "Total raised; $152M Series A led by Prime Movers Lab with Schaeffler, Bosch, Fubon, Aglae; $1.35B post-money."
+ },
+ "headcount": [
+  {
+   "value": "almost 300 staff",
+   "as_of": "2026-10-21",
+   "source": "Humanoid, NVIDIA collaboration release",
+   "url": "https://thehumanoid.ai/humanoid-expands-collaboration-with-nvidia-to-power-its-next-generation-of-humanoid-robots/",
+   "grade": "spec",
+   "note": ""
+  },
+  {
+   "value": 250,
+   "as_of": "2026-07-21",
+   "source": "Humanoid, Series A release",
+   "url": "https://thehumanoid.ai/humanoid-raises-152-million-at-1-35-billion-post-money-valuation-becoming-europes-first-pure-play-humanoid-robotics-unicorn/",
+   "grade": "spec",
+   "note": "Release says over 250 engineers, researchers and innovators; value is the lower bound."
+  }
+ ],
+ "factories": [],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "Beta robots roll out from Q4 2026 across logistics, manufacturing and retail.",
+   "as_of": "2026-07-21",
+   "source": "Humanoid, Series A release",
+   "url": "https://thehumanoid.ai/humanoid-raises-152-million-at-1-35-billion-post-money-valuation-becoming-europes-first-pure-play-humanoid-robotics-unicorn/",
+   "grade": "spec",
+   "note": ""
+  },
+  {
+   "value": "Schaeffler targets a four-digit number of wheeled units across its sites by 2032; actuator supply deal runs five years.",
+   "as_of": "2026-05-13",
+   "source": "Humanoid, Schaeffler deal post",
+   "url": "https://thehumanoid.ai/humanoid-secures-landmark-deal-with-schaeffler-to-deploy-thousands-of-humanoid-robots/",
+   "grade": "spec",
+   "note": ""
+  },
+  {
+   "value": "Several hundred robots from Bosch in 2027 and 150,000 units a year by 2030.",
+   "as_of": "2026-09-09",
+   "source": "humanoid.guide, citing Forbes",
+   "url": "https://humanoid.guide/humanoid-claims-34000-preorders-for-wheeled-hmnd-01/",
+   "grade": "trade",
+   "note": "Targets stated by the company via Forbes; not seen on the maker's pages."
+  }
+ ],
+ "links": {
+  "website": "https://thehumanoid.ai",
+  "careers": "https://thehumanoid.ai/careers/",
+  "press": "https://thehumanoid.ai/newsroom/"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Headquartered in London, UK."
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "id": "hexagon",
+ "name": "Hexagon Robotics",
+ "aka": [
+  "Hexagon Robotics Division",
+  "Hexagon AB Robotics"
+ ],
+ "region": "west",
+ "country": "Switzerland",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Zurich",
+  "country": "Switzerland",
+  "lat": 47.3769,
+  "lon": 8.5417,
+  "as_of": "2026-04-28",
+  "source": "Hexagon Robotics, Fill release (dateline Zurich)",
+  "url": "https://robotics.hexagon.com/hexagon-robotics-and-fill-advance-manufacturing-autonomy-humanoids/",
+  "grade": "spec"
+ },
+ "founded": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://robotics.hexagon.com/",
+  "note": "Division founding year not stated on the maker's robotics site."
+ },
+ "ownership": [
+  {
+   "value": "division of Hexagon AB",
+   "as_of": "2026-12-21",
+   "source": "Hexagon Robotics site footer",
+   "url": "https://robotics.hexagon.com/",
+   "grade": "spec",
+   "note": "Footer reads 'Hexagon AB and/or its subsidiaries'. Read on 2026-12-21."
+  },
+  {
+   "value": "parent Hexagon AB listed, ticker HEXA",
+   "as_of": "2026-04",
+   "source": "Quartr, Hexagon Q1 2026 event page",
+   "url": "https://quartr.com/events/hexagon-hexa-q1-2026_3s59Ateo",
+   "grade": "trade",
+   "note": "Page names ticker HEXA, not the exchange. Stockholm is from the launch release dateline; exchange not verified."
+  }
+ ],
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://robotics.hexagon.com/",
+  "note": "Division is funded by its listed parent; no separate funding round found."
+ },
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://robotics.hexagon.com/",
+  "note": "No division headcount on the site."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "Schaeffler plans at least 1,000 AEON humanoids across its factories by 2032.",
+   "as_of": "2026-04-22",
+   "source": "Hexagon Robotics, Schaeffler release",
+   "url": "https://robotics.hexagon.com/hexagon-robotics-and-schaeffler-deploy-a-fleet-of-aeon-humanoids/",
+   "grade": "spec",
+   "note": "Body text says 2032; subhead says seven years. A plan, not an order value."
+  },
+  {
+   "value": "Volvo Cars plans an AEON factory pilot in Ghent in the first half of 2027.",
+   "as_of": "2026-11-26",
+   "source": "Hexagon Robotics, Volvo Cars release",
+   "url": "https://robotics.hexagon.com/volvo-cars-aeon-humanoid-robots-for-manufacturing/",
+   "grade": "spec",
+   "note": "Number of units not stated."
+  }
+ ],
+ "links": {
+  "website": "https://robotics.hexagon.com",
+  "careers": "https://robotics.hexagon.com/careers/",
+  "press": "https://robotics.hexagon.com/news/"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Division based in Zurich, Switzerland, in Europe."
+ }
+}

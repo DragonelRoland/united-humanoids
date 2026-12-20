@@ -1,0 +1,60 @@
+{
+ "id": "westwood",
+ "name": "Westwood Robotics",
+ "aka": [
+  "Westwood Robotics Corporation"
+ ],
+ "region": "west",
+ "country": "United States",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Los Angeles, California",
+  "country": "United States",
+  "lat": 34.0522,
+  "lon": -118.2437,
+  "as_of": "2026-12-21",
+  "source": "Westwood Robotics, contact page",
+  "url": "https://www.westwoodrobotics.io/contact/",
+  "grade": "spec",
+  "note": "City NOT confirmed: contact page text gives no address; only a map image file named LA_Map_small.png suggests Los Angeles."
+ },
+ "founded": {
+  "value": 2018,
+  "as_of": "2025-04-24",
+  "source": "Robotics Summit & Expo, on Westwood THEMIS debut",
+  "url": "https://www.roboticssummit.com/westwood-robotics-debuting-next-gen-themis-humanoid/",
+  "grade": "trade",
+  "note": "Founded by former core members of UCLA's RoMeLa lab."
+ },
+ "ownership": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.westwoodrobotics.io",
+  "note": "Ownership not stated; store footer says Westwood Robotics Corporation."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.westwoodrobotics.io",
+  "note": "No funding figure found on the maker's pages."
+ },
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.westwoodrobotics.io",
+  "note": "Headcount not published."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [],
+ "links": {
+  "website": "https://www.westwoodrobotics.io",
+  "careers": null,
+  "press": null
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "United States maker; HQ city not stated in text on any page opened (see hq)."
+ }
+}

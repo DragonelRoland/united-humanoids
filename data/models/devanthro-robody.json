@@ -1,0 +1,272 @@
+{
+ "id": "devanthro-robody",
+ "company": "devanthro",
+ "name": "Robody",
+ "generation": "latest generation (unveiled Nov 2024)",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A teleoperated humanoid upper body on wheels for home elderly care, in pilots at care providers and homes in Germany; no price, specs or order route published.",
+ "status": {
+  "value": "pilot",
+  "as_of": "2025-11",
+  "source": "Devanthro, about us timeline",
+  "url": "https://www.devanthro.com/about-us",
+  "grade": "spec",
+  "note": "Timeline: tested in 12+ care locations in 2025; 2026+ is 'scaling pilots and preparing for commercial rollout'."
+ },
+ "announced": {
+  "value": "2024-11",
+  "as_of": "2024-11",
+  "source": "Devanthro, about us timeline",
+  "url": "https://www.devanthro.com/about-us",
+  "grade": "spec",
+  "note": "Timeline dates the unveiling of the latest generation to November 2024; the launch post shows no date."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.devanthro.com/about-us",
+  "note": "No delivery date published; first home pilot was March 2024 (earlier prototype), pilots are tests, not deliveries."
+ },
+ "tasks": {
+  "value": [
+   "healthcare",
+   "household"
+  ],
+  "as_of": "2024-12",
+  "source": "Devanthro, launch post 'Unveiling our latest Robody'",
+  "url": "https://devanthro.com/?p=50004",
+  "grade": "spec",
+  "note": "Maker lists meal preparation, pill administration, fetching items, conversations, dusting and board games."
+ },
+ "body": {
+  "height_cm": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.devanthro.com",
+   "note": "No height on devanthro.com pages read (home, about, launch post)."
+  },
+  "weight_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.devanthro.com",
+   "note": "No weight on pages read."
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.devanthro.com",
+   "note": "No degrees of freedom on pages read."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.devanthro.com",
+   "note": "Not stated. Press says the body is a head, torso and two arms on wheels."
+  },
+  "payload_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.devanthro.com",
+   "note": "No payload published; Teleskoop release mentions carrying an open glass of water (FZI controllers)."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.devanthro.com",
+   "note": "No speed published."
+  }
+ },
+ "actuators": {
+  "summary": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.devanthro.com",
+    "note": "Maker pages read give no actuator type for the current Robody; 'tendon-driven' appears only for the earlier Roboy research humanoids."
+   },
+   {
+    "value": "Earlier research humanoids were tendon-driven ('muscles and tendons like humans'); whether the current Robody arms use tendons is not stated.",
+    "as_of": "2026-12-21",
+    "source": "Devanthro, about us timeline",
+    "url": "https://www.devanthro.com/about-us",
+    "grade": "spec",
+    "note": "Maker wording: 'bootstrapped tendon-driven humanoids for research' (pre-2023 focus). Read on 2026-12-21."
+   }
+  ],
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.devanthro.com",
+   "note": "No actuator count published."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.devanthro.com",
+   "note": "No hand specification on maker pages read."
+  },
+  "type": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.devanthro.com",
+    "note": "Maker pages read do not describe the hands."
+   },
+   {
+    "value": "Early hands used tendon power; the team moved to grippers and is working on hands for more delicate tasks",
+    "as_of": "2024-12-11",
+    "source": "Inspenet, trade report on Robody launch",
+    "url": "https://inspenet.com/en/noticias/the-latest-generation-of-robody-is-designed-for-elderly-care",
+    "grade": "trade",
+    "note": "Secondary report of the maker's statements; not confirmed on devanthro.com."
+   }
+  ],
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.devanthro.com",
+   "note": "Not stated."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.devanthro.com",
+   "note": "Not stated; the maker appears to build the system in-house but no page says so."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "Stereo RGB + depth cameras",
+   "as_of": "2026-12-21",
+   "source": "Devanthro, home page",
+   "url": "https://www.devanthro.com",
+   "grade": "spec",
+   "note": "Read on 2026-12-21; count and models not given."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.devanthro.com",
+   "note": "Not stated."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.devanthro.com",
+   "note": "Not stated; operator controllers give haptic feedback per the launch post."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.devanthro.com",
+   "note": "Home page says 'Edge AI + Cloud'; no chip named."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.devanthro.com",
+   "note": "Not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Teleoperation by VR with AI skills trained on operator data; handover to human when AI uncertainty passes a threshold",
+   "as_of": "2026-07-06",
+   "source": "EU CORDIS, project 101329100",
+   "url": "https://cordis.europa.eu/project/id/101329100",
+   "grade": "primary",
+   "note": "Grant-project description of the planned approach; no model name given."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.devanthro.com",
+   "note": "No AI partner named on maker pages read."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.devanthro.com",
+   "note": "Not stated."
+  },
+  "runtime_h": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.devanthro.com",
+   "note": "Not stated."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.devanthro.com",
+   "note": "Not stated."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.devanthro.com",
+   "note": "No price published."
+  },
+  "availability": {
+   "value": "Pilots with care providers and private homes in Germany; no public order route found",
+   "as_of": "2026-12-21",
+   "source": "Devanthro, home page",
+   "url": "https://www.devanthro.com",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Site banner says Devanthro is now Plim Robotics (plim.com), which offers 'register interest' only."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.devanthro.com",
+   "note": "No unit count. Pages say 'dozens of deployments' (Andrulis post) and 3+ hardware generations; neither counts units delivered."
+  },
+  "customers": [
+   {
+    "name": "Diakoniezentrum Pirmasens",
+    "note": "Outpatient-care pilot partner in the Teleskoop project; pilots, not a purchase.",
+    "as_of": "2025-01-23",
+    "source": "idw press release, Teleskoop project",
+    "url": "https://idw-online.de/de/news846263",
+    "grade": "trade"
+   },
+   {
+    "name": "Aiutanda GmbH",
+    "note": "Outpatient-care pilot partner in the Teleskoop project; pilots, not a purchase.",
+    "as_of": "2025-01-23",
+    "source": "idw press release, Teleskoop project",
+    "url": "https://idw-online.de/de/news846263",
+    "grade": "trade"
+   },
+   {
+    "name": "Augustinum gGmbH",
+    "note": "Outpatient-care pilot partner in the Teleskoop project; pilots, not a purchase.",
+    "as_of": "2025-01-23",
+    "source": "idw press release, Teleskoop project",
+    "url": "https://idw-online.de/de/news846263",
+    "grade": "trade"
+   }
+  ],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.devanthro.com",
+   "note": "Build location not stated; company is registered in Munich."
+  }
+ },
+ "parts": [],
+ "image": null,
+ "measured": []
+}

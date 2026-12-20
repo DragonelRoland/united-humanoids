@@ -1,0 +1,334 @@
+{
+ "id": "pal-kangaroo",
+ "company": "pal",
+ "name": "Kangaroo Pro",
+ "generation": "Pro (Lite, Standard and Plus versions)",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 160 cm, from 50 kg biped research platform with linear-actuator legs, a 2 DoF torso and 4 or 7 DoF arms, sold on request by PAL Robotics; the legs-only Kangaroo was delivered to TU Wien in 2024.",
+ "status": {
+  "value": "production",
+  "as_of": "2026-12-21",
+  "source": "PAL Robotics, Kangaroo product page",
+  "url": "https://pal-robotics.com/robots/kangaroo/",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Sold on request in three versions; no Pro delivery found, no volume stated."
+ },
+ "announced": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://pal-robotics.com/robots/kangaroo/",
+  "note": "No launch date for Kangaroo Pro on the product page; the datasheet file is dated 2024-11-20 in its metadata only."
+ },
+ "first_delivery": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://pal-robotics.com/robots/kangaroo/",
+   "note": "No Kangaroo Pro delivery found."
+  },
+  {
+   "value": "2024-07-08",
+   "as_of": "2024-07-08",
+   "source": "PAL Robotics, news: New addition to TU Wien",
+   "url": "https://pal-robotics.com/news/new-addition-to-tu-wien-the-kangaroo-robot",
+   "grade": "spec",
+   "note": "Legs-only Kangaroo (earlier version), not Pro."
+  }
+ ],
+ "tasks": {
+  "value": [
+   "research"
+  ],
+  "as_of": "2026-12-21",
+  "source": "PAL Robotics, Kangaroo product page",
+  "url": "https://pal-robotics.com/robots/kangaroo/",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Page and datasheet describe a dynamic bipedal research platform."
+ },
+ "body": {
+  "height_cm": {
+   "value": 160,
+   "unit": "cm",
+   "as_of": "2024-11",
+   "source": "PAL Robotics, Kangaroo Pro datasheet",
+   "url": "https://pal-robotics.com/datasheet/kangaroo-pro",
+   "grade": "spec",
+   "note": "Datasheet: 1.6 m for all three versions."
+  },
+  "weight_kg": {
+   "value": 50,
+   "unit": "kg",
+   "as_of": "2024-11",
+   "source": "PAL Robotics, Kangaroo Pro datasheet",
+   "url": "https://pal-robotics.com/datasheet/kangaroo-pro",
+   "grade": "spec",
+   "note": "From 50 kg (Lite); datasheet: Standard 54 kg, Plus 56 kg; product page gives 50-65 kg by configuration."
+  },
+  "dof_total": {
+   "value": 14,
+   "as_of": "2026-12-21",
+   "source": "PAL Robotics, Kangaroo product page",
+   "url": "https://pal-robotics.com/robots/kangaroo/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. From; page states 14-40 by platform configuration."
+  },
+  "dof_breakdown": {
+   "value": "legs 6x2; torso fixed (Lite) or 2 (Standard, Plus); arms 4x2 (Lite) or 7x2 (Standard, Plus); grippers not counted",
+   "as_of": "2024-11",
+   "source": "PAL Robotics, Kangaroo Pro datasheet",
+   "url": "https://pal-robotics.com/datasheet/kangaroo-pro",
+   "grade": "spec",
+   "note": "Datasheet version table."
+  },
+  "payload_kg": {
+   "value": 3,
+   "unit": "kg",
+   "as_of": "2024-11",
+   "source": "PAL Robotics, Kangaroo Pro datasheet",
+   "url": "https://pal-robotics.com/datasheet/kangaroo-pro",
+   "grade": "spec",
+   "note": "Per arm with 7-DoF arms (Standard, Plus); Lite 4-DoF arms 5 kg; page table gives 7 kg for 4 DoF, a conflict."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://pal-robotics.com/robots/kangaroo/",
+   "note": "No walking speed on the product page or datasheets."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Custom linear (ball-screw) actuators with integrated force sensors in the legs; closed kinematic chains; control electronics made in-house",
+   "as_of": "2026-12-21",
+   "source": "PAL Robotics, Kangaroo product page",
+   "url": "https://pal-robotics.com/robots/kangaroo/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. PAL 2022 blog says ball-screw actuators and in-house electronics; page says custom linear actuators."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://pal-robotics.com/robots/kangaroo/",
+   "note": "Number of actuators not stated."
+  },
+  "groups": [
+   {
+    "group": "legs",
+    "type": "linear",
+    "transmission": "ball screw",
+    "motor": null,
+    "made": "unknown",
+    "supplier": null,
+    "count": null,
+    "peak": null,
+    "as_of": "2022-05-31",
+    "source": "PAL Robotics, blog: Kangaroo biped research platform",
+    "url": "https://pal-robotics.com/kangaroo-biped-research-platform-updates",
+    "grade": "spec",
+    "note": "Blog says ball-screw actuators; motor, count and torque not stated; Pro arm actuators not described."
+   }
+  ]
+ },
+ "hands": {
+  "dof": {
+   "value": 1,
+   "as_of": "2026-12-21",
+   "source": "PAL Robotics, Kangaroo product page",
+   "url": "https://pal-robotics.com/robots/kangaroo/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Standard parallel gripper is 1 DoF; options: Seed Robotics RH8D 7 DoF, Inspire Robots RH56F1/RH56E2 6 DoF."
+  },
+  "type": {
+   "value": "gripper: 2-finger parallel gripper on ISO 9409-1 flange; dexterous hands optional; motor location not stated",
+   "as_of": "2026-12-21",
+   "source": "PAL Robotics, Kangaroo product page",
+   "url": "https://pal-robotics.com/robots/kangaroo/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Datasheet says Standard and Plus ship with two parallel grippers."
+  },
+  "tactile": {
+   "value": "Tactile pressure sensors on fingertips of the optional Seed RH8D; tactile sensors on the optional Inspire hands",
+   "as_of": "2026-12-21",
+   "source": "PAL Robotics, Kangaroo product page",
+   "url": "https://pal-robotics.com/robots/kangaroo/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Parallel gripper has none listed."
+  },
+  "made": {
+   "value": "Parallel gripper: not stated; optional hands from Seed Robotics and Inspire Robots",
+   "as_of": "2026-12-21",
+   "source": "PAL Robotics, Kangaroo product page",
+   "url": "https://pal-robotics.com/robots/kangaroo/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page lists them as end-effector options."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "4x RGB-D cameras (Standard, Plus); none on Lite",
+   "as_of": "2024-11",
+   "source": "PAL Robotics, Kangaroo Pro datasheet",
+   "url": "https://pal-robotics.com/datasheet/kangaroo-pro",
+   "grade": "spec",
+   "note": "Model not stated."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://pal-robotics.com/robots/kangaroo/",
+   "note": "No lidar listed on the product page or datasheet."
+  },
+  "force_torque": {
+   "value": "Wrist 6-axis F/T on Plus (add-on on Standard); feet F/T sensors; force sensor per leg actuator (Plus); torque sensor per arm actuator (Standard, Plus)",
+   "as_of": "2024-11",
+   "source": "PAL Robotics, Kangaroo Pro datasheet",
+   "url": "https://pal-robotics.com/datasheet/kangaroo-pro",
+   "grade": "spec",
+   "note": "Datasheet versions; page lists wrist and feet 6-axis F/T."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "Intel i7 control PC; Intel i7 multimedia PC (Standard, Plus); NVIDIA Jetson Orin NX (Standard) or Orin AGX (Plus) AI kit",
+   "as_of": "2024-11",
+   "source": "PAL Robotics, Kangaroo Pro datasheet",
+   "url": "https://pal-robotics.com/datasheet/kangaroo-pro",
+   "grade": "spec",
+   "note": "Page lists a Jetson GPU as optional."
+  },
+  "memory": {
+   "value": "32 GB RAM, 1 TB SSD per PC",
+   "as_of": "2024-11",
+   "source": "PAL Robotics, Kangaroo Pro datasheet",
+   "url": "https://pal-robotics.com/datasheet/kangaroo-pro",
+   "grade": "spec",
+   "note": "Datasheet control PC specification."
+  }
+ },
+ "ai": {
+  "model": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://pal-robotics.com/robots/kangaroo/",
+   "note": "No AI model named; page lists ROS 2 API and Isaac Lab, Mujoco and Gazebo support."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://pal-robotics.com/robots/kangaroo/",
+   "note": "No AI partner named."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "value": 976,
+   "unit": "Wh",
+   "as_of": "2026-12-21",
+   "source": "PAL Robotics, Kangaroo product page",
+   "url": "https://pal-robotics.com/robots/kangaroo/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page states 15 Ah, 63 V, 976 Wh."
+  },
+  "runtime_h": {
+   "value": 3,
+   "unit": "h",
+   "as_of": "2024-11",
+   "source": "PAL Robotics, Kangaroo Pro datasheet",
+   "url": "https://pal-robotics.com/datasheet/kangaroo-pro",
+   "grade": "spec",
+   "note": "Datasheet: up to 3 hours; the legs-only Kangaroo is up to 4 hours."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://pal-robotics.com/robots/kangaroo/",
+   "note": "Charge time and method not stated."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://pal-robotics.com/robots/kangaroo/",
+   "note": "Page offers a quote request and datasheet download only."
+  },
+  "availability": {
+   "value": "On request: quote via the maker's website, no list price",
+   "as_of": "2026-12-21",
+   "source": "PAL Robotics, Kangaroo product page",
+   "url": "https://pal-robotics.com/robots/kangaroo/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Datasheet lists yearly support subscription."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://pal-robotics.com/robots/kangaroo/",
+   "note": "No unit count published; PAL blog (2024-08-09) says TU Wien was first to receive the legs-only Kangaroo."
+  },
+  "customers": [
+   {
+    "name": "TU Wien",
+    "note": "Received a Kangaroo (legs-only version) in July 2024; first organisation to receive one, per PAL.",
+    "as_of": "2024-08-09",
+    "source": "PAL Robotics, blog: Kangaroo from prototype to research companion",
+    "url": "https://pal-robotics.com/blog/kangaroo-robot-from-prototype-to-your-trusted-research-companion",
+    "grade": "spec"
+   }
+  ],
+  "manufacturer": {
+   "value": "PAL Robotics, Barcelona, Spain (company says it designs and manufactures its robots; factory site not stated)",
+   "as_of": "2024-10-28",
+   "source": "PAL Robotics, 20th anniversary press release",
+   "url": "https://pal-robotics.com/news/press-release-pal-robotics-20-years-anniversary",
+   "grade": "spec",
+   "note": "Press release gives only the Barcelona headquarters address."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "NVIDIA",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2024-11",
+   "source": "PAL Robotics, Kangaroo Pro datasheet",
+   "url": "https://pal-robotics.com/datasheet/kangaroo-pro",
+   "grade": "spec",
+   "note": "Jetson Orin NX or AGX AI kit, depending on version."
+  },
+  {
+   "part": "hands",
+   "supplier": "Seed Robotics",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-12-21",
+   "source": "PAL Robotics, Kangaroo product page",
+   "url": "https://pal-robotics.com/robots/kangaroo/",
+   "grade": "spec",
+   "note": "RH8D listed as an optional end-effector, not standard."
+  },
+  {
+   "part": "hands",
+   "supplier": "Inspire Robots",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-12-21",
+   "source": "PAL Robotics, Kangaroo product page",
+   "url": "https://pal-robotics.com/robots/kangaroo/",
+   "grade": "spec",
+   "note": "RH56F1 and RH56E2 listed as optional end-effectors, not standard."
+  }
+ ],
+ "image": {
+  "url": "https://pal-robotics.com/wp-content/uploads/2025/10/KOO-7DoF-1-644x1024.png",
+  "page": "https://pal-robotics.com/robots/kangaroo/",
+  "credit": "PAL Robotics",
+  "as_of": "2026-12-21",
+  "full_body": true
+ },
+ "measured": []
+}

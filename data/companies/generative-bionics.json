@@ -1,0 +1,110 @@
+{
+ "id": "generative-bionics",
+ "name": "Generative Bionics",
+ "aka": [
+  "Generative Bionics S.r.l.",
+  "GBionics"
+ ],
+ "region": "west",
+ "country": "Italy",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Genoa",
+  "country": "Italy",
+  "lat": 44.4056,
+  "lon": 8.9463,
+  "as_of": "2026-12-21",
+  "source": "Generative Bionics, website footer",
+  "url": "https://gbionics.ai/",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2024,
+  "as_of": "2025-12-09",
+  "source": "Generative Bionics, company launch release",
+  "url": "https://news.gbionics.ai/?article=company-launch&lang=en",
+  "grade": "spec",
+  "note": "Release says founded in July 2024 by four IIT researchers; spin-off of the Istituto Italiano di Tecnologia."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2025-12-09",
+  "source": "Generative Bionics, company launch release",
+  "url": "https://news.gbionics.ai/?article=company-launch&lang=en",
+  "grade": "spec",
+  "note": "Investors include CDP Venture Capital (lead), AMD Ventures, Duferco, Eni Next, RoboIT, Tether."
+ },
+ "funding": {
+  "value": 81000000,
+  "unit": "USD",
+  "as_of": "2026-01-05",
+  "source": "Generative Bionics, CES 2026 press release",
+  "url": "https://news.gbionics.ai/?article=ces-2026&lang=en",
+  "grade": "spec",
+  "note": "Round closed 2025-12-04, led by CDP Venture Capital; launch release states EUR 70 million; no valuation published."
+ },
+ "headcount": [
+  {
+   "value": 80,
+   "as_of": "2026-12-21",
+   "source": "Generative Bionics, company page",
+   "url": "https://gbionics.ai/company/",
+   "grade": "spec",
+   "note": "Maker says around 80 professionals; read on 2026-12-21."
+  },
+  {
+   "value": 100,
+   "as_of": "2026-07-20",
+   "source": "Generative Bionics, GENE.01 launch release (PR Newswire)",
+   "url": "https://www.prnewswire.com/apac/news-releases/generative-bionics-introduces-gene01-a-fully-functional-smart-skin-humanoid-robot-platform-designed-for-safe-human-collaboration-302829069.html",
+   "grade": "spec",
+   "note": "Release says a 100-person team."
+  },
+  {
+   "value": 110,
+   "as_of": "2026-10-01",
+   "source": "Il Sole 24 Ore, report on Generative Bionics",
+   "url": "https://en.ilsole24ore.com/art/generative-bionics-a-start-up-that-has-been-in-existence-for-less-than-a-year-has-entered-into-agreements-with-eni-and-fincantieri-AJUssFVB",
+   "grade": "claim",
+   "note": "Press report of about 110 employees; counts differ between sources."
+  }
+ ],
+ "factories": [],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "First 5,000 square metre Physical AI Data Factory hub in Italy, operational by Q4 2027.",
+   "as_of": "2026-10-21",
+   "source": "Generative Bionics, Data Factory press release",
+   "url": "https://news.gbionics.ai/?article=data-factory&lang=en",
+   "grade": "spec",
+   "note": "Planned; training and validation site, not a robot factory."
+  },
+  {
+   "value": "Four-year welding humanoid program with Fincantieri, on-site tests by end of 2026.",
+   "as_of": "2026-02-11",
+   "source": "Generative Bionics, Fincantieri press release",
+   "url": "https://news.gbionics.ai/?article=fincantieri&lang=en",
+   "grade": "spec",
+   "note": "Planned; operational functions targeted within two years."
+  },
+  {
+   "value": "Pre-orders expected to open in Q2 2027 after 18 months of industrial scale-up.",
+   "as_of": "2026-10-01",
+   "source": "Il Sole 24 Ore, report on Generative Bionics",
+   "url": "https://en.ilsole24ore.com/art/generative-bionics-a-start-up-that-has-been-in-existence-for-less-than-a-year-has-entered-into-agreements-with-eni-and-fincantieri-AJUssFVB",
+   "grade": "claim",
+   "note": "Statement reported by press, not on maker pages."
+  }
+ ],
+ "links": {
+  "website": "https://gbionics.ai",
+  "careers": "https://gbionics.ai/careers",
+  "press": "https://news.gbionics.ai/"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in Genoa, Italy."
+ }
+}

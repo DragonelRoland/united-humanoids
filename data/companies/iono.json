@@ -1,0 +1,97 @@
+{
+ "id": "iono",
+ "name": "iono FlexCo",
+ "aka": [
+  "IONO Robotics",
+  "IONO"
+ ],
+ "region": "west",
+ "country": "Austria",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Linz",
+  "country": "Austria",
+  "lat": 48.3069,
+  "lon": 14.2858,
+  "as_of": "2026-12-21",
+  "source": "IONO, imprint (Petzoldstrasse 13, 4020 Linz), read on this date",
+  "url": "https://www.iono.tech/imprint",
+  "grade": "spec"
+ },
+ "founded": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.iono.tech/imprint",
+  "note": "Founding year not stated on the imprint or in the articles read."
+ },
+ "ownership": {
+  "value": "private (iono FlexCo, Firmenbuch FN 651008 s); solo founder and shareholder Ümit Bas",
+  "as_of": "2026-06-24",
+  "source": "Industriemagazin, IONO Robotics article",
+  "url": "https://industriemagazin.at/maschinenbau/iono-robotics-roboter-hoffnung-linz-industrie/",
+  "grade": "trade",
+  "note": "Imprint lists Ümit Bas as managing director; shareholders not published."
+ },
+ "funding": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.iono.tech",
+   "note": "No amount published."
+  },
+  {
+   "value": "One private angel round; amount not stated",
+   "as_of": "2026-06-24",
+   "source": "Industriemagazin, IONO Robotics article",
+   "url": "https://industriemagazin.at/maschinenbau/iono-robotics-roboter-hoffnung-linz-industrie/",
+   "grade": "trade",
+   "note": "Article says further rounds are being prepared."
+  }
+ ],
+ "headcount": {
+  "value": 4,
+  "as_of": "2026-06-24",
+  "source": "Industriemagazin, IONO Robotics article",
+  "url": "https://industriemagazin.at/maschinenbau/iono-robotics-roboter-hoffnung-linz-industrie/",
+  "grade": "trade",
+  "note": "Four people plus external support, per the interview."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "Series production from 2028.",
+   "as_of": "2026-06-24",
+   "source": "Industriemagazin, IONO Robotics article",
+   "url": "https://industriemagazin.at/maschinenbau/iono-robotics-roboter-hoffnung-linz-industrie/",
+   "grade": "trade",
+   "note": "Planned, not a result; pilots until then."
+  },
+  {
+   "value": "Humanoid robotics centre of about 2,000 m2 in the Linz area.",
+   "as_of": "2026-06-24",
+   "source": "Industriemagazin, IONO Robotics article",
+   "url": "https://industriemagazin.at/maschinenbau/iono-robotics-roboter-hoffnung-linz-industrie/",
+   "grade": "trade",
+   "note": "Site still open at time of interview; for development and testing."
+  },
+  {
+   "value": "Six robot variants planned; first two are a bipedal and a wheel-based model.",
+   "as_of": "2026-01-23",
+   "source": "Industriemagazin, article on IONO V1",
+   "url": "https://industriemagazin.at/maschinen/humanoide-roboter-oesterreich-industrieeinsatz/",
+   "grade": "trade",
+   "note": "Interview on IONO V1; relation to WORKMATE's hybrid design not stated."
+  }
+ ],
+ "links": {
+  "website": "https://www.iono.tech",
+  "careers": null,
+  "press": "https://www.iono.tech/press"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in Linz, Austria (EU)."
+ }
+}

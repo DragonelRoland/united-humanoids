@@ -1,0 +1,308 @@
+{
+ "id": "rainbow-rb-y1",
+ "company": "rainbow",
+ "name": "RB-Y1",
+ "generation": "RB-Y1",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 140 cm wheeled two-arm (7 DoF per arm) research platform from Rainbow Robotics, on sale since 2024 by enquiry; maker's 2024 pre-order price was $80,000.",
+ "status": {
+  "value": "production",
+  "as_of": "2024-05-08",
+  "source": "Rainbow Robotics, RB-Y1 pre-order release",
+  "url": "https://rainbow-robotics.com/press-release-rainbow-robotics-begins-pre-orders-of-bimanual-mobile-manipulator-rb-y1-the-worlds-first-research-platform-for-ai-experts-for-80000-usd/",
+  "grade": "spec",
+  "note": "Sold as a research platform and commercial platform from the May 2024 pre-order; no volume or customer count published."
+ },
+ "announced": {
+  "value": "2024-05-08",
+  "as_of": "2024-05-08",
+  "source": "Rainbow Robotics, RB-Y1 pre-order release",
+  "url": "https://rainbow-robotics.com/press-release-rainbow-robotics-begins-pre-orders-of-bimanual-mobile-manipulator-rb-y1-the-worlds-first-research-platform-for-ai-experts-for-80000-usd/",
+  "grade": "spec",
+  "note": "Pre-order release datelined Daejeon; a search result put the first reveal in April 2024 (not opened)."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.rainbow-robotics.com/rb-y1",
+  "note": "Release says delivery 'starting in October' without a year; product page gives no delivery date."
+ },
+ "tasks": {
+  "value": [
+   "research"
+  ],
+  "as_of": "2026-12-21",
+  "source": "Rainbow Robotics, RB-Y1 product page",
+  "url": "https://www.rainbow-robotics.com/rb-y1",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Maker's 2024 release calls it a research platform for AI experts; product page says it is verified in various industries."
+ },
+ "body": {
+  "height_cm": {
+   "value": 140,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "Rainbow Robotics, RB-Y1 product page",
+   "url": "https://www.rainbow-robotics.com/rb-y1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page lists envelope 600 x 690 x 1,400 mm (W x D x H); height of the robot at full extension not stated."
+  },
+  "weight_kg": [
+   {
+    "value": 131,
+    "unit": "kg",
+    "as_of": "2026-12-21",
+    "source": "Rainbow Robotics, RB-Y1 product page",
+    "url": "https://www.rainbow-robotics.com/rb-y1",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Configuration A total; configuration M (4 wheels) is 170 kg."
+   },
+   {
+    "value": 170,
+    "unit": "kg",
+    "as_of": "2026-12-21",
+    "source": "Rainbow Robotics, RB-Y1 product page",
+    "url": "https://www.rainbow-robotics.com/rb-y1",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Configuration M total, with 4 wheels."
+   }
+  ],
+  "dof_total": [
+   {
+    "value": 20,
+    "unit": "DoF",
+    "as_of": "2026-12-21",
+    "source": "Rainbow Robotics, RB-Y1 product page",
+    "url": "https://www.rainbow-robotics.com/rb-y1",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Spec table, configuration A: wheels 2, leg 6, arms 7x2, head 2."
+   },
+   {
+    "value": 26,
+    "unit": "DoF",
+    "as_of": "2026-12-21",
+    "source": "Rainbow Robotics, RB-Y1 product page",
+    "url": "https://www.rainbow-robotics.com/rb-y1",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Spec table, configuration M: wheels 4, leg 6, arms 7x2, head 2."
+   },
+   {
+    "value": 24,
+    "unit": "DoF",
+    "as_of": "2026-12-21",
+    "source": "Rainbow Robotics, RB-Y1 product page",
+    "url": "https://www.rainbow-robotics.com/rb-y1",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Intro text says 24 DoF, which conflicts with the table."
+   }
+  ],
+  "dof_breakdown": {
+   "value": "A: wheels 1x2, leg 6, arms 7x2, head 2; M: wheels 1x4, otherwise the same; grippers not counted",
+   "as_of": "2026-12-21",
+   "source": "Rainbow Robotics, RB-Y1 product page",
+   "url": "https://www.rainbow-robotics.com/rb-y1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker's spec table; the head joints belong to the optional neck module per the same page."
+  },
+  "payload_kg": {
+   "value": 3,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Rainbow Robotics, RB-Y1 product page",
+   "url": "https://www.rainbow-robotics.com/rb-y1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 3 kg per arm."
+  },
+  "speed_m_s": {
+   "value": 1.5,
+   "unit": "m/s",
+   "as_of": "2026-12-21",
+   "source": "Rainbow Robotics, RB-Y1 product page",
+   "url": "https://www.rainbow-robotics.com/rb-y1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 1.5 m/s driving speed."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.rainbow-robotics.com/rb-y1",
+   "note": "Page gives joint limits and speeds but no actuator type or maker; the actuator models on the page belong to the leader arm."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.rainbow-robotics.com/rb-y1",
+   "note": "Not stated as a count; the DoF table implies one actuator per joint but that is not a stated figure."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.rainbow-robotics.com/rb-y1",
+   "note": "Grippers are an optional accessory; the page gives no hand specification."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.rainbow-robotics.com/rb-y1",
+   "note": "Grippers are an optional accessory; the page gives no hand specification."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.rainbow-robotics.com/rb-y1",
+   "note": "Grippers are an optional accessory; the page gives no hand specification."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.rainbow-robotics.com/rb-y1",
+   "note": "Grippers are an optional accessory; the page gives no hand specification."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.rainbow-robotics.com/rb-y1",
+   "note": "Page says no vision camera is included; a bracket for a vision sensor is provided; 3D recognition sensor is an option."
+  },
+  "lidar": {
+   "value": "LiDAR for autonomous movement",
+   "as_of": "2024-05-08",
+   "source": "Rainbow Robotics, RB-Y1 pre-order release",
+   "url": "https://rainbow-robotics.com/press-release-rainbow-robotics-begins-pre-orders-of-bimanual-mobile-manipulator-rb-y1-the-worlds-first-research-platform-for-ai-experts-for-80000-usd/",
+   "grade": "spec",
+   "note": "Maker says 'The LiDAR system is adopted for autonomous movement'; model not named."
+  },
+  "force_torque": {
+   "value": "Built-in dual-arm force-torque sensor in the V1.2 configuration only",
+   "as_of": "2026-12-21",
+   "source": "Rainbow Robotics, RB-Y1 product page",
+   "url": "https://www.rainbow-robotics.com/rb-y1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker wording translated from Korean; sensor maker and range not stated."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.rainbow-robotics.com/rb-y1",
+   "note": "Page says dual-PC design (Robot PC and User PC) and 'GPU equipped' but names no chip."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.rainbow-robotics.com/rb-y1",
+   "note": "Not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.rainbow-robotics.com/rb-y1",
+   "note": "Open SDK (C++ and Python) with ROS 2; no AI control model named."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.rainbow-robotics.com/rb-y1",
+   "note": "No AI partner named on the product page."
+  }
+ },
+ "battery": {
+  "capacity_wh": [
+   {
+    "value": 1250,
+    "unit": "Wh",
+    "as_of": "2026-12-21",
+    "source": "Rainbow Robotics, RB-Y1 product page",
+    "url": "https://www.rainbow-robotics.com/rb-y1",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Configuration A: 50 V, 25 Ah."
+   },
+   {
+    "value": 2500,
+    "unit": "Wh",
+    "as_of": "2026-12-21",
+    "source": "Rainbow Robotics, RB-Y1 product page",
+    "url": "https://www.rainbow-robotics.com/rb-y1",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Configuration M: 50 V, 50 Ah."
+   }
+  ],
+  "runtime_h": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.rainbow-robotics.com/rb-y1",
+   "note": "Not stated; a robot database lists 3 h (seen second-hand only)."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.rainbow-robotics.com/rb-y1",
+   "note": "Charging method not stated on the page."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.rainbow-robotics.com/rb-y1",
+    "note": "Product page shows no price; it directs buyers to an adoption inquiry form."
+   },
+   {
+    "value": 80000,
+    "unit": "USD",
+    "as_of": "2024-05-08",
+    "source": "Rainbow Robotics, RB-Y1 pre-order release",
+    "url": "https://rainbow-robotics.com/press-release-rainbow-robotics-begins-pre-orders-of-bimanual-mobile-manipulator-rb-y1-the-worlds-first-research-platform-for-ai-experts-for-80000-usd/",
+    "grade": "spec",
+    "note": "Pre-order research platform price, VAT excluded; no later price list found."
+   },
+   {
+    "value": 120000,
+    "unit": "USD",
+    "as_of": "2024-05-08",
+    "source": "Rainbow Robotics, RB-Y1 pre-order release",
+    "url": "https://rainbow-robotics.com/press-release-rainbow-robotics-begins-pre-orders-of-bimanual-mobile-manipulator-rb-y1-the-worlds-first-research-platform-for-ai-experts-for-80000-usd/",
+    "grade": "spec",
+    "note": "Commercial platform price, VAT excluded; no later price list found."
+   }
+  ],
+  "availability": {
+   "value": "Orders by enquiry to the maker; no public checkout",
+   "as_of": "2026-12-21",
+   "source": "Rainbow Robotics, RB-Y1 product page",
+   "url": "https://www.rainbow-robotics.com/rb-y1",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Contact form or email; a US branch in Arlington Heights, Illinois is listed on the company page."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.rainbow-robotics.com/rb-y1",
+   "note": "No unit count on the product page or the 2024 release."
+  },
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.rainbow-robotics.com/rb-y1",
+   "note": "Build location not stated."
+  }
+ },
+ "parts": [],
+ "image": null,
+ "measured": []
+}

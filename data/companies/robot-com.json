@@ -1,0 +1,85 @@
+{
+ "id": "robot-com",
+ "name": "ROBOT.COM Holdings",
+ "aka": [
+  "ROBOT.COM Holdings, Inc.",
+  "Robot.com",
+  "Kiwibot"
+ ],
+ "region": "west",
+ "country": "USA",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "Formerly Kiwibot, founded in 2017 as a campus delivery-robot maker (R-kiwi); launched the R-noid wheeled humanoid in June 2026.",
+ "hq": {
+  "city": "San Francisco",
+  "country": "USA",
+  "lat": 37.7749,
+  "lon": -122.4194,
+  "as_of": "2026-06-22",
+  "source": "ROBOT.COM, launch release (dateline San Francisco)",
+  "url": "https://robot.com/blog/robot-com-launches-r-noid-humanoid",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2017,
+  "unit": "year",
+  "as_of": "2026-06-22",
+  "source": "ROBOT.COM, launch release",
+  "url": "https://robot.com/blog/robot-com-launches-r-noid-humanoid",
+  "grade": "spec",
+  "note": "Release says founded 2017; Unite.AI says as Kiwibot."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-06-22",
+  "source": "ROBOT.COM, launch release",
+  "url": "https://robot.com/blog/robot-com-launches-r-noid-humanoid",
+  "grade": "spec",
+  "note": "Legal name ROBOT.COM Holdings, Inc.; no listing found."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://robot.com",
+  "note": "Not stated on pages read."
+ },
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://robot.com",
+  "note": "Not stated on pages read."
+ },
+ "factories": [],
+ "shipments": [
+  {
+   "period": "cumulative to 2026-06",
+   "units": 500,
+   "scope": "delivery robots (R-kiwi), not humanoids; 'more than 500' deployed",
+   "as_of": "2026-06-22",
+   "source": "ROBOT.COM, launch release",
+   "url": "https://robot.com/blog/robot-com-launches-r-noid-humanoid",
+   "grade": "spec",
+   "note": "Maker also cites 2.5 million tasks completed."
+  }
+ ],
+ "plans": [
+  {
+   "value": "Robot.com says R-noid can go from first site visit to autonomous operation in 8 to 12 weeks.",
+   "as_of": "2026-06-22",
+   "source": "ROBOT.COM, launch release",
+   "url": "https://robot.com/blog/robot-com-launches-r-noid-humanoid",
+   "grade": "spec",
+   "note": "A deployment-time claim, not a shipment plan."
+  }
+ ],
+ "links": {
+  "website": "https://robot.com",
+  "careers": "https://robot.com/careers",
+  "press": "https://robot.com/newsroom"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in San Francisco, USA."
+ }
+}

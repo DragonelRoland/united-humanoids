@@ -1,0 +1,279 @@
+{
+ "id": "richtech-dex",
+ "company": "richtech",
+ "name": "Dex",
+ "generation": "Dex",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A wheeled two-arm industrial humanoid from Richtech, shown in Oct 2025 in mobile (DEX-M) and fixed (DEX-F) versions; 10-K says official launch expected early 2026, no units or customers disclosed.",
+ "status": {
+  "value": "prototype",
+  "as_of": "2026-01-20",
+  "source": "Richtech Robotics, Form 10-K FY2025 (filed 2026-01-20)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1963685/000121390026005343/ea0272362-10k_richtech.htm",
+  "grade": "primary",
+  "note": "10-K says Dex 'is expected to be officially launched in early 2026'; no units, orders or customers disclosed. Status is our reading."
+ },
+ "announced": {
+  "value": "2025-10-28",
+  "as_of": "2025-10-28",
+  "source": "Richtech Robotics, Dex at GTC DC post",
+  "url": "https://richtechrobotics.com/resources/dex-at-gtc-dc",
+  "grade": "spec",
+  "note": "Press post dated Las Vegas, 28 Oct 2025; first shown at GTC Washington DC, booth 368."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.richtechrobotics.com/solutions/dex",
+  "note": "No delivery date on the product page, GTC post or 10-K read (first 100,000 characters of the 10-K only)."
+ },
+ "tasks": {
+  "value": [
+   "manufacturing",
+   "logistics"
+  ],
+  "as_of": "2026-12-21",
+  "source": "Richtech Robotics, Dex product page",
+  "url": "https://www.richtechrobotics.com/solutions/dex",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Maker: machine operation, part sorting and material handling, quality inspection and packaging."
+ },
+ "body": {
+  "height_cm": {
+   "value": 138,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "Richtech Robotics, Dex product page",
+   "url": "https://www.richtechrobotics.com/solutions/dex",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Spec table DEX-M size 54.3 in high (about 137.9 cm); DEX-F is 29.1 in high."
+  },
+  "weight_kg": {
+   "value": 90,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Richtech Robotics, Dex product page",
+   "url": "https://www.richtechrobotics.com/solutions/dex",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. DEX-M net weight 198 lb (89.8 kg); DEX-F 88.1 lb (40 kg)."
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.richtechrobotics.com/solutions/dex",
+   "note": "Page gives 7 DoF per arm only; no whole-body total."
+  },
+  "dof_breakdown": {
+   "value": "arms 7x2; no other joints stated; hands, base and head not counted",
+   "as_of": "2026-12-21",
+   "source": "Richtech Robotics, Dex product page",
+   "url": "https://www.richtechrobotics.com/solutions/dex",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. "
+  },
+  "payload_kg": {
+   "value": 5,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Richtech Robotics, Dex product page",
+   "url": "https://www.richtechrobotics.com/solutions/dex",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 11 lb per arm (4.99 kg); both-arm figure not given."
+  },
+  "speed_m_s": {
+   "value": 1.2,
+   "unit": "m/s",
+   "as_of": "2026-12-21",
+   "source": "Richtech Robotics, Dex product page",
+   "url": "https://www.richtechrobotics.com/solutions/dex",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. DEX-M travel speed, adjustable; maker states 1.2 m/s (2.7 mph)."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.richtechrobotics.com/solutions/dex",
+   "note": "Actuator type and maker not stated; 10-K says robot arm and batteries are sole-sourced (company-wide, not Dex-specific)."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.richtechrobotics.com/solutions/dex",
+   "note": "Not stated."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.richtechrobotics.com/solutions/dex",
+   "note": "Hands are swappable end effectors: grippers, dexterous hands, vacuum grippers; no DoF given."
+  },
+  "type": {
+   "value": "Modular end effectors: grippers, dexterous hands, vacuum grippers",
+   "as_of": "2026-12-21",
+   "source": "Richtech Robotics, Dex product page",
+   "url": "https://www.richtechrobotics.com/solutions/dex",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. GTC post also lists clamps and specialised tools."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.richtechrobotics.com/solutions/dex",
+   "note": "Not stated."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.richtechrobotics.com/solutions/dex",
+   "note": "Hand maker not named."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "4 depth cameras (head, front, 2 on the arms); DEX-M also RGB camera",
+   "as_of": "2026-12-21",
+   "source": "Richtech Robotics, Dex product page",
+   "url": "https://www.richtechrobotics.com/solutions/dex",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker's spec table."
+  },
+  "lidar": {
+   "value": "LiDAR on DEX-M chassis; model not named",
+   "as_of": "2026-12-21",
+   "source": "Richtech Robotics, Dex product page",
+   "url": "https://www.richtechrobotics.com/solutions/dex",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. On-board sensors for DEX-M: LiDAR, depth camera, RGB camera, IMU, wheel speed sensor."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.richtechrobotics.com/solutions/dex",
+   "note": "Not stated."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "NVIDIA Jetson Thor",
+   "as_of": "2026-01-20",
+   "source": "Richtech Robotics, Form 10-K FY2025 (filed 2026-01-20)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1963685/000121390026005343/ea0272362-10k_richtech.htm",
+   "grade": "primary",
+   "note": "10-K: 'powered by the latest NVIDIA Jetson Thor module'; GTC post says the same."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.richtechrobotics.com/solutions/dex",
+   "note": "Not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Trained in NVIDIA Isaac Sim with a Sim2Real pipeline; control model not named",
+   "as_of": "2025-10-28",
+   "source": "Richtech Robotics, Dex at GTC DC post",
+   "url": "https://richtechrobotics.com/resources/dex-at-gtc-dc",
+   "grade": "spec",
+   "note": "Maker names simulation workflow only."
+  },
+  "partner": {
+   "value": "NVIDIA",
+   "as_of": "2025-10-28",
+   "source": "Richtech Robotics, Dex at GTC DC post",
+   "url": "https://richtechrobotics.com/resources/dex-at-gtc-dc",
+   "grade": "spec",
+   "note": "GTC post: Dex accelerated by NVIDIA; no model partnership stated."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "value": 720,
+   "unit": "Wh",
+   "as_of": "2026-12-21",
+   "source": "Richtech Robotics, Dex product page",
+   "url": "https://www.richtechrobotics.com/solutions/dex",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 24 V 30 Ah for DEX-M; 720 Wh is our product of the two. DEX-F runs on AC mains."
+  },
+  "runtime_h": [
+   {
+    "value": 4,
+    "unit": "h",
+    "as_of": "2025-10-28",
+    "source": "Richtech Robotics, Dex at GTC DC post",
+    "url": "https://richtechrobotics.com/resources/dex-at-gtc-dc",
+    "grade": "spec",
+    "note": "Post says 4 hours in mobile mode and 24/7 from a static base; same post also says 'a full workday on a single charge'."
+   }
+  ],
+  "charge": {
+   "value": "Full charge in 3 hours (DEX-M); DEX-F plugs into AC 110-240 V",
+   "as_of": "2026-12-21",
+   "source": "Richtech Robotics, Dex product page",
+   "url": "https://www.richtechrobotics.com/solutions/dex",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. "
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.richtechrobotics.com/solutions/dex",
+   "note": "No price on maker pages. A robot directory lists 60,000 USD, seen second-hand only, not cited."
+  },
+  "availability": {
+   "value": "Contact Richtech for pilots; no public order route or price found",
+   "as_of": "2026-12-21",
+   "source": "Richtech Robotics, Dex product page",
+   "url": "https://www.richtechrobotics.com/solutions/dex",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Product page shows two variants, DEX-M and DEX-F, and a signup form."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.sec.gov/Archives/edgar/data/1963685/000121390026005343/ea0272362-10k_richtech.htm",
+   "note": "10-K discloses no Dex units, orders or revenue in the first 100,000 characters read."
+  },
+  "customers": [],
+  "manufacturer": {
+   "value": "Not stated for Dex. Company-wide: components from contracted OEM and ODM partners 'primarily in China', final assembly increasingly in Las Vegas, NV",
+   "as_of": "2026-01-20",
+   "source": "Richtech Robotics, Form 10-K FY2025 (filed 2026-01-20)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1963685/000121390026005343/ea0272362-10k_richtech.htm",
+   "grade": "primary",
+   "note": "General statement about all Richtech products; Dex hardware origin is not named and not confirmed."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "NVIDIA",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-01-20",
+   "source": "Richtech Robotics, Form 10-K FY2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/1963685/000121390026005343/ea0272362-10k_richtech.htm",
+   "grade": "primary",
+   "note": "Jetson Thor module, stated by the maker."
+  }
+ ],
+ "image": {
+  "url": "https://www.richtechrobotics.com/hubfs/richtech/renders/dex-trimmed-4.png",
+  "page": "https://www.richtechrobotics.com/solutions/dex",
+  "credit": "Richtech Robotics",
+  "as_of": "2026-12-21",
+  "full_body": true
+ },
+ "measured": []
+}

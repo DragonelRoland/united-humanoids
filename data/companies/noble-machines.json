@@ -1,0 +1,74 @@
+{
+ "id": "noble-machines",
+ "name": "Noble Machines",
+ "aka": [
+  "Under Control Robotics",
+  "UCR",
+  "Noble Machines, Inc."
+ ],
+ "region": "west",
+ "country": "United States",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Sunnyvale, California",
+  "country": "United States",
+  "lat": 37.3688,
+  "lon": -122.0363,
+  "as_of": "2026-12-09",
+  "source": "Noble Machines, next-generation Moby press release",
+  "url": "https://www.noblemachines.ai/blog/noble-machines-launches-next-generation-moby",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2024,
+  "as_of": "2026-12-21",
+  "source": "Noble Machines, company page",
+  "url": "https://www.noblemachines.ai/company",
+  "grade": "spec",
+  "note": "Timeline marks May 2024 as founding; company was Under Control Robotics (UCR) until its 2026 renaming."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-12-09",
+  "source": "Noble Machines, next-generation Moby press release",
+  "url": "https://www.noblemachines.ai/blog/noble-machines-launches-next-generation-moby",
+  "grade": "spec",
+  "note": "Venture-backed: UP.Partners, South Park Commons, SDF, Panasonic Kurashi Visionary Fund, RICOH Innovation Fund, Shimizu; no listing found."
+ },
+ "funding": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.noblemachines.ai/blog/noble-machines-launches-next-generation-moby",
+   "note": "Release says new investment was secured but gives no amount; investors named in ownership note."
+  }
+ ],
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.noblemachines.ai/company",
+  "note": "Not stated."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "Customer shipments of next-generation Moby begin in Q2 2027; public debut at CES 2027, Las Vegas, 6-9 January.",
+   "as_of": "2026-12-09",
+   "source": "Noble Machines, next-generation Moby press release",
+   "url": "https://www.noblemachines.ai/blog/noble-machines-launches-next-generation-moby",
+   "grade": "spec",
+   "note": "Planned dates, not deliveries."
+  }
+ ],
+ "links": {
+  "website": "https://www.noblemachines.ai",
+  "careers": "https://job-boards.greenhouse.io/embed/job_board?for=undercontrolroboticsinc",
+  "press": "https://www.noblemachines.ai/blog"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in Sunnyvale, California, United States."
+ }
+}

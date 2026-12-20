@@ -1,0 +1,326 @@
+{
+ "id": "booster-k1",
+ "company": "booster",
+ "name": "K1",
+ "generation": "K1",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 95 cm, 19.5 kg, 22-DoF biped sold in three editions for developers and RoboCup teams; on sale through the maker's store and dealers.",
+ "status": {
+  "value": "production",
+  "as_of": "2026-12-21",
+  "source": "K1 product page, booster.tech",
+  "url": "https://www.booster.tech/",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Maker's home page lists the K1 with a Buy now link and sells three editions."
+ },
+ "announced": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.booster.tech/",
+  "note": "Maker pages read give no K1 launch date. Launch in October 2025 appears only in a robot directory, which is not a source."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.booster.tech/",
+  "note": "No delivery date on the maker pages read."
+ },
+ "tasks": {
+  "value": [
+   "research",
+   "education"
+  ],
+  "as_of": "2026-12-21",
+  "source": "K1 product page, booster.tech",
+  "url": "https://www.booster.tech/",
+  "grade": "spec",
+  "note": "Maker words it as an introductory embodied development platform; RoboCup teams use it."
+ },
+ "body": {
+  "height_cm": {
+   "value": 95,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "K1 product page, booster.tech",
+   "url": "https://www.booster.tech/booster-k1?target=en",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states about 95 cm standing."
+  },
+  "weight_kg": {
+   "value": 19.5,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "K1 product page, booster.tech",
+   "url": "https://www.booster.tech/booster-k1?target=en",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states about 19.5 kg, all editions."
+  },
+  "dof_total": {
+   "value": 22,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "K1 product page, booster.tech",
+   "url": "https://www.booster.tech/booster-k1?target=en",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Same for all editions."
+  },
+  "dof_breakdown": {
+   "value": "head 2, arms 4x2, legs 6x2; no waist; hands not counted",
+   "as_of": "2026-12-21",
+   "source": "K1 product page, booster.tech",
+   "url": "https://www.booster.tech/booster-k1?target=en",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker lists 2 head, 4 per arm, 6 per leg."
+  },
+  "payload_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-k1?target=en",
+   "note": "No payload on the maker page; RobotShop listing gives none either."
+  },
+  "speed_m_s": {
+   "value": 2,
+   "unit": "m/s",
+   "as_of": "2026-12-21",
+   "source": "K1 product page, booster.tech",
+   "url": "https://www.booster.tech/booster-k1?target=en",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states walking speed 2 m/s; turning 1.5 rad/s."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-k1?target=en",
+   "note": "Page gives max peak joint torque 60 N·m and dual encoders; it does not name actuator type, transmission or maker."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-k1?target=en",
+   "note": "Number of actuators not stated."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-k1?target=en",
+   "note": "Page and RobotShop listing show no hands or end effectors; hands not stated."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-k1?target=en",
+   "note": "Page and RobotShop listing show no hands or end effectors; hands not stated."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-k1?target=en",
+   "note": "Page and RobotShop listing show no hands or end effectors; hands not stated."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-k1?target=en",
+   "note": "Page and RobotShop listing show no hands or end effectors; hands not stated."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "Binocular (stereo depth) camera; resolution not stated",
+   "as_of": "2026-12-21",
+   "source": "K1 product page, booster.tech",
+   "url": "https://www.booster.tech/booster-k1?target=en",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Also 9-axis IMU and a microphone array with speaker."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-k1?target=en",
+   "note": "No lidar listed."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-k1?target=en",
+   "note": "No force-torque sensor listed; joints carry dual encoders."
+  }
+ },
+ "compute": {
+  "chip": [
+   {
+    "value": "Geek 48 TOPS (dense), Education 117 TOPS, Professional 200 TOPS; chip not named",
+    "as_of": "2026-12-21",
+    "source": "K1 product page, booster.tech",
+    "url": "https://www.booster.tech/booster-k1?target=en",
+    "grade": "spec",
+    "note": "Read on 2026-12-21."
+   },
+   {
+    "value": "Geek: Qualcomm QCS8550; Professional: NVIDIA Jetson AGX Orin 32GB",
+    "as_of": "2026-12-10",
+    "source": "RobotShop, K1 listings",
+    "url": "https://www.robotshop.com/products/booster-robotics-k1-professional-humanoid-robot",
+    "grade": "trade",
+    "note": "Dealer listings, not the maker. Geek page: https://www.robotshop.com/products/booster-robotics-k1-geek-humanoid-robot"
+   }
+  ],
+  "memory": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.booster.tech/booster-k1?target=en",
+    "note": "Memory not on the maker page."
+   },
+   {
+    "value": "32 GB (Professional, Jetson AGX Orin module)",
+    "as_of": "2026-12-10",
+    "source": "RobotShop, K1 Professional",
+    "url": "https://www.robotshop.com/products/booster-robotics-k1-professional-humanoid-robot",
+    "grade": "trade",
+    "note": "Dealer listing, Professional edition only."
+   }
+  ]
+ },
+ "ai": {
+  "model": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.booster.tech/booster-k1?target=en",
+    "note": "Page says large-model support but names no model or stack."
+   },
+   {
+    "value": "Doubao LLM included (Professional)",
+    "as_of": "2026-12-10",
+    "source": "RobotShop, K1 Professional",
+    "url": "https://www.robotshop.com/products/booster-robotics-k1-professional-humanoid-robot",
+    "grade": "trade",
+    "note": "Dealer listing only."
+   }
+  ],
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-k1?target=en",
+   "note": "No AI partner named on the maker page."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/booster-k1?target=en",
+   "note": "Maker gives 2 Ah (Geek) and 5 Ah (Education, Professional) with no pack voltage, so Wh is not converted."
+  },
+  "runtime_h": {
+   "value": 1.17,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "K1 product page, booster.tech",
+   "url": "https://www.booster.tech/booster-k1?target=en",
+   "grade": "spec",
+   "note": "Maker states 1 h 10 min walking at 1.1 m/s (Education, Professional); Geek 20 min."
+  },
+  "charge": {
+   "value": "Optional magnetic charging port, charges while in use",
+   "as_of": "2026-12-21",
+   "source": "K1 product page, booster.tech",
+   "url": "https://www.booster.tech/booster-k1?target=en",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Charge time not stated."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.booster.tech/",
+    "note": "Maker pages read show no price; the store page needs 'Buy now'. A reported $5,000 launch price was not found at a source I opened."
+   },
+   {
+    "value": 11864.8,
+    "unit": "USD",
+    "as_of": "2026-11-17",
+    "source": "RobotShop, K1 GEEK",
+    "url": "https://www.robotshop.com/products/booster-robotics-k1-geek-humanoid-robot",
+    "grade": "trade",
+    "note": "US dealer price, special order. Professional edition $20,158.47 (2026-12-10)."
+   }
+  ],
+  "availability": {
+   "value": "Maker's site has a Buy now link; RobotShop (US) lists three editions as special order",
+   "as_of": "2026-11-17",
+   "source": "RobotShop, K1 listings",
+   "url": "https://www.robotshop.com/products/booster-robotics-k1-geek-humanoid-robot",
+   "grade": "trade",
+   "note": "EU and Japan dealers also list it (seen second-hand only)."
+  },
+  "units_shipped": {
+   "value": 1000,
+   "unit": "units",
+   "as_of": "2026-05-02",
+   "source": "36Kr Japan, on Booster funding round",
+   "url": "https://36kr.jp/493006/",
+   "grade": "trade",
+   "note": "From: over 1,000 cumulative, placed in the K1 paragraph; the article does not say they are K1 only."
+  },
+  "customers": [
+   {
+    "name": "B-Human (RoboCup team)",
+    "note": "Won the RoboCup 2026 Middle Division on K1, per the maker's release.",
+    "as_of": "2026-07-09",
+    "source": "Booster press release via AAP/GlobeNewswire",
+    "url": "https://www.aap.com.au/aapreleases/globenewswire9759557/",
+    "grade": "claim"
+   }
+  ],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/",
+   "note": "Maker pages read do not say where the K1 is built."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "NVIDIA",
+   "relation": "reported",
+   "qty_per_robot": 1,
+   "as_of": "2026-12-10",
+   "source": "RobotShop, K1 Professional",
+   "url": "https://www.robotshop.com/products/booster-robotics-k1-professional-humanoid-robot",
+   "grade": "trade",
+   "note": "Jetson AGX Orin 32GB in the Professional edition, per the dealer."
+  },
+  {
+   "part": "compute",
+   "supplier": "Qualcomm",
+   "relation": "reported",
+   "qty_per_robot": 1,
+   "as_of": "2026-11-17",
+   "source": "RobotShop, K1 GEEK",
+   "url": "https://www.robotshop.com/products/booster-robotics-k1-geek-humanoid-robot",
+   "grade": "trade",
+   "note": "QCS8550 platform in the Geek edition, per the dealer."
+  }
+ ],
+ "image": {
+  "url": "https://fe-cdn.booster.tech/booster-official-website/release-0.1.31/_astro/robot-k1.Bjwl1Psx.webp",
+  "page": "https://www.booster.tech/",
+  "credit": "Booster Robotics",
+  "as_of": "2026-12-21",
+  "full_body": false
+ },
+ "measured": []
+}

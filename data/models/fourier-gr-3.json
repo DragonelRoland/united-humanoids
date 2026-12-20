@@ -1,0 +1,338 @@
+{
+ "id": "fourier-gr-3",
+ "company": "fourier",
+ "name": "GR-3",
+ "generation": "GR-3 (third generation of the GRx series)",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 165 cm, 71 kg full-size care-focused humanoid unveiled August 2025, listed by a US dealer at $99,870; earlier GR-1, GR-2 and the small open-source N1 are older models.",
+ "status": {
+  "value": "production",
+  "as_of": "2026-12-21",
+  "source": "Robots USA dealer listing",
+  "url": "https://www.robotsusa.com/Fourier-GR-3-Care-Bot-Humanoid-Robot.htm?cs_region=robotsusa",
+  "grade": "trade",
+  "note": "Dealer shows it in stock, ships in 7-14 business days; maker status not read. Read on 2026-12-21."
+ },
+ "announced": {
+  "value": "2025-08-06",
+  "as_of": "2025-08-07",
+  "source": "TechNode",
+  "url": "https://technode.com/2025/08/07/fourier-intelligence-unveils-the-care-bot-gr-3-its-first-full-sized-companion-humanoid-robot/",
+  "grade": "trade",
+  "note": "Article of 2025-08-07 says unveiled on a Wednesday; date inferred, also given in search results."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.fftai.com/en/grx/gr3",
+  "note": "No delivery date on the maker page; presale and October delivery seen second-hand only."
+ },
+ "tasks": {
+  "value": [
+   "healthcare",
+   "research"
+  ],
+  "as_of": "2025-08-06",
+  "source": "Fourier press release via TechNode",
+  "url": "https://technode.global/prnasia/meet-gr-3-beyond-function-designed-to-care-fourier-to-unveil-its-first-care-centric-humanoid/",
+  "grade": "claim",
+  "note": "Maker wording: public services, academic research, clinical use, eventually personal spaces; nursing homes."
+ },
+ "body": {
+  "height_cm": {
+   "value": 165,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "Fourier GR-3 Series page",
+   "url": "https://www.fftai.com/en/grx/gr3",
+   "grade": "spec",
+   "note": "Maker states about 165 cm. Read on 2026-12-21."
+  },
+  "weight_kg": {
+   "value": 71,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Fourier GR-3 Series page",
+   "url": "https://www.fftai.com/en/grx/gr3",
+   "grade": "spec",
+   "note": "Maker states about 71 kg. Read on 2026-12-21."
+  },
+  "dof_total": [
+   {
+    "value": 43,
+    "unit": "DoF",
+    "as_of": "2026-12-21",
+    "source": "Fourier GR-3 Series page",
+    "url": "https://www.fftai.com/en/grx/gr3",
+    "grade": "spec",
+    "note": "Maker states 43 total, hands included. Read on 2026-12-21."
+   },
+   {
+    "value": 55,
+    "unit": "DoF",
+    "as_of": "2025-08-06",
+    "source": "Fourier press release via TechNode",
+    "url": "https://technode.global/prnasia/meet-gr-3-beyond-function-designed-to-care-fourier-to-unveil-its-first-care-centric-humanoid/",
+    "grade": "claim",
+    "note": "Press release says up to 55; dealer says 55 includes the optional 12-DOF hand."
+   }
+  ],
+  "dof_breakdown": {
+   "value": "head 2, waist 3, arms 7x2, legs 6x2, hands 6x2",
+   "as_of": "2026-12-21",
+   "source": "Fourier GR-3 Series page",
+   "url": "https://www.fftai.com/en/grx/gr3",
+   "grade": "spec",
+   "note": "Maker lists head 2, waist 3, arm 7, leg 6, hand 6; sums to 43. Read on 2026-12-21."
+  },
+  "payload_kg": {
+   "value": 3,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Fourier GR-3 Series page",
+   "url": "https://www.fftai.com/en/grx/gr3",
+   "grade": "spec",
+   "note": "Maker states about 3 kg single-arm payload. Read on 2026-12-21."
+  },
+  "speed_m_s": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.fftai.com/en/grx/gr3",
+    "note": "No walking speed on the maker page."
+   },
+   {
+    "value": 1.69,
+    "unit": "m/s",
+    "as_of": "2026-12-21",
+    "source": "Robots USA dealer listing",
+    "url": "https://www.robotsusa.com/Fourier-GR-3-Care-Bot-Humanoid-Robot.htm?cs_region=robotsusa",
+    "grade": "trade",
+    "note": "Dealer lists 6.1 km/h; converted. Read on 2026-12-21."
+   },
+   {
+    "value": 1.39,
+    "unit": "m/s",
+    "as_of": "2025-09-12",
+    "source": "Techeblog",
+    "url": "https://www.techeblog.com/fourier-gr-3-humanoid-robot/",
+    "grade": "trade",
+    "note": "Article says 5 km/h; converted. Disagrees with dealer."
+   }
+  ]
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.fftai.com/en/grx/gr3",
+   "note": "No actuator type or maker named; press release says only high-performance actuators."
+  },
+  "count": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.fftai.com/en/grx/gr3",
+    "note": "Maker page gives DoF, not an actuator count."
+   },
+   {
+    "value": "Up to 55",
+    "as_of": "2026-12-21",
+    "source": "Robots USA dealer listing",
+    "url": "https://www.robotsusa.com/Fourier-GR-3-Care-Bot-Humanoid-Robot.htm?cs_region=robotsusa",
+    "grade": "trade",
+    "note": "Dealer lists up to 55 actuators with the optional 12-DOF hand; hands not separable. Read on 2026-12-21."
+   }
+  ],
+  "groups": []
+ },
+ "hands": {
+  "dof": [
+   {
+    "value": 6,
+    "unit": "DoF",
+    "as_of": "2026-12-21",
+    "source": "Fourier GR-3 Series page",
+    "url": "https://www.fftai.com/en/grx/gr3",
+    "grade": "spec",
+    "note": "Maker lists hand DoF 6 per hand. Read on 2026-12-21."
+   },
+   {
+    "value": 12,
+    "unit": "DoF",
+    "as_of": "2026-12-21",
+    "source": "Robots USA dealer listing",
+    "url": "https://www.robotsusa.com/Fourier-GR-3-Care-Bot-Humanoid-Robot.htm?cs_region=robotsusa",
+    "grade": "trade",
+    "note": "Dealer lists a 12-DOF dexterous hand option and a 6-DOF single hand base version. Read on 2026-12-21."
+   }
+  ],
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.fftai.com/en/grx/gr3",
+   "note": "Hand drive and motor placement not on the maker page."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.fftai.com/en/grx/gr3",
+   "note": "Maker lists 31 pressure sensors on head and torso only; none stated for hands."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.fftai.com/en/grx/gr3",
+   "note": "Hand maker not stated on the maker page."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.fftai.com/en/grx/gr3",
+   "note": "Not stated on the maker page."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.fftai.com/en/grx/gr3",
+   "note": "Not stated on the maker page."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.fftai.com/en/grx/gr3",
+   "note": "Not stated on the maker page."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.fftai.com/en/grx/gr3",
+   "note": "Not stated on the maker page."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.fftai.com/en/grx/gr3",
+   "note": "Not stated on the maker page."
+  }
+ },
+ "ai": {
+  "model": [
+   {
+    "value": "Multimodal Interaction System: vision, audio and tactile feedback in one real-time emotional processing engine",
+    "as_of": "2026-12-21",
+    "source": "Fourier GR-3 Series page",
+    "url": "https://www.fftai.com/en/grx/gr3",
+    "grade": "spec",
+    "note": "Maker's description of the interaction system; no model name. Read on 2026-12-21."
+   },
+   {
+    "value": "Hybrid of fast reflexive control and language-model reasoning",
+    "as_of": "2026-01-06",
+    "source": "Fourier press release via CES coverage",
+    "url": "https://tools.prnewswire.com/en-us/live/20813/release/20260106EN55830",
+    "grade": "claim",
+    "note": "Maker describes a decision architecture; no model name given."
+   }
+  ],
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.fftai.com/en/grx/gr3",
+   "note": "Not stated on the maker page."
+  }
+ },
+ "battery": {
+  "capacity_wh": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.fftai.com/en/grx/gr3",
+    "note": "No battery capacity on the maker page."
+   },
+   {
+    "value": "702 Wh + 234 Wh",
+    "as_of": "2026-12-21",
+    "source": "Robots USA dealer listing",
+    "url": "https://www.robotsusa.com/Fourier-GR-3-Care-Bot-Humanoid-Robot.htm?cs_region=robotsusa",
+    "grade": "trade",
+    "note": "Dealer lists two figures; not summed. Read on 2026-12-21."
+   }
+  ],
+  "runtime_h": {
+   "value": 3,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "Fourier GR-3 Series page",
+   "url": "https://www.fftai.com/en/grx/gr3",
+   "grade": "spec",
+   "note": "Maker states about 3 h battery runtime. Read on 2026-12-21."
+  },
+  "charge": {
+   "value": "Hot-swappable batteries",
+   "as_of": "2026-12-21",
+   "source": "Fourier GR-3 Series page",
+   "url": "https://www.fftai.com/en/grx/gr3",
+   "grade": "spec",
+   "note": "Maker lists hot-swappable batteries; charge time not stated. Read on 2026-12-21."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.fftai.com/en/grx/gr3",
+    "note": "No price on the maker page."
+   },
+   {
+    "value": 99870,
+    "unit": "USD",
+    "as_of": "2026-12-21",
+    "source": "Robots USA dealer listing",
+    "url": "https://www.robotsusa.com/Fourier-GR-3-Care-Bot-Humanoid-Robot.htm?cs_region=robotsusa",
+    "grade": "trade",
+    "note": "Listed price; dealer says pricing is by quotation. Also seen second-hand: euro dealer EUR 110,053.89. Read on 2026-12-21."
+   }
+  ],
+  "availability": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.fftai.com/en/grx/gr3",
+    "note": "No order page; maker site offers a contact form only."
+   },
+   {
+    "value": "US dealer Robots USA: in stock, add to cart or quote, ships in 7-14 business days",
+    "as_of": "2026-12-21",
+    "source": "Robots USA dealer listing",
+    "url": "https://www.robotsusa.com/Fourier-GR-3-Care-Bot-Humanoid-Robot.htm?cs_region=robotsusa",
+    "grade": "trade",
+    "note": "No maker order page read. Read on 2026-12-21."
+   }
+  ],
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.fftai.com/en/grx/gr3",
+   "note": "No delivery count on the maker page."
+  },
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.fftai.com/en/grx/gr3",
+   "note": "No factory named on the maker page."
+  }
+ },
+ "parts": [],
+ "image": null,
+ "measured": []
+}

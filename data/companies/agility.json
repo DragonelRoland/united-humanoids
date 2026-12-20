@@ -1,0 +1,115 @@
+{
+ "id": "agility",
+ "name": "Agility Robotics",
+ "aka": [
+  "Agility",
+  "Agility Robotics, Inc.",
+  "AGLT"
+ ],
+ "region": "west",
+ "country": "United States",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Salem, Oregon",
+  "country": "United States",
+  "lat": 44.9429,
+  "lon": -123.0351,
+  "as_of": "2026-09-30",
+  "source": "Agility, S-4/A (Churchill Capital Corp XI), proxy statement/prospectus",
+  "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm",
+  "grade": "primary"
+ },
+ "founded": {
+  "value": 2015,
+  "as_of": "2026-09-30",
+  "source": "Agility, S-4/A (Churchill Capital Corp XI), proxy statement/prospectus",
+  "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm",
+  "grade": "primary",
+  "note": "S-4/A: Agility was founded in 2015."
+ },
+ "ownership": {
+  "value": "listed (Nasdaq: AGLT)",
+  "as_of": "2026-11-05",
+  "source": "GCN, on Agility listing",
+  "url": "https://gcn.com/humanoid-robot-agility-robotics-becomes-first/23082/",
+  "grade": "trade",
+  "note": "SPAC merger with Churchill Capital Corp XI closed 2026-11-04; trading began 2026-11-05; about $465 million gross proceeds per GCN."
+ },
+ "funding": {
+  "value": 400800000,
+  "unit": "USD",
+  "as_of": "2026-06-30",
+  "source": "Agility, S-4/A (Churchill Capital Corp XI), proxy statement/prospectus",
+  "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm",
+  "grade": "primary",
+  "note": "Gross preferred equity raised through 2026-06-30, before the SPAC; the merger added about $465 million gross (GCN, 2026-11-05)."
+ },
+ "headcount": {
+  "value": 393,
+  "as_of": "2026-06-30",
+  "source": "Agility, S-4/A (Churchill Capital Corp XI), proxy statement/prospectus",
+  "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm",
+  "grade": "primary",
+  "note": "Full-time employees across Salem, Pittsburgh and Fremont; S-4/A expects about 475 after closing."
+ },
+ "factories": [
+  {
+   "name": "RoboFab",
+   "city": "Salem, Oregon",
+   "lat": 44.9429,
+   "lon": -123.0351,
+   "capacity_per_year": 10000,
+   "status": "operating, producing Digit robots; Digit 5 production being prepared",
+   "as_of": "2026-09-30",
+   "source": "Agility, S-4/A (Churchill Capital Corp XI), proxy statement/prospectus",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm",
+   "grade": "primary",
+   "note": "Designed capacity, not output; no production figure published. Press release gives 70,000 sq ft."
+  }
+ ],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "Digit 5 early customer access in the first half of 2027 and general availability by end of 2027.",
+   "as_of": "2026-12-16",
+   "source": "Agility, business update release",
+   "url": "https://www.agilityrobotics.com/content/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai",
+   "grade": "spec",
+   "note": "Planned dates, not deliveries."
+  },
+  {
+   "value": "RoboFab designed for up to 10,000 Digit robots a year, with robot cost targeted at about $75,000 at 1,000 a year and $30,000 at 10,000.",
+   "as_of": "2026-09-30",
+   "source": "Agility, S-4/A (Churchill Capital Corp XI), proxy statement/prospectus",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm",
+   "grade": "primary",
+   "note": "Targets from the S-4/A unit economics, not results."
+  },
+  {
+   "value": "Customer orders for Digit 5 of more than $300 million, about 1,000 robots from one customer, subject to milestones.",
+   "as_of": "2026-09-30",
+   "source": "Agility, S-4/A (Churchill Capital Corp XI), proxy statement/prospectus",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm",
+   "grade": "primary",
+   "note": "Orders as of May 2026; not revenue."
+  },
+  {
+   "value": "First availability outside North America planned in the EU and UK.",
+   "as_of": "2026-09-15",
+   "source": "Agility, Digit 5 launch press release",
+   "url": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
+   "grade": "spec",
+   "note": "CE mark expected."
+  }
+ ],
+ "links": {
+  "website": "https://www.agilityrobotics.com",
+  "careers": null,
+  "press": null
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in Salem, Oregon, United States."
+ }
+}

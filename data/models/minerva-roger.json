@@ -1,0 +1,256 @@
+{
+ "id": "minerva-roger",
+ "company": "minerva",
+ "name": "Roger",
+ "generation": "First prototype (2026)",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A remotely operated, walking humanoid for hazardous work such as bomb disposal and oil and gas sites, shown as a prototype in October 2026 with paid pilots planned.",
+ "status": {
+  "value": "prototype",
+  "as_of": "2026-10-06",
+  "source": "Minerva Humanoids, pre-seed press release",
+  "url": "https://minervahumanoids.com/press/minerva-humanoids-raises-10m-pre-seed-led-by-general-catalyst",
+  "grade": "spec",
+  "note": "Press release: first prototype built about five months after development began; a photo shows it walking on a stage."
+ },
+ "announced": {
+  "value": "2026-10-06",
+  "as_of": "2026-10-06",
+  "source": "Minerva Humanoids, pre-seed press release",
+  "url": "https://minervahumanoids.com/press/minerva-humanoids-raises-10m-pre-seed-led-by-general-catalyst",
+  "grade": "spec",
+  "note": "Company emerged from stealth with the pre-seed announcement."
+ },
+ "first_delivery": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://minervahumanoids.com/",
+   "note": "No delivery to a customer reported."
+  },
+  {
+   "value": "2026-fall",
+   "as_of": "2026-10-06",
+   "source": "Minerva Humanoids, pre-seed press release",
+   "url": "https://minervahumanoids.com/press/minerva-humanoids-raises-10m-pre-seed-led-by-general-catalyst",
+   "grade": "spec",
+   "note": "Planned date, not a delivery: first paid pilot planned for fall 2026, in oil and gas."
+  }
+ ],
+ "tasks": {
+  "value": [
+   "hazardous"
+  ],
+  "as_of": "2026-10-06",
+  "source": "Minerva Humanoids, pre-seed press release",
+  "url": "https://minervahumanoids.com/press/minerva-humanoids-raises-10m-pre-seed-led-by-general-catalyst",
+  "grade": "spec",
+  "note": "Maker: hazardous energy and public safety work; EOD, CBRN sensing, infrastructure protection, casualty evacuation (public safety page)."
+ },
+ "body": {
+  "height_cm": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://minervahumanoids.com/",
+   "note": "Height not given on the home page, public safety page or press release."
+  },
+  "weight_kg": {
+   "value": 100,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Minerva Humanoids, home page",
+   "url": "https://minervahumanoids.com/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states under 100 kg outfitted; value is an upper bound, not a measured weight."
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://minervahumanoids.com/publicsafety",
+   "note": "Degrees of freedom not given."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://minervahumanoids.com/publicsafety",
+   "note": "Not given."
+  },
+  "payload_kg": {
+   "value": 12,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Minerva Humanoids, public safety page",
+   "url": "https://minervahumanoids.com/publicsafety",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 12 kg per hand, up to two tools; marketing page, no test method."
+  },
+  "speed_m_s": {
+   "value": 1.79,
+   "unit": "m/s",
+   "as_of": "2026-12-21",
+   "source": "Minerva Humanoids, public safety page",
+   "url": "https://minervahumanoids.com/publicsafety",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 4-5 mph over stairs and rubble (1.79-2.24 m/s); value is the lower bound."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://minervahumanoids.com/",
+   "note": "Actuator type, transmission and maker not published."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://minervahumanoids.com/",
+   "note": "Not published."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://minervahumanoids.com/publicsafety",
+   "note": "Maker says two five-fingered hands with force feedback; active degrees of freedom not given."
+  },
+  "type": {
+   "value": "Five-fingered hands with force feedback; drive and motor location not stated",
+   "as_of": "2026-12-21",
+   "source": "Minerva Humanoids, public safety page",
+   "url": "https://minervahumanoids.com/publicsafety",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. "
+  },
+  "tactile": {
+   "value": "Force feedback to the operator; tactile sensor type not stated",
+   "as_of": "2026-12-21",
+   "source": "Minerva Humanoids, public safety page",
+   "url": "https://minervahumanoids.com/publicsafety",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Home page says haptic feedback returns contact information to the operator."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://minervahumanoids.com/publicsafety",
+   "note": "Hand maker not stated."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "Cameras send the worksite view to the operator's headset (count and model not stated)",
+   "as_of": "2026-12-21",
+   "source": "Minerva Humanoids, home page",
+   "url": "https://minervahumanoids.com/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://minervahumanoids.com/",
+   "note": "No lidar listed."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://minervahumanoids.com/",
+   "note": "No force-torque sensor listed; force feedback is stated for the hands."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://minervahumanoids.com/",
+   "note": "Not published."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://minervahumanoids.com/",
+   "note": "Not published."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Minerva Intelligence: AI control system for balance, fall recovery and navigation; a human operator does manipulation via VR headset",
+   "as_of": "2026-10-06",
+   "source": "Minerva Humanoids, pre-seed press release",
+   "url": "https://minervahumanoids.com/press/minerva-humanoids-raises-10m-pre-seed-led-by-general-catalyst",
+   "grade": "spec",
+   "note": "Semi-autonomous, remotely operated."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-10-06",
+   "source": "Minerva Humanoids, pre-seed press release",
+   "url": "https://minervahumanoids.com/press/minerva-humanoids-raises-10m-pre-seed-led-by-general-catalyst",
+   "grade": "spec",
+   "note": "Press release calls Minerva Intelligence the company's own control system; research partners are MBZUAI and University of Waterloo (HD, trade)."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://minervahumanoids.com/publicsafety",
+   "note": "Capacity not given."
+  },
+  "runtime_h": {
+   "value": 3,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "Minerva Humanoids, public safety page",
+   "url": "https://minervahumanoids.com/publicsafety",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 3-5+ hours; value is the lower bound. Press (IE, HD, 2026-10) says battery life was not disclosed then."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://minervahumanoids.com/publicsafety",
+   "note": "Charging not described."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://minervahumanoids.com/",
+   "note": "No price published; contact form only."
+  },
+  "availability": {
+   "value": "Not orderable; first paid pilot planned for fall 2026 in oil and gas, operational contracts targeted for 2027",
+   "as_of": "2026-10-06",
+   "source": "Humanoids Daily",
+   "url": "https://www.humanoidsdaily.com/news/minerva-roger-humanoid-10-million-hazardous-work",
+   "grade": "trade",
+   "note": "Pilot and 2027 dates from trade press; press release gives fall 2026 pilots."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://minervahumanoids.com/",
+   "note": "No units delivered to customers reported; prototypes only."
+  },
+  "customers": [],
+  "manufacturer": {
+   "value": "First prototypes built and assembled in Germany (Sindelfingen per trade press); production planned in Germany and the US",
+   "as_of": "2026-10-06",
+   "source": "Minerva Humanoids, pre-seed press release",
+   "url": "https://minervahumanoids.com/press/minerva-humanoids-raises-10m-pre-seed-led-by-general-catalyst",
+   "grade": "spec",
+   "note": "Sindelfingen named in Humanoids Daily (trade); press release says Germany."
+  }
+ },
+ "parts": [],
+ "image": null,
+ "measured": []
+}

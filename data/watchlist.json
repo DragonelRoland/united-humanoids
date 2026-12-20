@@ -1,0 +1,165 @@
+{
+ "note": "Checked and not listed. Each line says why. An entry moves into the directory when a named source meets the rule in SCHEMA.md.",
+ "entries": [
+  {
+   "name": "Galbot G1",
+   "maker": "Galbot",
+   "country": "China",
+   "why": "No named source gives 1,000 units in one year (Huxiu: under 150 in 2025), and no public price for a Western buyer.",
+   "checked": "2026-12-21",
+   "url": "https://m.huxiu.com/article/4866308.html"
+  },
+  {
+   "name": "Kuavo 5",
+   "maker": "Leju Robotics",
+   "country": "China",
+   "why": "577 full-size units sold in 2025 per its prospectus as reported by TMTPost; no public price for a Western buyer.",
+   "checked": "2026-12-21",
+   "url": null
+  },
+  {
+   "name": "Asimov 1",
+   "maker": "Menlo Research",
+   "country": "Singapore",
+   "why": "Open-source biped sold as a $20,000 kit on pre-order; no delivery to a Western buyer confirmed.",
+   "checked": "2026-12-21",
+   "url": "https://asimov.inc"
+  },
+  {
+   "name": "M1",
+   "maker": "Zeroth Robotics",
+   "country": "China",
+   "why": "Toy-size humanoid on pre-order from $2,899; not confirmed that buyers can order and receive it.",
+   "checked": "2026-12-21",
+   "url": "https://zeroth0.com"
+  },
+  {
+   "name": "K-Bot",
+   "maker": "K-Scale Labs",
+   "country": "United States",
+   "why": "Shut down in November 2025 after shipping two units; designs released under non-commercial licences.",
+   "checked": "2026-12-21",
+   "url": "https://mikekalil.com/blog/k-scale-labs-shuts-down/"
+  },
+  {
+   "name": "(model not named)",
+   "maker": "Walden Robotics",
+   "country": "United States",
+   "why": "Toyota spin-out with $300M raised; no hardware shown yet.",
+   "checked": "2026-12-21",
+   "url": "https://thenextweb.com/news/walden-robotics-300-million-toyota-humanoid"
+  },
+  {
+   "name": "Vesoma 1",
+   "maker": "Vesoma",
+   "country": "Germany",
+   "why": "Out of stealth with a 60-person team; only design renders published so far.",
+   "checked": "2026-12-21",
+   "url": "https://dealroom.co/news/155859-munich-humanoid-startup-vesoma-exits-stealth-with-60-person-team-deepmin/"
+  },
+  {
+   "name": "Alfie",
+   "maker": "Prosper Robotics",
+   "country": "United Kingdom",
+   "why": "Home robot not commercially released; no page states what hardware exists.",
+   "checked": "2026-12-21",
+   "url": null
+  },
+  {
+   "name": "T.E.B.",
+   "maker": "Axibo AI",
+   "country": "Canada",
+   "why": "Raised $12M for a humanoid division in April 2025; no prototype shown.",
+   "checked": "2026-12-21",
+   "url": "https://www.humanoidsdaily.com/news/cinema-robotics-firm-axibo-secures-12m-to-build-humanoid-robots-in-canada"
+  },
+  {
+   "name": "(model not named)",
+   "maker": "Bleu Robotics",
+   "country": "France",
+   "why": "Founded December 2025 with a EUR 5M pre-seed; no robot shown.",
+   "checked": "2026-12-21",
+   "url": "https://dealroom.co/news/167824-bleu-robotics-raises-5m"
+  },
+  {
+   "name": "Mona",
+   "maker": "Kind Humanoid",
+   "country": "United States",
+   "why": "Its site now redirects to 1X; status after 2024 not established.",
+   "checked": "2026-12-21",
+   "url": "https://techcrunch.com/2024/10/13/this-three-person-robotics-startup-is-working-with-designer-yves-behar-to-bring-humanoids-home"
+  },
+  {
+   "name": "Eno",
+   "maker": "Genesis AI",
+   "country": "France",
+   "why": "Seen second-hand only; not confirmed that it is a two-armed humanoid.",
+   "checked": "2026-12-21",
+   "url": null
+  },
+  {
+   "name": "Iron",
+   "maker": "Xpeng",
+   "country": "China",
+   "why": "Not yet checked against the inclusion rule.",
+   "checked": "2026-12-21",
+   "url": null
+  },
+  {
+   "name": "CyberOne",
+   "maker": "Xiaomi",
+   "country": "China",
+   "why": "Not yet checked against the inclusion rule.",
+   "checked": "2026-12-21",
+   "url": null
+  },
+  {
+   "name": "Forerunner",
+   "maker": "Kepler",
+   "country": "China",
+   "why": "Not yet checked against the inclusion rule.",
+   "checked": "2026-12-21",
+   "url": null
+  },
+  {
+   "name": "Ameca",
+   "maker": "Engineered Arts",
+   "country": "United Kingdom",
+   "why": "Built to talk and show expression, not to do physical work; outside this directory's scope.",
+   "checked": "2026-12-21",
+   "url": null
+  },
+  {
+   "name": "Yogi",
+   "maker": "Cartwheel Robotics",
+   "country": "United States",
+   "why": "Co-founder announced on LinkedIn in early 2026 that the company is closing; its site no longer loads.",
+   "checked": "2026-12-21",
+   "url": "https://www.linkedin.com/company/cartwheel-robotics"
+  },
+  {
+   "name": "(developer humanoid, $29,990)",
+   "maker": "Feather Robotics",
+   "country": "United States",
+   "why": "Seed round reported by Dealroom; maker's own site and a photo of real hardware not found yet.",
+   "checked": "2026-12-21",
+   "url": "https://dealroom.co/news/156287-feather-robotics-raises-7-6m-seed-for-its-29-990-developer-humanoid/"
+  },
+  {
+   "name": "Domo",
+   "maker": "Rotaku (ZenAI)",
+   "country": "not stated",
+   "why": "Takes $2,999 reservations; its site shows no photo or video of a physical robot and no address.",
+   "checked": "2026-12-21",
+   "url": "https://www.rotaku.ai/"
+  },
+  {
+   "name": "Astro V0",
+   "maker": "UMA",
+   "country": "France",
+   "why": "Shown at Machina Summit 2026 per its own post; no photo of the physical robot found on its pages yet.",
+   "checked": "2026-12-21",
+   "url": "https://uma.bot/tendon-driven-hands/"
+  }
+ ]
+}

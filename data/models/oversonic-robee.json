@@ -1,0 +1,328 @@
+{
+ "id": "oversonic-robee",
+ "company": "oversonic",
+ "name": "RoBee",
+ "generation": "R (industrial) and M (medical)",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A wheeled two-armed humanoid from Italy in an industrial R and a medical M version, with a supply agreement and a first unit at STMicroelectronics in Malta; no price published.",
+ "status": {
+  "value": "production",
+  "as_of": "2025-12-22",
+  "source": "Oversonic press release (PR Newswire)",
+  "url": "https://tools.prnewswire.com/en-us/live/20813/release/20251222EN52198",
+  "grade": "claim",
+  "note": "Company says RoBee is operational at several Italian companies and a first unit is deployed at ST Malta; unit counts not given."
+ },
+ "announced": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.oversonicrobotics.com/",
+  "note": "No announcement date on the maker pages read; Oversonic was founded in 2020."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.oversonicrobotics.com/",
+  "note": "No delivery date on maker pages; ST Malta first unit was reported as deployed on 2025-12-22."
+ },
+ "tasks": {
+  "value": [
+   "manufacturing",
+   "healthcare",
+   "logistics"
+  ],
+  "as_of": "2026-12-21",
+  "source": "Oversonic, homepage and product pages",
+  "url": "https://www.oversonicrobotics.com/",
+  "grade": "spec",
+  "note": "Maker: Series R industrial, Series M healthcare, Series F intralogistics (F page not opened). Read on 2026-12-21."
+ },
+ "body": {
+  "height_cm": [
+   {
+    "value": 165,
+    "as_of": "2026-12-21",
+    "source": "Oversonic, RoBee R page",
+    "url": "https://www.oversonicrobotics.com/robee-r/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Maker states 165-199 cm for R; value is the lower bound."
+   },
+   {
+    "value": 180,
+    "as_of": "2026-12-21",
+    "source": "Oversonic, RoBee M page",
+    "url": "https://www.oversonicrobotics.com/robee-m/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. RoBee M."
+   }
+  ],
+  "weight_kg": [
+   {
+    "value": 293,
+    "as_of": "2026-12-21",
+    "source": "Oversonic, RoBee R page",
+    "url": "https://www.oversonicrobotics.com/robee-r/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Maker states 'up to 293 kg' for R; value is the stated upper limit, not a typical weight."
+   },
+   {
+    "value": 150,
+    "as_of": "2026-12-21",
+    "source": "Oversonic, RoBee M page",
+    "url": "https://www.oversonicrobotics.com/robee-m/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. RoBee M."
+   }
+  ],
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.oversonicrobotics.com/robee-r/",
+   "note": "R page gives no DoF; M page lists '6 + 6 DoF' under Legs only."
+  },
+  "dof_breakdown": {
+   "value": "M page lists '6 + 6 DoF' under Legs; no arm or neck count",
+   "as_of": "2026-12-21",
+   "source": "Oversonic, RoBee M page",
+   "url": "https://www.oversonicrobotics.com/robee-m/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Wheeled base, so the 'Legs' label is unexplained."
+  },
+  "payload_kg": [
+   {
+    "value": 7.5,
+    "as_of": "2026-12-21",
+    "source": "Oversonic, RoBee R page",
+    "url": "https://www.oversonicrobotics.com/robee-r/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. R: maximum per arm."
+   },
+   {
+    "value": 15,
+    "as_of": "2026-12-21",
+    "source": "Oversonic, RoBee R page",
+    "url": "https://www.oversonicrobotics.com/robee-r/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. R: bimanual, from the feature list."
+   },
+   {
+    "value": 5,
+    "as_of": "2026-12-21",
+    "source": "Oversonic, RoBee M page",
+    "url": "https://www.oversonicrobotics.com/robee-m/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. M: single arm."
+   },
+   {
+    "value": 10,
+    "as_of": "2026-12-21",
+    "source": "Oversonic, RoBee M page",
+    "url": "https://www.oversonicrobotics.com/robee-m/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. M: double arm."
+   }
+  ],
+  "speed_m_s": {
+   "value": 1.2,
+   "unit": "m/s",
+   "as_of": "2026-12-21",
+   "source": "Oversonic, RoBee R page",
+   "url": "https://www.oversonicrobotics.com/robee-r/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maximum speed, R; M page also states 1.2 m/s."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.oversonicrobotics.com/robee-r/",
+   "note": "Actuator type, make and count not stated on the R or M pages."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.oversonicrobotics.com/robee-r/",
+   "note": "Not stated."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.oversonicrobotics.com/robee-r/",
+   "note": "Hand specification not stated on the R or M pages; the 2026 product sheet PDFs could not be read."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.oversonicrobotics.com/robee-r/",
+   "note": "Hand specification not stated on the R or M pages; the 2026 product sheet PDFs could not be read."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.oversonicrobotics.com/robee-r/",
+   "note": "Hand specification not stated on the R or M pages; the 2026 product sheet PDFs could not be read."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.oversonicrobotics.com/robee-r/",
+   "note": "Hand specification not stated on the R or M pages; the 2026 product sheet PDFs could not be read."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "Cameras and depth cameras; thermal camera on request",
+   "as_of": "2026-12-21",
+   "source": "Oversonic, RoBee R page",
+   "url": "https://www.oversonicrobotics.com/robee-r/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. R page; M page lists depth cameras and video streaming; no models named."
+  },
+  "lidar": {
+   "value": "Lidars (navigation)",
+   "as_of": "2026-12-21",
+   "source": "Oversonic, RoBee R page",
+   "url": "https://www.oversonicrobotics.com/robee-r/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Number and make not stated; obstacle detection rated SIL 3 per R page."
+  },
+  "force_torque": {
+   "value": "Force/power feedback",
+   "as_of": "2026-12-21",
+   "source": "Oversonic, RoBee R page",
+   "url": "https://www.oversonicrobotics.com/robee-r/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. R page wording; sensor type and make not stated."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.oversonicrobotics.com/robee-r/",
+   "note": "Compute hardware not stated on R or M pages."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.oversonicrobotics.com/robee-r/",
+   "note": "Not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Oversonic cognitive platform: AI perception, real-time decision-making, multimodal interaction",
+   "as_of": "2026-12-21",
+   "source": "Oversonic, homepage",
+   "url": "https://www.oversonicrobotics.com/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Underlying models not named."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-12-21",
+   "source": "Oversonic, homepage",
+   "url": "https://www.oversonicrobotics.com/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page calls it Oversonic's own platform; no AI partner named."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.oversonicrobotics.com/robee-r/",
+   "note": "Capacity not stated on R or M pages."
+  },
+  "runtime_h": [
+   {
+    "value": 8,
+    "as_of": "2026-12-21",
+    "source": "Oversonic, RoBee R page",
+    "url": "https://www.oversonicrobotics.com/robee-r/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. R: 'up to 8 hours'."
+   },
+   {
+    "value": 4,
+    "as_of": "2026-12-21",
+    "source": "Oversonic, RoBee M page",
+    "url": "https://www.oversonicrobotics.com/robee-m/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. M: 'up to 4 hours (typical usage)' in specs; its capabilities text says up to 8 hours."
+   }
+  ],
+  "charge": {
+   "value": "R: two Li-ion batteries, quick swap, inductive auto-recharge; M: one battery, contact auto-recharge",
+   "as_of": "2026-12-21",
+   "source": "Oversonic, RoBee R page",
+   "url": "https://www.oversonicrobotics.com/robee-r/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. M page also mentions inductive fast recharge."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.oversonicrobotics.com/robee-r/",
+   "note": "No price on the product pages; Il Sole 24 Ore (2026-05-05) gives only general humanoid cost estimates, not a RoBee price."
+  },
+  "availability": {
+   "value": "Industrial and healthcare customers in Italy and abroad; ST supply agreement; enquiries via contact page",
+   "as_of": "2025-12-22",
+   "source": "Oversonic, homepage and press release",
+   "url": "https://www.oversonicrobotics.com/",
+   "grade": "claim",
+   "note": "Release says operational at several Italian companies and in hospital trials; no public order route or price."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.oversonicrobotics.com/",
+   "note": "No unit count in the maker pages or the 2025-12 and 2026-06 releases read."
+  },
+  "customers": [
+   {
+    "name": "STMicroelectronics",
+    "note": "Supply agreement for custom RoBee units in several ST plants; first unit at the Malta packaging and test fab; no unit count or value.",
+    "as_of": "2025-12-22",
+    "source": "Oversonic press release (PR Newswire)",
+    "url": "https://tools.prnewswire.com/en-us/live/20813/release/20251222EN52198",
+    "grade": "claim"
+   },
+   {
+    "name": "Italian industrial companies (unnamed)",
+    "note": "Release says RoBee is operational at several Italian companies; names not given.",
+    "as_of": "2025-12-22",
+    "source": "Oversonic press release (PR Newswire)",
+    "url": "https://tools.prnewswire.com/en-us/live/20813/release/20251222EN52198",
+    "grade": "claim"
+   }
+  ],
+  "manufacturer": {
+   "value": "Own technology and production center, Carate Brianza, Italy",
+   "as_of": "2025-12-22",
+   "source": "Oversonic press release (PR Newswire)",
+   "url": "https://tools.prnewswire.com/en-us/live/20813/release/20251222EN52198",
+   "grade": "claim",
+   "note": "Release names Carate Brianza as technology and production center; assembly volume not stated."
+  }
+ },
+ "parts": [],
+ "image": {
+  "url": "https://www.oversonicrobotics.com/images/robee-r-022.jpg",
+  "page": "https://www.oversonicrobotics.com/robee-r/",
+  "credit": "Oversonic Robotics",
+  "as_of": "2026-12-21",
+  "full_body": false
+ },
+ "measured": []
+}

@@ -1,0 +1,284 @@
+{
+ "id": "igus-iggy-rob",
+ "company": "igus",
+ "name": "Iggy Rob",
+ "generation": "Iggy Rob",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 1.70 m, EUR 47,999 humanoid on igus's ReBeL Move wheeled base with two 6-DoF ReBeL arms; igus offers it after an on-site trial, and no deliveries are stated.",
+ "status": {
+  "value": "pilot",
+  "as_of": "2025-05-01",
+  "source": "igus press release, Iggy Rob",
+  "url": "https://press.igus.com/?p=2484",
+  "grade": "spec",
+  "note": "Offered for purchase after a 'test before invest' trial; no customer deliveries stated by igus."
+ },
+ "announced": {
+  "value": "2025-05-01",
+  "as_of": "2025-05-01",
+  "source": "igus press release, Iggy Rob",
+  "url": "https://press.igus.com/?p=2484",
+  "grade": "spec",
+  "note": "Press release dateline 1 May 2025; heise reported 7 May 2025. Automatica June 2025 showing not verified."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.igus.eu/product/22702",
+  "note": "No delivery date on igus pages or press release read."
+ },
+ "tasks": {
+  "value": [
+   "manufacturing",
+   "hospitality",
+   "logistics"
+  ],
+  "as_of": "2025-05-01",
+  "source": "igus press release, Iggy Rob",
+  "url": "https://press.igus.com/?p=2484",
+  "grade": "spec",
+  "note": "Maker lists reception service, facility transport, canteen tasks; igus plans internal use inserting parts into injection-molding machines."
+ },
+ "body": {
+  "height_cm": {
+   "value": 170,
+   "unit": "cm",
+   "as_of": "2025-05-01",
+   "source": "igus press release, Iggy Rob",
+   "url": "https://press.igus.com/?p=2484",
+   "grade": "spec",
+   "note": "Maker states 'approximately 1.70 meters (67 inches)'."
+  },
+  "weight_kg": {
+   "value": 101,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "igus.eu product page, iggy Rob",
+   "url": "https://www.igus.eu/product/22702",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page lists 'Weight 101 kg'; not stated whether the battery is included."
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.igus.eu/product/22702",
+   "note": "Page names only arms '2 x ReBeL-6DOF-03' (6 DoF each); no total given."
+  },
+  "dof_breakdown": {
+   "value": "arms 6x2; hands, base and head display not counted",
+   "as_of": "2026-12-21",
+   "source": "igus.eu product page, iggy Rob",
+   "url": "https://www.igus.eu/product/22702",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Arm type ReBeL-6DOF-03 per page; no other breakdown stated."
+  },
+  "payload_kg": [
+   {
+    "value": 2,
+    "unit": "kg",
+    "as_of": "2026-12-21",
+    "source": "igus.eu product page, iggy Rob",
+    "url": "https://www.igus.eu/product/22702",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Maker states 'load capacity of 2 kg per arm'; maximum component weight 1.5 kg."
+   },
+   {
+    "value": 100,
+    "unit": "kg",
+    "as_of": "2025-05-01",
+    "source": "igus press release, Iggy Rob",
+    "url": "https://press.igus.com/?p=2484",
+    "grade": "spec",
+    "note": "Maker's 100 kg 'payload' is the ReBeL Move base figure (50 kg load capacity); not an arm payload."
+   }
+  ],
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.igus.eu/product/22702",
+   "note": "Page gives arm speed up to 45 deg/s only; no travel speed."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Arms use ReBeL cobot joints: igus describes a plastic tribo strain wave gear integrated with motor, encoder and controller.",
+   "as_of": "2021-11-04",
+   "source": "igus press release, ReBeL cobot (2021)",
+   "url": "https://press.igus.eu/cost-effective-automation-igus-presents-the-worlds-lightest-cobot/",
+   "grade": "spec",
+   "note": "Describes the ReBeL cobot of 2021, not Iggy Rob's pages; igus states it developed ReBeL. Base drive not described."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.igus.eu/product/22702",
+   "note": "Actuator count not stated; page gives two 6-DoF arms."
+  },
+  "groups": [
+   {
+    "group": "arms",
+    "type": "rotary",
+    "transmission": "strain-wave",
+    "motor": null,
+    "made": "in-house",
+    "supplier": null,
+    "count": 12,
+    "peak": null,
+    "as_of": "2021-11-04",
+    "source": "igus press release, ReBeL cobot (2021)",
+    "url": "https://press.igus.eu/cost-effective-automation-igus-presents-the-worlds-lightest-cobot/",
+    "grade": "spec",
+    "note": "Count is 2 arms x 6 DoF from the product page; gear described for the ReBeL cobot generally. Motor type not stated there."
+   }
+  ]
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.igus.eu/product/22702",
+   "note": "Page says 'bionic hands' plus selectable suction and ReBeL grippers; no finger DoF."
+  },
+  "type": {
+   "value": "bionic hand, four fingers",
+   "as_of": "2025-06-10",
+   "source": "Hannover Messe report on Iggy Rob",
+   "url": "https://www.hannovermesse.de/en/news/news-articles/cologne-gets-business-rolling-with-humanoid-robots",
+   "grade": "trade",
+   "note": "Report says two four-fingered bionic hands; drive and motor location not stated; seen in a translated page."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.igus.eu/product/22702",
+   "note": "Not stated."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.igus.eu/product/22702",
+   "note": "Page says 'bionic hands' without naming a maker."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "3D cameras in chest and vehicle",
+   "as_of": "2026-12-21",
+   "source": "igus.eu product page, iggy Rob",
+   "url": "https://www.igus.eu/product/22702",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 'LIDAR sensors and 3D cameras in the chest area and vehicle'; models not named."
+  },
+  "lidar": {
+   "value": "LIDAR sensors in chest and vehicle",
+   "as_of": "2026-12-21",
+   "source": "igus.eu product page, iggy Rob",
+   "url": "https://www.igus.eu/product/22702",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Models not named."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.igus.eu/product/22702",
+   "note": "Not stated; igus says ReBeL senses force through motor current (2021 release, cobot)."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.igus.eu/product/22702",
+   "note": "Page says igus Robot Control runs on board; chip not named."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.igus.eu/product/22702",
+   "note": "Not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "igus Robot Control (iRC) with ROS2 interface",
+   "as_of": "2026-12-21",
+   "source": "igus.eu product page, iggy Rob",
+   "url": "https://www.igus.eu/product/22702",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. No learned control model named."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-12-21",
+   "source": "igus.eu product page, iggy Rob",
+   "url": "https://www.igus.eu/product/22702",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. No AI partner named."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.igus.eu/product/22702",
+   "note": "Capacity not stated."
+  },
+  "runtime_h": {
+   "value": 8,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "igus.eu product page, iggy Rob",
+   "url": "https://www.igus.eu/product/22702",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 'up to 8 hours' continuous on one charge."
+  },
+  "charge": {
+   "value": "Returns to a charging station",
+   "as_of": "2025-06-10",
+   "source": "Hannover Messe report on Iggy Rob",
+   "url": "https://www.hannovermesse.de/en/news/news-articles/cologne-gets-business-rolling-with-humanoid-robots",
+   "grade": "trade",
+   "note": "Report says it works about eight hours before returning to its charging station; charging method not detailed."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "value": 54500,
+    "unit": "USD",
+    "as_of": "2025-05-01",
+    "source": "igus press release, Iggy Rob",
+    "url": "https://press.igus.com/?p=2484",
+    "grade": "spec",
+    "note": "Maker states 'approximately $54,500'; price in EUR is 47,999, valid after a successful trial."
+   }
+  ],
+  "availability": {
+   "value": "Orderable in Europe after an on-site 'test before invest' trial with igus; no general release date",
+   "as_of": "2025-05-01",
+   "source": "igus press release, Iggy Rob",
+   "url": "https://press.igus.com/?p=2484",
+   "grade": "spec",
+   "note": "Press release says customers can buy after a successful trial. Ordering outside Europe not stated."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.igus.eu/product/22702",
+   "note": "No unit count in igus pages or press release read."
+  },
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.igus.eu/product/22702",
+   "note": "Not stated for Iggy Rob; igus has a factory in Cologne Porz-Lind."
+  }
+ },
+ "parts": [],
+ "image": null,
+ "measured": []
+}

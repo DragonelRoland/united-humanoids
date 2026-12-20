@@ -1,0 +1,301 @@
+{
+ "id": "neura-4ne-1-mini",
+ "company": "neura",
+ "name": "4NE1 Mini",
+ "generation": "Mini",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 1.32 m, 36 kg humanoid in Standard and Pro versions with reservations open from EUR 19,999; no deliveries found.",
+ "status": {
+  "value": "prototype",
+  "as_of": "2026-12-21",
+  "source": "NEURA, 4NE1 Mini reservation page",
+  "url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Reservations open, expected available in 2026; no delivery found."
+ },
+ "announced": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+  "note": "No dated announcement found on pages I opened."
+ },
+ "first_delivery": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+   "note": "Maker says both versions are expected available in 2026."
+  },
+  {
+   "value": "2026-04",
+   "as_of": "2026-01",
+   "source": "Robohorizon",
+   "url": "https://robohorizon.com/en-us/news/2026/01/neura-robotics-opens-preorders-for-98k-porsche-designed-humanoid",
+   "grade": "trade",
+   "note": "Robohorizon says shipping April 2026. A plan, not a delivery."
+  }
+ ],
+ "tasks": {
+  "value": [
+   "education",
+   "research",
+   "entertainment"
+  ],
+  "as_of": "2026-12-21",
+  "source": "NEURA, 4NE1 Mini reservation page",
+  "url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Standard: education, basic voice interaction, entertainment. Pro: education, interaction, research, manipulation."
+ },
+ "body": {
+  "height_cm": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+    "note": "Not on the reservation page."
+   },
+   {
+    "value": 132,
+    "unit": "cm",
+    "as_of": "2026-01",
+    "source": "Robohorizon",
+    "url": "https://robohorizon.com/en-us/news/2026/01/neura-robotics-opens-preorders-for-98k-porsche-designed-humanoid",
+    "grade": "trade",
+    "note": "Robohorizon says 132 cm (4 ft 4 in)."
+   }
+  ],
+  "weight_kg": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+    "note": "Not on the reservation page."
+   },
+   {
+    "value": 36,
+    "unit": "kg",
+    "as_of": "2026-01",
+    "source": "Robohorizon",
+    "url": "https://robohorizon.com/en-us/news/2026/01/neura-robotics-opens-preorders-for-98k-porsche-designed-humanoid",
+    "grade": "trade",
+    "note": "Robohorizon says 36 kg (79 lb)."
+   }
+  ],
+  "dof_total": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+    "note": "Not on the reservation page."
+   },
+   {
+    "value": 25,
+    "unit": "DoF",
+    "as_of": "2026-01",
+    "source": "Robohorizon",
+    "url": "https://robohorizon.com/en-us/news/2026/01/neura-robotics-opens-preorders-for-98k-porsche-designed-humanoid",
+    "grade": "trade",
+    "note": "Robohorizon says 25 DoF."
+   }
+  ],
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+   "note": "Not stated."
+  },
+  "payload_kg": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+    "note": "Not on the reservation page."
+   },
+   {
+    "value": 3,
+    "unit": "kg",
+    "as_of": "2026-01",
+    "source": "Robohorizon",
+    "url": "https://robohorizon.com/en-us/news/2026/01/neura-robotics-opens-preorders-for-98k-porsche-designed-humanoid",
+    "grade": "trade",
+    "note": "Robohorizon says 3 kg payload."
+   }
+  ],
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+   "note": "Not stated."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+   "note": "Not stated."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+   "note": "Not stated."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "value": 12,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "NEURA, 4NE1 Mini reservation page",
+   "url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Pro only: 12 DoF dexterous hands. Standard: manipulation not included."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+   "note": "Not stated."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+   "note": "Not stated."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+   "note": "Not stated."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+   "note": "Not listed."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+   "note": "Not listed."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+   "note": "Not listed."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+   "note": "Not listed. Robohorizon names no chip either."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+   "note": "Not listed."
+  }
+ },
+ "ai": {
+  "model": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+   "note": "Page says full connection to the Neuraverse; no control model named."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+   "note": "Not stated."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+   "note": "Not listed."
+  },
+  "runtime_h": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+    "note": "Not on the reservation page."
+   },
+   {
+    "value": 2.5,
+    "unit": "h",
+    "as_of": "2026-01",
+    "source": "Robohorizon",
+    "url": "https://robohorizon.com/en-us/news/2026/01/neura-robotics-opens-preorders-for-98k-porsche-designed-humanoid",
+    "grade": "trade",
+    "note": "Robohorizon says about 2.5 hours of active use."
+   }
+  ],
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+   "note": "Not listed."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+    "note": "Maker prices in EUR only."
+   },
+   {
+    "value": 19999,
+    "unit": "EUR",
+    "as_of": "2026-12-21",
+    "source": "NEURA, 4NE1 Mini reservation page",
+    "url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Standard, estimated, EUR, excl. taxes and shipping. Pro EUR 29,999. EUR 100 refundable deposit."
+   }
+  ],
+  "availability": {
+   "value": "Reservations open on NEURA's site (Standard and Pro), expected available in 2026",
+   "as_of": "2026-12-21",
+   "source": "NEURA, 4NE1 Mini reservation page",
+   "url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Deposit EUR 100, credited to the price."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+   "note": "No delivery count found."
+  },
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://neura-robotics.com/product/4ne1-mini-reservation/",
+   "note": "Not stated."
+  }
+ },
+ "parts": [],
+ "image": null,
+ "measured": []
+}

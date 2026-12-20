@@ -1,0 +1,375 @@
+{
+ "id": "agibot-g2",
+ "company": "agibot",
+ "name": "G2",
+ "generation": "Genie G-series, second model",
+ "predecessor": "agibot-g1",
+ "form": "wheeled",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 185 kg wheeled two-arm industrial humanoid launched in October 2025, in production and used at Longcheer's tablet line; the maker publishes no list price.",
+ "status": {
+  "value": "production",
+  "as_of": "2025-10-16",
+  "source": "Jiemian, report of the G2 launch",
+  "url": "https://m.jiemian.com/article/13473179.html",
+  "grade": "trade",
+  "note": "Report says mass production is achieved and first commercial deliveries have started. The 15,000th AgiBot unit (2026-06-28) was a G2 (Tencent News)."
+ },
+ "announced": {
+  "value": "2025-10-16",
+  "as_of": "2026-12-21",
+  "source": "Jiemian, report of the G2 launch",
+  "url": "https://m.jiemian.com/article/13473179.html",
+  "grade": "trade",
+  "note": "Launch event 2025-10-16; seen with a Ningbo launch and production ceremony the same afternoon. Maker page carries no date."
+ },
+ "first_delivery": {
+  "value": "2025-12",
+  "as_of": "2026-06-29",
+  "source": "Tencent News, report on the 15,000th unit",
+  "url": "https://news.qq.com/rain/a/20260629A01UNT00",
+  "grade": "trade",
+  "note": "Says G2 has been at Longcheer since December 2025. Jiemian says first deliveries began with the Joyson order at the 2025-10-16 launch; no exact date."
+ },
+ "tasks": {
+  "value": [
+   "manufacturing",
+   "logistics",
+   "automotive"
+  ],
+  "as_of": "2026-12-21",
+  "source": "Tencent News, report on the 15,000th unit",
+  "url": "https://news.qq.com/rain/a/20260629A01UNT00",
+  "grade": "trade",
+  "note": "Reported customer fields: 3C manufacturing, warehousing, logistics and commercial services; also assembly of auto parts at Joyson (China Daily, 2026-03-31)."
+ },
+ "body": {
+  "height_cm": {
+   "value": 122.5,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "AgiBot G2 user manual, specification table",
+   "url": "https://agibot.com/filepage/296.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Adjustable 1225 to 1795 mm; value is the lower bound, from 122.5 cm. Footprint 640 x 760 mm."
+  },
+  "weight_kg": {
+   "value": 185,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "AgiBot G2 user manual, specification table",
+   "url": "https://agibot.com/filepage/296.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Manual lists 185 kg."
+  },
+  "dof_total": [
+   {
+    "value": 25,
+    "unit": "DoF",
+    "as_of": "2026-12-21",
+    "source": "AgiBot G2 user manual, specification table",
+    "url": "https://agibot.com/filepage/296.html",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. 25 DoF excluding end effectors. The listed parts sum to 22, and the manual does not explain the gap."
+   },
+   {
+    "value": 26,
+    "unit": "DoF",
+    "as_of": "2026-12-21",
+    "source": "RobotShop product page",
+    "url": "https://www.robotshop.com/products/agibot-g2-wheeled-humanoid-robot",
+    "grade": "trade",
+    "note": "Retailer lists 26 DoF base body, expandable to about 50 with optional hands. Page opened on 2026-12-21."
+   }
+  ],
+  "dof_breakdown": {
+   "value": "head 3, arms 7x2, torso 5 (incl. 3-DoF waist), chassis 4 steerable wheels; hands not counted",
+   "as_of": "2026-12-21",
+   "source": "AgiBot G2 user manual, specification table",
+   "url": "https://agibot.com/filepage/296.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Parts sum to 22, not the stated 25. The intro also mentions a 2-DoF foldable lifting leg not in the table."
+  },
+  "payload_kg": {
+   "value": 5,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "AgiBot G2 user manual, specification table",
+   "url": "https://agibot.com/filepage/296.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Rated 5 kg per arm, 10 kg both arms, 15 kg peak both arms."
+  },
+  "speed_m_s": {
+   "value": 1.5,
+   "unit": "m/s",
+   "as_of": "2026-12-21",
+   "source": "AgiBot G2 user manual, specification table",
+   "url": "https://agibot.com/filepage/296.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maximum chassis speed."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Joint actuators described only as high-performance; type, reducer and supplier are not stated. Torque sensors on every arm joint.",
+   "as_of": "2026-12-21",
+   "source": "AgiBot G2 user manual",
+   "url": "https://agibot.com/filepage/296.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Product page also gives no actuator detail."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agibot.com/products/G2",
+   "note": "Neither the product page nor the user manual states an actuator count."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.agibot.com/products/G2",
+    "note": "Manual says dexterous hands and grippers are optional and lists no hand DoF."
+   },
+   {
+    "value": 12,
+    "unit": "DoF",
+    "as_of": "2026-12-21",
+    "source": "RobotShop product page",
+    "url": "https://www.robotshop.com/products/agibot-g2-wheeled-humanoid-robot",
+    "grade": "trade",
+    "note": "Retailer says up to 12 active DoF per hand with optional hands; seen on the opened page, not on a maker page."
+   }
+  ],
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agibot.com/products/G2",
+   "note": "Jiemian says the G2 uses the OmniHand professional tactile hand; no drive or motor placement is published for it."
+  },
+  "tactile": {
+   "value": "Tactile dexterous hand (OmniHand professional model); no taxel count",
+   "as_of": "2026-12-21",
+   "source": "Jiemian, report of the G2 launch",
+   "url": "https://m.jiemian.com/article/13473179.html",
+   "grade": "trade",
+   "note": "Described as a tactile dexterous hand used in logistics. No sensor specification given."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agibot.com/products/G2",
+   "note": "OmniHand is sold under the AgiBot name; no page opened states who manufactures it."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "Head: 1 binocular pair (1920x1536, 60 FPS), 3 fisheye, 1 RGB-D; wrists: 2 RGB-D; 4-microphone array",
+   "as_of": "2026-12-21",
+   "source": "AgiBot G2 user manual, specification table",
+   "url": "https://agibot.com/filepage/296.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Resolutions and fields of view are in the manual."
+  },
+  "lidar": {
+   "value": "2 chassis LiDARs (360 deg, 200,000 points/s, 10 Hz); 8 ultrasonic sensors",
+   "as_of": "2026-12-21",
+   "source": "AgiBot G2 user manual, specification table",
+   "url": "https://agibot.com/filepage/296.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Make and model not stated."
+  },
+  "force_torque": {
+   "value": "Joint torque sensors on every arm joint, TCP 6-axis force readings per arm; resolution 0.02 N·m or better, sampling 5 kHz or more",
+   "as_of": "2026-12-21",
+   "source": "AgiBot G2 user manual, specification table",
+   "url": "https://agibot.com/filepage/296.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Jiemian calls the arm a first 'cross-wrist' force-control arm; that is a design name, not a sensor spec."
+  }
+ },
+ "compute": {
+  "chip": [
+   {
+    "value": "Standard: 500 TOPS (INT8), 24 Cortex-A78 cores. High-computing: 2070 TFLOPS (FP4), 14 Poseidon-AE cores. Chips not named.",
+    "as_of": "2026-12-21",
+    "source": "AgiBot G2 user manual, specification table",
+    "url": "https://agibot.com/filepage/296.html",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. The manual does not name the chip."
+   },
+   {
+    "value": "NVIDIA Jetson Thor T5000, 2070 TFLOPS (FP4), sensor latency under 10 ms",
+    "as_of": "2025-10-16",
+    "source": "Jiemian, report of the G2 launch",
+    "url": "https://m.jiemian.com/article/13473179.html",
+    "grade": "trade",
+    "note": "Also stated by RobotShop. The maker pages opened name no chip."
+   }
+  ],
+  "memory": {
+   "value": "Standard 64 GB; high-computing 128 GB; 2 TB NVMe SSD both",
+   "as_of": "2026-12-21",
+   "source": "AgiBot G2 user manual, specification table",
+   "url": "https://agibot.com/filepage/296.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Per the compute table."
+  }
+ },
+ "ai": {
+  "model": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agibot.com/products/G2",
+   "note": "Page names Genie RL for rapid deployment and the manual a LinkSoul persona platform (beta); no control model is named."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agibot.com/products/G2",
+   "note": "No AI partner named on the product page or in the manual."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "value": 1652,
+   "unit": "Wh",
+   "as_of": "2026-12-21",
+   "source": "AgiBot G2 user manual, specification table",
+   "url": "https://agibot.com/filepage/296.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Two hot-swappable batteries, 48 V, 34 Ah total; single-battery operation not supported."
+  },
+  "runtime_h": {
+   "value": 4,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "AgiBot G2 user manual, specification table",
+   "url": "https://agibot.com/filepage/296.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. About 4 h at rated power of about 400 W."
+  },
+  "charge": {
+   "value": "Charger 54.75 V, 15 A, up to 821 W; input 100-240 V; autonomous recharge with optional dock",
+   "as_of": "2026-12-21",
+   "source": "AgiBot G2 user manual, specification table",
+   "url": "https://agibot.com/filepage/296.html",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Charging port at the rear; original charger only."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.agibot.com/products/G2",
+    "note": "Product page lists no price; sales contact only. Chinese price not found."
+   },
+   {
+    "value": 166999.79,
+    "unit": "USD",
+    "as_of": "2026-12-21",
+    "source": "RobotShop product page",
+    "url": "https://www.robotshop.com/products/agibot-g2-wheeled-humanoid-robot",
+    "grade": "trade",
+    "note": "Retailer listing, special order, page data dated 2026-12-09. Not a maker price."
+   }
+  ],
+  "availability": {
+   "value": "China: first commercial deliveries since 2025; sold to industrial customers. Outside China: RobotShop lists it as special order.",
+   "as_of": "2025-10-16",
+   "source": "Jiemian; RobotShop",
+   "url": "https://m.jiemian.com/article/13473179.html",
+   "grade": "trade",
+   "note": "RobotShop page does not state shipping regions. Maker page gives sales@agibot.com only."
+  },
+  "units_shipped": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.agibot.com/products/G2",
+    "note": "No G2-only count published. The 15,000th AgiBot unit was a G2 but that is not a G2 total."
+   },
+   {
+    "value": 1412,
+    "unit": "units",
+    "as_of": "2025-12-08",
+    "source": "36Kr, citing co-founder Peng Zhihui",
+    "url": "https://eu.36kr.com/zh/p/3587759254913280",
+    "grade": "claim",
+    "note": "Cumulative Genie G1 and G2 combined, counted as rolled off the line (not deliveries), as of 2025-12-08."
+   }
+  ],
+  "customers": [
+   {
+    "name": "Longcheer (龙旗科技)",
+    "note": "Framework order worth several hundred million yuan for nearly 1,000 robots, 2025-10-09; G2 runs on its tablet test line in Nanchang.",
+    "as_of": "2025-10-16",
+    "source": "Jiemian, G2 launch report",
+    "url": "https://m.jiemian.com/article/13473179.html",
+    "grade": "trade"
+   },
+   {
+    "name": "Joyson Electronics (均胜电子)",
+    "note": "Purchase contract worth over 100 million yuan; G2 does flexible assembly with a 12.97 s cycle (China Daily).",
+    "as_of": "2025-10-16",
+    "source": "Jiemian, G2 launch report",
+    "url": "https://m.jiemian.com/article/13473179.html",
+    "grade": "trade"
+   }
+  ],
+  "manufacturer": {
+   "value": "AgiBot's own line in Shanghai",
+   "as_of": "2026-06-29",
+   "source": "Tencent News, report on the 15,000th unit",
+   "url": "https://news.qq.com/rain/a/20260629A01UNT00",
+   "grade": "trade",
+   "note": "The 15,000th unit, a G2, rolled off the line in Shanghai on 2026-06-28; plant not named."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "NVIDIA",
+   "relation": "reported",
+   "qty_per_robot": null,
+   "as_of": "2025-10-16",
+   "source": "Jiemian, report of the G2 launch",
+   "url": "https://m.jiemian.com/article/13473179.html",
+   "grade": "trade",
+   "note": "Jetson Thor T5000 on the high-computing version; the maker pages opened do not name it."
+  }
+ ],
+ "image": null,
+ "measured": [
+  {
+   "what": "6-day tablet inspection livestream, 8 robots",
+   "value": 99.99,
+   "unit": "% success",
+   "kind": "maker",
+   "event": "Longcheer Nanchang tablet final-inspection line",
+   "as_of": "2026-06-29",
+   "source": "Tencent News",
+   "url": "https://news.qq.com/rain/a/20260629A01UNT00",
+   "grade": "trade",
+   "note": "Over 64 h cumulative and about 17,000 tablets inspected; one early fault stopped it for about 2 minutes."
+  },
+  {
+   "what": "flexible assembly cycle time",
+   "value": 12.97,
+   "unit": "s",
+   "kind": "maker",
+   "event": "Joyson Electronics assembly line",
+   "as_of": "2026-03-31",
+   "source": "China Daily",
+   "url": "https://cn.chinadaily.com.cn/a/202603/31/WS69cb3cc2a310942cc49a5b7c.html",
+   "grade": "trade",
+   "note": "Fastest cycle for three-pin positioning; success rate above 99% as reported."
+  }
+ ]
+}

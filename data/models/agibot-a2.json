@@ -1,0 +1,310 @@
+{
+ "id": "agibot-a2",
+ "company": "agibot",
+ "name": "A2",
+ "generation": "Yuanzheng A-series, second model",
+ "predecessor": "agibot-a1",
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 169 cm, 69 kg full-size biped for interactive service, shipped in China; A2-W (wheeled) and A2 Max are separate variants, and no price is published.",
+ "status": {
+  "value": "production",
+  "as_of": "2025-12-08",
+  "source": "36Kr, citing AgiBot co-founder Peng Zhihui at the 5,000th unit event",
+  "url": "https://eu.36kr.com/zh/p/3587759254913280",
+  "grade": "claim",
+  "note": "1,742 Yuanzheng A1/A2 units off the line by 2025-12-08; A2 cannot be split out."
+ },
+ "announced": {
+  "value": "2024-08",
+  "as_of": "2025-08-18",
+  "source": "ifeng, report on AgiBot's 24-hour walk",
+  "url": "https://tech.ifeng.com/c/8luccBBEXSq",
+  "grade": "trade",
+  "note": "Article of 2025-08-18 says the A2 was released on 18 August of the previous year; month only."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://agibot.com/products/A2_Ultra",
+  "note": "The page and developer docs give no delivery date; no A2-only delivery date found."
+ },
+ "tasks": {
+  "value": [
+   "retail",
+   "hospitality"
+  ],
+  "as_of": "2025-08-18",
+  "source": "ifeng, report on AgiBot's 24-hour walk",
+  "url": "https://tech.ifeng.com/c/8luccBBEXSq",
+  "grade": "trade",
+  "note": "Article says the A2 is designed for interactive service scenarios; tags are the closest schema match."
+ },
+ "body": {
+  "height_cm": {
+   "value": 169,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "AgiBot A2 Ultra product page",
+   "url": "https://agibot.com/products/A2_Ultra",
+   "grade": "spec",
+   "note": "Read on 2026-12-21; page states 169 cm; docs state 169 x 75 x 30 cm."
+  },
+  "weight_kg": {
+   "value": 69,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "AgiBot A2 Ultra product page",
+   "url": "https://agibot.com/products/A2_Ultra",
+   "grade": "spec",
+   "note": "Read on 2026-12-21; about 69 kg for the Ultra, the page's LITE variant is 64 kg."
+  },
+  "dof_total": {
+   "value": 40,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "AgiBot A2 Ultra product page",
+   "url": "https://agibot.com/products/A2_Ultra",
+   "grade": "spec",
+   "note": "Read on 2026-12-21; page states 40 total DoF, which matches the breakdown only if the 6-DoF hands are counted."
+  },
+  "dof_breakdown": {
+   "value": "neck 2, arms 7x2, legs 6x2, hands 6x2 (sums to 40); waist not listed",
+   "as_of": "2026-12-21",
+   "source": "AgiBot A2 Ultra product page",
+   "url": "https://agibot.com/products/A2_Ultra",
+   "grade": "spec",
+   "note": "Read on 2026-12-21; page lists neck, single arm, single leg and single hand DoF."
+  },
+  "payload_kg": {
+   "value": 2,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "AgiBot A2 Ultra product page",
+   "url": "https://agibot.com/products/A2_Ultra",
+   "grade": "spec",
+   "note": "Read on 2026-12-21; page labels it max arm load; docs say 2 kg with dexterous hand, and does not say per arm."
+  },
+  "speed_m_s": {
+   "value": 1.2,
+   "unit": "m/s",
+   "as_of": "2026-12-21",
+   "source": "AgiBot A2 Ultra product page",
+   "url": "https://agibot.com/products/A2_Ultra",
+   "grade": "spec",
+   "note": "Read on 2026-12-21; page states max 1.2 m/s; the LITE variant is 0.8 m/s."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://agibot.com/products/A2_Ultra",
+   "note": "Page and docs list joint ranges and a knee peak torque but no actuator type, reducer or maker."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://agibot.com/products/A2_Ultra",
+   "note": "Page and docs give DoF only; no actuator count is stated."
+  },
+  "groups": [
+   {
+    "group": "legs",
+    "type": "unknown",
+    "transmission": "unknown",
+    "motor": null,
+    "made": "unknown",
+    "supplier": null,
+    "count": null,
+    "peak": "270 N·m (knee)",
+    "as_of": "2026-12-21",
+    "source": "AgiBot A2 Ultra product page",
+    "url": "https://agibot.com/products/A2_Ultra",
+    "grade": "spec",
+    "note": "Read on 2026-12-21; page gives peak knee torque only, with no type, reducer or maker."
+   }
+  ]
+ },
+ "hands": {
+  "dof": {
+   "value": 6,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "AgiBot A2 Ultra product page",
+   "url": "https://agibot.com/products/A2_Ultra",
+   "grade": "spec",
+   "note": "Read on 2026-12-21; page states a 6-DoF dexterous hand, single hand DoF 6."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://agibot.com/products/A2_Ultra",
+   "note": "Page names a dexterous hand and grasp loads (under 3 kg palm down) but not the drive or motor placement."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://agibot.com/products/A2_Ultra",
+   "note": "No tactile sensing is listed for the hand on the page or in the docs."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://agibot.com/products/A2_Ultra",
+   "note": "Neither the page nor the docs state who makes the hand."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "RGB-D (head, groin), RGB (chest), 2 chest fisheye, array microphone",
+   "as_of": "2026-12-21",
+   "source": "AgiBot A2 developer docs, overview",
+   "url": "https://open.agibot.com/docs/en/aimdk/a2/v2_0/dev_guide/01-a2_overview",
+   "grade": "spec",
+   "note": "Read on 2026-12-21; the product page lists RGB-D, RGB and fisheye cameras without positions."
+  },
+  "lidar": {
+   "value": "3D LiDAR, range 0.2-40 m at 10% reflectivity, 0.2-70 m at 80%",
+   "as_of": "2026-12-21",
+   "source": "AgiBot A2 developer docs, overview",
+   "url": "https://open.agibot.com/docs/en/aimdk/a2/v2_0/dev_guide/01-a2_overview",
+   "grade": "spec",
+   "note": "Read on 2026-12-21; make and model not stated; the LITE variant has none."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://agibot.com/products/A2_Ultra",
+   "note": "No force-torque sensor is listed on the page or docs; docs say arm collision sensing is supported."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "NVIDIA Jetson Orin 64G high-performance board; 16-core CPU on the basic board",
+   "as_of": "2026-12-21",
+   "source": "AgiBot A2 Ultra product page",
+   "url": "https://agibot.com/products/A2_Ultra",
+   "grade": "spec",
+   "note": "Read on 2026-12-21; docs name Jetson AGX Orin 64 GB; the cerebellum control chip is not stated."
+  },
+  "memory": {
+   "value": "64 GB (from the Orin module name)",
+   "as_of": "2026-12-21",
+   "source": "AgiBot A2 Ultra product page",
+   "url": "https://agibot.com/products/A2_Ultra",
+   "grade": "spec",
+   "note": "Read on 2026-12-21; the page does not label 64G as memory; no memory table is published."
+  }
+ },
+ "ai": {
+  "model": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://agibot.com/products/A2_Ultra",
+   "note": "The page names only a customisable Linksoul platform, not a control model."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://agibot.com/products/A2_Ultra",
+   "note": "No AI partner is named on the page or docs."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://agibot.com/products/A2_Ultra",
+   "note": "Page and docs state 14.4 Ah and 54.6 V charger output, not Wh; nothing was calculated from them."
+  },
+  "runtime_h": {
+   "value": 1.5,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "AgiBot A2 Ultra product page",
+   "url": "https://agibot.com/products/A2_Ultra",
+   "grade": "spec",
+   "note": "Read on 2026-12-21; walking on flat ground, 3 h standing; a Japanese page seen second-hand only gives 2 h walking."
+  },
+  "charge": {
+   "value": "2 h charging time; fast charging and swappable battery; 54.6 V 8 A output; 110-220 V input",
+   "as_of": "2026-12-21",
+   "source": "AgiBot A2 Ultra product page",
+   "url": "https://agibot.com/products/A2_Ultra",
+   "grade": "spec",
+   "note": "Read on 2026-12-21; docs state charging power up to 500 W."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://agibot.com/products/A2_Ultra",
+    "note": "The page lists no price and directs buyers to a contact form; no public A2 price was found."
+   }
+  ],
+  "availability": {
+   "value": "No public order terms; the maker's page directs buyers to a contact form",
+   "as_of": "2026-12-21",
+   "source": "AgiBot A2 Ultra product page",
+   "url": "https://agibot.com/products/A2_Ultra",
+   "grade": "spec",
+   "note": "Read on 2026-12-21; ifeng (2025-08-18) says AgiBot sales channels are Zhiyuan Mall and JD.com, model not stated."
+  },
+  "units_shipped": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://agibot.com/products/A2_Ultra",
+    "note": "No A2-only unit count is published."
+   },
+   {
+    "value": 1742,
+    "unit": "units",
+    "as_of": "2025-12-08",
+    "source": "36Kr, citing AgiBot co-founder Peng Zhihui at the 5,000th unit event",
+    "url": "https://eu.36kr.com/zh/p/3587759254913280",
+    "grade": "claim",
+    "note": "Cumulative Yuanzheng A1 and A2 combined, off the line; the 10,000th-unit report (36Kr) gave no per-series split."
+   }
+  ],
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://agibot.com/products/A2_Ultra",
+   "note": "Neither the page nor the docs state where the A2 is built."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "NVIDIA",
+   "relation": "confirmed",
+   "qty_per_robot": 1,
+   "as_of": "2026-12-21",
+   "source": "AgiBot A2 Ultra product page",
+   "url": "https://agibot.com/products/A2_Ultra",
+   "grade": "spec",
+   "note": "Jetson Orin 64G on the high-performance board; the page names the module, not a supply agreement."
+  }
+ ],
+ "image": null,
+ "measured": [
+  {
+   "what": "longest journey walked by a humanoid robot",
+   "value": 106.286,
+   "unit": "km",
+   "kind": "competition",
+   "event": "Guinness World Records, 10-13 November 2025, Shanghai",
+   "as_of": "2025-11-13",
+   "source": "Guinness World Records record page",
+   "url": "https://www.guinnessworldrecords.com/world-records/780227-longest-journey-walked-by-a-humanoid-robot.html",
+   "grade": "teardown",
+   "note": "Page names the AgiBot A2; Heise says A2 Ultra and 15 battery swaps (seen second-hand only)."
+  }
+ ]
+}

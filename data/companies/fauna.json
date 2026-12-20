@@ -1,0 +1,68 @@
+{
+ "id": "fauna",
+ "name": "Fauna Robotics",
+ "aka": [
+  "Fauna",
+  "Fauna Robotics Inc.",
+  "Fauna Robotics, an Amazon company"
+ ],
+ "region": "west",
+ "country": "United States",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "New York, New York",
+  "country": "United States",
+  "lat": 40.7128,
+  "lon": -74.006,
+  "as_of": "2026-01-27",
+  "source": "Fauna, Sprout launch post",
+  "url": "https://faunarobotics.com/news/fauna-robotics-launches-sprout-the-easiest-way-to-build-with-humanoids",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2024,
+  "as_of": "2026-03-24",
+  "source": "Fauna, 'Fauna Robotics joins Amazon'",
+  "url": "https://faunarobotics.com/news/fauna-robotics-joins-amazon",
+  "grade": "spec",
+  "note": "Maker says it launched in New York City in February 2024."
+ },
+ "ownership": {
+  "value": "subsidiary of Amazon",
+  "as_of": "2026-03-24",
+  "source": "Fauna, 'Fauna Robotics joins Amazon'",
+  "url": "https://faunarobotics.com/news/fauna-robotics-joins-amazon",
+  "grade": "spec",
+  "note": "Maker says it officially joined Amazon and operates as an Amazon company; terms not disclosed."
+ },
+ "funding": {
+  "value": 16600000,
+  "unit": "USD",
+  "as_of": "2026-03-25",
+  "source": "The Next Web, on Amazon deal",
+  "url": "https://thenextweb.com/news/amazon-acquires-fauna-robotics-and-its-approachable-humanoid-sprout",
+  "grade": "trade",
+  "note": "Total before the Amazon acquisition; investors on maker's site include Kleiner Perkins, Lux Capital, Quiet, Village Global."
+ },
+ "headcount": {
+  "value": 50,
+  "as_of": "2026-03-25",
+  "source": "The Next Web, on Amazon deal",
+  "url": "https://thenextweb.com/news/amazon-acquires-fauna-robotics-and-its-approachable-humanoid-sprout",
+  "grade": "trade",
+  "note": "About 50 people, based in New York, before the acquisition."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [],
+ "links": {
+  "website": "https://faunarobotics.com",
+  "careers": null,
+  "press": null
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in New York, United States."
+ }
+}

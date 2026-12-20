@@ -1,0 +1,271 @@
+{
+ "id": "embodied-ai-air",
+ "company": "embodied-ai",
+ "name": "AIR",
+ "generation": "AIR01",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "An industrial humanoid on a wheeled base with cable-driven (tendon-style) arms, shown at Humanoid Europe in Munich and said to be in tests with manufacturers; no specs, price or public order route.",
+ "status": {
+  "value": "pilot",
+  "as_of": "2026-11-06",
+  "source": "ingenieur.de, Schweizer Start-up will humanoide Roboter sicher machen",
+  "url": "https://www.ingenieur.de/schweizer-start-up-will-humanoide-roboter-sicher-machen-der-trick-sitzt-in-der-schulter-b1214473-27b7-4f19-921d-0bffd2ebb3e2/",
+  "grade": "trade",
+  "note": "Article: AIR is being tested with international manufacturers; first contracts signed with unnamed OEMs."
+ },
+ "announced": {
+  "value": "2026-11-06",
+  "as_of": "2026-11-06",
+  "source": "ingenieur.de, Schweizer Start-up will humanoide Roboter sicher machen",
+  "url": "https://www.ingenieur.de/schweizer-start-up-will-humanoide-roboter-sicher-machen-der-trick-sitzt-in-der-schulter-b1214473-27b7-4f19-921d-0bffd2ebb3e2/",
+  "grade": "trade",
+  "note": "Article date; presented at the Humanoid Europe Summit in Munich, summit date not verified."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.embodiedai.ch/",
+  "note": "No delivery date on maker pages; article gives no delivery."
+ },
+ "tasks": {
+  "value": [
+   "manufacturing",
+   "automotive"
+  ],
+  "as_of": "2026-11-06",
+  "source": "ingenieur.de, Schweizer Start-up will humanoide Roboter sicher machen",
+  "url": "https://www.ingenieur.de/schweizer-start-up-will-humanoide-roboter-sicher-machen-der-trick-sitzt-in-der-schulter-b1214473-27b7-4f19-921d-0bffd2ebb3e2/",
+  "grade": "trade",
+  "note": "Article: industrial use; flexible cable management test at a consumer electronics maker; contracts with automotive and industrial OEMs."
+ },
+ "body": {
+  "height_cm": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/",
+   "note": "No height on the maker site or in the article."
+  },
+  "weight_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/",
+   "note": "No weight published."
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/",
+   "note": "No degrees of freedom stated for AIR; HELIX arm module is listed with '9+ DoF' only."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/",
+   "note": "Not published."
+  },
+  "payload_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/",
+   "note": "No payload published."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/",
+   "note": "No speed published."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Arm joints are driven by cables that mimic tendons; motors, gearboxes and power electronics sit in the torso, not in the shoulders.",
+   "as_of": "2026-11-06",
+   "source": "ingenieur.de, Schweizer Start-up will humanoide Roboter sicher machen",
+   "url": "https://www.ingenieur.de/schweizer-start-up-will-humanoide-roboter-sicher-machen-der-trick-sitzt-in-der-schulter-b1214473-27b7-4f19-921d-0bffd2ebb3e2/",
+   "grade": "trade",
+   "note": "Article (Seilzuege, wie Sehnen); maker's own spec page not found, this is second-hand."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/",
+   "note": "Actuator count not published."
+  },
+  "groups": [
+   {
+    "as_of": "2026-11-06",
+    "source": "ingenieur.de, Schweizer Start-up will humanoide Roboter sicher machen",
+    "url": "https://www.ingenieur.de/schweizer-start-up-will-humanoide-roboter-sicher-machen-der-trick-sitzt-in-der-schulter-b1214473-27b7-4f19-921d-0bffd2ebb3e2/",
+    "grade": "trade",
+    "group": "arms",
+    "type": "tendon",
+    "transmission": "tendon",
+    "motor": "in torso, not further stated",
+    "made": "unknown",
+    "supplier": null,
+    "count": null,
+    "peak": null,
+    "note": "Article: cable drive, shoulder joint attached at three points to the torso; maker names it tendon-driven for HELIX."
+   }
+  ]
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/",
+   "note": "No hand information published."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/",
+   "note": "No hand information published."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/",
+   "note": "No hand information published."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/",
+   "note": "No hand information published."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/",
+   "note": "Sensors not published."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/",
+   "note": "Sensors not published."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/",
+   "note": "Sensors not published."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/",
+   "note": "Not published."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/",
+   "note": "Not published."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Company's own AI software stack, trained from human-operator runs",
+   "as_of": "2026-11-06",
+   "source": "ingenieur.de, Schweizer Start-up will humanoide Roboter sicher machen",
+   "url": "https://www.ingenieur.de/schweizer-start-up-will-humanoide-roboter-sicher-machen-der-trick-sitzt-in-der-schulter-b1214473-27b7-4f19-921d-0bffd2ebb3e2/",
+   "grade": "trade",
+   "note": "Article: each new task starts under a human operator whose runs train the stack; operator then stays as fallback."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/",
+   "note": "Partner not named for the control stack; article says company is in Nvidia Inception and Google DeepMind start-up programs."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/",
+   "note": "Not published."
+  },
+  "runtime_h": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/",
+   "note": "Not published."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/",
+   "note": "Not published."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/",
+   "note": "No price; site offers contact form and request-a-call only."
+  },
+  "availability": {
+   "value": "Inquiries only via contact form; no public order route found",
+   "as_of": "2026-12-21",
+   "source": "Embodied AI, home page",
+   "url": "https://www.embodiedai.ch/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/",
+   "note": "No unit count published; article says only first contracts were signed."
+  },
+  "customers": [
+   {
+    "as_of": "2026-11-06",
+    "source": "ingenieur.de, Schweizer Start-up will humanoide Roboter sicher machen",
+    "url": "https://www.ingenieur.de/schweizer-start-up-will-humanoide-roboter-sicher-machen-der-trick-sitzt-in-der-schulter-b1214473-27b7-4f19-921d-0bffd2ebb3e2/",
+    "grade": "trade",
+    "name": "Unnamed automotive and industrial OEMs",
+    "note": "Article: first contracts signed, names withheld pending approvals; consumer electronics maker ran a two-armed cell test."
+   }
+  ],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.embodiedai.ch/",
+   "note": "Build location not published."
+  }
+ },
+ "parts": [],
+ "image": {
+  "url": "https://cdn.prod.website-files.com/69712af878a1e6ee369f3425/6a7491169362d9d6cb5b0593_air-01-v4.avif",
+  "page": "https://www.embodiedai.ch/",
+  "credit": "Embodied AI",
+  "as_of": "2026-12-21",
+  "full_body": true
+ },
+ "measured": [
+  {
+   "what": "reliability, flexible cable management, two-armed industrial cell",
+   "value": 98,
+   "unit": "%",
+   "kind": "maker",
+   "event": "test at a consumer electronics manufacturer",
+   "as_of": "2026-11-06",
+   "source": "ingenieur.de, Schweizer Start-up will humanoide Roboter sicher machen",
+   "url": "https://www.ingenieur.de/schweizer-start-up-will-humanoide-roboter-sicher-machen-der-trick-sitzt-in-der-schulter-b1214473-27b7-4f19-921d-0bffd2ebb3e2/",
+   "grade": "trade",
+   "note": "Maker's claim against a 90% target; article says no verifiable precision data published; unclear if AIR itself."
+  }
+ ]
+}

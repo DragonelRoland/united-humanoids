@@ -1,0 +1,110 @@
+{
+ "id": "booster",
+ "name": "Booster Robotics",
+ "aka": [
+  "Booster",
+  "加速进化",
+  "Booster Robotics Technology Co., Ltd."
+ ],
+ "region": "china",
+ "country": "China",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Beijing",
+  "country": "China",
+  "lat": 39.9042,
+  "lon": 116.4074,
+  "as_of": "2026-05-02",
+  "source": "36Kr Japan",
+  "url": "https://36kr.jp/493006/",
+  "grade": "trade"
+ },
+ "founded": {
+  "value": 2023,
+  "as_of": "2025-07-25",
+  "source": "Caixin",
+  "url": "https://www.caixinglobal.com/2025-07-25/chinas-booster-robotics-lands-new-funding-as-it-hits-a-winning-streak-102344904.html",
+  "grade": "trade",
+  "note": "Founded by CEO Cheng Hao."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2025-07-25",
+  "source": "Caixin",
+  "url": "https://www.caixinglobal.com/2025-07-25/chinas-booster-robotics-lands-new-funding-as-it-hits-a-winning-streak-102344904.html",
+  "grade": "trade",
+  "note": "Venture-backed; no listing found."
+ },
+ "funding": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.booster.tech/",
+   "note": "No total raised on maker pages read."
+  },
+  {
+   "value": 13900000,
+   "unit": "USD",
+   "as_of": "2025-07-25",
+   "source": "Caixin",
+   "url": "https://www.caixinglobal.com/2025-07-25/chinas-booster-robotics-lands-new-funding-as-it-hits-a-winning-streak-102344904.html",
+   "grade": "trade",
+   "note": "One round only: Series A+ of over 100 million yuan, not a total."
+  },
+  {
+   "value": 1000000000,
+   "unit": "CNY",
+   "as_of": "2026-05-02",
+   "source": "36Kr Japan",
+   "url": "https://36kr.jp/493006/",
+   "grade": "trade",
+   "note": "One round only, in yuan not USD: about 1 billion yuan, led by Beijing funds; valuation not stated."
+  }
+ ],
+ "headcount": {
+  "status": "not_researched"
+ },
+ "factories": [],
+ "shipments": [
+  {
+   "period": "cumulative to 2026-01",
+   "units": 700,
+   "scope": "humanoids shipped globally, all models; more than 200 customers",
+   "as_of": "2026-01-12",
+   "source": "TMTPost",
+   "url": "https://www.tmtpost.com/7838958.html",
+   "grade": "claim",
+   "note": "Maker says over half went overseas."
+  },
+  {
+   "period": "cumulative to 2026-05",
+   "units": 1000,
+   "scope": "over 1,000 units, over 400 customers in 20+ countries; scope not tied to a model",
+   "as_of": "2026-05-02",
+   "source": "36Kr Japan",
+   "url": "https://36kr.jp/493006/",
+   "grade": "trade",
+   "note": "No calendar-year figure found."
+  }
+ ],
+ "plans": [
+  {
+   "value": "Expects capacity of tens of thousands of units a year the following year (2027) and falling unit prices.",
+   "as_of": "2026-01-12",
+   "source": "TMTPost",
+   "url": "https://www.tmtpost.com/7838958.html",
+   "grade": "claim",
+   "note": "Not a delivery figure."
+  }
+ ],
+ "links": {
+  "website": "https://www.booster.tech",
+  "careers": "https://booster.jobs.feishu.cn/index/position/list",
+  "press": null
+ },
+ "inclusion": {
+  "rule": "reach",
+  "note": "A US buyer can order the K1 at a public price: RobotShop lists K1 GEEK at $11,864.80 as special order (https://www.robotshop.com/products/booster-robotics-k1-geek-humanoid-robot, 2026-11-17)."
+ }
+}

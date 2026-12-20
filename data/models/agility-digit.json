@@ -1,0 +1,358 @@
+{
+ "id": "agility-digit",
+ "company": "agility",
+ "name": "Digit 5",
+ "generation": "Digit 5 (fifth generation)",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 1.81 m, 129 kg bipedal warehouse and factory humanoid shown as prototype units in September 2026, with customer access planned from the first half of 2027; Digit v4 is the model now deployed.",
+ "status": {
+  "value": "prototype",
+  "as_of": "2026-09-30",
+  "source": "Agility, S-4/A (Churchill Capital Corp XI), proxy statement/prospectus",
+  "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm",
+  "grade": "primary",
+  "note": "S-4/A says Digit 5 prototype units are built and were unveiled 2026-09-15; Digit 5 page says it is in development. Digit v4 (2025) is the deployed model."
+ },
+ "announced": {
+  "value": "2026-09-15",
+  "as_of": "2026-09-15",
+  "source": "Agility, Digit 5 launch press release",
+  "url": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
+  "grade": "spec",
+  "note": "Press release dated Salem, Ore., 2026-09-15."
+ },
+ "first_delivery": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agilityrobotics.com/solutions/digit-5",
+   "note": "No Digit 5 delivery has been reported."
+  },
+  {
+   "value": "2027-H1",
+   "as_of": "2026-12-16",
+   "source": "Agility, business update release",
+   "url": "https://www.agilityrobotics.com/content/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai",
+   "grade": "spec",
+   "note": "Planned date, not a delivery: early customer access targeted for first half of 2027; general availability by end of 2027."
+  }
+ ],
+ "tasks": {
+  "value": [
+   "logistics",
+   "manufacturing"
+  ],
+  "as_of": "2026-09-30",
+  "source": "Agility, S-4/A (Churchill Capital Corp XI), proxy statement/prospectus",
+  "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm",
+  "grade": "primary",
+  "note": "S-4/A: manufacturing, warehouse and distribution operators; tote handling is the proven task."
+ },
+ "body": {
+  "height_cm": {
+   "value": 181,
+   "unit": "cm",
+   "as_of": "2026-09-15",
+   "source": "Agility, Digit 5 launch press release",
+   "url": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
+   "grade": "spec",
+   "note": "Maker states 5 ft 11 in (1.81 m). Digit 5 page calls specs preliminary, from pre-production hardware."
+  },
+  "weight_kg": {
+   "value": 129,
+   "unit": "kg",
+   "as_of": "2026-09-15",
+   "source": "Agility, Digit 5 launch press release",
+   "url": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
+   "grade": "spec",
+   "note": "Maker states 284 lb (129 kg)."
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agilityrobotics.com/solutions/digit-5",
+   "note": "Digit 5 page, press release and S-4/A give no degrees of freedom."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agilityrobotics.com/solutions/digit-5",
+   "note": "Not given on the Digit 5 page or in the press release."
+  },
+  "payload_kg": {
+   "value": 22.7,
+   "unit": "kg",
+   "as_of": "2026-09-15",
+   "source": "Agility, Digit 5 launch press release",
+   "url": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
+   "grade": "spec",
+   "note": "Maker states repeated lifting of up to 50 lb (22.7 kg), about 40% above Digit v4; page rounds to 23 kg. Preliminary."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agilityrobotics.com/solutions/digit-5",
+   "note": "No walking speed on the Digit 5 page or in the press release."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Proprietary cycloidal actuators, developed in-house.",
+   "as_of": "2026-09-30",
+   "source": "Agility, S-4/A (Churchill Capital Corp XI), proxy statement/prospectus",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm",
+   "grade": "primary",
+   "note": "S-4/A names cycloidal actuators among systems developed in-house; launch release says proprietary cycloidal actuator technology."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agilityrobotics.com/solutions/digit-5",
+   "note": "Number of actuators not given."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agilityrobotics.com/solutions/digit-5",
+   "note": "Hand or gripper degrees of freedom not given; Digit 5 uses swappable end effectors."
+  },
+  "type": {
+   "value": "gripper: swappable end effectors on ISO-standard mounting flanges; motor location not stated",
+   "as_of": "2026-09-15",
+   "source": "Agility, Digit 5 launch press release",
+   "url": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
+   "grade": "spec",
+   "note": "Maker words it as a swappable gripper design with ISO-standard mounting flanges."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agilityrobotics.com/solutions/digit-5",
+   "note": "No tactile sensing stated."
+  },
+  "made": {
+   "value": "in-house",
+   "as_of": "2026-09-30",
+   "source": "Agility, S-4/A (Churchill Capital Corp XI), proxy statement/prospectus",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm",
+   "grade": "primary",
+   "note": "S-4/A lists modular end effectors among the highest-value hardware developed in-house."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "Onboard cameras (count and model not stated)",
+   "as_of": "2026-09-15",
+   "source": "Agility, Digit 5 launch press release",
+   "url": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
+   "grade": "spec",
+   "note": "Release lists onboard cameras, depth sensors and inertial measurement units."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agilityrobotics.com/solutions/digit-5",
+   "note": "No lidar listed in the release or on the Digit 5 page."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agilityrobotics.com/solutions/digit-5",
+   "note": "No force-torque sensor listed."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "NVIDIA IGX Thor",
+   "as_of": "2026-12-16",
+   "source": "Agility, business update release",
+   "url": "https://www.agilityrobotics.com/content/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai",
+   "grade": "spec",
+   "note": "Release names it for onboard compute; the 2026-09-15 release names it with Halos Core for safety. Exact role not specified."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agilityrobotics.com/solutions/digit-5",
+   "note": "Not given."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Proprietary embodied AI stack (perception, locomotion, manipulation, motion planning, controls) run with the Agility Arc platform",
+   "as_of": "2026-09-30",
+   "source": "Agility, S-4/A (Churchill Capital Corp XI), proxy statement/prospectus",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm",
+   "grade": "primary",
+   "note": "No model name published; trained by demonstration and reinforcement learning in simulation, per S-4/A."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-09-30",
+   "source": "Agility, S-4/A (Churchill Capital Corp XI), proxy statement/prospectus",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm",
+   "grade": "primary",
+   "note": "S-4/A says Agility owns the physical AI layer and lists NVIDIA and Google DeepMind as technology partners."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agilityrobotics.com/solutions/digit-5",
+   "note": "Capacity not given; Nyobolt release (2026-10-15) gives no chemistry, voltage or capacity."
+  },
+  "runtime_h": {
+   "value": 1.5,
+   "unit": "h",
+   "as_of": "2026-09-15",
+   "source": "Agility, Digit 5 launch press release",
+   "url": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
+   "grade": "spec",
+   "note": "Maker states a 90-minute runtime battery system; Digit 5 page says figures are preliminary estimates."
+  },
+  "charge": {
+   "value": "About 9 minutes; fast-charge battery system with Nyobolt as technology partner",
+   "as_of": "2026-10-15",
+   "source": "Agility, Nyobolt partner release",
+   "url": "https://www.agilityrobotics.com/content/agility-robotics-selects-nyobolt-as-its-ultra-fast-charging-battery-technology-partner-for-digit-5",
+   "grade": "spec",
+   "note": "Maker states charges in 9 minutes, 10:1 run-to-charge ratio; Dec 2026 release calls nine minutes a target."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.agilityrobotics.com/solutions/digit-5",
+    "note": "No price published; page says only 'Deploy Digit'."
+   },
+   {
+    "value": 200000,
+    "unit": "USD",
+    "as_of": "2026-09-30",
+    "source": "Agility, S-4/A (Churchill Capital Corp XI), proxy statement/prospectus",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm",
+    "grade": "primary",
+    "note": "Illustrative upfront hardware price, not a list price; plus about $20,000 deployment and about $36,000 a year for Arc software and maintenance."
+   },
+   {
+    "value": 8500,
+    "unit": "USD per month",
+    "as_of": "2026-09-30",
+    "source": "Agility, S-4/A (Churchill Capital Corp XI), proxy statement/prospectus",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm",
+    "grade": "primary",
+    "note": "Illustrative robots-as-a-service fee per month, not a list price; plus about $25,000 one-time deployment, five-year life assumed."
+   }
+  ],
+  "availability": {
+   "value": "Not yet orderable; early customer access planned from first half of 2027, general availability by end of 2027, for manufacturing, warehouse and distribution operators; EU and UK planned",
+   "as_of": "2026-12-16",
+   "source": "Agility, business update release",
+   "url": "https://www.agilityrobotics.com/content/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai",
+   "grade": "spec",
+   "note": "Sept release also says CE mark expected. Early prototype to be shown at CES 2027."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://www.agilityrobotics.com/solutions/digit-5",
+   "note": "No Digit 5 delivered yet. S-4/A and Dec 2026 release give no Digit v4 unit count either (text searched, not read in full)."
+  },
+  "customers": [
+   {
+    "name": "GXO",
+    "note": "Digit v4, not Digit 5: multi-year robots-as-a-service deal (2024); 100,000 totes at Flowery Branch, Ga.; CEO said deployed robots were generating revenue.",
+    "as_of": "2024-06-27",
+    "source": "Agility, GXO agreement release",
+    "url": "https://agilityrobotics.com/content/gxo-signs-industry-first-multi-year-agreement-with-agility-robotics",
+    "grade": "claim"
+   },
+   {
+    "name": "Schaeffler",
+    "note": "Digit v4 at several sites, about 25,000 totes; S-4/A says it committed to scale with Digit 5. Also a strategic investor.",
+    "as_of": "2026-09-30",
+    "source": "Agility, S-4/A (Churchill Capital Corp XI), proxy statement/prospectus",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm",
+    "grade": "primary"
+   },
+   {
+    "name": "Toyota Motor Manufacturing Canada",
+    "note": "Named by Agility as a commercial customer with Digit v4; deployment size not stated.",
+    "as_of": "2026-09-30",
+    "source": "Agility, S-4/A (Churchill Capital Corp XI), proxy statement/prospectus",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm",
+    "grade": "primary"
+   },
+   {
+    "name": "Mercado Libre",
+    "note": "Named by Agility as a commercial customer with Digit v4; deployment size not stated.",
+    "as_of": "2026-09-30",
+    "source": "Agility, S-4/A (Churchill Capital Corp XI), proxy statement/prospectus",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm",
+    "grade": "primary"
+   },
+   {
+    "name": "Amazon",
+    "note": "Appears on Agility's robots page as a customer testimonial; S-4/A lists Amazon as investor and technology partner. Contract terms not stated.",
+    "as_of": "2026-12-21",
+    "source": "Agility, robots page",
+    "url": "https://www.agilityrobotics.com/robots",
+    "grade": "spec"
+   },
+   {
+    "name": "Customer with $300 million of Digit 5 orders",
+    "note": "Unnamed; S-4/A says one customer committed to deploy $300 million, about 1,000 Digit 5 on a three-year RaaS term, subject to milestones.",
+    "as_of": "2026-09-30",
+    "source": "Agility, S-4/A (Churchill Capital Corp XI), proxy statement/prospectus",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm",
+    "grade": "primary"
+   },
+   {
+    "name": "AGCO",
+    "note": "Deployment at Hesston, Kansas expected in 2027; the release does not say which model.",
+    "as_of": "2026-12-16",
+    "source": "Agility, business update release",
+    "url": "https://www.agilityrobotics.com/content/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai",
+    "grade": "claim"
+   }
+  ],
+  "manufacturer": {
+   "value": "Own factory: RoboFab, Salem, Oregon (70,000 sq ft), designed for up to 10,000 robots a year",
+   "as_of": "2026-09-30",
+   "source": "Agility, S-4/A (Churchill Capital Corp XI), proxy statement/prospectus",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm",
+   "grade": "primary",
+   "note": "S-4/A says RoboFab is operating and producing Digit robots; Digit 5 prototype units built. No output figure given."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "NVIDIA",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-12-16",
+   "source": "Agility, business update release",
+   "url": "https://www.agilityrobotics.com/content/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai",
+   "grade": "spec",
+   "note": "NVIDIA IGX Thor named by the maker for onboard compute; NVIDIA is also a strategic investor."
+  }
+ ],
+ "image": {
+  "url": "https://cdn.prod.website-files.com/6980c63561bbbeb67b4b7ab5/6aa8825fea09aad25effc9cf_260831_Agility_V5_Product_Hero_Front_0183_BASE__V2_FINAL-Extended-16-9.jpg",
+  "page": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
+  "credit": "Agility Robotics",
+  "as_of": "2026-12-21",
+  "full_body": true
+ },
+ "measured": []
+}

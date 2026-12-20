@@ -1,0 +1,76 @@
+{
+ "id": "sunday",
+ "name": "Sunday",
+ "aka": [
+  "Sunday Robotics"
+ ],
+ "region": "west",
+ "country": "USA",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Mountain View",
+  "country": "USA",
+  "lat": 37.3861,
+  "lon": -122.0839,
+  "as_of": "2026",
+  "source": "Sacra company profile (seen second-hand only)",
+  "url": "https://sacra.com/c/sunday/",
+  "grade": "trade"
+ },
+ "founded": {
+  "value": 2024,
+  "as_of": "2026",
+  "source": "Sacra company profile",
+  "url": "https://sacra.com/c/sunday/",
+  "grade": "trade",
+  "note": "Seen second-hand only; maker's company page gives no founding year."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-12-21",
+  "source": "Sunday, company page",
+  "url": "https://www.sunday.ai/company",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. No listing mentioned; founders Tony Zhao (CEO) and Cheng Chi (CTO)."
+ },
+ "funding": {
+  "value": 200000000,
+  "unit": "USD",
+  "as_of": "2026-03-12",
+  "source": "TechCrunch, Series B report",
+  "url": "https://techcrunch.com/2026/03/12/humanoid-robotics-maker-sunday-reaches-1-15b-valuation-to-build-household-robots/",
+  "grade": "trade",
+  "note": "Series B $165M led by Coatue at $1.15B valuation (opened); $35M Benchmark/Conviction seed Nov 2025; $200M total seen second-hand only."
+ },
+ "headcount": {
+  "value": 140,
+  "unit": "people",
+  "as_of": "2026-12-21",
+  "source": "Sunday, company page",
+  "url": "https://www.sunday.ai/company",
+  "grade": "spec",
+  "note": "Read on 2026-12-21. Page says Tony 'leads a team of 140+ engineers, designers, and researchers'; value is the lower bound."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "Sunday plans general sale of Memo after beta learnings are built into production; no date given.",
+   "as_of": "2026-12-21",
+   "source": "Sunday, home page",
+   "url": "https://www.sunday.ai/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. A plan, not a date."
+  }
+ ],
+ "links": {
+  "website": "https://www.sunday.ai",
+  "careers": "https://www.sunday.ai/careers",
+  "press": "https://www.sunday.ai/blog"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in Mountain View, California, USA."
+ }
+}

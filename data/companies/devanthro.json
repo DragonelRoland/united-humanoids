@@ -1,0 +1,89 @@
+{
+ "id": "devanthro",
+ "name": "Devanthro",
+ "aka": [
+  "Devanthro GmbH",
+  "Plim Robotics"
+ ],
+ "region": "west",
+ "country": "Germany",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Munich",
+  "country": "Germany",
+  "lat": 48.1351,
+  "lon": 11.582,
+  "as_of": "2026-12-21",
+  "source": "Devanthro, home page (address Freddie-Mercury-Str. 5, 80797 Munich)",
+  "url": "https://www.devanthro.com",
+  "grade": "spec"
+ },
+ "founded": [
+  {
+   "value": 2018,
+   "as_of": "2018-05",
+   "source": "Devanthro, about us timeline",
+   "url": "https://www.devanthro.com/about-us",
+   "grade": "spec",
+   "note": "Timeline: Devanthro founded May 2018 after the TU Munich Roboy student team (2014)."
+  },
+  {
+   "value": 2023,
+   "as_of": "2026",
+   "source": "Munich Startup, company profile",
+   "url": "https://www.munich-startup.de/de/startups-and-ecosystem/devanthro",
+   "grade": "trade",
+   "note": "Profile lists 'Gründung' 2023; conflicts with the maker's 2018."
+  }
+ ],
+ "ownership": {
+  "value": "private (Devanthro GmbH); renamed Plim Robotics on 2026-10-08",
+  "as_of": "2026-10-08",
+  "source": "Devanthro, rename post",
+  "url": "https://www.devanthro.com/devanthro-is-now-plim-robotics/",
+  "grade": "spec",
+  "note": "Post says 'Devanthro is now Plim!'; legal status of the rename not stated."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.devanthro.com",
+  "note": "Total not published. Public grants: BMBF EUR 690,000 (Teleskoop, idw 2025-01-23); EIC EUR 300,000 (CORDIS 101329100, from 2026-09-01); angel Jonas Andrulis, amount unstated."
+ },
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://www.devanthro.com/about-us",
+  "note": "No team size on pages read."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "EU EIC grant of EUR 300,000 (1 Sep 2026 to 31 May 2027) to validate Robody supply chain, AI-human handover and commercial model.",
+   "as_of": "2026-07-06",
+   "source": "EU CORDIS, project 101329100",
+   "url": "https://cordis.europa.eu/project/id/101329100",
+   "grade": "primary",
+   "note": "Aims to move from one-to-one to one-to-many operator supervision."
+  },
+  {
+   "value": "Maker expects 'every household will have a Robody' by 2035.",
+   "as_of": "2026-12-21",
+   "source": "Devanthro, about us timeline",
+   "url": "https://www.devanthro.com/about-us",
+   "grade": "spec",
+   "note": "A target, not a plan with a number of units. Read on 2026-12-21."
+  }
+ ],
+ "links": {
+  "website": "https://www.devanthro.com",
+  "careers": "https://www.devanthro.com/career/",
+  "press": "https://www.devanthro.com/news/"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in Munich, Germany, in Europe."
+ }
+}

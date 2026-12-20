@@ -1,0 +1,69 @@
+{
+ "id": "clone",
+ "name": "Clone Robotics",
+ "aka": [
+  "Clone",
+  "Clone Robotics Inc."
+ ],
+ "region": "west",
+ "country": "Poland",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Wrocław",
+  "country": "Poland",
+  "lat": 51.1079,
+  "lon": 17.0385,
+  "as_of": "2025",
+  "source": "Geekweek (Interia), on Clone Robotics",
+  "url": "https://geekweek.interia.pl/technologia/news-we-wroclawiu-powstal-syntetyczny-czlowiek-robot-imponuje,nId,21395575",
+  "grade": "trade"
+ },
+ "founded": {
+  "value": 2021,
+  "as_of": "2021-11-01",
+  "source": "Geekweek (Interia), on Clone Robotics",
+  "url": "https://geekweek.interia.pl/technologia/news-we-wroclawiu-powstal-syntetyczny-czlowiek-robot-imponuje,nId,21395575",
+  "grade": "trade",
+  "note": "Article gives 1 November 2021 and three Wrocław University of Technology founders; chip.pl also says 2021."
+ },
+ "ownership": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://clonerobotics.com/company/",
+  "note": "Company page gives no ownership or investor information; private startup per press."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://clonerobotics.com/company/",
+  "note": "Maker publishes no funding; Kalil (2025-12-27) cites PitchBook at least $7.1M, seen second-hand, other trackers differ."
+ },
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://clonerobotics.com/company/",
+  "note": "Team size not published."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "Show an untethered version of its full-body prototype; CEO says Clone is on track, focusing on the hand before mobility.",
+   "as_of": "2025-12-27",
+   "source": "Mike Kalil, citing CEO interview",
+   "url": "https://mikekalil.com/blog/clone-robotics-walking-synthetic-human/",
+   "grade": "claim",
+   "note": "Blog summary of a YouTube interview that was not opened; seen second-hand only."
+  }
+ ],
+ "links": {
+  "website": "https://clonerobotics.com",
+  "careers": "https://clonerobotics.com/company/#open-roles",
+  "press": null
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in Wrocław, Poland."
+ }
+}

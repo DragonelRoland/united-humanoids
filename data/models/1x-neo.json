@@ -14,7 +14,7 @@
   "source": "1X, NEO factory post",
   "url": "https://www.1x.tech/discover/neo-factory",
   "grade": "spec",
-  "note": "Factory in Hayward in full-scale production; output prioritised for 1X R&D and internal home testing. No customer delivery confirmed as of the review date, so listed as pilot, not production."
+  "note": "Factory in Hayward is in full-scale production, but no customer delivery is confirmed, so listed as pilot, not production."
  },
  "announced": {
   "value": "2025-10-28",
@@ -76,7 +76,7 @@
    "source": "1X, NEO product page",
    "url": "https://www.1x.tech/neo",
    "grade": "spec",
-   "note": "Read on 2026-12-20. Body without hands: legs 6x2, arms 7x2, spine 2, neck 3 as listed by the maker. The maker gives no total; 31 is the sum of its rows. Hands are listed separately (22 per hand on this page)."
+   "note": "Body without hands: legs 6x2, arms 7x2, spine 2, neck 3 as listed by the maker; the maker gives no total, so 31 is the sum of its rows."
   },
   "dof_breakdown": {
    "value": "legs 6x2, arms 7x2, spine 2, neck 3; hands 22x2 listed separately and not counted",
@@ -94,7 +94,7 @@
     "source": "1X, NEO launch post",
     "url": "https://1x.tech/discover/neo-home-robot",
     "grade": "spec",
-    "note": "Carry capacity, maker states 55 lb (24.95 kg). The maker also states lift of over 150 lb (68 kg); the product page says lift 154 lb and arm payload 18 lb (8.2 kg)."
+    "note": "Carry capacity, maker states 55 lb (24.95 kg); the maker separately states lift of over 150 lb (68 kg) and arm payload 18 lb (8.2 kg)."
    }
   ],
   "speed_m_s": {
@@ -114,13 +114,13 @@
    "source": "1X, NEO factory post",
    "url": "https://www.1x.tech/discover/neo-factory",
    "grade": "spec",
-   "note": "Launch post: 'patented Tendon Drive that uses the highest-torque density motors on earth'. Product page lists 'low inertia tendon drives', 2% torque accuracy, 95% backdrivability. Which body joints use which motor is not stated."
+   "note": "Maker calls it a 'patented Tendon Drive' with 'highest-torque density motors on earth'; which body joints use which motor is not stated."
   },
   "count": {
    "status": "not_published",
    "checked": "2026-12-20",
    "checked_url": "https://www.1x.tech/neo",
-   "note": "Actuator and motor counts per robot are not on the product page, launch post, factory post or hands post. The factory post says 17,000 motors were made since production start; that is output, not a per-robot count."
+   "note": "No per-robot actuator or motor count is published; the 17,000 motors in the factory post are output since production start, not per robot."
   },
   "groups": [
    {
@@ -149,7 +149,7 @@
     "source": "1X, NEO's Hands",
     "url": "https://www.1x.tech/discover/neos-hands",
     "grade": "spec",
-    "note": "Maker states 25 DoF per hand, all actuated: 22 in fingers and palm plus 3 at the wrist. Conflicts with the 22 on the product page; the newer post counts the wrist."
+    "note": "Maker states 25 DoF per hand: 22 in fingers and palm plus 3 at the wrist; the product page's 22 leaves out the wrist."
    },
    {
     "value": 22,
@@ -278,7 +278,7 @@
    "source": "1X, NEO order page",
    "url": "https://www.1x.tech/order",
    "grade": "spec",
-   "note": "Read on 2026-12-20. Early Access: $20,000 purchase with 3-year warranty, premium support, priority delivery. Subscription: $499 a month (standard delivery, later). $200 fully refundable deposit."
+   "note": "Early Access: $20,000 purchase with 3-year warranty; subscription option is $499 a month, delivered later; $200 refundable deposit."
   },
   "availability": {
    "value": "US customers can order Early Access ($20,000) or the $499 a month subscription with a $200 refundable deposit; US deliveries start 2026, other markets from 2027",
@@ -316,7 +316,7 @@
   "customers": [
    {
     "name": "EQT portfolio companies",
-    "note": "Strategic partnership to make up to 10,000 humanoids available to EQT portfolio companies, 2026 to 2030. Non-binding: each portfolio company decides. Pilots in the US in 2026, then Europe and Asia. EQT Ventures is also an investor in 1X. No delivered units confirmed.",
+    "note": "Non-binding partnership: up to 10,000 humanoids for EQT portfolio companies, 2026 to 2030, each company decides; no delivered units confirmed.",
     "as_of": "2025-12-11",
     "source": "1X press release via Business Wire (read on a syndicated copy)",
     "url": "https://markets.financialcontent.com/dowtheoryletters/article/bizwire-2025-12-11-1x-announces-strategic-partnership-to-make-up-to-10000-humanoid-robots-available-to-eqts-global-portfolio",
@@ -329,7 +329,7 @@
    "source": "1X, NEO factory post",
    "url": "https://www.1x.tech/discover/neo-factory",
    "grade": "spec",
-   "note": "Capacity up to 10,000 NEOs a year; target 100,000+ a year by end of 2027. Motors, batteries, structures, transmissions, soft goods and sensors stated as made in-house. Parts not made in-house are made at suppliers whose names are not given."
+   "note": "Capacity up to 10,000 NEOs a year, target 100,000+ by end of 2027; key parts stated as made in-house, other suppliers not named."
   }
  },
  "parts": [
@@ -344,5 +344,13 @@
    "grade": "spec",
    "note": "Read on 2026-12-20. Product page and factory release state Jetson Thor. NVIDIA has not been checked for its own statement."
   }
- ]
+ ],
+ "image": {
+  "url": "https://cdn.sanity.io/images/qka6yvsc/production/ee557c733ef09cd4628692339331fa5abc79239b-1069x2293.webp",
+  "page": "https://www.1x.tech/neo",
+  "credit": "1X",
+  "as_of": "2026-12-21",
+  "full_body": false
+ },
+ "measured": []
 }

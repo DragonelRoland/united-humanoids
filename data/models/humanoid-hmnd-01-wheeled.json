@@ -1,0 +1,359 @@
+{
+ "id": "humanoid-hmnd-01-wheeled",
+ "company": "humanoid",
+ "name": "HMND 01 Alpha Wheeled",
+ "generation": "Alpha",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "A 2.2 m, 300 kg wheeled two-arm robot in early access and customer pilots (Siemens, Bosch, Schaeffler); no commercial unit shipped yet.",
+ "status": {
+  "value": "pilot",
+  "as_of": "2026-07-21",
+  "source": "TNW",
+  "url": "https://thenextweb.com/news/humanoid-152m-series-a-robotics-unicorn-bosch",
+  "grade": "trade",
+  "note": "TNW says Humanoid has not yet shipped a commercial unit; maker page shows only 'Early Access'."
+ },
+ "announced": {
+  "value": "2025-09-18",
+  "as_of": "2025-09-18",
+  "source": "Robotics Tomorrow, Humanoid press release",
+  "url": "https://www.roboticstomorrow.com/news/2025/09/18/humanoid-unveils-the-uks-first-humanoid-robot-for-industrial-use/25559/",
+  "grade": "trade",
+  "note": "Reprint of the launch release; Humanoid's own launch post not opened."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+  "note": "Product page gives no delivery date; TNW (2026-07-21) says no commercial unit shipped."
+ },
+ "tasks": {
+  "value": [
+   "logistics",
+   "manufacturing"
+  ],
+  "as_of": "2026-04-16",
+  "source": "Humanoid, Siemens pilot post",
+  "url": "https://thehumanoid.ai/siemens-and-humanoid-bring-physical-ai-to-the-factory-floor-deploying-humanoids-in-industrial-operations-with-nvidia/",
+  "grade": "spec",
+  "note": "Siemens: tote handling in logistics. Schaeffler: box handling in production (2026-05-13). Bosch: box moves from conveyor to trolley."
+ },
+ "body": {
+  "height_cm": {
+   "value": 220,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Wheeled page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 220 cm."
+  },
+  "weight_kg": {
+   "value": 300,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Wheeled page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 300 kg."
+  },
+  "dof_total": {
+   "value": 29,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Wheeled page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 29 DoF excluding end-effectors."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+   "note": "Page gives the 29 total only, no split by joint group."
+  },
+  "payload_kg": {
+   "value": 15,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Wheeled page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 15 kg; the 2025-09-18 launch release says per bimanual carry. humanoid.guide (2026-09) says about 10 kg."
+  },
+  "speed_m_s": {
+   "value": 2,
+   "unit": "m/s",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Wheeled page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states 2 m/s (7.2 km/h in the launch release)."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Joint actuators: Schaeffler is preferred supplier for more than 50% of wheeled-platform joint actuators through 2031; type and rest of supply not stated.",
+   "as_of": "2026-05-13",
+   "source": "Humanoid, Schaeffler deal post",
+   "url": "https://thehumanoid.ai/humanoid-secures-landmark-deal-with-schaeffler-to-deploy-thousands-of-humanoid-robots/",
+   "grade": "spec",
+   "note": "Maker's post: 5-year agreement, expected seven-digit actuator count. No mention of reducers. Whether Alpha units already use them is not stated."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+   "note": "Actuator count not given; 29 DoF only."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "value": 12,
+   "unit": "DoF",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Wheeled page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Modular end effector: 12-DOF five-finger hand or 1-DOF parallel gripper."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+   "note": "Drive and motor placement not stated."
+  },
+  "tactile": {
+   "value": "haptic sensors, type not stated",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Wheeled page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Page lists haptic sensors and feedback; no detail on fingertip sensing."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+   "note": "Hand maker not stated."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "head: 360-degree RGB cameras and two depth sensors; wrist RGB cameras",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Wheeled page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. "
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+   "note": "No lidar listed."
+  },
+  "force_torque": {
+   "value": "6D F/T sensors in torso; F/T sensors in end effectors; haptic sensors",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Wheeled page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. "
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "NVIDIA Jetson Thor",
+   "as_of": "2026-04-16",
+   "source": "Humanoid, Siemens pilot post",
+   "url": "https://thehumanoid.ai/siemens-and-humanoid-bring-physical-ai-to-the-factory-floor-deploying-humanoids-in-industrial-operations-with-nvidia/",
+   "grade": "spec",
+   "note": "Named as edge compute in the Erlangen pilot; product page says only 'NVIDIA compute'."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+   "note": "Memory not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "KinetIQ, four-layer AI stack",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Wheeled page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. KinetIQ Ascend adds reinforcement learning for manipulation."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Wheeled page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker calls KinetIQ proprietary; built on NVIDIA compute, Isaac Sim and Isaac Lab."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+   "note": "Battery capacity not stated."
+  },
+  "runtime_h": {
+   "value": 4,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Wheeled page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Maker states average run time 4 hr."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+   "note": "Charging not stated."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+   "note": "No price on the page or in launch and funding posts opened."
+  },
+  "availability": {
+   "value": "Early access; no public ordering terms. Beta roll-out planned from Q4 2026.",
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Wheeled page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21. Funding post (2026-07-21) says Beta roll-out starts Q4 2026. Nonbinding 34,000 pre-orders claimed (Forbes via humanoid.guide)."
+  },
+  "units_shipped": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+    "note": "No delivery count published by the maker."
+   },
+   {
+    "value": 0,
+    "unit": "units",
+    "as_of": "2026-07-21",
+    "source": "TNW",
+    "url": "https://thenextweb.com/news/humanoid-152m-series-a-robotics-unicorn-bosch",
+    "grade": "trade",
+    "note": "TNW: Humanoid 'has not yet shipped a commercial unit'. Pilot and POC units are not counted."
+   }
+  ],
+  "customers": [
+   {
+    "name": "Siemens",
+    "note": "Pilot at the Erlangen electronics factory: tote logistics, wheeled version.",
+    "as_of": "2026-04-16",
+    "source": "Humanoid, Siemens post",
+    "url": "https://thehumanoid.ai/siemens-and-humanoid-bring-physical-ai-to-the-factory-floor-deploying-humanoids-in-industrial-operations-with-nvidia/",
+    "grade": "spec"
+   },
+   {
+    "name": "Schaeffler",
+    "note": "Robot-as-a-Service deal: four-digit number of wheeled units by 2032; first systems live in Germany by end of 2026.",
+    "as_of": "2026-05-13",
+    "source": "Humanoid, Schaeffler post",
+    "url": "https://thehumanoid.ai/humanoid-secures-landmark-deal-with-schaeffler-to-deploy-thousands-of-humanoid-robots/",
+    "grade": "spec"
+   },
+   {
+    "name": "Bosch",
+    "note": "Proof of concept in March 2026 at Bosch logistics in Buhl; version not stated. Also contract manufacturer.",
+    "as_of": "2026-05-21",
+    "source": "Humanoid, Bosch post",
+    "url": "https://thehumanoid.ai/humanoid-secures-partnership-with-bosch-following-a-successful-poc/",
+    "grade": "spec"
+   },
+   {
+    "name": "SAP and Martur Fompak",
+    "note": "Automotive logistics proof of concept with the HMND 01 Alpha; version not checked.",
+    "as_of": "2026-03-30",
+    "source": "Humanoid newsroom",
+    "url": "https://thehumanoid.ai/newsroom/",
+    "grade": "spec"
+   }
+  ],
+  "manufacturer": {
+   "value": "Robert Bosch Robotics GmbH, contract manufacturer for the European market; site not stated",
+   "as_of": "2026-05-21",
+   "source": "Humanoid, Bosch post",
+   "url": "https://thehumanoid.ai/humanoid-secures-partnership-with-bosch-following-a-successful-poc/",
+   "grade": "spec",
+   "note": "Several hundred robots expected in 2027 (Forbes via humanoid.guide, 2026-09-09, trade). Who builds the Alpha units is not stated."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "NVIDIA",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-12-21",
+   "source": "Humanoid, HMND 01 Alpha Wheeled page",
+   "url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+   "grade": "spec",
+   "note": "Page says AI stack is built on NVIDIA compute; model per robot in the compute field."
+  }
+ ],
+ "image": {
+  "url": "https://thehumanoid.ai/wp-content/themes/SKLTech/src/assets/images/redisign/product/product.png",
+  "page": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+  "credit": "Humanoid",
+  "as_of": "2026-12-21",
+  "full_body": true
+ },
+ "measured": [
+  {
+   "what": "tote moves per hour",
+   "value": 60,
+   "unit": "moves/h",
+   "kind": "maker",
+   "event": "Siemens Erlangen pilot",
+   "as_of": "2026-04-16",
+   "source": "Humanoid, Siemens post",
+   "url": "https://thehumanoid.ai/siemens-and-humanoid-bring-physical-ai-to-the-factory-floor-deploying-humanoids-in-industrial-operations-with-nvidia/",
+   "grade": "spec",
+   "note": "Maker-reported; no independent test."
+  },
+  {
+   "what": "uptime",
+   "value": 8,
+   "unit": "h",
+   "kind": "maker",
+   "event": "Siemens Erlangen pilot",
+   "as_of": "2026-04-16",
+   "source": "Humanoid, Siemens post",
+   "url": "https://thehumanoid.ai/siemens-and-humanoid-bring-physical-ai-to-the-factory-floor-deploying-humanoids-in-industrial-operations-with-nvidia/",
+   "grade": "spec",
+   "note": "Maker states above 8 hours; value is the lower bound."
+  },
+  {
+   "what": "autonomous pick-and-place success",
+   "value": 90,
+   "unit": "%",
+   "kind": "maker",
+   "event": "Siemens Erlangen pilot",
+   "as_of": "2026-04-16",
+   "source": "Humanoid, Siemens post",
+   "url": "https://thehumanoid.ai/siemens-and-humanoid-bring-physical-ai-to-the-factory-floor-deploying-humanoids-in-industrial-operations-with-nvidia/",
+   "grade": "spec",
+   "note": "Maker states above 90%; value is the lower bound."
+  }
+ ]
+}
