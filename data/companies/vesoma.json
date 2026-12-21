@@ -1,0 +1,75 @@
+{
+ "id": "vesoma",
+ "name": "Vesoma",
+ "aka": [
+  "Vesoma Ltd",
+  "Vesoma GmbH"
+ ],
+ "region": "west",
+ "country": "Germany",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Garching bei München",
+  "country": "Germany",
+  "lat": 48.2489,
+  "lon": 11.6532,
+  "as_of": "2026-12-21",
+  "source": "Vesoma, legal notice: German operating entity Vesoma GmbH, Garching bei München; site operator Vesoma Ltd, Limassol, Cyprus",
+  "url": "https://vesoma.com/legal",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2025,
+  "unit": "year",
+  "as_of": "2026-09-22",
+  "source": "Vesoma, Introducing Vesoma",
+  "url": "https://vesoma.com/news/introducing-vesoma",
+  "grade": "spec",
+  "note": "Maker: registered and began work in December 2025."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-12-21",
+  "source": "Vesoma, legal notice",
+  "url": "https://vesoma.com/legal",
+  "grade": "spec",
+  "note": "Vesoma Ltd (Cyprus, HE 485133) and Vesoma GmbH (Munich court, HRB 306532); no listing found; read on 2026-12-21."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://vesoma.com/careers/actuator-mechanical-engineer-d5c7a47d",
+  "note": "Job ads say 'well-capitalized'; no round, amount or investor on the maker's pages."
+ },
+ "headcount": {
+  "value": 60,
+  "unit": "people",
+  "as_of": "2026-09-22",
+  "source": "Vesoma, Introducing Vesoma",
+  "url": "https://vesoma.com/news/introducing-vesoma",
+  "grade": "spec",
+  "note": "Maker: 'more than 60 people' in Munich and Limassol; value is the lower bound."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "Unveil Generation 1 (Vesoma 1) in early 2027",
+   "as_of": "2026-09-14",
+   "source": "Nikolai Ensslen, CEO, post on X",
+   "url": "https://x.com/nikensslen/status/2099454348782612916",
+   "grade": "claim",
+   "note": "Unveiling target, not a delivery date."
+  }
+ ],
+ "links": {
+  "website": "https://vesoma.com",
+  "careers": "https://vesoma.com/careers",
+  "press": "https://vesoma.com/news"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Operating entity in Garching near Munich, Germany; site operator Vesoma Ltd is in Limassol, Cyprus. Maker names Munich and Limassol as its two locations."
+ }
+}
