@@ -1,0 +1,268 @@
+{
+ "id": "uma-astro-v0",
+ "company": "uma",
+ "name": "Astro V0",
+ "generation": "Version 0",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "UMA's first humanoid, a bare-frame lab prototype shown on its own keynote video (called Version 0); a clothed 'North Star' design is the target look.",
+ "status": {
+  "value": "prototype",
+  "as_of": "2026-07-08",
+  "source": "UMA, keynote video at Machina Summit",
+  "url": "https://www.youtube.com/watch?v=0vc-dAQDIQc",
+  "grade": "spec",
+  "note": "Video shows a bare-frame humanoid on a safety tether in a lab, captioned 'version zero'; North Star is a rendered design only."
+ },
+ "announced": {
+  "value": "2026-07-07",
+  "as_of": "2026-07-07",
+  "source": "UMA, Business Wire release",
+  "url": "https://via.tt.se/pressmeddelande/4470983/uma-unveils-its-vision-for-the-next-generation-of-humanoid-robots?publisherId=259167",
+  "grade": "spec",
+  "note": "Date UMA unveiled the design of its first humanoid; the name Astro V0 appears in UMA's post of 2026-12-11."
+ },
+ "first_delivery": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://via.tt.se/pressmeddelande/4470983/uma-unveils-its-vision-for-the-next-generation-of-humanoid-robots?publisherId=259167",
+   "note": "No delivery date or customer delivery stated."
+  },
+  {
+   "value": "pilot target: 2027 (not a delivery date)",
+   "as_of": "2026-12-21",
+   "source": "UMA, Robotics Deployment Engineer job ad",
+   "url": "https://jobs.dover.com/uma/7b4caaf9-5fc7-42b3-adf6-412768cde749",
+   "grade": "claim",
+   "note": "Ad: 'In 2027, UMA launches its first pilot programmes with customers across Europe'; read on 2026-12-21."
+  },
+  {
+   "value": "pilot target: 2026 (not a delivery date)",
+   "as_of": "2026-07-07",
+   "source": "The Next Web, seen as UMA launch materials",
+   "url": "https://thenextweb.com/news/uma-cadene-northstar-european-humanoid-robot",
+   "grade": "trade",
+   "note": "TNW says UMA planned several pilots in 2026; this conflicts with the 2027 job ads."
+  }
+ ],
+ "tasks": {
+  "value": [
+   "logistics",
+   "manufacturing",
+   "household"
+  ],
+  "as_of": "2026-07-08",
+  "source": "UMA, keynote video at Machina Summit",
+  "url": "https://www.youtube.com/watch?v=0vc-dAQDIQc",
+  "grade": "spec",
+  "note": "CEO gives three steps: logistics, then manufacturing, then homes."
+ },
+ "body": {
+  "height_cm": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://uma.bot/",
+   "note": "Not stated."
+  },
+  "weight_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://uma.bot/",
+   "note": "Not stated."
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://uma.bot/",
+   "note": "Not stated."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://uma.bot/",
+   "note": "Not stated."
+  },
+  "payload_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://uma.bot/",
+   "note": "Not stated."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://uma.bot/",
+   "note": "Not stated."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://uma.bot/tendon-driven-hands/",
+   "note": "Post covers hands only; no body actuator type or supplier stated."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://uma.bot/tendon-driven-hands/",
+   "note": "Not stated."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "value": 21,
+   "as_of": "2026-12-11",
+   "source": "UMA, Inside tendon-driven hands",
+   "url": "https://uma.bot/tendon-driven-hands/",
+   "grade": "spec",
+   "note": "Post: '21-DoF skeletal hand (excluding the wrist)'; it does not say this hand is fitted to Astro V0."
+  },
+  "type": {
+   "value": "hybrid of direct drive and tendons, motors kept out of the fingers",
+   "as_of": "2026-12-11",
+   "source": "UMA, Inside tendon-driven hands",
+   "url": "https://uma.bot/tendon-driven-hands/",
+   "grade": "spec",
+   "note": "Post gives no tendon count or motor location beyond out of the fingers."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://uma.bot/tendon-driven-hands/",
+   "note": "Post gives no tactile sensing figure."
+  },
+  "made": {
+   "value": "in-house",
+   "as_of": "2026-12-11",
+   "source": "UMA, Inside tendon-driven hands",
+   "url": "https://uma.bot/tendon-driven-hands/",
+   "grade": "spec",
+   "note": "Post: no hand on the market met its needs, so it built its own."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://uma.bot/",
+   "note": "Not stated."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://uma.bot/",
+   "note": "Not stated."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://uma.bot/",
+   "note": "Not stated."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://jobs.dover.com/uma",
+   "note": "Only a 'Compute Infrastructure Lead' job title; no chip named."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://uma.bot/",
+   "note": "Not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Real-Time Learning, a single end-to-end neural network",
+   "as_of": "2026-07-07",
+   "source": "UMA, keynote video at Machina Summit",
+   "url": "https://www.youtube.com/watch?v=0vc-dAQDIQc",
+   "grade": "spec",
+   "note": "Shown controlling standard bench arms, not the humanoid; the Business Wire release names Real-Time Learning."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-07-07",
+   "source": "UMA, Business Wire release",
+   "url": "https://via.tt.se/pressmeddelande/4470983/uma-unveils-its-vision-for-the-next-generation-of-humanoid-robots?publisherId=259167",
+   "grade": "spec",
+   "note": "Maker says it develops its AI itself."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://uma.bot/",
+   "note": "Not stated."
+  },
+  "runtime_h": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://uma.bot/",
+   "note": "Not stated."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://uma.bot/",
+   "note": "Not stated."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://uma.bot/",
+   "note": "No price on site, release or job ads."
+  },
+  "availability": {
+   "value": "Not orderable; pilots with customers in Europe targeted for 2027",
+   "as_of": "2026-12-21",
+   "source": "UMA, Robotics Deployment Engineer job ad",
+   "url": "https://jobs.dover.com/uma/7b4caaf9-5fc7-42b3-adf6-412768cde749",
+   "grade": "claim",
+   "note": "Hands post says first customers operate industrial sites; none named."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://uma.bot/tendon-driven-hands/",
+   "note": "No unit delivered to customers stated."
+  },
+  "customers": [],
+  "manufacturer": {
+   "value": "Designed and assembled in Paris, in UMA's lab (prototype)",
+   "as_of": "2026-07-08",
+   "source": "UMA, keynote video at Machina Summit",
+   "url": "https://www.youtube.com/watch?v=0vc-dAQDIQc",
+   "grade": "spec",
+   "note": "Caption: 'a small team, 9 months, designed and assembled in Paris'; no factory named."
+  }
+ },
+ "parts": [],
+ "image": {
+  "url": "https://www.youtube.com/watch?v=0vc-dAQDIQc",
+  "page": "https://uma.bot/",
+  "credit": "UMA",
+  "as_of": "2026-12-21",
+  "frame_s": 721,
+  "crop": [
+   0.375,
+   0.14,
+   0.586,
+   0.91
+  ],
+  "full_body": true,
+  "note": "Frame of the clip labelled Version 0; the tether rope and a strip of wall beside the arm were painted grey before the cut-out."
+ },
+ "measured": []
+}

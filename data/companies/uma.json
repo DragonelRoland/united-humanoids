@@ -1,0 +1,79 @@
+{
+ "id": "uma",
+ "name": "UMA",
+ "aka": [
+  "UMA Robots"
+ ],
+ "region": "west",
+ "country": "France",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.8566,
+  "lon": 2.3522,
+  "as_of": "2026-07-07",
+  "source": "UMA, Business Wire release (no legal notice found on uma.bot)",
+  "url": "https://via.tt.se/pressmeddelande/4470983/uma-unveils-its-vision-for-the-next-generation-of-humanoid-robots?publisherId=259167",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2025,
+  "unit": "year",
+  "as_of": "2026-07-07",
+  "source": "UMA, Business Wire release",
+  "url": "https://via.tt.se/pressmeddelande/4470983/uma-unveils-its-vision-for-the-next-generation-of-humanoid-robots?publisherId=259167",
+  "grade": "spec",
+  "note": "Founders: Remi Cadene, Pierre Sermanet, Robert Knight, Simon Alibert."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-12-21",
+  "source": "UMA, careers page",
+  "url": "https://jobs.dover.com/uma",
+  "grade": "spec",
+  "note": "No listing or parent named; read on 2026-12-21."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://thenextweb.com/news/uma-cadene-northstar-european-humanoid-robot",
+  "note": "No round on UMA's pages. The Next Web: reported to be seeking about $40M seed; no closed round confirmed."
+ },
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-21",
+  "checked_url": "https://jobs.dover.com/uma",
+  "note": "No headcount stated."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "Launch first customer pilot programmes in Europe in 2027",
+   "as_of": "2026-12-21",
+   "source": "UMA, Robotics Deployment Engineer job ad",
+   "url": "https://jobs.dover.com/uma/7b4caaf9-5fc7-42b3-adf6-412768cde749",
+   "grade": "claim",
+   "note": "Target, not a delivery date; TNW reports 2026 pilots instead."
+  },
+  {
+   "value": "Go-to-market in three steps: logistics, then manufacturing, then homes",
+   "as_of": "2026-07-08",
+   "source": "UMA, keynote video at Machina Summit",
+   "url": "https://www.youtube.com/watch?v=0vc-dAQDIQc",
+   "grade": "claim",
+   "note": "CEO says Europe first, North America and Asia to follow."
+  }
+ ],
+ "links": {
+  "website": "https://uma.bot",
+  "careers": "https://app.dover.com/jobs/uma",
+  "press": "https://via.tt.se/pressmeddelande/4470983/uma-unveils-its-vision-for-the-next-generation-of-humanoid-robots?publisherId=259167"
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Headquartered in Paris, France, with teams in London and Geneva, per UMA's Business Wire release."
+ }
+}

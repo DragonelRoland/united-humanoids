@@ -146,14 +146,6 @@
    "url": "https://www.rotaku.ai/"
   },
   {
-   "name": "Astro V0",
-   "maker": "UMA",
-   "country": "France",
-   "why": "Shown at Machina Summit 2026 per its own post; no photo of the physical robot found on its pages yet.",
-   "checked": "2026-12-21",
-   "url": "https://uma.bot/tendon-driven-hands/"
-  },
-  {
    "name": "(model not named)",
    "maker": "Nimble",
    "country": "United States",
@@ -208,6 +200,14 @@
    "why": "Sells factory work by the task; runs Unitree G1s and a wheeled two-arm robot whose maker is not disclosed, and builds only the end effectors.",
    "checked": "2026-12-21",
    "url": "https://www.humanoidsdaily.com/news/nucleus-pivots-to-wheeled-base-for-nucleus-ii-following-factory-floor-pushback"
+  },
+  {
+   "name": "QTrobot",
+   "maker": "LuxAI",
+   "country": "Luxembourg",
+   "why": "Table-top social robot for autism education and research; built to talk and gesture, not to do physical work, so outside this directory's scope.",
+   "checked": "2026-12-21",
+   "url": "https://luxai.com/"
   }
  ]
 }
