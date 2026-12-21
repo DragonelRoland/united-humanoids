@@ -346,11 +346,12 @@
   }
  ],
  "image": {
-  "url": "https://cdn.sanity.io/images/qka6yvsc/production/ee557c733ef09cd4628692339331fa5abc79239b-1069x2293.webp",
-  "page": "https://www.1x.tech/neo",
+  "url": "https://cdn.sanity.io/files/qka6yvsc/production/48e9aa3c20e56997d618bd54135deda98014fd30.zip",
+  "kit_file": "NEO Home Robot Press Assets/1X_NEO-Tan-Body.jpg",
+  "page": "https://www.1x.tech/press",
   "credit": "1X",
   "as_of": "2026-12-21",
-  "full_body": false
+  "full_body": true
  },
  "measured": []
 }

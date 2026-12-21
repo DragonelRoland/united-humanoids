@@ -386,6 +386,18 @@
    "note": "Read on 2026-12-21. Orin NX listed as an option."
   }
  ],
- "image": null,
+ "image": {
+  "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_ros/master/robots/h1_2_description/h1_2.png",
+  "page": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/h1_2_description",
+  "credit": "Unitree Robotics",
+  "as_of": "2026-12-21",
+  "crop": [
+   0.36,
+   0.1,
+   0.62,
+   1.0
+  ],
+  "full_body": true
+ },
  "measured": []
 }
