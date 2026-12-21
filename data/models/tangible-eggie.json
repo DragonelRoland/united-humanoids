@@ -257,6 +257,19 @@
   }
  },
  "parts": [],
- "image": null,
+ "image": {
+  "url": "https://x.com/tangiblerobots/status/1990467217452843022",
+  "page": "https://tangiblerobots.ai",
+  "credit": "Tangible",
+  "as_of": "2026-12-21",
+  "frame_s": 0.5,
+  "crop": [
+   0.22,
+   0.14,
+   0.78,
+   0.92
+  ],
+  "full_body": false
+ },
  "measured": []
 }

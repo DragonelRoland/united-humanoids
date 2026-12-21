@@ -250,6 +250,20 @@
   }
  },
  "parts": [],
- "image": null,
+ "image": {
+  "url": "https://cdn.sanity.io/files/3qpw73bq/yellow/80334caf85f6abd589a0bbe85161c6a9aad148dd.mp4",
+  "page": "https://co.bot/proxie",
+  "credit": "Collaborative Robotics",
+  "as_of": "2026-12-21",
+  "frame_s": 0.5,
+  "crop": [
+   0.3,
+   0,
+   0.7,
+   1
+  ],
+  "note": "Maker render of the base robot; the Gen 2 bimanual manipulator is not mounted.",
+  "full_body": true
+ },
  "measured": []
 }

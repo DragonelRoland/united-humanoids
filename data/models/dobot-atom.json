@@ -306,17 +306,18 @@
  },
  "parts": [],
  "image": {
-  "url": "https://www.dobot-robots.com/media/upload/2025/06/atom/Max.png",
-  "page": "https://www.dobot-robots.com/products/humanoid-robots/atom.html",
+  "url": "https://www.youtube.com/watch?v=lntCendiCzU",
+  "page": "https://www.dobot-robots.com/insights/news/dobot-debuted-global-delivery-of-humanoid-robot.html?lang=en",
   "credit": "Dobot",
   "as_of": "2026-12-21",
+  "frame_s": 65,
   "crop": [
-   0.38,
-   0.0,
-   0.67,
-   1.0
+   0.36,
+   0.2,
+   0.6,
+   0.86
   ],
-  "full_body": false
+  "full_body": true
  },
  "measured": []
 }

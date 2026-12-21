@@ -252,18 +252,19 @@
  },
  "parts": [],
  "image": {
-  "url": "https://stream.mux.com/Mr4021teLzhkct5004YOtApgzJGmxfPS4QvNqKmEYZofs/highest.mp4",
-  "page": "https://www.sunday.ai/blog/no-robot-data",
+  "url": "https://www.youtube.com/watch?v=bS9oqgxAyVg",
+  "page": "https://www.sunday.ai/beta",
   "credit": "Sunday",
   "as_of": "2026-12-21",
-  "frame_s": 1.5,
+  "frame_s": 13.9,
   "crop": [
-   0.34,
-   0,
-   0.66,
-   1
+   0.36,
+   0.27,
+   0.6,
+   1.0
   ],
-  "full_body": false
+  "note": "The arch behind the head and shoulders was masked before the cut-out.",
+  "full_body": true
  },
  "measured": []
 }

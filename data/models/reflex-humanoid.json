@@ -243,6 +243,19 @@
   }
  },
  "parts": [],
- "image": null,
+ "image": {
+  "url": "https://stream.mux.com/DQEpRj00EgQIjAS7kRBjPhjFPQPtGufu02qteaWFOwukQ.m3u8",
+  "page": "https://reflexrobotics.com/",
+  "credit": "Reflex Robotics",
+  "as_of": "2026-12-21",
+  "frame_s": 16,
+  "crop": [
+   0.5,
+   0.09,
+   1.0,
+   0.78
+  ],
+  "full_body": true
+ },
  "measured": []
 }

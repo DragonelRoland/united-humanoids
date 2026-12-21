@@ -294,11 +294,18 @@
  },
  "parts": [],
  "image": {
-  "url": "https://images.ctfassets.net/qx5k8y1u9drj/6rREWE2DjWe7W3AFbZYSyH/21889f6a8f17464410b45c9ae12b718a/human-form-module-figure-3-image-v3.png",
-  "page": "https://www.figure.ai/figure",
+  "url": "https://videos.ctfassets.net/qx5k8y1u9drj/2FsKoPhahw4jCqElCqxAJO/87e96ae171bf821df42ecd190a46e870/F03_Reveal_MP4_Compressed.mp4",
+  "page": "https://www.figure.ai/news/introducing-figure-03",
   "credit": "Figure",
   "as_of": "2026-12-21",
-  "full_body": false
+  "frame_s": 32.5,
+  "crop": [
+   0.38,
+   0.05,
+   0.62,
+   1.0
+  ],
+  "full_body": true
  },
  "measured": []
 }

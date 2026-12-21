@@ -324,11 +324,17 @@
   }
  ],
  "image": {
-  "url": "https://neura-robotics.com/wp-content/uploads/2026/10/Gen4_loop_hero_bg-1.mp4",
-  "page": "https://neura-robotics.com/products/4ne1/",
+  "url": "https://www.youtube.com/watch?v=EaRZLODHhng",
+  "page": "https://www.youtube.com/@NEURARobotics",
   "credit": "NEURA Robotics",
   "as_of": "2026-12-21",
-  "frame_s": 6.0,
+  "frame_s": 225.65,
+  "crop": [
+   0.36,
+   0.2,
+   0.77,
+   1.0
+  ],
   "full_body": false
  },
  "measured": []

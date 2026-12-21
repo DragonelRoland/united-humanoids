@@ -319,6 +319,12 @@
   }
  },
  "parts": [],
- "image": null,
+ "image": {
+  "url": "https://image.noetixrobotics.com/pc/n2_zm.png",
+  "page": "https://www.noetixrobotics.com/detail/N2",
+  "credit": "Noetix Robotics",
+  "as_of": "2026-12-21",
+  "full_body": false
+ },
  "measured": []
 }

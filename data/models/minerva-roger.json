@@ -252,17 +252,11 @@
  },
  "parts": [],
  "image": {
-  "url": "https://minervahumanoids.com/assets/minerva-preseed-roger-1.jpg",
-  "page": "https://minervahumanoids.com/press",
+  "url": "https://minervahumanoids.com/assets/2df1e8cf42d10abd2f4f1820.webp",
+  "page": "https://minervahumanoids.com/",
   "credit": "Minerva Humanoids",
   "as_of": "2026-12-21",
-  "crop": [
-   0.28,
-   0.03,
-   0.68,
-   0.99
-  ],
-  "full_body": false
+  "full_body": true
  },
  "measured": []
 }

@@ -240,6 +240,12 @@
   }
  },
  "parts": [],
- "image": null,
+ "image": {
+  "url": "https://mirsee.com/media/july22/DSC01158.webp",
+  "page": "https://mirsee.com",
+  "credit": "Mirsee Robotics",
+  "as_of": "2026-12-21",
+  "full_body": false
+ },
  "measured": []
 }

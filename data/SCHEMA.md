@@ -95,14 +95,25 @@ commercial.units_shipped    figure or list; cumulative units of THIS model deliv
 commercial.customers        list of {"name", "note", as_of, source, url, grade}
 commercial.manufacturer     figure; string: own factory (name, city) or contract manufacturer
 
-image                null, or {"url": direct link to an image file on the maker's own site (jpg, png or webp),
-                     "page": the page it sits on, "credit": the maker's name, "as_of": the day it was read}
+image                null, or {"url": direct link to the source, "page": the maker's page that shows or links it,
+                     "credit": the maker's name, "as_of": the day it was read}
+                     The maker must have made the image; the link need not be on the maker's own site.
+                     "url" is one of three: an image file (jpg, png or webp), a video of the maker (a file,
+                     or a video on its own YouTube, Vimeo, Bilibili or X account), or the maker's press kit
+                     (an archive, or a file in a shared folder). Never an image from a news site, a dealer
+                     or another third party, and never one that shows a person. pipeline/image-brief.md
+                     has the full rule.
+                       "frame_s": with a video, the second the frame was taken at.
+                       "kit_file": with a press kit, the path of the image inside it.
+                       "note": optional; says what was painted over in the source before the cut-out.
                      Prefer a full-body view of the whole robot, standing, on a plain background.
                      Set by the reviewer after looking at the cut-out, never by the research agent:
                        "full_body": true when the cut-out shows the whole robot standing; only then it
                                     stands in the line-up, scaled by its published height.
                        "crop": optional [x0, y0, x1, y1], fractions of the image, when it holds more than the robot.
                      `python3 pipeline/directory.py images` fetches the image and writes img/<id>.png.
+                     It cannot fetch a video frame or a press-kit file; those cut-outs are made by hand
+                     (pipeline/image-brief.md, steps 6 and 7).
                      Images belong to their makers. They are not covered by the data licence.
                      A maker that asks gets its image removed the same day.
 

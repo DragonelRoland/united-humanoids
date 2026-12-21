@@ -10,7 +10,7 @@ Three kinds of source are allowed (Roland, 2026-12-21):
 
 - a still image on the maker's own pages;
 - an image from the maker's own press kit, also when the kit is hosted elsewhere (Dropbox, Google Drive, a brand portal), as long as the maker's own site links to it;
-- a frame from the maker's own video: a video file on the maker's site, or a video on the maker's own YouTube, Vimeo or Bilibili channel.
+- a frame from the maker's own video: a video file on the maker's site, or a video on the maker's own YouTube, Vimeo, Bilibili or X account.
 
 Never use:
 
@@ -39,7 +39,8 @@ The company file `data/companies/<company>.json` has the maker's site under `lin
    Add `"crop": [x0, y0, x1, y1]` (fractions of the image, origin top left) when the image holds more than the one robot: labels, a second robot, a scene.
 5. Cut it out: `python3 pipeline/directory.py images <model id>`. This writes `img/<model id>.png`. If the fetch fails there, run the tool on your downloaded file: `.cache/cutout <file> img/<model id>.png 720 [x0,y0,x1,y1]`.
 6. A frame from a video, instead of steps 3 to 5:
-   - Find the video file. On the maker's page it is a `<video>` or `<source>` link, or an `.mp4`, `.webm` or `.m3u8` link in the HTML. On a video channel, `yt-dlp -f "bv*[height<=1080]" -o ".cache/img-cand/<model id>/video.%(ext)s" <video link>` downloads it.
+   - Find the video file. On the maker's page it is a `<video>` or `<source>` link, or an `.mp4`, `.webm` or `.m3u8` link in the HTML. On a video channel: list it with `yt-dlp --flat-playlist --print "%(id)s | %(title)s | %(duration)s" "<channel link>/videos"` (or `<channel link>/search?query=<model>`), and check a video's title and upload date against the model's generation before you use it.
+   - Look before you download. `yt-dlp -f sb0 -o "sb.%(ext)s" <video link>` fetches only the storyboard, one small frame per second or so; it is an MHTML file holding JPEG tile sheets, and this unpacks it into an existing folder: `python3 -I -c "import sys,email;[open(f'{sys.argv[2]}/{i:02d}.jpg','wb').write(p.get_payload(decode=True)) for i,p in enumerate(x for x in email.message_from_bytes(open(sys.argv[1],'rb').read()).walk() if x.get_content_type().startswith('image/'))]" sb.mhtml <folder>`. Then download at most two videos per model: `yt-dlp -f "bv*[height<=1080]" -o ".cache/img-cand/<model id>/yt-%(id)s.%(ext)s" <video link>`. yt-dlp must be current (2026.12 or later); an old one gets no video from YouTube. If YouTube answers "Sign in to confirm you're not a bot", stop and report it. Never pass cookies.
    - Find the moment: the robot whole, upright, still, alone, no person anywhere in the frame. `ffmpeg -ss <seconds> -i <video file or link> -frames:v 1 -q:v 2 .cache/img-cand/<model id>/frame-<seconds>.jpg` takes one frame. A contact sheet helps to search: `ffmpeg -i <video> -vf "fps=1/2,scale=320:-1,tile=6x5" -frames:v 1 sheet.jpg`.
    - Write `image` as in step 4, with `url` the link to the video file (or to the video on the maker's channel), `page` the page that shows it, and `"frame_s": <seconds into the video>`.
    - Cut it out from the frame file: `.cache/cutout <frame file> img/<model id>.png 720 [x0,y0,x1,y1]`. `directory.py images` cannot fetch a frame; it prints "cannot read" for these models and leaves the cut-out alone.
@@ -47,7 +48,7 @@ The company file `data/companies/<company>.json` has the maker's site under `lin
 8. Look at `img/<model id>.png` (make a small JPEG copy first). Set `image.full_body`:
    - `true` only if the cut-out shows the whole robot, standing upright, nothing cut off, no background stuck to it, no person;
    - `false` if it is a usable picture of the robot but not whole or not standing (bust, crouch, jump, close-up).
-   If the cut-out is bad, change the crop or try another candidate. A frame cut-out under about 300 pixels high or visibly blurred is not usable. If nothing usable exists, leave the model file's `image` as it was.
+   If the cut-out is bad, change the crop or try another candidate. If one piece of background keeps sticking to an otherwise whole robot (a stand behind the head, a doorway), paint that piece grey in a copy of the source and cut out again. Never paint over any part of the robot, and say what you painted in `"note"`. A frame cut-out under about 300 pixels high or visibly blurred is not usable. If nothing usable exists, leave the model file's `image` as it was.
 9. Change nothing else in the model file. Keep the format: UTF-8, 1-space indent, `ensure_ascii=False`, trailing newline.
 10. `python3 pipeline/directory.py check` must end with `0 field problems`.
 
