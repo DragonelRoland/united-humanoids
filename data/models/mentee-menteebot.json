@@ -7,7 +7,7 @@
  "form": "biped",
  "last_reviewed": "2026-12-21",
  "confirmed_by_maker": null,
- "one_line": "A 1.75 m, 70 kg humanoid shown in V3 form since February 2025, still pre-commercial; customer pilots are planned for 2026 and series production for 2027 to 2028.",
+ "one_line": "A 1.75 m, 70 kg humanoid from Mentee, part of Mobileye since February 2026, shown in V3 form since February 2025 and still pre-commercial; customer pilots are planned for 2026 and series production for 2027 to 2028.",
  "status": {
   "value": "prototype",
   "as_of": "2026-01-22",
@@ -300,7 +300,7 @@
  "image": {
   "url": "https://www.menteebot.com/demo-videos/MenteeBot_v3.png",
   "page": "https://www.menteebot.com/bot/",
-  "credit": "Mentee Robotics",
+  "credit": "Mentee by Mobileye",
   "as_of": "2026-12-21",
   "full_body": true
  },

@@ -1,105 +1,128 @@
 {
  "id": "devanthro-robody",
  "company": "devanthro",
- "name": "Robody",
- "generation": "latest generation (unveiled Nov 2024)",
+ "name": "Plim",
+ "generation": "renamed Robody, shown 16 Oct 2026",
  "predecessor": null,
  "form": "wheeled",
  "last_reviewed": "2026-12-21",
  "confirmed_by_maker": null,
- "one_line": "A teleoperated humanoid upper body on wheels for home elderly care, in pilots at care providers and homes in Germany; no price, specs or order route published.",
- "status": {
-  "value": "pilot",
-  "as_of": "2025-11",
-  "source": "Devanthro, about us timeline",
-  "url": "https://www.devanthro.com/about-us",
-  "grade": "spec",
-  "note": "Timeline: tested in 12+ care locations in 2025; 2026+ is 'scaling pilots and preparing for commercial rollout'."
- },
- "announced": {
-  "value": "2024-11",
-  "as_of": "2024-11",
-  "source": "Devanthro, about us timeline",
-  "url": "https://www.devanthro.com/about-us",
-  "grade": "spec",
-  "note": "Timeline dates the unveiling of the latest generation to November 2024; the launch post shows no date."
- },
+ "one_line": "A wheeled humanoid upper body for homes from Plim Robotics (formerly Devanthro), called Robody until October 2026, that works autonomously or by remote step-in and moved into its first home in October 2026; no price published.",
+ "status": [
+  {
+   "value": "pilot",
+   "as_of": "2026-10",
+   "source": "Plim, news article 'Plim moves into its first home'",
+   "url": "https://www.plim.com/news/4-plim-moves-into-its-first-home",
+   "grade": "spec",
+   "note": "Article says it moved into its first home with an elderly woman in rural Bavaria; site offers 'register interest' only."
+  },
+  {
+   "value": "pilot",
+   "as_of": "2025-11",
+   "source": "Devanthro, about us timeline",
+   "url": "https://www.devanthro.com/about-us",
+   "grade": "spec",
+   "note": "Timeline: tested in 12+ care locations in 2025, under the name Robody; 2026+ is scaling pilots and commercial rollout."
+  }
+ ],
+ "announced": [
+  {
+   "value": "2026-10-16",
+   "as_of": "2026-10-16",
+   "source": "Plim, news page",
+   "url": "https://www.plim.com/news",
+   "grade": "spec",
+   "note": "Banner: 'Plim stepped out on 16.10.2026'; 'The cover came off on 16 October: body, face and all.' Rename post dated 2026-10-08."
+  },
+  {
+   "value": "2024-11",
+   "as_of": "2024-11",
+   "source": "Devanthro, about us timeline",
+   "url": "https://www.devanthro.com/about-us",
+   "grade": "spec",
+   "note": "Dates the unveiling of the Robody generation to November 2024; plim.com does not say whether Plim is the same hardware."
+  }
+ ],
  "first_delivery": {
   "status": "not_published",
   "checked": "2026-12-21",
-  "checked_url": "https://www.devanthro.com/about-us",
-  "note": "No delivery date published; first home pilot was March 2024 (earlier prototype), pilots are tests, not deliveries."
+  "checked_url": "https://www.plim.com/news",
+  "note": "No delivery date on plim.com; its first-home placement is Oct 2026 and the site offers 'register interest' only."
  },
  "tasks": {
   "value": [
-   "healthcare",
-   "household"
+   "household",
+   "healthcare"
   ],
-  "as_of": "2024-12",
-  "source": "Devanthro, launch post 'Unveiling our latest Robody'",
-  "url": "https://devanthro.com/?p=50004",
+  "as_of": "2026-12-21",
+  "source": "Plim, home page",
+  "url": "https://www.plim.com",
   "grade": "spec",
-  "note": "Maker lists meal preparation, pill administration, fetching items, conversations, dusting and board games."
+  "note": "Maker lists chores, meal help, medication reminders, games and gymnastics with a caregiver; read on 2026-12-21."
  },
  "body": {
   "height_cm": {
-   "status": "not_published",
-   "checked": "2026-12-21",
-   "checked_url": "https://www.devanthro.com",
-   "note": "No height on devanthro.com pages read (home, about, launch post)."
+   "value": 165,
+   "unit": "cm",
+   "as_of": "2026-12-21",
+   "source": "Plim, Meet Plim page, Full Specifications",
+   "url": "https://www.plim.com/meet-plim",
+   "grade": "spec",
+   "note": "Maker states 1.65m."
   },
   "weight_kg": {
-   "status": "not_published",
-   "checked": "2026-12-21",
-   "checked_url": "https://www.devanthro.com",
-   "note": "No weight on pages read."
+   "value": 80,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Plim, Meet Plim page, Full Specifications",
+   "url": "https://www.plim.com/meet-plim",
+   "grade": "spec",
+   "note": "Maker states 80kg."
   },
   "dof_total": {
    "status": "not_published",
    "checked": "2026-12-21",
-   "checked_url": "https://www.devanthro.com",
-   "note": "No degrees of freedom on pages read."
+   "checked_url": "https://www.plim.com/meet-plim",
+   "note": "Maker gives 'Arms 7DoF' only; no body total stated."
   },
   "dof_breakdown": {
-   "status": "not_published",
-   "checked": "2026-12-21",
-   "checked_url": "https://www.devanthro.com",
-   "note": "Not stated. Press says the body is a head, torso and two arms on wheels."
+   "value": "arms 7 DoF; other joints not stated",
+   "as_of": "2026-12-21",
+   "source": "Plim, Meet Plim page, Full Specifications",
+   "url": "https://www.plim.com/meet-plim",
+   "grade": "spec",
+   "note": "Maker wording 'Arms 7DoF'; per arm or in total is not stated."
   },
   "payload_kg": {
-   "status": "not_published",
-   "checked": "2026-12-21",
-   "checked_url": "https://www.devanthro.com",
-   "note": "No payload published; Teleskoop release mentions carrying an open glass of water (FZI controllers)."
+   "value": 3,
+   "unit": "kg",
+   "as_of": "2026-12-21",
+   "source": "Plim, Meet Plim page, Full Specifications",
+   "url": "https://www.plim.com/meet-plim",
+   "grade": "spec",
+   "note": "Maker states 'Arms: 7DoF, 3kg payload'; per arm or both arms is not stated."
   },
   "speed_m_s": {
    "status": "not_published",
    "checked": "2026-12-21",
-   "checked_url": "https://www.devanthro.com",
-   "note": "No speed published."
+   "checked_url": "https://www.plim.com/meet-plim",
+   "note": "No speed on the Plim pages read."
   }
  },
  "actuators": {
-  "summary": [
-   {
-    "status": "not_published",
-    "checked": "2026-12-21",
-    "checked_url": "https://www.devanthro.com",
-    "note": "Maker pages read give no actuator type for the current Robody; 'tendon-driven' appears only for the earlier Roboy research humanoids."
-   },
-   {
-    "value": "Earlier research humanoids were tendon-driven ('muscles and tendons like humans'); whether the current Robody arms use tendons is not stated.",
-    "as_of": "2026-12-21",
-    "source": "Devanthro, about us timeline",
-    "url": "https://www.devanthro.com/about-us",
-    "grade": "spec",
-    "note": "Maker wording: 'bootstrapped tendon-driven humanoids for research' (pre-2023 focus). Read on 2026-12-21."
-   }
-  ],
+  "summary": {
+   "value": "Quasi-direct-drive actuators (QDDs); in-house or bought not stated",
+   "as_of": "2026-12-21",
+   "source": "Plim, Meet Plim page, Full Specifications",
+   "url": "https://www.plim.com/meet-plim",
+   "grade": "spec",
+   "note": "Maker wording 'Actuation: QDDs'."
+  },
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",
-   "checked_url": "https://www.devanthro.com",
+   "checked_url": "https://www.plim.com/meet-plim",
    "note": "No actuator count published."
   },
   "groups": []
@@ -108,135 +131,154 @@
   "dof": {
    "status": "not_published",
    "checked": "2026-12-21",
-   "checked_url": "https://www.devanthro.com",
-   "note": "No hand specification on maker pages read."
+   "checked_url": "https://www.plim.com/meet-plim",
+   "note": "Maker lists a 2-finger gripper; no degrees of freedom stated."
   },
-  "type": [
-   {
-    "status": "not_published",
-    "checked": "2026-12-21",
-    "checked_url": "https://www.devanthro.com",
-    "note": "Maker pages read do not describe the hands."
-   },
-   {
-    "value": "Early hands used tendon power; the team moved to grippers and is working on hands for more delicate tasks",
-    "as_of": "2024-12-11",
-    "source": "Inspenet, trade report on Robody launch",
-    "url": "https://inspenet.com/en/noticias/the-latest-generation-of-robody-is-designed-for-elderly-care",
-    "grade": "trade",
-    "note": "Secondary report of the maker's statements; not confirmed on devanthro.com."
-   }
-  ],
+  "type": {
+   "value": "gripper (2-finger)",
+   "as_of": "2026-12-21",
+   "source": "Plim, Meet Plim page, Full Specifications",
+   "url": "https://www.plim.com/meet-plim",
+   "grade": "spec",
+   "note": "Maker wording 'End-effector: 2-finger gripper'; motor location not stated."
+  },
   "tactile": {
    "status": "not_published",
    "checked": "2026-12-21",
-   "checked_url": "https://www.devanthro.com",
+   "checked_url": "https://www.plim.com/meet-plim",
    "note": "Not stated."
   },
   "made": {
    "status": "not_published",
    "checked": "2026-12-21",
-   "checked_url": "https://www.devanthro.com",
-   "note": "Not stated; the maker appears to build the system in-house but no page says so."
+   "checked_url": "https://www.plim.com/meet-plim",
+   "note": "Not stated."
   }
  },
  "sensors": {
-  "cameras": {
-   "value": "Stereo RGB + depth cameras",
-   "as_of": "2026-12-21",
-   "source": "Devanthro, home page",
-   "url": "https://www.devanthro.com",
-   "grade": "spec",
-   "note": "Read on 2026-12-21; count and models not given."
-  },
+  "cameras": [
+   {
+    "value": "4K fisheye RGB; mm-wave radar; stereo mic",
+    "as_of": "2026-12-21",
+    "source": "Plim, Meet Plim page, Full Specifications",
+    "url": "https://www.plim.com/meet-plim",
+    "grade": "spec",
+    "note": "Maker's spec list; camera count not given."
+   },
+   {
+    "value": "Stereo RGB + Depth",
+    "as_of": "2026-12-21",
+    "source": "Plim, Meet Plim page, design section",
+    "url": "https://www.plim.com/meet-plim",
+    "grade": "spec",
+    "note": "Maker wording 'Stereo RGB + Depth for full spatial awareness'; differs from the spec list."
+   }
+  ],
   "lidar": {
    "status": "not_published",
    "checked": "2026-12-21",
-   "checked_url": "https://www.devanthro.com",
-   "note": "Not stated."
+   "checked_url": "https://www.plim.com/meet-plim",
+   "note": "No lidar listed; spec list names mm-wave radar."
   },
   "force_torque": {
    "status": "not_published",
    "checked": "2026-12-21",
-   "checked_url": "https://www.devanthro.com",
-   "note": "Not stated; operator controllers give haptic feedback per the launch post."
+   "checked_url": "https://www.plim.com/meet-plim",
+   "note": "Not stated."
   }
  },
  "compute": {
   "chip": {
-   "status": "not_published",
-   "checked": "2026-12-21",
-   "checked_url": "https://www.devanthro.com",
-   "note": "Home page says 'Edge AI + Cloud'; no chip named."
+   "value": "Nvidia Jetson Thor",
+   "as_of": "2026-12-21",
+   "source": "Plim, Meet Plim page, Full Specifications",
+   "url": "https://www.plim.com/meet-plim",
+   "grade": "spec",
+   "note": "Maker's spec list; also 'Edge AI + Cloud' on the same page."
   },
   "memory": {
    "status": "not_published",
    "checked": "2026-12-21",
-   "checked_url": "https://www.devanthro.com",
+   "checked_url": "https://www.plim.com/meet-plim",
    "note": "Not stated."
   }
  },
  "ai": {
-  "model": {
-   "value": "Teleoperation by VR with AI skills trained on operator data; handover to human when AI uncertainty passes a threshold",
-   "as_of": "2026-07-06",
-   "source": "EU CORDIS, project 101329100",
-   "url": "https://cordis.europa.eu/project/id/101329100",
-   "grade": "primary",
-   "note": "Grant-project description of the planned approach; no model name given."
-  },
+  "model": [
+   {
+    "value": "Teleoperation by VR with AI skills trained on operator data; handover to human when AI uncertainty passes a threshold",
+    "as_of": "2026-07-06",
+    "source": "EU CORDIS, project 101329100",
+    "url": "https://cordis.europa.eu/project/id/101329100",
+    "grade": "primary",
+    "note": "Grant-project description of the planned approach; no model name given."
+   },
+   {
+    "value": "Autonomous mode with AI reasoning trained on home data, plus remote 'step-in' operation; no model name",
+    "as_of": "2026-12-21",
+    "source": "Plim, Meet Plim page",
+    "url": "https://www.plim.com/meet-plim",
+    "grade": "spec",
+    "note": "Maker says step-in works from up to 9000km; ROS2 middleware is listed."
+   }
+  ],
   "partner": {
    "status": "not_published",
    "checked": "2026-12-21",
-   "checked_url": "https://www.devanthro.com",
-   "note": "No AI partner named on maker pages read."
+   "checked_url": "https://www.plim.com/meet-plim",
+   "note": "No AI partner named on the Plim pages read."
   }
  },
  "battery": {
   "capacity_wh": {
    "status": "not_published",
    "checked": "2026-12-21",
-   "checked_url": "https://www.devanthro.com",
-   "note": "Not stated."
+   "checked_url": "https://www.plim.com/meet-plim",
+   "note": "Capacity not stated."
   },
   "runtime_h": {
-   "status": "not_published",
-   "checked": "2026-12-21",
-   "checked_url": "https://www.devanthro.com",
-   "note": "Not stated."
+   "value": 2,
+   "unit": "h",
+   "as_of": "2026-12-21",
+   "source": "Plim, Meet Plim page, Full Specifications",
+   "url": "https://www.plim.com/meet-plim",
+   "grade": "spec",
+   "note": "Maker states '2h runtime'; load conditions not given."
   },
   "charge": {
-   "status": "not_published",
-   "checked": "2026-12-21",
-   "checked_url": "https://www.devanthro.com",
-   "note": "Not stated."
+   "value": "self-dock",
+   "as_of": "2026-12-21",
+   "source": "Plim, Meet Plim page, Full Specifications",
+   "url": "https://www.plim.com/meet-plim",
+   "grade": "spec",
+   "note": "Maker wording 'self-dock'; charge time and power not stated."
   }
  },
  "commercial": {
   "price_usd": {
    "status": "not_published",
    "checked": "2026-12-21",
-   "checked_url": "https://www.devanthro.com",
-   "note": "No price published."
+   "checked_url": "https://www.plim.com/meet-plim",
+   "note": "No price on the Plim pages read."
   },
   "availability": {
-   "value": "Pilots with care providers and private homes in Germany; no public order route found",
+   "value": "Register interest only; care organisations and families can enquire, no public order route",
    "as_of": "2026-12-21",
-   "source": "Devanthro, home page",
-   "url": "https://www.devanthro.com",
+   "source": "Plim, home page",
+   "url": "https://www.plim.com",
    "grade": "spec",
-   "note": "Read on 2026-12-21. Site banner says Devanthro is now Plim Robotics (plim.com), which offers 'register interest' only."
+   "note": "Read on 2026-12-21; first home placement Oct 2026."
   },
   "units_shipped": {
    "status": "not_published",
    "checked": "2026-12-21",
-   "checked_url": "https://www.devanthro.com",
-   "note": "No unit count. Pages say 'dozens of deployments' (Andrulis post) and 3+ hardware generations; neither counts units delivered."
+   "checked_url": "https://www.plim.com/news",
+   "note": "No unit count on plim.com; the first-home article gives none."
   },
   "customers": [
    {
     "name": "Diakoniezentrum Pirmasens",
-    "note": "Outpatient-care pilot partner in the Teleskoop project; pilots, not a purchase.",
+    "note": "Outpatient-care pilot partner in the Teleskoop project (Jan 2025), a pilot with the robot under its earlier name Robody; not a purchase.",
     "as_of": "2025-01-23",
     "source": "idw press release, Teleskoop project",
     "url": "https://idw-online.de/de/news846263",
@@ -244,7 +286,7 @@
    },
    {
     "name": "Aiutanda GmbH",
-    "note": "Outpatient-care pilot partner in the Teleskoop project; pilots, not a purchase.",
+    "note": "Outpatient-care pilot partner in the Teleskoop project (Jan 2025), a pilot with the robot under its earlier name Robody; not a purchase.",
     "as_of": "2025-01-23",
     "source": "idw press release, Teleskoop project",
     "url": "https://idw-online.de/de/news846263",
@@ -252,7 +294,7 @@
    },
    {
     "name": "Augustinum gGmbH",
-    "note": "Outpatient-care pilot partner in the Teleskoop project; pilots, not a purchase.",
+    "note": "Outpatient-care pilot partner in the Teleskoop project (Jan 2025), a pilot with the robot under its earlier name Robody; not a purchase.",
     "as_of": "2025-01-23",
     "source": "idw press release, Teleskoop project",
     "url": "https://idw-online.de/de/news846263",
@@ -262,8 +304,8 @@
   "manufacturer": {
    "status": "not_published",
    "checked": "2026-12-21",
-   "checked_url": "https://www.devanthro.com",
-   "note": "Build location not stated; company is registered in Munich."
+   "checked_url": "https://www.plim.com",
+   "note": "No build location on plim.com; company is based in Munich."
   }
  },
  "parts": [],

@@ -26,14 +26,24 @@
   "grade": "trade",
   "note": "Article calls it a 'UK-US startup' founded in 2024; other directories say 2023 (not cited)."
  },
- "ownership": {
-  "value": "private; acquisition by Bear Robotics signed 2026-06-22, closing 'expected in the coming days'",
-  "as_of": "2026-06-22",
-  "source": "Bear Robotics, Kinisi acquisition release",
-  "url": "https://www.bearrobotics.ai/blog/bear-robotics-to-acquire-kinisi-robotics",
-  "grade": "spec",
-  "note": "Closing not confirmed in sources opened."
- },
+ "ownership": [
+  {
+   "value": "private; Bear Robotics signed a definitive agreement to acquire it, announced 2026-06-22",
+   "as_of": "2026-06-22",
+   "source": "Bear Robotics, Kinisi acquisition release",
+   "url": "https://www.bearrobotics.ai/blog/bear-robotics-to-acquire-kinisi-robotics",
+   "grade": "spec",
+   "note": "Release: signed and 'expected to close in the coming days'; no page read on 2026-12-21 states that it closed."
+  },
+  {
+   "value": "appears to be part of Bear Robotics: Kinisi's founder is titled 'Chief Robotics Officer, Bear Robotics'",
+   "as_of": "2026-10-21",
+   "source": "Bear Robotics, KINO-2 launch post",
+   "url": "https://www.bearrobotics.ai/blog/bear-robotics-launches-kino-2",
+   "grade": "spec",
+   "note": "The June release gave him that title 'on closing', so the deal looks closed; the post does not say so."
+  }
+ ],
  "funding": {
   "status": "not_published",
   "checked": "2026-12-21",
@@ -55,16 +65,16 @@
    "source": "Bear Robotics, Kinisi acquisition release",
    "url": "https://www.bearrobotics.ai/blog/bear-robotics-to-acquire-kinisi-robotics",
    "grade": "spec",
-   "note": "Plan stated in the release, not yet confirmed done."
+   "note": "Stated as a plan in the release; Bear's post of 2026-10-21 already gives him that title."
   }
  ],
  "links": {
-  "website": "https://kinisi.com",
+  "website": "https://www.bearrobotics.ai/kinisi",
   "careers": null,
   "press": "https://www.bearrobotics.ai/blog/bear-robotics-to-acquire-kinisi-robotics"
  },
  "inclusion": {
   "rule": "west",
-  "note": "Based in Bristol, UK, with a reported US office."
+  "note": "Based in Bristol, UK; being acquired by Bear Robotics, which was founded in Silicon Valley."
  }
 }

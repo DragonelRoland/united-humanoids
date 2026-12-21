@@ -1,8 +1,9 @@
 {
  "id": "mentee",
- "name": "Mentee Robotics",
+ "name": "Mentee by Mobileye",
  "aka": [
-  "Mentee by Mobileye",
+  "Mentee Robotics",
+  "Mentee",
   "MenteeBot"
  ],
  "region": "west",
@@ -27,14 +28,24 @@
   "grade": "trade",
   "note": "TechCrunch (2026-01-06) also says co-founded in 2022."
  },
- "ownership": {
-  "value": "subsidiary of Mobileye Global (Nasdaq: MBLY)",
-  "as_of": "2026-03-28",
-  "source": "Mobileye Form 10-Q, Q1 2026",
-  "url": "https://www.sec.gov/Archives/edgar/data/0001910139/000110465926047712/mbly-20260328x10q.htm",
-  "grade": "primary",
-  "note": "Mobileye acquired 100% on 2026-02-03; operates as an independent unit. Price $900M (about $612M cash, up to 26.2M shares) per release of 2026-01-06."
- },
+ "ownership": [
+  {
+   "value": "subsidiary of Mobileye Global (Nasdaq: MBLY)",
+   "as_of": "2026-03-28",
+   "source": "Mobileye Form 10-Q, Q1 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001910139/000110465926047712/mbly-20260328x10q.htm",
+   "grade": "primary",
+   "note": "Mobileye acquired 100% on 2026-02-03; operates as an independent unit. Price $900M (about $612M cash, up to 26.2M shares) per release of 2026-01-06."
+  },
+  {
+   "value": "renamed from Mentee Robotics to Mentee by Mobileye",
+   "as_of": "2026-12-21",
+   "source": "Mentee, home page banner",
+   "url": "https://www.menteebot.com/",
+   "grade": "spec",
+   "note": "Read on 2026-12-21: 'Mentee Robotics is now Mentee by Mobileye'; the footer copyright still reads Mentee Robotics."
+  }
+ ],
  "funding": {
   "value": 40000000,
   "as_of": "2025-11-26",
