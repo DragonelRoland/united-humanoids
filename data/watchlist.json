@@ -50,14 +50,6 @@
    "url": "https://thenextweb.com/news/walden-robotics-300-million-toyota-humanoid"
   },
   {
-   "name": "Vesoma 1",
-   "maker": "Vesoma",
-   "country": "Germany",
-   "why": "Out of stealth with a 60-person team; only design renders published so far.",
-   "checked": "2026-12-21",
-   "url": "https://dealroom.co/news/155859-munich-humanoid-startup-vesoma-exits-stealth-with-60-person-team-deepmin/"
-  },
-  {
    "name": "Alfie",
    "maker": "Prosper Robotics",
    "country": "United Kingdom",
@@ -208,6 +200,14 @@
    "why": "Two arms mounted directly on a four-wheel rover, with no torso or head; the maker calls it a superhumanoid.",
    "checked": "2026-12-21",
    "url": "https://dexterity.ai/platform"
+  },
+  {
+   "name": "Nucleus I, Nucleus II",
+   "maker": "Nucleus Robotics",
+   "country": "Germany",
+   "why": "Sells factory work by the task; runs Unitree G1s and a wheeled two-arm robot whose maker is not disclosed, and builds only the end effectors.",
+   "checked": "2026-12-21",
+   "url": "https://www.humanoidsdaily.com/news/nucleus-pivots-to-wheeled-base-for-nucleus-ii-following-factory-floor-pushback"
   }
  ]
 }

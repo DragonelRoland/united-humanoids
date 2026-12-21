@@ -1,0 +1,241 @@
+{
+ "id": "vesoma-vesoma-1",
+ "company": "vesoma",
+ "name": "Vesoma 1",
+ "generation": "Generation 1",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-21",
+ "confirmed_by_maker": null,
+ "one_line": "Vesoma's first product, a humanoid not yet shown as hardware (only design visualisations); an earlier bare-frame alpha development platform walks on video.",
+ "status": {
+  "value": "prototype",
+  "as_of": "2026-09-23",
+  "source": "Vesoma, post on X",
+  "url": "https://x.com/vesoma_ai/status/2102659029407592861",
+  "grade": "claim",
+  "note": "Maker says first units are being built; only the alpha development platform has been shown walking, and the site calls Vesoma 1 under development."
+ },
+ "announced": {
+  "value": "2026-09-22",
+  "as_of": "2026-09-22",
+  "source": "Vesoma, Introducing Vesoma",
+  "url": "https://vesoma.com/news/introducing-vesoma",
+  "grade": "spec",
+  "note": "Date of the launch post that names Vesoma 1."
+ },
+ "first_delivery": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://vesoma.com/news/introducing-vesoma",
+   "note": "No delivery date or customer delivery stated."
+  },
+  {
+   "value": "unveil target: early 2027 (not a delivery date)",
+   "as_of": "2026-09-14",
+   "source": "Nikolai Ensslen, CEO, post on X",
+   "url": "https://x.com/nikensslen/status/2099454348782612916",
+   "grade": "claim",
+   "note": "CEO writes 'Generation 1 gets unveiled early 2027'."
+  }
+ ],
+ "tasks": {
+  "value": [
+   "manufacturing",
+   "logistics"
+  ],
+  "as_of": "2026-12-21",
+  "source": "Vesoma, homepage",
+  "url": "https://vesoma.com/",
+  "grade": "spec",
+  "note": "Maker: 'starting with manufacturing, logistics and warehousing'; read on 2026-12-21."
+ },
+ "body": {
+  "height_cm": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://vesoma.com/",
+   "note": "Not stated."
+  },
+  "weight_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://vesoma.com/",
+   "note": "Not stated."
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://vesoma.com/",
+   "note": "Not stated."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://vesoma.com/",
+   "note": "Not stated."
+  },
+  "payload_kg": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://vesoma.com/",
+   "note": "Not stated."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://vesoma.com/",
+   "note": "Not stated."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Maker says it designs its own actuation for training rather than adapting industrial parts; a job ad covers linear and rotary actuators.",
+   "as_of": "2026-12-21",
+   "source": "Vesoma, launch post and actuator job ad",
+   "url": "https://vesoma.com/careers/actuator-mechanical-engineer-d5c7a47d",
+   "grade": "spec",
+   "note": "Launch post: actuation designed for training, not adapted from industrial parts; no type, count or supplier."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://vesoma.com/",
+   "note": "Not stated."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://vesoma.com/",
+   "note": "Hands lead job ad gives no figures."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://vesoma.com/",
+   "note": "Hands lead job ad gives no figures."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://vesoma.com/",
+   "note": "Job ad mentions tactile sensing as a design topic only."
+  },
+  "made": {
+   "value": "third-party hands first; own hands in development",
+   "as_of": "2026-12-21",
+   "source": "Vesoma, Dexterous Hands Lead job ad",
+   "url": "https://vesoma.com/careers/dexterous-hands-lead-founding-team-lead-356b3d2f",
+   "grade": "spec",
+   "note": "Ad: get third-party hands running now, build in-house hands later; no supplier named; read on 2026-12-21."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://vesoma.com/",
+   "note": "Not stated."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://vesoma.com/",
+   "note": "Not stated."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://vesoma.com/",
+   "note": "Not stated."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://vesoma.com/",
+   "note": "Not stated."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://vesoma.com/",
+   "note": "Not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Self-improving agent trained by reinforcement learning; no model name published",
+   "as_of": "2026-09-22",
+   "source": "Vesoma, Introducing Vesoma",
+   "url": "https://vesoma.com/news/introducing-vesoma",
+   "grade": "spec",
+   "note": "Maker says a learned locomotion policy walked its first prototypes; no model name given."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-09-22",
+   "source": "Vesoma, Introducing Vesoma",
+   "url": "https://vesoma.com/news/introducing-vesoma",
+   "grade": "spec",
+   "note": "Maker says it builds both agent and body."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://vesoma.com/",
+   "note": "Not stated."
+  },
+  "runtime_h": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://vesoma.com/",
+   "note": "Not stated."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://vesoma.com/",
+   "note": "Not stated."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://vesoma.com/",
+   "note": "No price on site or in launch post."
+  },
+  "availability": {
+   "value": "Not orderable; first generation to be unveiled early 2027",
+   "as_of": "2026-09-14",
+   "source": "Nikolai Ensslen, CEO, post on X",
+   "url": "https://x.com/nikensslen/status/2099454348782612916",
+   "grade": "claim",
+   "note": "Site offers no order route; hiring page says Vesoma 1 is under development."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://vesoma.com/news/introducing-vesoma",
+   "note": "No unit delivered to customers."
+  },
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-21",
+   "checked_url": "https://vesoma.com/news/introducing-vesoma",
+   "note": "No factory or contract manufacturer named."
+  }
+ },
+ "parts": [],
+ "image": null,
+ "measured": []
+}
