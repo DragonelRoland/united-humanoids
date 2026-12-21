@@ -96,13 +96,28 @@ tr.m.open td{border-bottom-color:transparent}
 
 /* map */
 #map{margin-top:40px}
-#map svg{display:block;width:100%;height:auto;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+#mapbox{position:relative;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+#map svg{display:block;width:100%;aspect-ratio:2.15;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+#map svg.drag{cursor:grabbing}
 #map path{fill:color-mix(in srgb,var(--ink) 5%,transparent);stroke:var(--ink2);stroke-width:.6;vector-effect:non-scaling-stroke}
-#map .dot{fill:var(--ink);cursor:pointer}
+#map #dots g{cursor:pointer}
+#map .dot{fill:var(--ink)}
+#map .hit{fill:transparent}
 #map .halo{fill:var(--mark);opacity:.75}
-#map text{fill:var(--ink);font:inherit}
+#map line{stroke:var(--ink2);stroke-width:.6}
+#map text{fill:var(--ink);font:inherit;font-size:12px;paint-order:stroke;stroke:var(--page);stroke-width:3px;stroke-linejoin:round}
+#map text.hid{display:none}
+#map #dots g:hover text.hid{display:inline}
+#map .scale{pointer-events:none}
+#map .scale text{fill:var(--ink2);font-size:11px}
+#map .zoom{position:absolute;top:10px;right:0;display:flex}
+#map .zoom button{min-width:30px;height:30px;padding:0 9px;margin-left:-1px;background:var(--page);border:1px solid var(--rule);color:var(--ink)}
+#map .zoom button:disabled{color:var(--rule);cursor:default}
+#card{position:absolute;max-width:min(300px,calc(100% - 8px));padding:7px 11px 8px;background:var(--page);border:1px solid var(--ink);line-height:1.6}
 #map .places{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:4px 40px}
+#map .places div{cursor:pointer}
 #map .places div.on{background:var(--mark)}
+@media (max-width:600px){#map svg{aspect-ratio:1}}
 .watch{margin:64px 0 0 clamp(0px,13vw,190px);max-width:760px;color:var(--ink2)}
 .watch h3{margin:0 0 12px;font:inherit;color:var(--ink)}
 .watch p{margin:0 0 8px}
@@ -138,7 +153,11 @@ footer p{margin:0 0 10px}
 
   <section id="map" hidden>
     <div class="bar" id="mapbar"></div>
-    <div id="mapbox"></div>
+    <div id="mapbox">
+      <svg><path id="land"/><g id="dots"></g></svg>
+      <div class="zoom"><button data-z="in" title="Zoom in">+</button><button data-z="out" title="Zoom out">−</button><button data-z="reset" title="Whole world, nothing selected">reset</button></div>
+      <div id="card" hidden></div>
+    </div>
     <div class="places" id="places"></div>
   </section>
 
@@ -343,7 +362,10 @@ function toggle(id, scroll) {
 }
 
 /* map: Natural Earth outline, Equal Earth projection, no tiles */
-let LAND, view, mapZoom = 'world', picked = null;
+let LAND, RINGS, BOUNDS, view, mapZoom = 'world', picked = new Set(), card = null, items = [], cut = null, anim = 0, queued = false, moved = false, barKey, listKey;
+const KMAX = 160;  // closest zoom, in screen pixels per map unit. One unit is about 17 km at 40° north, so a city fills the frame.
+const MERGE = 14;  // dots closer than this many pixels are drawn as one
+const FAN = 40;    // from this zoom on, makers that share one point are drawn side by side
 const A1 = 1.340264, A2 = -0.081106, A3 = 0.000893, A4 = 0.003796, MM = Math.sqrt(3) / 2;
 function proj(lon, lat) {
   const S = LAND.w / (2 * Math.PI / (MM * A1));
@@ -351,59 +373,281 @@ function proj(lon, lat) {
   return [LAND.w / 2 + (lon * Math.PI / 180) * Math.cos(t) / (MM * (A1 + 3 * A2 * t2 + t6 * (7 * A3 + 9 * A4 * t2))) * S,
           LAND.h / 2 - t * (A1 + A2 * t2 + t6 * (A3 + A4 * t2)) * S];
 }
-const ZOOMS = {world: [-168, 72, 180, -56], 'north america': [-128, 52, -66, 23], europe: [-12, 62, 34, 34], 'east asia': [98, 46, 146, 18]};
+function latAt(y) { let a = -90, b = 90; for (let i = 0; i < 30; i++) { const m = (a + b) / 2; if (proj(0, m)[1] > y) a = m; else b = m; } return a; }
+const at = c => c._p || (c._p = proj(c.hq.lon, c.hq.lat));
+const frame = () => { const s = $('#mapbox svg'); return [s.clientWidth, s.clientHeight]; };
+const kmin = (cw, ch) => Math.min(cw / BOUNDS[2], ch / BOUNDS[3]);
+const makers = () => Object.values(D.companies).filter(c => region === 'all' || c.region === region);
+const models = c => D.models.filter(m => m.company === c.id).map(m => `<a href="#${esc(m.id)}" data-open="${esc(m.id)}">${esc(m.name)}</a>`).join(', ');
+
+function ring(s, q) {   // one outline of land.json: packed differences -> flat x,y in map units, and its bounding box
+  const p = []; let i = 0, x = 0, y = 0, x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+  const next = () => { let b, sh = 0, r = 0; do { b = s.charCodeAt(i++) - 63; r |= (b & 31) << sh; sh += 5; } while (b >= 32); return r & 1 ? ~(r >> 1) : r >> 1; };
+  while (i < s.length) {
+    x += next(); y += next();
+    const X = x * q, Y = y * q; p.push(X, Y);
+    if (X < x0) x0 = X; if (X > x1) x1 = X; if (Y < y0) y0 = Y; if (Y > y1) y1 = Y;
+  }
+  return {p: Float32Array.from(p), b: [x0, y0, x1, y1]};
+}
+function clip(p, R) {   // cut one outline to a rectangle (Sutherland-Hodgman)
+  for (let e = 0; e < 4 && p.length; e++) {
+    const a = e >> 1, hi = e & 1, v = R[a + 2 * hi], o = [], n = p.length;
+    let px = p[n - 2], py = p[n - 1], pin = hi ? (a ? py : px) <= v : (a ? py : px) >= v;
+    for (let i = 0; i < n; i += 2) {
+      const x = p[i], y = p[i + 1], c = a ? y : x, cin = hi ? c <= v : c >= v;
+      if (cin !== pin) { const t = (v - (a ? py : px)) / (c - (a ? py : px)); o.push(a ? px + (x - px) * t : v, a ? v : py + (y - py) * t); }
+      if (cin) o.push(x, y);
+      px = x; py = y; pin = cin;
+    }
+    p = o;
+  }
+  return p;
+}
+function outline(k) {   // the land path for this view: only what is near the frame, and only as fine as the screen can show
+  const lod = 2 ** Math.ceil(Math.log2(k)), [x, y, w, h] = view;
+  if (cut && cut.lod === lod && x >= cut.R[0] && y >= cut.R[1] && x + w <= cut.R[2] && y + h <= cut.R[3]) return;
+  const R = [x - w / 2, y - h / 2, x + 1.5 * w, y + 1.5 * h], tol = 1 / lod, dp = lod < 4 ? 1 : lod < 40 ? 2 : 3;
+  let d = '';
+  for (const r of RINGS) {
+    const b = r.b;
+    if (b[2] < R[0] || b[0] > R[2] || b[3] < R[1] || b[1] > R[3] || Math.max(b[2] - b[0], b[3] - b[1]) < 3 * tol) continue;
+    const p = b[0] >= R[0] && b[1] >= R[1] && b[2] <= R[2] && b[3] <= R[3] ? r.p : clip(r.p, R);
+    let s = '', lx = 1e9, ly = 1e9, n = 0;
+    for (let i = 0; i < p.length; i += 2) if (Math.abs(p[i] - lx) + Math.abs(p[i + 1] - ly) >= tol) { lx = p[i]; ly = p[i + 1]; s += (n++ ? 'L' : 'M') + lx.toFixed(dp) + ',' + ly.toFixed(dp); }
+    if (n > 2) d += s + 'Z';
+  }
+  $('#land').setAttribute('d', d); cut = {lod, R};
+}
+
+const ZOOMS = {world: null, 'north america': [-128, 52, -66, 23], europe: [-12, 62, 34, 34], 'east asia': [98, 46, 146, 18]};
 function box(name) {
-  const [w, n, e, s] = ZOOMS[name];
-  const pts = [[w, n], [e, n], [w, s], [e, s], [(w + e) / 2, n], [(w + e) / 2, s]].map(p => proj(...p));
-  let x0 = Math.min(...pts.map(p => p[0])), x1 = Math.max(...pts.map(p => p[0])), y0 = Math.min(...pts.map(p => p[1])), y1 = Math.max(...pts.map(p => p[1]));
-  if (name === 'world') { x0 = 0; x1 = LAND.w; }
-  let bw = x1 - x0, bh = y1 - y0; const ar = 2.15;
+  let x0 = BOUNDS[0], y0 = BOUNDS[1], bw = BOUNDS[2], bh = BOUNDS[3];
+  if (ZOOMS[name]) {
+    const [w, n, e, s] = ZOOMS[name];
+    const pts = [[w, n], [e, n], [w, s], [e, s], [(w + e) / 2, n], [(w + e) / 2, s]].map(p => proj(...p));
+    x0 = Math.min(...pts.map(p => p[0])); y0 = Math.min(...pts.map(p => p[1]));
+    bw = Math.max(...pts.map(p => p[0])) - x0; bh = Math.max(...pts.map(p => p[1])) - y0;
+  }
+  const [cw, ch] = frame(), ar = cw / ch;
   if (bw / bh < ar) { const nw = bh * ar; x0 -= (nw - bw) / 2; bw = nw; } else { const nh = bw / ar; y0 -= (nh - bh) / 2; bh = nh; }
   return [x0, y0, bw, bh];
 }
-function drawMap() {
-  const svg = $('#mapbox svg');
-  svg.setAttribute('viewBox', view.join(' '));
-  const k = svg.clientWidth / view[2]; // screen pixels per map unit
-  const pts = Object.values(D.companies).filter(c => region === 'all' || c.region === region).map(c => ({c, p: proj(c.hq.lon, c.hq.lat)}));
-  const cl = [];
-  for (const q of pts) {
-    const hit = cl.find(g => Math.hypot(g.x - q.p[0], g.y - q.p[1]) * k < 18);
-    if (hit) hit.cs.push(q.c); else cl.push({x: q.p[0], y: q.p[1], cs: [q.c]});
-  }
-  // a label is drawn only if it does not run into one already placed; bigger clusters go first
-  const placed = [], shown = new Set();
-  cl.map((g, i) => i).sort((a, b) => cl[b].cs.length - cl[a].cs.length).forEach(i => {
-    const g = cl[i], text = g.cs.length > 2 ? g.cs.length + ' makers' : g.cs.map(c => c.name).join(', ');
-    const b = [g.x * k - 8, g.y * k - 7, g.x * k + 14 + text.length * 7.3, g.y * k + 7];
-    if (placed.every(o => b[0] > o[2] || b[2] < o[0] || b[1] > o[3] || b[3] < o[1])) { placed.push(b); shown.add(i); }
-    else placed.push([g.x * k - 10, g.y * k - 9, g.x * k + 10, g.y * k + 9]);
-  });
-  $('#dots').innerHTML = cl.map((g, i) => {
-    const label = g.cs.length > 2 ? g.cs.length + ' makers' : g.cs.map(c => c.name).join(', ');
-    return `<g data-i="${i}"><title>${esc(g.cs.map(c => c.name).join(', '))}</title><circle class="halo" cx="${g.x}" cy="${g.y}" r="${(picked === i ? 11 : 0) / k}"/><circle class="dot" cx="${g.x}" cy="${g.y}" r="${(3 + Math.min(g.cs.length, 6)) / k}"/>${shown.has(i) || picked === i ? `<text x="${g.x + 11 / k}" y="${g.y + 4 / k}" style="font-size:${12 / k}px">${esc(label)}</text>` : ''}</g>`;
-  }).join('');
-  $('#places').innerHTML = cl.map((g, i) => g.cs.map(c => `<div class="${picked === i ? 'on' : ''}">${esc(c.name)} <span class="dim">· ${esc(c.hq.city)}, ${esc(c.hq.country || c.country)} · ${D.models.filter(m => m.company === c.id).map(m => `<a href="#${esc(m.id)}" data-open="${esc(m.id)}">${esc(m.name)}</a>`).join(', ')}</span></div>`).join('')).join('');
-  $('#dots').querySelectorAll('g').forEach(g => g.onclick = () => { picked = picked === +g.dataset.i ? null : +g.dataset.i; drawMap(); });
-  $('#places').querySelectorAll('[data-open]').forEach(a => a.onclick = e => { e.preventDefault(); show('list'); open = null; toggle(a.dataset.open, true); });
-  $('#mapbar').innerHTML = Object.keys(ZOOMS).map(z => `<button data-z="${z}" class="${mapZoom === z ? 'on' : ''}">${z}</button>`).join('') + `<span class="sp"></span><span>headquarters · ${pts.length} makers</span>`;
-  $('#mapbar').querySelectorAll('[data-z]').forEach(b => b.onclick = () => zoomTo(b.dataset.z));
+function hold(v, cw, ch) {   // keep a view inside the world and inside the zoom limits
+  const B = BOUNDS, k = Math.min(KMAX, Math.max(kmin(cw, ch), cw / v[2])), w = cw / k, h = ch / k;
+  const mid = (c, s, lo, len) => s >= len ? lo + len / 2 : Math.min(lo + len - s / 2, Math.max(lo + s / 2, c));
+  return [mid(v[0] + v[2] / 2, w, B[0], B[2]) - w / 2, mid(v[1] + v[3] / 2, h, B[1], B[3]) - h / 2, w, h];
 }
-function zoomTo(name) {
-  mapZoom = name; picked = null;
-  const from = view.slice(), to = box(name), t0 = performance.now();
+function zoomBy(f, px, py) {   // px, py: the point of the frame that stays where it is
+  const [cw, ch] = frame(), k0 = cw / view[2], k1 = Math.min(KMAX, Math.max(kmin(cw, ch), k0 * f));
+  view = [view[0] + px / k0 - px / k1, view[1] + py / k0 - py / k1, cw / k1, ch / k1];
+  mapZoom = null; queue();
+}
+function panBy(dx, dy) { const k = frame()[0] / view[2]; view[0] -= dx / k; view[1] -= dy / k; mapZoom = null; queue(); }
+function queue() { if (!queued) { queued = true; requestAnimationFrame(drawMap); } }
+function flyTo(to, name = null) {
+  const [cw, ch] = frame(), from = view.slice(), id = ++anim, t0 = performance.now();
+  to = hold(to, cw, ch); mapZoom = name;
+  const r = Math.log(from[2] / to[2]), ms = matchMedia('(prefers-reduced-motion: reduce)').matches ? 1 : 320 + 60 * Math.abs(r);
   (function step(t) {
-    const u = Math.min(1, (t - t0) / 320), e = u * u * (3 - 2 * u);
-    view = from.map((v, i) => v + (to[i] - v) * e);
+    if (id !== anim) return;
+    // the width shrinks by a constant ratio per frame, and the centre moves in step with it, as in a zoom towards a fixed point
+    const u = Math.min(1, (t - t0) / ms), e = u * u * (3 - 2 * u), w = from[2] * Math.exp(-r * e), h = w * ch / cw;
+    const s = Math.abs(r) < 1e-3 ? e : (from[2] - w) / (from[2] - to[2]);
+    view = [from[0] + from[2] / 2 + (to[0] + to[2] / 2 - from[0] - from[2] / 2) * s - w / 2, from[1] + from[3] / 2 + (to[1] + to[3] / 2 - from[1] - from[3] / 2) * s - h / 2, w, h];
     drawMap();
     if (u < 1) requestAnimationFrame(step);
   })(t0);
 }
+function around(cs) {   // the view a click on these makers flies to
+  const [cw, ch] = frame(), P = cs.map(at);
+  const x0 = Math.min(...P.map(p => p[0])), x1 = Math.max(...P.map(p => p[0])), y0 = Math.min(...P.map(p => p[1])), y1 = Math.max(...P.map(p => p[1]));
+  const fit = Math.min(cw / (x1 - x0), ch / (y1 - y0)), gaps = P.flatMap((p, i) => P.slice(0, i).map(q => Math.hypot(p[0] - q[0], p[1] - q[1]))).filter(d => d * KMAX >= MERGE);
+  let k = fit / 2.4;
+  const apart = 1.15 * MERGE / Math.min(...gaps);   // the zoom at which every one of them is its own dot
+  if (apart > k && apart < fit / 1.15) k = apart;
+  if (Math.hypot(x1 - x0, y1 - y0) * KMAX < MERGE) {   // one point: close enough that it stands clear of its neighbours and fans out
+    const d = Math.min(...makers().map(c => Math.hypot(at(c)[0] - x0, at(c)[1] - y0)).filter(d => d * KMAX >= MERGE));
+    k = Math.max(cw / view[2], FAN * 1.5, 1.6 * MERGE / d);
+  }
+  k = Math.min(k, KMAX);
+  return [(x0 + x1) / 2 - cw / k / 2, (y0 + y1) / 2 - ch / k / 2, cw / k, ch / k];
+}
+function pick(cs, one) {
+  picked = new Set(cs.map(c => c.id)); card = one ? cs[0].id : null;
+  const c = card && D.companies[card];
+  $('#card').innerHTML = c ? `<div>${esc(c.name)}</div><div class="dim">${esc(c.hq.city)}, ${esc(c.hq.country || c.country)}</div><div>${models(c)}</div>` : '';
+}
+
+function drawMap() {
+  queued = false;
+  const [cw, ch] = frame();
+  if (!cw || !LAND) return;
+  view = hold(view || box('world'), cw, ch);
+  const [vx, vy, vw, vh] = view, k = cw / vw, n1 = v => v.toFixed(1);
+  outline(k);
+  $('#land').setAttribute('transform', `scale(${k}) translate(${-vx} ${-vy})`);
+
+  // makers within MERGE pixels of each other become one dot
+  const cs = makers(), cl = [];
+  for (const c of cs) {
+    const [x, y] = at(c), hit = cl.find(g => Math.hypot(g.sx - x, g.sy - y) * k < MERGE);
+    if (hit) { hit.cs.push(c); hit.far = Math.max(hit.far, Math.hypot(hit.sx - x, hit.sy - y)); } else cl.push({sx: x, sy: y, cs: [c], far: 0});
+  }
+  items = [];
+  for (const g of cl) {
+    const n = g.cs.length, x = (g.cs.reduce((s, c) => s + at(c)[0], 0) / n - vx) * k, y = (g.cs.reduce((s, c) => s + at(c)[1], 0) / n - vy) * k;
+    if (n > 1 && k >= FAN && g.far * KMAX < MERGE) {   // no zoom can tell them apart: fan them out around the point they share
+      const r = Math.max(15, n * 4.6);
+      g.cs.forEach((c, i) => { const a = Math.PI + (n > 2 ? Math.PI / n : 0) + i * 2 * Math.PI / n; items.push({x: x + r * Math.cos(a), y: y + r * Math.sin(a), cs: [c], r: 4, side: Math.cos(a) < -.01 ? -1 : 1, ox: x, oy: y}); });
+    } else items.push({x, y, cs: g.cs, r: n > 1 ? 3 + Math.min(n, 6) : 4, side: 0});
+  }
+  // a label is drawn only where it fits the frame and covers no dot, no button and no label already placed.
+  // It is tried right, left, above and below its dot; selected and bigger dots go first.
+  const text = it => it.cs.length > 2 ? it.cs.length + ' makers' : it.cs.map(c => c.name).join(', ');
+  const on = it => it.cs.every(c => picked.has(c.id));
+  const taken = items.map(it => [it.x - it.r - 2, it.y - it.r - 2, it.x + it.r + 2, it.y + it.r + 2]), zb = $('#map .zoom');
+  taken.push([zb.offsetLeft, zb.offsetTop, zb.offsetLeft + zb.offsetWidth, zb.offsetTop + zb.offsetHeight]);
+  items.map((it, i) => i).sort((a, b) => on(items[b]) - on(items[a]) || items[b].cs.length - items[a].cs.length).forEach(i => {
+    const it = items[i], w = text(it).length * 7.3, g = it.r + 6;
+    const spots = {r: [it.x + g, it.y - 7, it.x + g + w, it.y + 7], l: [it.x - g - w, it.y - 7, it.x - g, it.y + 7], a: [it.x - w / 2, it.y - g - 13, it.x + w / 2, it.y - g + 1], b: [it.x - w / 2, it.y + g - 1, it.x + w / 2, it.y + g + 13]};
+    const order = it.side < 0 ? 'l' : it.side > 0 ? 'r' : 'rlab';
+    it.at = [...order].find(s => { const b = spots[s]; return b[0] >= 2 && b[2] <= cw - 2 && taken.every((o, j) => j === i || b[0] > o[2] || b[2] < o[0] || b[1] > o[3] || b[3] < o[1]); });
+    if (it.at) taken.push(spots[it.at]);
+    it.to = it.at || (it.side < 0 || !it.side && it.x + g + w > cw ? 'l' : 'r');   // where a hidden label appears on hover
+  });
+  let h = items.map((it, i) => {
+    const sel = on(it), g = it.r + 6, p = `cx="${n1(it.x)}" cy="${n1(it.y)}"`;
+    return `<g data-i="${i}"><title>${esc(it.cs.map(c => c.name).join(', '))}</title>`
+      + (it.ox === undefined ? '' : `<line x1="${n1(it.ox)}" y1="${n1(it.oy)}" x2="${n1(it.x)}" y2="${n1(it.y)}"/>`)
+      + `<circle class="hit" ${p} r="13"/>${sel ? `<circle class="halo" ${p} r="${it.r + 7}"/>` : ''}<circle class="dot" ${p} r="${it.r}"/>`
+      + `<text class="${it.at || it.cs[0].id === card ? '' : 'hid'}" x="${n1(it.x + {r: g, l: -g, a: 0, b: 0}[it.to])}" y="${n1(it.y + {r: 4, l: 4, a: -g - 2, b: g + 10}[it.to])}" text-anchor="${{r: 'start', l: 'end', a: 'middle', b: 'middle'}[it.to]}">${esc(text(it))}</text></g>`;
+  }).join('');
+  if (k >= 3) {   // scale bar: east-west distance at the middle of the frame
+    const lat = latAt(vy + vh / 2), per = (proj(1, lat)[0] - proj(0, lat)[0]) / (111.32 * Math.cos(lat * Math.PI / 180)) * k;
+    const km = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000].filter(v => v * per <= 110).pop() || 1;
+    h += `<g class="scale"><line x1="12" y1="${ch - 12}" x2="${n1(12 + km * per)}" y2="${ch - 12}"/><text x="12" y="${ch - 18}">${km} km</text></g>`;
+  }
+  $('#dots').innerHTML = h;
+
+  // the card of a selected maker sits under its dot, and only while that dot stands alone inside the frame
+  const el = $('#card'), it = card && items.find(it => it.cs.length === 1 && it.cs[0].id === card);
+  el.hidden = !(it && it.x >= 0 && it.x <= cw && it.y >= 0 && it.y <= ch);
+  if (!el.hidden) {
+    const w = el.offsetWidth, hh = el.offsetHeight;
+    el.style.left = Math.max(4, Math.min(cw - w - 4, it.x - 12)) + 'px';
+    el.style.top = (it.y + 16 + hh > ch - 4 && it.y - 16 - hh > 4 ? it.y - 16 - hh : it.y + 16) + 'px';
+  }
+  $('[data-z=in]').disabled = k >= KMAX * .999; $('[data-z=out]').disabled = k <= kmin(cw, ch) * 1.001;
+
+  const bk = mapZoom + '|' + cs.length;
+  if (bk !== barKey) {
+    barKey = bk;
+    $('#mapbar').innerHTML = Object.keys(ZOOMS).map(z => `<button data-z="${z}" class="${mapZoom === z ? 'on' : ''}">${z}</button>`).join('')
+      + `<span class="sp"></span><span>headquarters · ${cs.length} makers · ${matchMedia('(pointer: coarse)').matches ? 'pinch to zoom, two fingers to move' : 'scroll to zoom, drag to move'}</span>`;
+  }
+  const lk = region + '|' + [...picked].join();
+  if (lk !== listKey) {   // the list runs west to east, so makers that share a dot stand together
+    listKey = lk;
+    $('#places').innerHTML = cs.slice().sort((a, b) => a.hq.lon - b.hq.lon || a.name.localeCompare(b.name)).map(c => `<div data-c="${esc(c.id)}" class="${picked.has(c.id) ? 'on' : ''}">${esc(c.name)} <span class="dim">· ${esc(c.hq.city)}, ${esc(c.hq.country || c.country)} · ${models(c)}</span></div>`).join('');
+  }
+}
+
+function wire(svg) {
+  const xy = e => { const r = svg.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+  // mouse: drag pans
+  let M = null;
+  svg.addEventListener('pointerdown', e => {
+    if (e.isPrimary) moved = false;
+    if (e.pointerType === 'touch' || e.button) return;
+    anim++; M = {id: e.pointerId, x: e.clientX, y: e.clientY, go: false};
+  });
+  svg.addEventListener('pointermove', e => {
+    if (!M || e.pointerId !== M.id) return;
+    const dx = e.clientX - M.x, dy = e.clientY - M.y;
+    if (!M.go) { if (Math.hypot(dx, dy) < 4) return; M.go = moved = true; svg.setPointerCapture(M.id); svg.classList.add('drag'); }
+    M.x = e.clientX; M.y = e.clientY; panBy(dx, dy);
+  });
+  const up = e => { if (M && e.pointerId === M.id) { M = null; svg.classList.remove('drag'); } };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+
+  // wheel and trackpad pinch zoom towards the pointer. A page scroll that only passes over the map carries on,
+  // and so does a scroll that starts when the map is already at its widest.
+  let lastOut = 0, lastIn = 0;
+  addEventListener('wheel', e => { if (!svg.contains(e.target)) lastOut = e.timeStamp; }, {passive: true});
+  svg.addEventListener('wheel', e => {
+    const [cw, ch] = frame(), f = 2 ** (-e.deltaY * (e.deltaMode === 1 ? .05 : e.deltaMode ? 1 : .002) * (e.ctrlKey ? 10 : 1));
+    const widest = f < 1 && cw / view[2] <= kmin(cw, ch) * 1.001;
+    if (!e.ctrlKey && (e.timeStamp - lastOut < 400 || (widest && e.timeStamp - lastIn > 400))) { lastOut = e.timeStamp; return; }
+    e.preventDefault(); lastIn = e.timeStamp; anim++;
+    zoomBy(f, ...xy(e));
+  }, {passive: false});
+
+  // touch: two fingers pinch and move the map. One finger moving up or down is left to the page, so the page still scrolls.
+  let T = null;
+  const two = e => { const [a, b] = e.touches, r = svg.getBoundingClientRect(); return {x: (a.clientX + b.clientX) / 2 - r.left, y: (a.clientY + b.clientY) / 2 - r.top, d: Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY)}; };
+  const one = e => ({one: true, x: e.touches[0].clientX, y: e.touches[0].clientY});
+  svg.addEventListener('touchstart', e => {
+    anim++;
+    if (e.touches.length === 1) T = one(e);
+    else if (e.touches.length === 2 && e.cancelable) { e.preventDefault(); T = two(e); moved = true; }
+    else T = null;
+  }, {passive: false});
+  svg.addEventListener('touchmove', e => {
+    if (!T) return;
+    if (!T.one && e.touches.length >= 2) {
+      if (e.cancelable) e.preventDefault();
+      const n = two(e);
+      zoomBy(n.d / T.d, T.x, T.y); panBy(n.x - T.x, n.y - T.y); T = n;
+    } else if (T.one && e.touches.length === 1) {
+      const dx = e.touches[0].clientX - T.x, dy = e.touches[0].clientY - T.y;
+      if (!T.mode && Math.hypot(dx, dy) > 6) T.mode = e.cancelable && Math.abs(dx) > Math.abs(dy) ? 'pan' : 'scroll';
+      if (T.mode !== 'pan' || !e.cancelable) return;
+      e.preventDefault(); moved = true; T.x += dx; T.y += dy; panBy(dx, dy);
+    }
+  }, {passive: false});
+  const end = e => { T = e.touches.length === 1 && T && !T.one ? {...one(e), mode: 'pan'} : e.touches.length ? T : null; };
+  svg.addEventListener('touchend', end); svg.addEventListener('touchcancel', end);
+  // Safari on a Mac reports a trackpad pinch as a gesture, not as a wheel
+  let g0 = 1;
+  svg.addEventListener('gesturestart', e => { e.preventDefault(); g0 = 1; });
+  svg.addEventListener('gesturechange', e => { e.preventDefault(); if (T) return; anim++; zoomBy(e.scale / g0, ...xy(e)); g0 = e.scale; });
+
+  addEventListener('keydown', e => { if (e.key === 'Escape' && picked.size && !$('#map').hidden) { pick([]); drawMap(); } });
+  // click: a single maker shows its card, a group zooms in until it splits, two clicks on open map zoom in
+  let last = null;
+  svg.addEventListener('click', e => {
+    if (moved) return;
+    const g = e.target.closest('g[data-i]'), it = g && items[+g.dataset.i], [x, y] = xy(e), [cw, ch] = frame();
+    if (it && it.cs.length === 1) { pick(card === it.cs[0].id ? [] : it.cs, true); last = null; drawMap(); }
+    else if (it) { pick(it.cs); last = null; flyTo(around(it.cs)); }
+    else if (last && e.timeStamp - last.t < 350 && Math.hypot(x - last.x, y - last.y) < 30) {
+      last = null;
+      const k0 = cw / view[2], k1 = Math.min(KMAX, k0 * 2);
+      flyTo([view[0] + x / k0 - x / k1, view[1] + y / k0 - y / k1, cw / k1, ch / k1]);
+    } else { last = {t: e.timeStamp, x, y}; pick([]); drawMap(); }
+  });
+}
+$('#map').addEventListener('click', e => {
+  const a = e.target.closest('[data-open]'), z = e.target.closest('[data-z]'), row = e.target.closest('#places [data-c]');
+  if (a) { e.preventDefault(); show('list'); open = null; toggle(a.dataset.open, true); }
+  else if (z) {
+    const name = z.dataset.z, f = name === 'in' ? 2 : .5, [x, y, w, h] = view;
+    if (name === 'in' || name === 'out') flyTo([x + w / 2 - w / f / 2, y + h / 2 - h / f / 2, w / f, h / f]);
+    else { pick([]); flyTo(box(name === 'reset' ? 'world' : name), name === 'reset' ? 'world' : name); }
+  } else if (row) {   // a maker in the list: show it on the map
+    const c = D.companies[row.dataset.c];
+    pick([c], true); flyTo(around([c]));
+    $('#mapbox').scrollIntoView({behavior: 'smooth', block: 'nearest'});
+  }
+});
 async function showMap() {
   if (!LAND) {
     LAND = await (await fetch('data/land.json')).json();
-    $('#mapbox').innerHTML = `<svg preserveAspectRatio="xMidYMid meet"><path d="${LAND.d}"/><g id="dots"></g></svg>`;
-    view = box('world');
+    RINGS = LAND.rings.map(s => ring(s, LAND.q));
+    const y0 = Math.min(...RINGS.map(r => r.b[1])), y1 = Math.max(...RINGS.map(r => r.b[3]));
+    BOUNDS = [0, y0 - 12, LAND.w, y1 - y0 + 24];   // the map cannot be moved or zoomed out past this
+    wire($('#mapbox svg'));
     addEventListener('resize', () => { if (!$('#map').hidden) drawMap(); });
   }
   drawMap();
