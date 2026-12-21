@@ -7,7 +7,7 @@ Standard library only. Prints only what needs attention.
   python3 pipeline/directory.py check --links  # also request every source URL
   python3 pipeline/directory.py build          # check, then write data/directory.json
   python3 pipeline/directory.py images [id ...]  # macOS only: fetch each maker image, cut the robot out to img/<id>.png
-  python3 pipeline/directory.py map <ne_land.geojson>   # one-off: write data/land.json
+  python3 pipeline/directory.py map <ne_10m_land.geojson>   # one-off: write data/land.json from Natural Earth 1:10m land
 
 The schema is in data/SCHEMA.md.
 """
@@ -277,9 +277,54 @@ def project(lon, lat):
 HEIGHT = 2 * S * (math.pi / 3) * (A1 + A2 * (math.pi / 3) ** 2 + (math.pi / 3) ** 6 * (A3 + A4 * (math.pi / 3) ** 2))
 
 
+def simplify(pts, eps):
+    """Douglas-Peucker on a closed outline: drop the points that move the line by less than eps."""
+    n = len(pts)
+    if n < 5:
+        return pts
+    far = max(range(n), key=lambda i: (pts[i][0] - pts[0][0]) ** 2 + (pts[i][1] - pts[0][1]) ** 2)
+    keep = [False] * n
+    keep[0] = keep[far] = keep[n - 1] = True
+    stack = [(0, far), (far, n - 1)]
+    while stack:
+        a, b = stack.pop()
+        if b - a < 2:
+            continue
+        (ax, ay), (bx, by) = pts[a], pts[b]
+        dx, dy = bx - ax, by - ay
+        length = dx * dx + dy * dy
+        worst, at = -1.0, -1
+        for i in range(a + 1, b):
+            px, py = pts[i]
+            t = max(0.0, min(1.0, ((px - ax) * dx + (py - ay) * dy) / length)) if length else 0.0
+            d = (px - ax - t * dx) ** 2 + (py - ay - t * dy) ** 2
+            if d > worst:
+                worst, at = d, i
+        if worst > eps * eps:
+            keep[at] = True
+            stack += [(a, at), (at, b)]
+    return [p for p, k in zip(pts, keep) if k]
+
+
+def pack(ints):
+    """Signed integers as text: zigzag, then 5 bits per character plus 63 (as in Google's polyline format)."""
+    out = []
+    for v in ints:
+        v = (v << 1) ^ (v >> 63)
+        while v >= 32:
+            out.append(chr((32 | (v & 31)) + 63))
+            v >>= 5
+        out.append(chr(v + 63))
+    return "".join(out)
+
+
+EPS, MIN_AREA, Q = 0.012, 0.004, 0.01   # map units; one unit is about 17 km at 40 degrees north
+
+
 def make_map(src):
+    """src: ne_10m_land.geojson from Natural Earth. The page cuts and thins the outline to the view it shows."""
     geo = json.loads(Path(src).read_text())
-    d, kept = [], 0
+    rings, points = [], 0
     for ft in geo["features"]:
         g = ft["geometry"]
         polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
@@ -287,22 +332,34 @@ def make_map(src):
             ring = poly[0]
             if max(p[1] for p in ring) < -60:      # Antarctica
                 continue
-            pts, last = [], None
-            for lon, lat in ring:
-                x, y = project(lon, max(lat, -60))
-                if last is None or abs(x - last[0]) + abs(y - last[1]) >= 0.7:
-                    pts.append((x, y))
-                    last = (x, y)
-            if len(pts) < 4:
-                continue
+            pts = [project(lon, max(lat, -60)) for lon, lat in ring]
             area = abs(sum(pts[i][0] * pts[i - 1][1] - pts[i - 1][0] * pts[i][1] for i in range(len(pts)))) / 2
-            if area < 3:
+            if area < MIN_AREA:
                 continue
-            kept += 1
-            d.append("M" + "L".join(f"{x:.1f},{y:.1f}" for x, y in pts) + "Z")
-    out = {"w": W, "h": round(HEIGHT, 1), "note": "Land outline from Natural Earth (public domain), Equal Earth projection.", "d": "".join(d)}
+            steps, last = [], None
+            for x, y in simplify(pts, EPS):
+                p = (round(x / Q), round(y / Q))
+                if p != last:
+                    steps.append(p)
+                    last = p
+            if len(steps) > 1 and steps[0] == steps[-1]:
+                steps.pop()
+            if len(steps) < 3:
+                continue
+            flat, px, py = [], 0, 0
+            for x, y in steps:
+                flat += [x - px, y - py]
+                px, py = x, y
+            rings.append((area, pack(flat)))
+            points += len(steps)
+    rings.sort(key=lambda r: -r[0])
+    out = {"w": W, "h": round(HEIGHT, 1), "q": Q,
+           "note": "Land outline from Natural Earth 1:10m (public domain), Equal Earth projection. "
+                   "rings: one string per outline, largest first; x,y pairs in steps of q map units, "
+                   "each a difference from the pair before, packed as zigzag integers, 5 bits per character plus 63.",
+           "rings": [r[1] for r in rings]}
     (DATA / "land.json").write_text(json.dumps(out, separators=(",", ":")) + "\n")
-    print(f"{kept} outlines, {len(out['d']) // 1024} KB")
+    print(f"{len(rings)} outlines, {points} points, {(DATA / 'land.json').stat().st_size // 1024} KB")
 
 
 if __name__ == "__main__":
