@@ -17,7 +17,7 @@ This repository is the database. The site is two static pages that read JSON fil
 | `data/watchlist.json` | Makers that were checked and are not listed, each with the reason | Same |
 | `data/SCHEMA.md` | Every field, the source grades and the rules | |
 | `data/directory.json` | Built from the files above. The page reads only this | `pipeline/directory.py build` |
-| `data/land.json` | Map outline, from Natural Earth (public domain) | `pipeline/directory.py map` |
+| `data/land.json` | Map outline, from Natural Earth 1:10m land (public domain), packed | `pipeline/directory.py map` |
 | `img/<id>.png` | The maker's own image of the robot, cut out | `pipeline/directory.py images` (macOS) |
 | `pipeline/directory.py` | Checks every file, builds `directory.json`, fetches images | |
 | `pipeline/research-brief.md`, `pipeline/image-brief.md` | Instructions for the agent that researches a model or finds its image | |
