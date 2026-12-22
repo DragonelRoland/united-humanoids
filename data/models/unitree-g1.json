@@ -167,10 +167,10 @@
   "made": {
    "value": "in-house",
    "as_of": "2026-05-25",
-   "source": "KuCoin news summary of the prospectus",
-   "url": "https://www.kucoin.com/news/flash/analysis-of-unitree-s-ipo-filing-reveals-robot-market-realities",
-   "grade": "trade",
-   "note": "Summary lists dexterous hands among parts made in-house. Not from the prospectus itself."
+   "source": "Unitree, STAR Market prospectus (review draft)",
+   "url": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf",
+   "grade": "primary",
+   "note": "Prospectus names dexterous hands among self-developed, self-made core components; it does not name the Dex3-1 there."
   }
  },
  "sensors": {
@@ -368,26 +368,81 @@
    "note": "Base CPU, no source given by iFixit."
   },
   {
-   "part": "reducers",
-   "supplier": "Unitree (in-house)",
+   "part": "compute",
+   "supplier": "Rockchip",
    "relation": "reported",
    "qty_per_robot": null,
-   "as_of": "2026-08-19",
-   "source": "36Kr, on the prospectus",
-   "url": "https://eu.36kr.com/en/p/3947320384208256",
-   "grade": "trade",
-   "note": "Reducers listed among self-made core components. Prospectus not read directly."
+   "as_of": "2026-03-30",
+   "source": "China Post Securities G1 teardown, via Wallstreetcn",
+   "url": "https://wallstreetcn.com/articles/3768947",
+   "grade": "broker",
+   "note": "Teardown of the base version names an RK3588S as main chip; this differs from the MediaTek entry."
+  },
+  {
+   "part": "reducers",
+   "supplier": "Unitree (in-house)",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-05-25",
+   "source": "Unitree, STAR Market prospectus (review draft)",
+   "url": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf",
+   "grade": "primary",
+   "note": "Prospectus: main production covers motors, reducers and joint modules, self-made; company-wide, not broken down for G1."
   },
   {
    "part": "hands",
    "supplier": "Unitree (in-house)",
-   "relation": "reported",
+   "relation": "confirmed",
    "qty_per_robot": null,
    "as_of": "2026-05-25",
-   "source": "KuCoin news summary of the prospectus",
-   "url": "https://www.kucoin.com/news/flash/analysis-of-unitree-s-ipo-filing-reveals-robot-market-realities",
-   "grade": "trade",
-   "note": "Dexterous hands listed as made in-house. Optional on G1."
+   "source": "Unitree, STAR Market prospectus (review draft)",
+   "url": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf",
+   "grade": "primary",
+   "note": "Prospectus names dexterous hands among self-developed core components; company-wide. Hands are optional on G1."
+  },
+  {
+   "part": "reducers",
+   "supplier": "Meihu (美湖股份)",
+   "relation": "reported",
+   "qty_per_robot": null,
+   "as_of": "2026-03-30",
+   "source": "China Post Securities G1 teardown, via Wallstreetcn",
+   "url": "https://wallstreetcn.com/articles/3768947",
+   "grade": "broker",
+   "note": "Parts for reducer joint modules, not whole reducers; the report relays Meihu's own statement about supplying Unitree."
+  },
+  {
+   "part": "hands",
+   "supplier": "Inspire Robots (因时机器人)",
+   "relation": "reported",
+   "qty_per_robot": null,
+   "as_of": "2026-03-30",
+   "source": "China Post Securities G1 teardown, via Wallstreetcn",
+   "url": "https://wallstreetcn.com/articles/3768947",
+   "grade": "broker",
+   "note": "Main outside supplier: 1,210 hands bought in Q1 to Q3 2025, 96% of outside hand spending; may cover all of Unitree."
+  },
+  {
+   "part": "hands",
+   "supplier": "BrainCo (强脑科技)",
+   "relation": "reported",
+   "qty_per_robot": null,
+   "as_of": "2026-03-30",
+   "source": "China Post Securities G1 teardown, via Wallstreetcn",
+   "url": "https://wallstreetcn.com/articles/3768947",
+   "grade": "broker",
+   "note": "Named as a smaller outside supplier; Inspire Robots has 96% of the outside hand spending."
+  },
+  {
+   "part": "hands",
+   "supplier": "Realman (睿尔曼)",
+   "relation": "reported",
+   "qty_per_robot": null,
+   "as_of": "2026-03-30",
+   "source": "China Post Securities G1 teardown, via Wallstreetcn",
+   "url": "https://wallstreetcn.com/articles/3768947",
+   "grade": "broker",
+   "note": "Named as a smaller outside supplier; Inspire Robots has 96% of the outside hand spending."
   }
  ],
  "image": {

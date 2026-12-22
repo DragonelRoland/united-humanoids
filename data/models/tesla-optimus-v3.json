@@ -310,13 +310,24 @@
   {
    "part": "hands",
    "supplier": "Ningbo Tuopu Group",
-   "relation": "reported",
+   "relation": "rumoured",
    "qty_per_robot": null,
    "as_of": "2026-09-27",
    "source": "East Asia Brief, citing unnamed supply-chain sources",
    "url": "https://eastasiabrief.com/robotics/tesla-buys-china-actuator-parts-us-optimus-robot-factory-384",
    "grade": "trade",
    "note": "Article says Tuopu supplies actuators and hand motor assemblies, with an initial batch of about 5,000 sets; unconfirmed by Tesla and not tied to V3."
+  },
+  {
+   "part": "reducers",
+   "supplier": "Mirle Automation (盟立)",
+   "relation": "rumoured",
+   "qty_per_robot": null,
+   "as_of": "2026-06-22",
+   "source": "Economic Daily News (經濟日報)",
+   "url": "https://udn.com/news/story/7240/9579766",
+   "grade": "trade",
+   "note": "Paper says Mirle's Taiwan plant has started supplying Optimus 3 harmonic reducers and joint modules; no source named; Mirle declined to comment."
   }
  ],
  "image": null,
