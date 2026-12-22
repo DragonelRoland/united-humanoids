@@ -345,6 +345,17 @@
    "url": "https://www.agilityrobotics.com/content/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai",
    "grade": "spec",
    "note": "NVIDIA IGX Thor named by the maker for onboard compute; NVIDIA is also a strategic investor."
+  },
+  {
+   "part": "hands",
+   "supplier": "Agility Robotics (in-house)",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-09-30",
+   "source": "Agility, S-4/A (Churchill Capital Corp XI), proxy statement/prospectus",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm",
+   "grade": "primary",
+   "note": "Modular end effectors (grippers) are listed among hardware developed in-house; no outside hand maker is named."
   }
  ],
  "image": {

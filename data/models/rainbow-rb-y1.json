@@ -128,10 +128,12 @@
  },
  "actuators": {
   "summary": {
-   "status": "not_published",
-   "checked": "2026-12-21",
-   "checked_url": "https://www.rainbow-robotics.com/rb-y1",
-   "note": "Page gives joint limits and speeds but no actuator type or maker; the actuator models on the page belong to the leader arm."
+   "value": "Company-wide: drive units and encoders developed and produced in-house; strain-wave reducers bought from outside suppliers.",
+   "as_of": "2026-03-20",
+   "source": "Rainbow Robotics, FY2025 business report (KIND)",
+   "url": "https://kind.krx.co.kr/external/2026/03/20/001000/20260320003808/11011.htm",
+   "grade": "primary",
+   "note": "Business report, raw-material supply section; it does not break this down for RB-Y1."
   },
   "count": {
    "status": "not_published",
@@ -302,7 +304,30 @@
    "note": "Build location not stated."
   }
  },
- "parts": [],
+ "parts": [
+  {
+   "part": "ft-sensors",
+   "supplier": "Aidin Robotics (에이딘로보틱스)",
+   "relation": "reported",
+   "qty_per_robot": 2,
+   "as_of": "2026-04-21",
+   "source": "Unicorn Factory, on Aidin's dealership announcement",
+   "url": "https://www.unicornfactory.co.kr/article/2026042109344229687",
+   "grade": "trade",
+   "note": "6-axis force-torque sensors on both wrists of RB-Y1; the article does not say which configurations carry them."
+  },
+  {
+   "part": "reducers",
+   "supplier": "Names withheld: Japanese 'H' and 'N', Chinese 'L'",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-03-20",
+   "source": "Rainbow Robotics, FY2025 business report (KIND)",
+   "url": "https://kind.krx.co.kr/external/2026/03/20/001000/20260320003808/11011.htm",
+   "grade": "primary",
+   "note": "Company-wide: the report says strain-wave reducers are bought from these three firms and gives only their initials."
+  }
+ ],
  "image": {
   "url": "https://rainbow-robotics.com/wp-content/uploads/2026/03/RB-Y1-main.png",
   "page": "https://rainbow-robotics.com/products/rb-y1/",

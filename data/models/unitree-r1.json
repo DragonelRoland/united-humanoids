@@ -103,14 +103,24 @@
   }
  },
  "actuators": {
-  "summary": {
-   "value": "Rotary joints with low-inertia high-speed internal-rotor PMSM motors, crossed roller output bearings and dual-plus-single encoders; make not stated.",
-   "as_of": "2026-12-21",
-   "source": "Unitree, R1 product page",
-   "url": "https://www.unitree.com/R1",
-   "grade": "spec",
-   "note": "Read 2026-12-21. Page does not say in-house or supplier, or the gearbox type."
-  },
+  "summary": [
+   {
+    "value": "Company-wide: Unitree produces motors, reducers and joint modules itself.",
+    "as_of": "2026-05-25",
+    "source": "Unitree, STAR Market prospectus (review draft)",
+    "url": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf",
+    "grade": "primary",
+    "note": "Prospectus p.138 lists them among main production steps; company-wide, not broken down by model."
+   },
+   {
+    "value": "Rotary joints with low-inertia high-speed internal-rotor PMSM motors, crossed roller output bearings and dual-plus-single encoders; make not stated.",
+    "as_of": "2026-12-21",
+    "source": "Unitree, R1 product page",
+    "url": "https://www.unitree.com/R1",
+    "grade": "spec",
+    "note": "Read 2026-12-21. Page does not say in-house or supplier, or the gearbox type."
+   }
+  ],
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",
@@ -141,10 +151,12 @@
    "note": "No tactile data on the page."
   },
   "made": {
-   "status": "not_published",
-   "checked": "2026-12-21",
-   "checked_url": "https://www.unitree.com/R1",
-   "note": "Optional EDU hand maker not named on the page."
+   "value": "in-house",
+   "as_of": "2026-05-25",
+   "source": "Unitree, STAR Market prospectus (review draft)",
+   "url": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf",
+   "grade": "primary",
+   "note": "Company-wide: prospectus p.130 names hands as self-developed. Hands are optional on R1 EDU only."
   }
  },
  "sensors": {
@@ -289,6 +301,28 @@
    "url": "https://www.unitree.com/R1",
    "grade": "spec",
    "note": "EDU only, optional high-power module, example 'Orin (40-100 TOPS)'."
+  },
+  {
+   "part": "reducers",
+   "supplier": "Unitree (in-house)",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-05-25",
+   "source": "Unitree, STAR Market prospectus (review draft)",
+   "url": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf",
+   "grade": "primary",
+   "note": "Prospectus p.138: main production covers motors, reducers and joint modules; company-wide, not broken down by model."
+  },
+  {
+   "part": "hands",
+   "supplier": "Unitree (in-house)",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-05-25",
+   "source": "Unitree, STAR Market prospectus (review draft)",
+   "url": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf",
+   "grade": "primary",
+   "note": "Prospectus p.130: hands among self-developed core components; company-wide. Hands are optional on R1 EDU only."
   }
  ],
  "image": {

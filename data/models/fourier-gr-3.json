@@ -332,7 +332,19 @@
    "note": "No factory named on the maker page."
   }
  },
- "parts": [],
+ "parts": [
+  {
+   "part": "reducers",
+   "supplier": "Newstart Planetary (纽氏达特)",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-11-06",
+   "source": "Newstart, ChiNext prospectus (committee draft)",
+   "url": "https://pdf.dfcfw.com/pdf/H2_AN202611061831504307_1.pdf",
+   "grade": "primary",
+   "note": "Company-wide: PDF p.37 says its planetary reducers are used in volume by Fourier; no robot model is named."
+  }
+ ],
  "image": {
   "url": "https://www.fftai.com/videos/gr3/output-seq-scrub-g15.mp4",
   "page": "https://www.fftai.com/en/grx/gr3",
