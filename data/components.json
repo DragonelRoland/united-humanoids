@@ -1219,13 +1219,13 @@
       ],
       "observations": [
         {
-          "date": "2026-12-16",
+          "date": "2026-12-14",
           "metric": "Memory price",
           "region": "west",
-          "value": "32GB DDR5 RDIMM spot price fell 37.5%, from $2,185 (12 Oct) to $1,365 (7 Dec 2026); contract prices still rising 10-15% in Q4 2026",
-          "note": "Seen second-hand only: TrendForce bulletin of 16 Dec not opened; figures from search snippets. Spot falling while contract prices rise. TrendForce expects contract increases to moderate in early 2027, which is a forecast and not recorded as an observation.",
-          "source": "TrendForce",
-          "url": "https://www.trendforce.com/news/2026/12/16/insights-memory-spot-price-update-ddr5-prices-fall-5-28-nand-price-declines-expected-to-moderate/",
+          "value": "32GB DDR5 RDIMM (server memory) spot price fell 39%, from $2,176 (5 Oct) to $1,320 (14 Dec 2026)",
+          "note": "Session averages in TrendForce's weekly price table; the October figure is from an archived copy of 14 October. The price was $1,365 on 7 December. This is spot only: TrendForce's 10 to 15% rise for Q4 contract prices is a September forecast for conventional DRAM as a whole, not for this module.",
+          "source": "TrendForce module spot price table (archived copy, 21 Dec 2026)",
+          "url": "https://web.archive.org/web/20261221135331/https://www.trendforce.com/price/dram/module_spot",
           "grade": "broker"
         },
         {
@@ -1866,11 +1866,11 @@
           "date": "2026-11-30",
           "metric": "Export control",
           "region": "china",
-          "value": "Licence needed to export integrated joints above 200 N·m torque and 100 N·m/kg torque density, from 29 Dec 2026",
-          "note": "Seen second-hand only: MOFCOM and GAC Announcement No. 63, reported by several outlets; official text not opened. Still scheduled for 29 Dec as of 21 Dec. Sources disagree on whether joints built for humanoids are excluded, so the scope is unconfirmed.",
-          "source": "Business Today (Malaysia), reporting the MOFCOM/GAC announcement",
-          "url": "https://www.businesstoday.com.my/2026/11/30/china-to-impose-export-ban-on-certain-legged-robot-technology-from-dec-29/",
-          "grade": "trade"
+          "value": "From 29 Dec 2026, export licence needed for integrated joints above both 200 N·m and 100 N·m/kg, if specially designed for a controlled legged robot",
+          "note": "Announcement No. 63 of 2026, official Chinese text read. A licence rule, not a ban. One- and two-legged robots that cannot be assembled into a controlled robot are outside the robot item, so joints designed only for them are not caught; the text does not use the word humanoid. Reducers sold alone are not listed. Listed software and technology, including dexterous-hand technology, is controlled for all types of legged robots.",
+          "source": "China's Ministry of Commerce (MOFCOM) and customs authority, Announcement No. 63 of 2026",
+          "url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_4eb550b2111c437ba73954be696bd8f9.html",
+          "grade": "primary"
         },
         {
           "date": "2026-09",

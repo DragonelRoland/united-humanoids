@@ -636,15 +636,14 @@
       "date": "2026-12-29",
       "status": "upcoming",
       "title": "China puts high-torque robot joints under export licence",
-      "why": "Announcement 63 of 30 November adds some legged robots, joints above 200 N·m, and legged-robot software to China's dual-use list. Western makers who buy Chinese joints will need the exporter to hold a licence. Two-legged robots sold alone are reported as excluded.",
+      "why": "Announcement 63 of 30 November adds some legged robots, their software and technology to China's dual-use list. A joint needs an export licence if it exceeds both 200 N·m and 100 N·m/kg and is specially designed for a controlled robot. Two-legged robots that cannot be assembled into a controlled robot are outside the robot item; the text does not use the word humanoid.",
       "parts": [
         "reducers",
-        "roller-screws",
         "hands"
       ],
-      "source": "Robotics and Automation News",
-      "url": "https://roboticsandautomationnews.com/2026/12/17/china-to-impose-export-controls-on-certain-legged-robot-items/108840/",
-      "grade": "trade"
+      "source": "China's Ministry of Commerce (MOFCOM) and customs authority, Announcement No. 63 of 2026",
+      "url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_4eb550b2111c437ba73954be696bd8f9.html",
+      "grade": "primary"
     }
   ]
 }
