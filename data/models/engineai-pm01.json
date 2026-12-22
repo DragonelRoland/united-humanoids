@@ -291,6 +291,17 @@
    "url": "https://www.engineai.com.cn/product-pm01.html",
    "grade": "spec",
    "note": "Jetson Orin NX 16G."
+  },
+  {
+   "part": "reducers",
+   "supplier": "Newstart Planetary (纽氏达特)",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-11-06",
+   "source": "Newstart, ChiNext prospectus (committee draft)",
+   "url": "https://pdf.dfcfw.com/pdf/H2_AN202611061831504307_1.pdf",
+   "grade": "primary",
+   "note": "Company-wide: PDF p.37 says its planetary reducers are used in volume by EngineAI; no robot model is named."
   }
  ],
  "image": {

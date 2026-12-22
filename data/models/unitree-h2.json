@@ -104,14 +104,24 @@
   }
  },
  "actuators": {
-  "summary": {
-   "value": "Rotary joints with low-inertia, high-speed internal-rotor PMSM motors and crossed roller output bearings; reducer type and maker not stated.",
-   "as_of": "2026-12-21",
-   "source": "Unitree, H2 product page",
-   "url": "https://www.unitree.com/H2",
-   "grade": "spec",
-   "note": "Read on 2026-12-21. Page names no reducer; in-house status for H2 not sourced."
-  },
+  "summary": [
+   {
+    "value": "Company-wide: Unitree produces motors, reducers and joint modules itself.",
+    "as_of": "2026-05-25",
+    "source": "Unitree, STAR Market prospectus (review draft)",
+    "url": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf",
+    "grade": "primary",
+    "note": "Prospectus p.138 lists them among main production steps; company-wide, not broken down by model."
+   },
+   {
+    "value": "Rotary joints with low-inertia, high-speed internal-rotor PMSM motors and crossed roller output bearings; reducer type and maker not stated.",
+    "as_of": "2026-12-21",
+    "source": "Unitree, H2 product page",
+    "url": "https://www.unitree.com/H2",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Page names no reducer; in-house status for H2 not sourced."
+   }
+  ],
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",
@@ -173,10 +183,12 @@
    "note": "Not stated on the product page."
   },
   "made": {
-   "status": "not_published",
-   "checked": "2026-12-21",
-   "checked_url": "https://www.unitree.com/H2",
-   "note": "Hand maker for the EDU options is not named on the product page."
+   "value": "in-house",
+   "as_of": "2026-05-25",
+   "source": "Unitree, STAR Market prospectus (review draft)",
+   "url": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf",
+   "grade": "primary",
+   "note": "Company-wide: prospectus p.130 names hands as self-developed. Hands are listed for H2 EDU only, with several model options."
   }
  },
  "sensors": {
@@ -324,6 +336,28 @@
    "url": "https://www.unitree.com/H2",
    "grade": "spec",
    "note": "EDU optional high-power module such as Thor; not part of the base H2."
+  },
+  {
+   "part": "reducers",
+   "supplier": "Unitree (in-house)",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-05-25",
+   "source": "Unitree, STAR Market prospectus (review draft)",
+   "url": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf",
+   "grade": "primary",
+   "note": "Prospectus p.138: main production covers motors, reducers and joint modules; company-wide, not broken down by model."
+  },
+  {
+   "part": "hands",
+   "supplier": "Unitree (in-house)",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-05-25",
+   "source": "Unitree, STAR Market prospectus (review draft)",
+   "url": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf",
+   "grade": "primary",
+   "note": "Prospectus p.130: hands among self-developed core components; company-wide. Hands are listed for H2 EDU only, with several model options."
   }
  ],
  "image": {

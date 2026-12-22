@@ -343,6 +343,17 @@
    "url": "https://m.jiemian.com/article/13473179.html",
    "grade": "trade",
    "note": "Jetson Thor T5000 on the high-computing version; the maker pages opened do not name it."
+  },
+  {
+   "part": "reducers",
+   "supplier": "Newstart Planetary (纽氏达特)",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-11-06",
+   "source": "Newstart, ChiNext prospectus (committee draft)",
+   "url": "https://pdf.dfcfw.com/pdf/H2_AN202611061831504307_1.pdf",
+   "grade": "primary",
+   "note": "Company-wide: PDF p.37 says its planetary reducers are used in volume by AgiBot; no robot model is named."
   }
  ],
  "image": {

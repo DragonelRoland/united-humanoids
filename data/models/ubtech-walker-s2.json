@@ -397,6 +397,17 @@
    "url": "https://a.storyblok.com/f/298593/x/3ca9617eee/walker-s2-product-manual1011.pdf",
    "grade": "spec",
    "note": "Manual lists X86 + NVIDIA Jetson Orin; manual hosted on a third-party CDN."
+  },
+  {
+   "part": "reducers",
+   "supplier": "Newstart Planetary (纽氏达特)",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-11-06",
+   "source": "Newstart, ChiNext prospectus (committee draft)",
+   "url": "https://pdf.dfcfw.com/pdf/H2_AN202611061831504307_1.pdf",
+   "grade": "primary",
+   "note": "Company-wide: PDF p.37 says its planetary reducers are used in volume by UBTECH; no robot model is named."
   }
  ]
 }

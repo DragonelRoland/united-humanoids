@@ -96,14 +96,24 @@
   }
  },
  "actuators": {
-  "summary": {
-   "value": "Rotary joints with low-inertia high-speed internal-rotor PMSM motors and crossed roller bearings; transmission and in-house status not stated on the page.",
-   "as_of": "2026-12-21",
-   "source": "Unitree, H1 / H1-2 product page",
-   "url": "https://www.unitree.com/h1",
-   "grade": "spec",
-   "note": "Read on 2026-12-21. Page names motor type and bearings only."
-  },
+  "summary": [
+   {
+    "value": "Company-wide: Unitree produces motors, reducers and joint modules itself.",
+    "as_of": "2026-05-25",
+    "source": "Unitree, STAR Market prospectus (review draft)",
+    "url": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf",
+    "grade": "primary",
+    "note": "Prospectus p.138 lists them among main production steps; company-wide, not broken down by model."
+   },
+   {
+    "value": "Rotary joints with low-inertia high-speed internal-rotor PMSM motors and crossed roller bearings; transmission and in-house status not stated on the page.",
+    "as_of": "2026-12-21",
+    "source": "Unitree, H1 / H1-2 product page",
+    "url": "https://www.unitree.com/h1",
+    "grade": "spec",
+    "note": "Read on 2026-12-21. Page names motor type and bearings only."
+   }
+  ],
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",
@@ -189,10 +199,12 @@
    "note": "No tactile sensing is stated for the optional hands on the page."
   },
   "made": {
-   "status": "not_published",
-   "checked": "2026-12-21",
-   "checked_url": "https://www.unitree.com/mobile/h1",
-   "note": "Page names the Dex5-1 but does not say who makes it."
+   "value": "in-house",
+   "as_of": "2026-05-25",
+   "source": "Unitree, STAR Market prospectus (review draft)",
+   "url": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf",
+   "grade": "primary",
+   "note": "Company-wide: prospectus p.130 names hands as self-developed. Hands are optional on H1; the page also allows other hands."
   }
  },
  "sensors": {
@@ -384,6 +396,28 @@
    "url": "https://www.unitree.com/h1",
    "grade": "spec",
    "note": "Read on 2026-12-21. Orin NX listed as an option."
+  },
+  {
+   "part": "reducers",
+   "supplier": "Unitree (in-house)",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-05-25",
+   "source": "Unitree, STAR Market prospectus (review draft)",
+   "url": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf",
+   "grade": "primary",
+   "note": "Prospectus p.138: main production covers motors, reducers and joint modules; company-wide, not broken down by model."
+  },
+  {
+   "part": "hands",
+   "supplier": "Unitree (in-house)",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-05-25",
+   "source": "Unitree, STAR Market prospectus (review draft)",
+   "url": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf",
+   "grade": "primary",
+   "note": "Prospectus p.130: hands among self-developed core components; company-wide. Hands are optional on H1; the page also allows other hands."
   }
  ],
  "image": {

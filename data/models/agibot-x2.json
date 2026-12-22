@@ -386,6 +386,17 @@
    "url": "https://www.agibot.com/products/X2",
    "grade": "spec",
    "note": "RK3588 x2 on Ultra versions (docs: RK3588s + RK3588); one RK3588 on X2 EDU. The page names the chip, not a supply agreement."
+  },
+  {
+   "part": "reducers",
+   "supplier": "Newstart Planetary (纽氏达特)",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-11-06",
+   "source": "Newstart, ChiNext prospectus (committee draft)",
+   "url": "https://pdf.dfcfw.com/pdf/H2_AN202611061831504307_1.pdf",
+   "grade": "primary",
+   "note": "Company-wide: PDF p.37 says its planetary reducers are used in volume by AgiBot; no robot model is named."
   }
  ],
  "image": {
