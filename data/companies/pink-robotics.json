@@ -1,0 +1,93 @@
+{
+ "id": "pink-robotics",
+ "name": "Pink Robotics",
+ "aka": [
+  "Anyscrew GmbH"
+ ],
+ "region": "west",
+ "country": "Germany",
+ "last_reviewed": "2026-12-27",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Darmstadt",
+  "country": "Germany",
+  "lat": 49.8728,
+  "lon": 8.6512,
+  "as_of": "2026-12-27",
+  "source": "Pink Robotics, legal notice: Anyscrew GmbH, Landwehrstraße 55, 64293 Darmstadt",
+  "url": "https://www.pink-robotics.com/imprint",
+  "grade": "spec"
+ },
+ "founded": [
+  {
+   "value": 2025,
+   "unit": "year",
+   "as_of": "2025-05-05",
+   "source": "online-handelsregister.de, Anyscrew GmbH HRB 107796",
+   "url": "https://www.online-handelsregister.de/handelsregisterauszug/he/Darmstadt/HRB/107796/Anyscrew-GmbH",
+   "grade": "trade",
+   "note": "Register entry of the legal entity, which first built screw-counting machines."
+  },
+  {
+   "value": 2026,
+   "unit": "year",
+   "as_of": "2026-12-27",
+   "source": "Pink Robotics, LinkedIn company page",
+   "url": "https://www.linkedin.com/company/pink-robotics-germany",
+   "grade": "claim",
+   "note": "Year given for the Pink Robotics brand; read on 2026-12-27."
+  }
+ ],
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-12-27",
+  "source": "Pink Robotics, legal notice",
+  "url": "https://www.pink-robotics.com/imprint",
+  "grade": "spec",
+  "note": "Anyscrew GmbH, Amtsgericht Darmstadt HRB 107796; read on 2026-12-27."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-27",
+  "checked_url": "https://www.pink-robotics.com/",
+  "note": "No amount raised stated; SPRIND, the German federal agency for breakthrough innovation, funds it under contracts of unstated size (see plans)."
+ },
+ "headcount": {
+  "value": 3,
+  "unit": "people",
+  "as_of": "2026-11-20",
+  "source": "TU Darmstadt, '82 Kilo Zukunft'",
+  "url": "https://www.tu-darmstadt.de/universitaet/aktuelles_meldungen/einzelansicht_591040.de.jsp",
+  "grade": "claim",
+  "note": "'Three employees', apparently besides the founder."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "Team in SPRIND's Next Frontier Robotics challenge, track 1: up to EUR 7.2 million per team over 36 months",
+   "as_of": "2026-12-27",
+   "source": "SPRIND, Next Frontier Robotics challenge page",
+   "url": "https://www.sprind.org/en/actions/challenges/next-frontier-robotics",
+   "grade": "claim",
+   "note": "A ceiling across four stages, not money received; the page lists PINK Robotics among the track 1 teams. Read on 2026-12-27."
+  },
+  {
+   "value": "At least 1 million Pink Robotics humanoids working in Germany within five years",
+   "as_of": "2026-11-20",
+   "source": "TU Darmstadt, '82 Kilo Zukunft'",
+   "url": "https://www.tu-darmstadt.de/universitaet/aktuelles_meldungen/einzelansicht_591040.de.jsp",
+   "grade": "claim",
+   "note": "Founder's goal."
+  }
+ ],
+ "links": {
+  "website": "https://www.pink-robotics.com/",
+  "careers": "https://www.pink-robotics.com/careers",
+  "press": null
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in Darmstadt, Germany."
+ }
+}

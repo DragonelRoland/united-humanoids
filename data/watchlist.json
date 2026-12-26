@@ -208,6 +208,46 @@
    "why": "Table-top social robot for autism education and research; built to talk and gesture, not to do physical work, so outside this directory's scope.",
    "checked": "2026-12-21",
    "url": "https://luxai.com/"
+  },
+  {
+   "name": "Mason-W1, Mason-H1",
+   "maker": "Nova X Robotics",
+   "country": "Germany",
+   "why": "Says it builds two industrial humanoids; its own video shows a wheeled humanoid at work, but that robot differs from its product images and no page says who builds the hardware.",
+   "checked": "2026-12-26",
+   "url": "https://www.novaxrobotics.com/"
+  },
+  {
+   "name": "(model not named)",
+   "maker": "Cell Labs",
+   "country": "Germany",
+   "why": "Says it builds humanoid robots in Berlin; its site shows no robot and no specs.",
+   "checked": "2026-12-26",
+   "url": "https://www.cell-labs.ai/"
+  },
+  {
+   "name": "AEVO",
+   "maker": "Aeon Robotics",
+   "country": "Germany",
+   "why": "Offers a 152 cm legged humanoid on request with a full spec; the page shows product images only, and no video or demonstration of working hardware was found.",
+   "checked": "2026-12-26",
+   "url": "https://aeonrobotics.com/aevo.html"
+  },
+  {
+   "name": "(model not named)",
+   "maker": "KUKA",
+   "country": "Germany",
+   "why": "Showed an unnamed prototype without legs to a ZDF camera team in October 2026; no name, spec or maker page for it yet.",
+   "checked": "2026-12-26",
+   "url": "https://www.zdfheute.de/wirtschaft/humanoide-roboter-robotik-deutschland-china-100.html"
+  },
+  {
+   "name": "pib",
+   "maker": "isento",
+   "country": "Germany",
+   "why": "Open-source humanoid that buyers 3D-print and build themselves, for education and makers; not built to do physical work, so outside this directory's scope.",
+   "checked": "2026-12-26",
+   "url": "https://pib.rocks/"
   }
  ]
 }

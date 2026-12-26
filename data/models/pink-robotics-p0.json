@@ -1,0 +1,281 @@
+{
+ "id": "pink-robotics-p0",
+ "company": "pink-robotics",
+ "name": "P0",
+ "generation": "P0",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-27",
+ "confirmed_by_maker": null,
+ "one_line": "Pink Robotics' first full-size humanoid, an in-house prototype for logistics work that is not yet on sale.",
+ "status": {
+  "value": "prototype",
+  "as_of": "2026-08-24",
+  "source": "Christopher Helmke, A German Humanoid – Pink Robotics #01",
+  "url": "https://www.youtube.com/watch?v=MaKcxfeq1Fc",
+  "grade": "claim",
+  "note": "Founder calls it the first prototype; a supermarket pilot is hoped for soon."
+ },
+ "announced": {
+  "value": "2026-08-24",
+  "as_of": "2026-08-24",
+  "source": "Christopher Helmke, A German Humanoid – Pink Robotics #01",
+  "url": "https://www.youtube.com/watch?v=MaKcxfeq1Fc",
+  "grade": "claim",
+  "note": "Upload date of the founder's video showing P0."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-27",
+  "checked_url": "https://www.pink-robotics.com/",
+  "note": "No delivery date or customer delivery stated."
+ },
+ "tasks": {
+  "value": [
+   "logistics"
+  ],
+  "as_of": "2026-12-27",
+  "source": "Pink Robotics, home page",
+  "url": "https://www.pink-robotics.com/",
+  "grade": "spec",
+  "note": "Maker: 'for the physical work in warehouses'. Read on 2026-12-27."
+ },
+ "body": {
+  "height_cm": {
+   "value": 175,
+   "unit": "cm",
+   "as_of": "2026-12-27",
+   "source": "Pink Robotics, home page",
+   "url": "https://www.pink-robotics.com/",
+   "grade": "spec",
+   "note": "Maker states 1.75 m. Read on 2026-12-27."
+  },
+  "weight_kg": {
+   "value": 82,
+   "unit": "kg",
+   "as_of": "2026-12-27",
+   "source": "Pink Robotics, home page",
+   "url": "https://www.pink-robotics.com/",
+   "grade": "spec",
+   "note": "Read on 2026-12-27."
+  },
+  "dof_total": {
+   "value": 32,
+   "as_of": "2026-12-27",
+   "source": "Pink Robotics, home page",
+   "url": "https://www.pink-robotics.com/",
+   "grade": "spec",
+   "note": "Maker does not say whether hand joints are counted. Read on 2026-12-27."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pink-robotics.com/",
+   "note": "Only the total of 32 is given."
+  },
+  "payload_kg": {
+   "value": 8,
+   "unit": "kg",
+   "as_of": "2026-12-27",
+   "source": "Pink Robotics, home page",
+   "url": "https://www.pink-robotics.com/",
+   "grade": "spec",
+   "note": "Maker does not say per arm or both arms, or at what reach. Read on 2026-12-27."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pink-robotics.com/",
+   "note": "Not stated."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Joint modules of motors, gearboxes, encoders and brakes, designed and built in-house; motor and gearbox suppliers not named.",
+   "as_of": "2026-12-27",
+   "source": "Pink Robotics, Mechatronics Engineer job ad",
+   "url": "https://www.pink-robotics.com/careers/mechatronics-engineer",
+   "grade": "spec",
+   "note": "Ad asks the hire to design, build and test these modules; rotary or linear not stated; read on 2026-12-27."
+  },
+  "count": {
+   "value": 32,
+   "as_of": "2026-12-27",
+   "source": "Pink Robotics, Mechatronics Engineer job ad",
+   "url": "https://www.pink-robotics.com/careers/mechatronics-engineer",
+   "grade": "spec",
+   "note": "Maker: 32 degrees of freedom, 'every one of them is a joint module'; whether hand motors are counted is not stated. Read on 2026-12-27."
+  },
+  "groups": [
+   {
+    "group": "hands",
+    "type": "tendon",
+    "transmission": "tendon",
+    "motor": null,
+    "made": "in-house",
+    "supplier": null,
+    "count": null,
+    "peak": null,
+    "as_of": "2026-12-27",
+    "source": "Pink Robotics, home page",
+    "url": "https://www.pink-robotics.com/",
+    "grade": "spec",
+    "note": "Maker: tendons move the motors out of the fingers; read on 2026-12-27."
+   }
+  ]
+ },
+ "hands": {
+  "dof": {
+   "value": 16,
+   "as_of": "2026-10-23",
+   "source": "Christopher Helmke, founder, post on X",
+   "url": "https://x.com/ChrisH_elmke/status/2113693169489436869",
+   "grade": "claim",
+   "note": "Post says '16DOF, FOC, 2 tendons per joint' over a video of the hand; whether P0 carries this hand is not stated."
+  },
+  "type": {
+   "value": "tendon; motors outside the fingers",
+   "as_of": "2026-12-27",
+   "source": "Pink Robotics, home page",
+   "url": "https://www.pink-robotics.com/",
+   "grade": "spec",
+   "note": "Maker says the hand can run with few or many degrees of freedom. Read on 2026-12-27."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pink-robotics.com/",
+   "note": "Not stated."
+  },
+  "made": {
+   "value": "in-house",
+   "as_of": "2026-12-27",
+   "source": "Pink Robotics, home page",
+   "url": "https://www.pink-robotics.com/",
+   "grade": "spec",
+   "note": "Maker calls it 'our tendon-driven robotic hand' and hires engineers to design it. Read on 2026-12-27."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "cameras that move with the robot; number and type not stated",
+   "as_of": "2026-12-27",
+   "source": "Pink Robotics, Computer Vision job ad",
+   "url": "https://www.pink-robotics.com/careers/computer-vision",
+   "grade": "spec",
+   "note": "Read on 2026-12-27."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pink-robotics.com/",
+   "note": "Not stated."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pink-robotics.com/careers/electrical-engineer",
+   "note": "A job ad mentions sensors in every joint without naming their type."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pink-robotics.com/careers/computer-vision",
+   "note": "A job ad only mentions limited compute."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pink-robotics.com/",
+   "note": "Not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Own policies trained in simulation and fine-tuned on the robot; VLA (vision-language-action) models trained; no model name",
+   "as_of": "2026-12-27",
+   "source": "Pink Robotics, Robot Learning job ad",
+   "url": "https://www.pink-robotics.com/careers/robot-learning",
+   "grade": "spec",
+   "note": "Founder's video of 2026-08-24 says VLA models were trained but the demo was still operated by a person; read on 2026-12-27."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-12-27",
+   "source": "Pink Robotics, Robot Learning job ad",
+   "url": "https://www.pink-robotics.com/careers/robot-learning",
+   "grade": "spec",
+   "note": "TU Darmstadt reports work with Professor Jan Peters' robot learning group; read on 2026-12-27."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pink-robotics.com/",
+   "note": "Not stated."
+  },
+  "runtime_h": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pink-robotics.com/",
+   "note": "Not stated."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pink-robotics.com/",
+   "note": "Not stated."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pink-robotics.com/",
+   "note": "No price on the site or in the founder's video."
+  },
+  "availability": {
+   "value": "Not orderable; a pilot sorting goods for a large supermarket chain is planned",
+   "as_of": "2026-08-24",
+   "source": "Christopher Helmke, A German Humanoid – Pink Robotics #01",
+   "url": "https://www.youtube.com/watch?v=MaKcxfeq1Fc",
+   "grade": "claim",
+   "note": "Founder says 'hopefully soon'; the chain is not named."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pink-robotics.com/",
+   "note": "No unit delivered to customers."
+  },
+  "customers": [],
+  "manufacturer": {
+   "value": "Pink Robotics' own workshop, Darmstadt",
+   "as_of": "2026-12-27",
+   "source": "Pink Robotics, home page",
+   "url": "https://www.pink-robotics.com/",
+   "grade": "spec",
+   "note": "Maker: designed, manufactured and assembled in-house in Darmstadt. Read on 2026-12-27."
+  }
+ },
+ "parts": [],
+ "image": {
+  "url": "https://www.pink-robotics.com/media/hero.best.mp4",
+  "page": "https://www.pink-robotics.com/",
+  "credit": "Pink Robotics",
+  "as_of": "2026-12-27",
+  "frame_s": 4,
+  "crop": [
+   0.4,
+   0.0,
+   0.72,
+   1.0
+  ],
+  "full_body": false,
+  "note": "Frame of the video at the top of the maker's page; it cuts the robot off below the knees."
+ },
+ "measured": []
+}

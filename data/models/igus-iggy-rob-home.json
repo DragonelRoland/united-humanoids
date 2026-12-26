@@ -1,0 +1,280 @@
+{
+ "id": "igus-iggy-rob-home",
+ "company": "igus",
+ "name": "Iggy Rob Home",
+ "generation": "Iggy Rob Home",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-26",
+ "confirmed_by_maker": null,
+ "one_line": "The service variant of igus's Iggy Rob, on the same wheeled platform with two ReBeL arms, listed in igus's shop; no deliveries are stated.",
+ "status": {
+  "value": "pilot",
+  "as_of": "2026-06-03",
+  "source": "igus press release, Iggy Rob Home",
+  "url": "https://press.igus.eu/humanoid-robotics-from-germany-igus-launches-new-service-robot/",
+  "grade": "spec",
+  "note": "On sale with a list price and a test-before-you-invest offer; no series production or deliveries stated."
+ },
+ "announced": {
+  "value": "2026-06-03",
+  "as_of": "2026-06-03",
+  "source": "igus press release, Iggy Rob Home",
+  "url": "https://press.igus.eu/humanoid-robotics-from-germany-igus-launches-new-service-robot/",
+  "grade": "spec",
+  "note": "Press release date."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-26",
+  "checked_url": "https://www.igus.eu/product/RBTX-IGUS-0353",
+  "note": "No delivery date on the release or shop page."
+ },
+ "tasks": {
+  "value": [
+   "hospitality",
+   "education",
+   "research",
+   "household",
+   "logistics",
+   "manufacturing"
+  ],
+  "as_of": "2026-06-03",
+  "source": "igus press release, Iggy Rob Home",
+  "url": "https://press.igus.eu/humanoid-robotics-from-germany-igus-launches-new-service-robot/",
+  "grade": "spec",
+  "note": "Maker names service and household, reception, education, research, catering, pick and place, in-house transport."
+ },
+ "body": {
+  "height_cm": {
+   "value": 130,
+   "unit": "cm",
+   "as_of": "2026-06-03",
+   "source": "igus press release, Iggy Rob Home",
+   "url": "https://press.igus.eu/humanoid-robotics-from-germany-igus-launches-new-service-robot/",
+   "grade": "spec",
+   "note": "From 130: maker states 1.30 to 1.70 m depending on configuration, for both Iggy Rob variants."
+  },
+  "weight_kg": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.igus.eu/product/RBTX-IGUS-0353",
+   "note": "Weight not stated for the Home version."
+  },
+  "dof_total": {
+   "value": 16,
+   "as_of": "2026-12-26",
+   "source": "igus shop page, iggyRob Home",
+   "url": "https://www.igus.eu/product/RBTX-IGUS-0353",
+   "grade": "spec",
+   "note": "Read on 2026-12-26. Maker states '16 DOF'; what is counted is not stated."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.igus.eu/product/RBTX-IGUS-0353",
+   "note": "Only the total of 16 is stated."
+  },
+  "payload_kg": {
+   "value": 2.5,
+   "unit": "kg",
+   "as_of": "2026-12-26",
+   "source": "igus shop page, iggyRob Home",
+   "url": "https://www.igus.eu/product/RBTX-IGUS-0353",
+   "grade": "spec",
+   "note": "Read on 2026-12-26. Per arm. Optional back basket takes 50 kg; the ReBeLMove Pro base is rated up to 250 kg."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.igus.eu/product/RBTX-IGUS-0353",
+   "note": "No travel speed stated."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Two igus ReBeL arms by default, plus an integrated linear axis that extends their reach; joint drives are not described.",
+   "as_of": "2026-06-03",
+   "source": "igus press release, Iggy Rob Home",
+   "url": "https://press.igus.eu/humanoid-robotics-from-germany-igus-launches-new-service-robot/",
+   "grade": "spec",
+   "note": "Cobots of other makers or humanoid hands can be fitted instead."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://press.igus.eu/humanoid-robotics-from-germany-igus-launches-new-service-robot/",
+   "note": "Actuator count not stated; 16 DOF is not an actuator count."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.igus.eu/product/RBTX-IGUS-0353",
+   "note": "No finger degrees of freedom stated."
+  },
+  "type": {
+   "value": "Choice of suction gripper, 2- or 3-finger gripper, or bionic hand",
+   "as_of": "2026-12-26",
+   "source": "igus shop page, iggyRob Home",
+   "url": "https://www.igus.eu/product/RBTX-IGUS-0353",
+   "grade": "spec",
+   "note": "Read on 2026-12-26. Drive and motor location not stated."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.igus.eu/product/RBTX-IGUS-0353",
+   "note": "No tactile sensing stated; 'gripper recognition' on the bionic hand is not explained."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.igus.eu/product/RBTX-IGUS-0353",
+   "note": "Maker of the hands and grippers not stated."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "Integrated 3D camera",
+   "as_of": "2026-12-26",
+   "source": "igus shop page, iggyRob Home",
+   "url": "https://www.igus.eu/product/RBTX-IGUS-0353",
+   "grade": "spec",
+   "note": "Read on 2026-12-26. For object detection, gripping and navigation tracking; model not named."
+  },
+  "lidar": {
+   "value": "LIDAR",
+   "as_of": "2026-06-03",
+   "source": "igus press release, Iggy Rob Home",
+   "url": "https://press.igus.eu/humanoid-robotics-from-germany-igus-launches-new-service-robot/",
+   "grade": "spec",
+   "note": "Maker states both variants navigate with LIDAR and 3D camera systems."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.igus.eu/product/RBTX-IGUS-0353",
+   "note": "Not stated."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.igus.eu/product/RBTX-IGUS-0353",
+   "note": "Not stated."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.igus.eu/product/RBTX-IGUS-0353",
+   "note": "Not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "ROS2 interface and the ReBeLMove Pro web app with visual mission programming",
+   "as_of": "2026-12-26",
+   "source": "igus shop page, iggyRob Home",
+   "url": "https://www.igus.eu/product/RBTX-IGUS-0353",
+   "grade": "spec",
+   "note": "Read on 2026-12-26. No learned control model named; external AI systems can be connected."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-06-03",
+   "source": "igus press release, Iggy Rob Home",
+   "url": "https://press.igus.eu/humanoid-robotics-from-germany-igus-launches-new-service-robot/",
+   "grade": "spec",
+   "note": "Mechanics, electronics and software by igus and its Commonplace Robotics unit; no AI partner named."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.igus.eu/product/RBTX-IGUS-0353",
+   "note": "Capacity not stated."
+  },
+  "runtime_h": {
+   "value": 8,
+   "unit": "h",
+   "as_of": "2026-06-03",
+   "source": "igus press release, Iggy Rob Home",
+   "url": "https://press.igus.eu/humanoid-robotics-from-germany-igus-launches-new-service-robot/",
+   "grade": "spec",
+   "note": "Maker states 'up to eight hours', for both Iggy Rob variants."
+  },
+  "charge": {
+   "value": "Wireless charging",
+   "as_of": "2026-12-26",
+   "source": "igus shop page, iggyRob Home",
+   "url": "https://www.igus.eu/product/RBTX-IGUS-0353",
+   "grade": "spec",
+   "note": "Read on 2026-12-26."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-26",
+    "checked_url": "https://www.igus.eu/product/RBTX-IGUS-0353",
+    "note": "Maker prices the Home version in EUR only on the pages read."
+   },
+   {
+    "value": 55000,
+    "unit": "EUR",
+    "as_of": "2026-06-03",
+    "source": "igus press release, Iggy Rob Home",
+    "url": "https://press.igus.eu/humanoid-robotics-from-germany-igus-launches-new-service-robot/",
+    "grade": "spec",
+    "note": "'Starting at' price; in EUR, not converted."
+   },
+   {
+    "value": 57090,
+    "unit": "EUR",
+    "as_of": "2026-12-26",
+    "source": "igus shop page, iggyRob Home",
+    "url": "https://www.igus.eu/product/RBTX-IGUS-0353",
+    "grade": "spec",
+    "note": "Read on 2026-12-26. Shop list price for Germany, in EUR, not converted; VAT basis not confirmed."
+   }
+  ],
+  "availability": {
+   "value": "Listed in the igus online shop as part RBTX-IGUS-0353; igus offers a test before purchase",
+   "as_of": "2026-12-26",
+   "source": "igus shop page, iggyRob Home",
+   "url": "https://www.igus.eu/product/RBTX-IGUS-0353",
+   "grade": "spec",
+   "note": "Read on 2026-12-26. Test offer is from the 2026-06-03 release. Ordering outside Europe not stated."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.igus.eu/product/RBTX-IGUS-0353",
+   "note": "No unit count stated."
+  },
+  "customers": [],
+  "manufacturer": {
+   "value": "igus, developed and produced in Germany",
+   "as_of": "2026-06-03",
+   "source": "igus press release, Iggy Rob Home",
+   "url": "https://press.igus.eu/humanoid-robotics-from-germany-igus-launches-new-service-robot/",
+   "grade": "spec",
+   "note": "Development in Cologne and at Commonplace Robotics in Osnabrueck; assembly site not stated."
+  }
+ },
+ "parts": [],
+ "image": {
+  "url": "https://igus.widen.net/content/weqkflfr3h/jpeg/LCA_PROD_iggy_Rob_Home_DE_1.png",
+  "page": "https://www.igus.eu/product/RBTX-IGUS-0353",
+  "credit": "igus",
+  "as_of": "2026-12-27",
+  "full_body": true
+ },
+ "measured": []
+}
