@@ -1,0 +1,60 @@
+{
+ "id": "nova-x",
+ "name": "Nova X Robotics",
+ "aka": [
+  "Nova X Robotics GmbH",
+  "NovaX Robotics"
+ ],
+ "region": "west",
+ "country": "Germany",
+ "last_reviewed": "2026-12-27",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Düsseldorf",
+  "country": "Germany",
+  "lat": 51.2277,
+  "lon": 6.7735,
+  "as_of": "2026-12-26",
+  "source": "Nova X Robotics, Impressum (Pariser Straße 107, 40549 Düsseldorf)",
+  "url": "https://www.novaxrobotics.com/impressum",
+  "grade": "spec"
+ },
+ "founded": {
+  "status": "not_published",
+  "checked": "2026-12-26",
+  "checked_url": "https://www.novaxrobotics.com/about",
+  "note": "No founding year on the about or imprint pages (HRB 107105, Düsseldorf)."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-12-26",
+  "source": "Nova X Robotics, Impressum",
+  "url": "https://www.novaxrobotics.com/impressum",
+  "grade": "spec",
+  "note": "GmbH, Amtsgericht Düsseldorf HRB 107105; no listing found; read on 2026-12-26."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-26",
+  "checked_url": "https://www.novaxrobotics.com/about",
+  "note": "No round, amount or investor on the maker's pages."
+ },
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-26",
+  "checked_url": "https://www.novaxrobotics.com/careers",
+  "note": "Not stated."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [],
+ "links": {
+  "website": "https://www.novaxrobotics.com",
+  "careers": "https://www.novaxrobotics.com/careers",
+  "press": null
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in Düsseldorf; hardware origin not stated: the maker says it builds industrial humanoid robots but names no hardware designer or factory."
+ }
+}

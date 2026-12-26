@@ -1,0 +1,258 @@
+{
+ "id": "nova-x-mason-h1",
+ "company": "nova-x",
+ "name": "Mason-H1",
+ "generation": null,
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-27",
+ "confirmed_by_maker": null,
+ "one_line": "Industrial humanoid on two legs from a Düsseldorf maker, with no price or delivery published.",
+ "status": {
+  "value": "prototype",
+  "as_of": "2026-12-26",
+  "source": "Nova X Robotics, front page",
+  "url": "https://www.novaxrobotics.com/",
+  "grade": "spec",
+  "note": "Our reading: only a product image and specs; no production or delivery stated."
+ },
+ "announced": {
+  "status": "not_published",
+  "checked": "2026-12-26",
+  "checked_url": "https://www.novaxrobotics.com/",
+  "note": "No launch post or date on the maker's site."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-26",
+  "checked_url": "https://www.novaxrobotics.com/",
+  "note": "No delivery stated."
+ },
+ "tasks": {
+  "value": [
+   "logistics",
+   "manufacturing"
+  ],
+  "as_of": "2026-12-26",
+  "source": "Nova X Robotics, front page",
+  "url": "https://www.novaxrobotics.com/",
+  "grade": "spec",
+  "note": "Stated for the maker's humanoids in general: logistics, manufacturing, fulfillment; read on 2026-12-26."
+ },
+ "body": {
+  "height_cm": {
+   "value": 170,
+   "unit": "cm",
+   "as_of": "2026-12-26",
+   "source": "Nova X Robotics, front page, Mason-H1 specs",
+   "url": "https://www.novaxrobotics.com/",
+   "grade": "spec",
+   "note": "Maker states 170 cm. Read on 2026-12-26."
+  },
+  "weight_kg": {
+   "value": 55,
+   "unit": "kg",
+   "as_of": "2026-12-26",
+   "source": "Nova X Robotics, front page, Mason-H1 specs",
+   "url": "https://www.novaxrobotics.com/",
+   "grade": "spec",
+   "note": "Maker states 55 kg. Read on 2026-12-26."
+  },
+  "dof_total": {
+   "value": 30,
+   "as_of": "2026-12-26",
+   "source": "Nova X Robotics, front page, Mason-H1 specs",
+   "url": "https://www.novaxrobotics.com/",
+   "grade": "spec",
+   "note": "Maker states 30, excluding end-effectors. Read on 2026-12-26."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.novaxrobotics.com/",
+   "note": "No split by joint group."
+  },
+  "payload_kg": {
+   "value": 15,
+   "unit": "kg",
+   "as_of": "2026-12-26",
+   "source": "Nova X Robotics, front page, Mason-H1 specs",
+   "url": "https://www.novaxrobotics.com/",
+   "grade": "spec",
+   "note": "Per arm or total not stated. Read on 2026-12-26."
+  },
+  "speed_m_s": {
+   "value": 3,
+   "unit": "m/s",
+   "as_of": "2026-12-26",
+   "source": "Nova X Robotics, front page, Mason-H1 specs",
+   "url": "https://www.novaxrobotics.com/",
+   "grade": "spec",
+   "note": "Maker states max speed 3 m/s. Read on 2026-12-26."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.novaxrobotics.com/",
+   "note": "Mason-H1 specs say nothing on actuators."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.novaxrobotics.com/",
+   "note": "Not stated."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.novaxrobotics.com/",
+   "note": "Specs list no hand figures."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.novaxrobotics.com/",
+   "note": "Specs list no hand figures."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.novaxrobotics.com/",
+   "note": "Specs list no hand figures."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.novaxrobotics.com/",
+   "note": "Specs list no hand figures."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "RGB and RGB-D cameras, 360° head RGB cameras",
+   "as_of": "2026-12-26",
+   "source": "Nova X Robotics, front page, Mason-H1 specs",
+   "url": "https://www.novaxrobotics.com/",
+   "grade": "spec",
+   "note": "No count stated. Read on 2026-12-26."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.novaxrobotics.com/",
+   "note": "Sensor list names no lidar."
+  },
+  "force_torque": {
+   "value": "force and tactile sensors",
+   "as_of": "2026-12-26",
+   "source": "Nova X Robotics, front page, Mason-H1 specs",
+   "url": "https://www.novaxrobotics.com/",
+   "grade": "spec",
+   "note": "Placement and type not stated. Read on 2026-12-26."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "NVIDIA processing and CPU",
+   "as_of": "2026-12-26",
+   "source": "Nova X Robotics, front page, Mason-H1 specs",
+   "url": "https://www.novaxrobotics.com/",
+   "grade": "spec",
+   "note": "No chip named. Read on 2026-12-26."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.novaxrobotics.com/",
+   "note": "Not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "value": "Nova X Physica",
+   "as_of": "2026-12-26",
+   "source": "Nova X Robotics, Physica page",
+   "url": "https://www.novaxrobotics.com/physica",
+   "grade": "spec",
+   "note": "Three levels at 0.1, 10 and 100 Hz; read on 2026-12-26."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-12-26",
+   "source": "Nova X Robotics, Physica page",
+   "url": "https://www.novaxrobotics.com/physica",
+   "grade": "spec",
+   "note": "Maker presents Physica as its own; its PHYSICA 0.1 paper has co-authors from CMU and KIT."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.novaxrobotics.com/",
+   "note": "Not stated."
+  },
+  "runtime_h": {
+   "value": 2,
+   "unit": "h",
+   "as_of": "2026-12-26",
+   "source": "Nova X Robotics, front page, Mason-H1 specs",
+   "url": "https://www.novaxrobotics.com/",
+   "grade": "spec",
+   "note": "Maker states 2 hours working time; load not stated. Read on 2026-12-26."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.novaxrobotics.com/",
+   "note": "Not stated."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.novaxrobotics.com/",
+   "note": "No price on the site."
+  },
+  "availability": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.novaxrobotics.com/contact",
+   "note": "No order route or availability statement; contact form only."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.novaxrobotics.com/",
+   "note": "No delivery count stated."
+  },
+  "customers": [],
+  "manufacturer": {
+   "status": "not_published",
+   "checked": "2026-12-26",
+   "checked_url": "https://www.novaxrobotics.com/about",
+   "note": "No factory or contract manufacturer named."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "NVIDIA",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-12-26",
+   "source": "Nova X Robotics, front page, Mason-H1 specs",
+   "url": "https://www.novaxrobotics.com/",
+   "grade": "spec",
+   "note": "Specs say \"NVIDIA processing\"; no chip or module named."
+  }
+ ],
+ "image": null,
+ "measured": []
+}
