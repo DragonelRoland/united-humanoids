@@ -336,7 +336,16 @@
    "checked_url": "https://www.unitree.com/g1",
    "note": "No G1-only count; Unitree's company-wide humanoid figure is in the company file, and Counterpoint calls the G1 series the main H1 2026 driver, with no number."
   },
-  "customers": [],
+  "customers": [
+   {
+    "name": "Tau Robotics",
+    "note": "Runs modified G1s with its own head and grippers as a teleoperated home-cleaning service in San Francisco; Tau's own site names no maker.",
+    "as_of": "2026-08-04",
+    "source": "Humanoids Daily",
+    "url": "https://www.humanoidsdaily.com/news/tau-robotics-launches-30-hour-humanoid-cleaning-service-amidst-fcc-ban-turmoil",
+    "grade": "trade"
+   }
+  ],
   "manufacturer": {
    "status": "not_published",
    "checked": "2026-12-20",

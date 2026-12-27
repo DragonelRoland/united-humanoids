@@ -256,6 +256,14 @@
    "why": "Buys wheeled two-armed robots and builds the software for restocking supermarkets; does not build the robot and does not name its maker.",
    "checked": "2026-12-27",
    "url": "https://www.ycombinator.com/launches/X2p-theseus-robotics-humanoids-for-the-retail-aisle"
+  },
+  {
+   "name": "(model not named)",
+   "maker": "Tau Robotics",
+   "country": "United States",
+   "why": "Home-cleaning service in San Francisco run on modified Unitree G1s; builds the head, grippers and compute, not the body, and its own site names no maker.",
+   "checked": "2026-12-28",
+   "url": "https://www.humanoidsdaily.com/news/tau-robotics-launches-30-hour-humanoid-cleaning-service-amidst-fcc-ban-turmoil"
   }
  ]
 }
