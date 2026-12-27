@@ -320,11 +320,19 @@
  },
  "parts": [],
  "image": {
-  "url": "https://image.noetixrobotics.com/pc/n2_zm.png",
-  "page": "https://www.noetixrobotics.com/detail/N2",
+  "url": "https://www.youtube.com/watch?v=xPSY3HaT1eY",
+  "page": "https://www.youtube.com/@NoetixRobotics",
   "credit": "Noetix Robotics",
-  "as_of": "2026-12-21",
-  "full_body": false
+  "as_of": "2026-12-27",
+  "frame_s": 44.5,
+  "crop": [
+   0.27,
+   0.23,
+   0.445,
+   0.96
+  ],
+  "full_body": true,
+  "note": "Maker render of E1 and N2 at the end of the N2 launch film; N2 is the smaller one. The film shows it mirrored; the cut-out is flipped back, so the chest logo reads correctly."
  },
  "measured": []
 }

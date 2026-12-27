@@ -258,18 +258,19 @@
  },
  "parts": [],
  "image": {
-  "url": "https://x.com/tangiblerobots/status/1990467217452843022",
-  "page": "https://tangiblerobots.ai",
+  "url": "https://x.com/tangiblerobots/status/1991585951605551524",
+  "page": "https://x.com/tangiblerobots",
   "credit": "Tangible",
-  "as_of": "2026-12-21",
-  "frame_s": 0.5,
+  "as_of": "2026-12-27",
+  "frame_s": 21.9,
   "crop": [
-   0.22,
-   0.14,
-   0.78,
-   0.92
+   0.575,
+   0.11,
+   0.85,
+   1.0
   ],
-  "full_body": false
+  "full_body": true,
+  "note": "Frame of a video by Tangible's founder that Tangible's own account quoted on 2025-11-20."
  },
  "measured": []
 }

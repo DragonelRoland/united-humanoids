@@ -319,11 +319,18 @@
   }
  ],
  "image": {
-  "url": "https://cms.gbionics.ai/uploads/medigene169_7711c9971b.jpg",
-  "page": "https://news.gbionics.ai/",
+  "url": "https://www.youtube.com/watch?v=PCnUUzM1OaU",
+  "page": "https://www.youtube.com/@gbionics",
   "credit": "Generative Bionics",
-  "as_of": "2026-12-21",
-  "full_body": false
+  "as_of": "2026-12-27",
+  "frame_s": 28.2,
+  "crop": [
+   0.38,
+   0.12,
+   0.56,
+   1.0
+  ],
+  "full_body": true
  },
  "measured": []
 }

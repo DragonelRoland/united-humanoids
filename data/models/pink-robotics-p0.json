@@ -263,19 +263,19 @@
  },
  "parts": [],
  "image": {
-  "url": "https://www.pink-robotics.com/media/hero.best.mp4",
-  "page": "https://www.pink-robotics.com/",
+  "url": "https://x.com/ChrisH_elmke/status/2091953632153387150",
+  "page": "https://x.com/ChrisH_elmke/status/2091953632153387150",
   "credit": "Pink Robotics",
   "as_of": "2026-12-27",
-  "frame_s": 4,
+  "frame_s": 2.75,
   "crop": [
-   0.4,
-   0.0,
-   0.72,
-   1.0
+   0.2,
+   0.24,
+   0.8,
+   0.8
   ],
-  "full_body": false,
-  "note": "Frame of the video at the top of the maker's page; it cuts the robot off below the knees."
+  "full_body": true,
+  "note": "Frame of a video posted by the founder, Christopher Helmke. The power cable trailing beside the leg was painted out before the cut-out."
  },
  "measured": []
 }
