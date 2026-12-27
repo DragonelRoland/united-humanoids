@@ -1,0 +1,302 @@
+{
+ "id": "duatic-dxtr",
+ "company": "duatic",
+ "name": "DXTR",
+ "generation": null,
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-27",
+ "confirmed_by_maker": null,
+ "one_line": "A head and torso with two arms on a wheeled base for warehouse handling, which Duatic listed as \"DXTR Humanoid\" for a live demo at Swiss Robotics Day in November 2026; it showed a similar robot, Alpha, before.",
+ "status": {
+  "value": "prototype",
+  "as_of": "2026-12-27",
+  "source": "Duatic documentation portal",
+  "url": "https://docs.duatic.com/",
+  "grade": "spec",
+  "note": "Portal offers early access before public release for 'several' products, DXTR not named; prototype is this directory's reading. Read on 2026-12-27."
+ },
+ "announced": {
+  "value": "2026-11-09",
+  "as_of": "2026-11-09",
+  "source": "Duatic, DxTR video description",
+  "url": "https://www.youtube.com/watch?v=x6d8YBfUFsY",
+  "grade": "spec",
+  "note": "Earliest maker post found naming DxTR; its page repeats the old Alpha page text, but no page read says successor or rename."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-27",
+  "checked_url": "https://www.duatic.com/dxtr",
+  "note": "Not stated."
+ },
+ "tasks": {
+  "value": [
+   "logistics",
+   "research",
+   "manufacturing"
+  ],
+  "as_of": "2026-12-27",
+  "source": "Duatic, DXTR page",
+  "url": "https://www.duatic.com/dxtr",
+  "grade": "spec",
+  "note": "Maker: 'research, automation, and industrial applications'; home page: 'built for intralogistics'. Read on 2026-12-27."
+ },
+ "body": {
+  "height_cm": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.duatic.com/dxtr",
+   "note": "Not stated."
+  },
+  "weight_kg": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.duatic.com/duatorso",
+   "note": "Not stated for DXTR; DuaTorso and DuaRover pages give total weight as TBD."
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.duatic.com/duatorso",
+   "note": "DXTR total not stated; the DuaTorso upper-body module alone is given as 18."
+  },
+  "dof_breakdown": {
+   "value": "arms 6x2; DuaTorso module 18 in total, the rest not identified; base not stated",
+   "as_of": "2026-12-27",
+   "source": "Duatic, DuaTorso page and DynaArm URDF",
+   "url": "https://www.duatic.com/duatorso",
+   "grade": "spec",
+   "note": "Arm joints counted from the URDF on GitHub; that DXTR uses the DuaTorso unchanged is implied, not stated. Read on 2026-12-27."
+  },
+  "payload_kg": [
+   {
+    "value": 30,
+    "unit": "kg",
+    "as_of": "2026-12-27",
+    "source": "Duatic, DXTR page",
+    "url": "https://www.duatic.com/dxtr",
+    "grade": "spec",
+    "note": "Maximum for 10 s; home page says both arms together. Read on 2026-12-27."
+   },
+   {
+    "value": 12,
+    "unit": "kg",
+    "as_of": "2026-12-27",
+    "source": "Duatic, DXTR page",
+    "url": "https://www.duatic.com/dxtr",
+    "grade": "spec",
+    "note": "Continuous payload; the page does not say whether per arm or both. Read on 2026-12-27."
+   },
+   {
+    "value": 25,
+    "unit": "kg",
+    "as_of": "2026-11-13",
+    "source": "Duatic exhibitor entry, Swiss Robotics Day 2026",
+    "url": "https://swissroboticsday.ch/srd26/exhibitors/",
+    "grade": "claim",
+    "note": "Maker's text: 'maximum payload of 25kg' for KLT box handling."
+   }
+  ],
+  "speed_m_s": {
+   "value": 2,
+   "unit": "m/s",
+   "as_of": "2026-12-27",
+   "source": "Duatic, DXTR page",
+   "url": "https://www.duatic.com/dxtr",
+   "grade": "spec",
+   "note": "Stated as platform speed. Read on 2026-12-27."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "value": "Rotary quasi-direct-drive arm joints using Duatic's own actuators; base and torso actuators not described",
+   "as_of": "2026-12-27",
+   "source": "Duatic, home page",
+   "url": "https://www.duatic.com/",
+   "grade": "spec",
+   "note": "Home and about pages; Duatic's GitHub calls its DuaDrive 'a high performance robotic actuator'. Read on 2026-12-27."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.duatic.com/dxtr",
+   "note": "Page only says two DynaArms plus 'additional high-torque actuators for mobility'."
+  },
+  "groups": [
+   {
+    "group": "arms",
+    "type": "rotary",
+    "transmission": "quasi-direct-drive",
+    "motor": null,
+    "made": "in-house",
+    "supplier": null,
+    "count": 6,
+    "peak": "120 Nm",
+    "as_of": "2026-12-27",
+    "source": "Duatic, DynaArm URDF on GitHub",
+    "url": "https://github.com/Duatic/duatic_dynaarm/blob/main/duatic_dynaarm_description/urdf/common/baracuda12/dynaarm_parameters.urdf.xacro",
+    "grade": "spec",
+    "note": "Shoulder and elbow, 3 per arm; URDF effort limit, not a datasheet peak; DXTR's arm version is not stated."
+   },
+   {
+    "group": "arms",
+    "type": "rotary",
+    "transmission": "quasi-direct-drive",
+    "motor": null,
+    "made": "in-house",
+    "supplier": null,
+    "count": 6,
+    "peak": "40 Nm",
+    "as_of": "2026-12-27",
+    "source": "Duatic, DynaArm URDF on GitHub",
+    "url": "https://github.com/Duatic/duatic_dynaarm/blob/main/duatic_dynaarm_description/urdf/common/baracuda12/dynaarm_parameters.urdf.xacro",
+    "grade": "spec",
+    "note": "Forearm and wrist, 3 per arm; URDF effort limit, not a datasheet peak; DXTR's arm version is not stated."
+   }
+  ]
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.duatic.com/dxtr",
+   "note": "No hand or gripper is described."
+  },
+  "type": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.duatic.com/dxtr",
+   "note": "No hand or gripper is described."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.duatic.com/dxtr",
+   "note": "Not stated."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.duatic.com/dxtr",
+   "note": "Not stated."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "integrated vision system; number and type not stated",
+   "as_of": "2026-12-27",
+   "source": "Duatic, DuaTorso page",
+   "url": "https://www.duatic.com/duatorso",
+   "grade": "spec",
+   "note": "Read on 2026-12-27."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.duatic.com/duarover",
+   "note": "Not stated for DXTR or DuaRover."
+  },
+  "force_torque": {
+   "value": "arm joint torque, stated accuracy ±0.5 Nm; no force-torque sensor named",
+   "as_of": "2026-12-27",
+   "source": "Duatic, DynaArm page",
+   "url": "https://www.duatic.com/dynaarm",
+   "grade": "spec",
+   "note": "Figure is for the DynaArm module. Read on 2026-12-27."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.duatic.com/dxtr",
+   "note": "Not stated."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.duatic.com/dxtr",
+   "note": "Not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.duatic.com/dxtr",
+   "note": "Page says 'real-time AI-driven decision-making'; no model or stack is named."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-11-09",
+   "source": "Duatic, DxTR video description",
+   "url": "https://www.youtube.com/watch?v=x6d8YBfUFsY",
+   "grade": "spec",
+   "note": "'Powered by our in-house software'; an EU research project (TACTAILE) also uses DXTR as a testbed."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.duatic.com/dxtr",
+   "note": "Not stated."
+  },
+  "runtime_h": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.duatic.com/duarover",
+   "note": "DuaRover page gives runtime as TBD."
+  },
+  "charge": {
+   "value": "hot-swappable batteries",
+   "as_of": "2026-12-27",
+   "source": "Duatic, DXTR page",
+   "url": "https://www.duatic.com/dxtr",
+   "grade": "spec",
+   "note": "Maker: 'for 24/7 autonomy'. Read on 2026-12-27."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.duatic.com/dxtr",
+   "note": "Not stated."
+  },
+  "availability": {
+   "value": "By enquiry through the contact form; no price or order button",
+   "as_of": "2026-12-27",
+   "source": "Duatic, DXTR page",
+   "url": "https://www.duatic.com/dxtr",
+   "grade": "spec",
+   "note": "Read on 2026-12-27."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.duatic.com/dxtr",
+   "note": "No delivery to a customer is stated."
+  },
+  "customers": [],
+  "manufacturer": {
+   "value": "Duatic, in Switzerland; site not named",
+   "as_of": "2026-11-09",
+   "source": "Duatic, DxTR video description",
+   "url": "https://www.youtube.com/watch?v=x6d8YBfUFsY",
+   "grade": "spec",
+   "note": "'Designed and built in-house in Switzerland'."
+  }
+ },
+ "parts": [],
+ "image": {
+  "url": "https://www.duatic.com/web/image/21319-b42da01a/20260908_DXTR.png",
+  "page": "https://www.duatic.com/dxtr",
+  "credit": "Duatic",
+  "as_of": "2026-12-27",
+  "note": "Appears to be a render, not labelled by the maker; the robot carries a stack of crates on its base.",
+  "full_body": true
+ },
+ "measured": []
+}

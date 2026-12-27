@@ -248,6 +248,14 @@
    "why": "Open-source humanoid that buyers 3D-print and build themselves, for education and makers; not built to do physical work, so outside this directory's scope.",
    "checked": "2026-12-26",
    "url": "https://pib.rocks/"
+  },
+  {
+   "name": "Theo",
+   "maker": "Theseus Robotics",
+   "country": "Switzerland",
+   "why": "Buys wheeled two-armed robots and builds the software for restocking supermarkets; does not build the robot and does not name its maker.",
+   "checked": "2026-12-27",
+   "url": "https://www.ycombinator.com/launches/X2p-theseus-robotics-humanoids-for-the-retail-aisle"
   }
  ]
 }

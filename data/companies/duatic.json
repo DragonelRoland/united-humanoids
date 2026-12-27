@@ -1,0 +1,63 @@
+{
+ "id": "duatic",
+ "name": "Duatic",
+ "aka": [
+  "Duatic AG"
+ ],
+ "region": "west",
+ "country": "Switzerland",
+ "last_reviewed": "2026-12-27",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Opfikon",
+  "country": "Switzerland",
+  "lat": 47.42,
+  "lon": 8.565,
+  "as_of": "2026-12-27",
+  "source": "Duatic, website footer (Thurgauerstrasse 119, 8152 Opfikon)",
+  "url": "https://www.duatic.com/",
+  "grade": "spec",
+  "note": "The commercial register still shows Biberlinstrasse 5, Zurich; job ads also named Esslingen, Germany."
+ },
+ "founded": {
+  "value": 2024,
+  "unit": "year",
+  "as_of": "2024-05-01",
+  "source": "Swiss commercial register (Zefix)",
+  "url": "https://www.zefix.ch/ZefixREST/api/v1/firm/1637660.json",
+  "grade": "primary",
+  "note": "Duatic AG, CHE-211.244.464, entered April 2024; about page says founded 2024 in Zurich."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-03-06",
+  "source": "Swiss commercial register (Zefix)",
+  "url": "https://www.zefix.ch/ZefixREST/api/v1/firm/1637660.json",
+  "grade": "primary",
+  "note": "Aktiengesellschaft with transfer-restricted registered shares; capital raised to CHF 151,740 in 2026."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-27",
+  "checked_url": "https://www.duatic.com/about-us",
+  "note": "No total published; Venture Kick lists a CHF 50,000 award in 2024 (venturekick.ch/duatic)."
+ },
+ "headcount": {
+  "status": "not_published",
+  "checked": "2026-12-27",
+  "checked_url": "https://www.duatic.com/about-us",
+  "note": "Not stated."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [],
+ "links": {
+  "website": "https://www.duatic.com",
+  "careers": "https://www.duatic.com/jobs",
+  "press": null
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Swiss company based in the Zurich area."
+ }
+}
