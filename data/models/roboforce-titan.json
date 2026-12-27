@@ -233,17 +233,19 @@
  },
  "parts": [],
  "image": {
-  "url": "https://cdn.prod.website-files.com/68242280f6fbc0d64e77076d/682b3fc9830e6d4addf7a0b1_TITAN%202700px.webp",
-  "page": "https://www.roboforce.ai/news",
+  "url": "https://cdn.prod.website-files.com/68242280f6fbc0d64e77075c/6afd4775efb56fe842aa2a32_Website%20Blog_Reachability.mp4",
+  "page": "https://www.roboforce.ai/the-hardest-work",
   "credit": "RoboForce",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-27",
+  "frame_s": 0,
   "crop": [
-   0.3,
-   0.05,
-   0.72,
-   1.0
+   0.36,
+   0.18,
+   0.63,
+   0.98
   ],
-  "full_body": false
+  "full_body": true,
+  "note": "Tracked base, waist raised. Maize leaves beside the robot's left arm were painted grey before the cut-out."
  },
  "measured": []
 }

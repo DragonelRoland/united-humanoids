@@ -328,17 +328,17 @@
   }
  ],
  "image": {
-  "url": "https://robotics.hexagon.com/wp-content/uploads/2026/02/AEON-Steps-IF-DESIGN-AWARD.jpg",
-  "page": "https://robotics.hexagon.com/",
+  "url": "https://robotics.hexagon.com/wp-content/uploads/2026/06/BMW-and-humanoid-robots-role-in-future-2.jpg",
+  "page": "https://robotics.hexagon.com/hexagon-robotics-on-bbc-humanoids-the-future-of-car-making-bmw-says/",
   "credit": "Hexagon Robotics",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-27",
   "crop": [
-   0.44,
-   0.08,
-   0.78,
-   0.93
+   0.64,
+   0.13,
+   0.96,
+   0.98
   ],
-  "full_body": false
+  "full_body": true
  },
  "measured": [
   {

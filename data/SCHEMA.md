@@ -110,6 +110,12 @@ image                null, or {"url": direct link to the source, "page": the mak
                      Set by the reviewer after looking at the cut-out, never by the research agent:
                        "full_body": true when the cut-out shows the whole robot standing; only then it
                                     stands in the line-up, scaled by its published height.
+                       "shows": only with full_body false, and only when the cut-out shows the robot upright
+                                from the top of the head downward: the share of the standing height it covers
+                                (0.45 for head to waist, 0.75 for head to knees). The line-up then draws the
+                                picture at that share of the height, faded at the cut, with a dashed line for
+                                the part it does not show. Without it the model stands in the line-up as a
+                                plain figure. It is an estimate by eye, not a published figure.
                        "crop": optional [x0, y0, x1, y1], fractions of the image, when it holds more than the robot.
                      `python3 pipeline/directory.py images` fetches the image and writes img/<id>.png.
                      It cannot fetch a video frame or a press-kit file; those cut-outs are made by hand

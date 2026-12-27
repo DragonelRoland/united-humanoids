@@ -163,6 +163,9 @@ def check():
                     problems.append(f"{w}.image: missing {k}")
             if "full_body" in img and not isinstance(img["full_body"], bool):
                 problems.append(f"{w}.image: full_body must be true or false")
+            sh = img.get("shows")
+            if sh is not None and not (isinstance(sh, (int, float)) and not isinstance(sh, bool) and 0 < sh <= 1 and img.get("full_body") is False):
+                problems.append(f"{w}.image: shows must be a fraction above 0 and at most 1, and only with full_body false")
             c = img.get("crop")
             if c is not None and not (isinstance(c, list) and len(c) == 4 and all(isinstance(x, (int, float)) and 0 <= x <= 1 for x in c)):
                 problems.append(f"{w}.image: crop must be four fractions [x0, y0, x1, y1]")
