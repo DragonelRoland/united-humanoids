@@ -1,0 +1,29 @@
+name: Change or remove an image
+description: For makers. Your robot's image is replaced or taken down the same day.
+title: "Image: "
+labels: ["image"]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Robot
+      placeholder: "Figure 03 (Figure AI)"
+    validations:
+      required: true
+  - type: textarea
+    id: wish
+    attributes:
+      label: What should happen?
+      description: Remove the image, or replace it. For a replacement, give a link to the image on your own site or press kit.
+    validations:
+      required: true
+  - type: dropdown
+    id: maker
+    attributes:
+      label: Do you work for the maker?
+      description: You may be asked to confirm from a company mail address.
+      options:
+        - "Yes"
+        - "No"
+    validations:
+      required: true

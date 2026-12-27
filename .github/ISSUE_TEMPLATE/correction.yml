@@ -1,0 +1,38 @@
+name: Correct a figure
+description: A figure is wrong, out of date or missing, and you can point to a source.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Robot, maker or part
+      description: The name, or the link to its sheet on unitedhumanoids.org.
+      placeholder: "Figure 03 (Figure AI), https://unitedhumanoids.org/#figure-03"
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong, and what should it say?
+      description: Name the figure, what the site shows and what is right. One figure or several.
+      placeholder: "Weight: the site says 61 kg. The current spec sheet says 60 kg."
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Link to the source
+      description: The page that states it. The maker's own page counts most; other robot directories and Wikipedia do not count. If you work for the maker and the figure is published nowhere, say so here.
+    validations:
+      required: true
+  - type: dropdown
+    id: maker
+    attributes:
+      label: Do you work for the maker?
+      description: A maker's confirmation is shown on the sheet. You may be asked to confirm from a company mail address.
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: true
