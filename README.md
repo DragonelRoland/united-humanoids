@@ -23,6 +23,7 @@ This repository is the database. The site is two static pages that read JSON fil
 | `pipeline/research-brief.md`, `pipeline/image-brief.md` | Instructions for the agent that researches a model or finds its image | |
 | `index.html` | The directory page: list, line-up, map | |
 | `icon.svg`, `favicon.ico`, `apple-touch-icon.png` | The browser-tab icon. The other two are rendered from `icon.svg` | |
+| `og.png`, `pipeline/card.html` | The picture a link to the site shows when it is pasted into a chat or a post (1200 x 630). `og.png` is a screenshot of `card.html`. Both pages name it in their `og:` tags | |
 
 **Which makers are in.** Every maker based in the US, Canada, Europe, the UK or Israel that has shown real hardware. A maker elsewhere is in if a named source gives it 1,000 or more humanoids shipped in one calendar year, or if a buyer in the US or Europe can order one of its models at a public price. Robots on a wheeled base count.
 
