@@ -1,0 +1,75 @@
+{
+ "id": "pulsar-robotics",
+ "name": "Pulsar Robotics",
+ "aka": [
+  "Pulsar Robotics GmbH",
+  "Pulsar"
+ ],
+ "region": "west",
+ "country": "Germany",
+ "last_reviewed": "2026-12-27",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "Munich",
+  "country": "Germany",
+  "lat": 48.1372,
+  "lon": 11.5756,
+  "as_of": "2026-12-27",
+  "source": "Pulsar Robotics, imprint: Pulsar Robotics GmbH, registered seat Munich; postal address Gladbacher Str. 160, 41462 Neuss",
+  "url": "https://www.pulsar-robotics.com/imprint/",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2026,
+  "unit": "year",
+  "as_of": "2026-12-27",
+  "source": "F4 Fund, startup listing",
+  "url": "https://f4.fund/startups/pulsar-robotics",
+  "grade": "trade",
+  "note": "Seen second-hand only: the listing refused the request; the maker's pages give no founding year."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-12-27",
+  "source": "Pulsar Robotics, imprint",
+  "url": "https://www.pulsar-robotics.com/imprint/",
+  "grade": "spec",
+  "note": "GmbH, Amtsgericht München HRB 317239; managing directors Pasha Rizali and Stanislas Michel. Read on 2026-12-27."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-27",
+  "checked_url": "https://www.pulsar-robotics.com/about-us/",
+  "note": "No amount raised stated; the CEO's post of 2026-12-22 says the company is raising."
+ },
+ "headcount": {
+  "value": 5,
+  "unit": "people",
+  "as_of": "2026-12-27",
+  "source": "Pulsar Robotics, About us",
+  "url": "https://www.pulsar-robotics.com/about-us/",
+  "grade": "spec",
+  "note": "Five people shown on the page; the CEO's post of 2026-12-22 thanks six teammates by name. Read on 2026-12-27."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "Next: start pilots, work with AI model companies, grow the team and raise money",
+   "as_of": "2026-12-22",
+   "source": "Pasha Rizali, CEO, post on LinkedIn",
+   "url": "https://www.linkedin.com/posts/pasha-rizali_robotics-humanoids-demoday-ugcPost-7541072060509241344-joj8/",
+   "grade": "claim",
+   "note": "No pilot site, partner or amount is named."
+  }
+ ],
+ "links": {
+  "website": "https://www.pulsar-robotics.com/",
+  "careers": "https://www.pulsar-robotics.com/hiring/",
+  "press": null
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Registered in Munich, Germany; showed a walking prototype in public on 2026-12-18."
+ }
+}
