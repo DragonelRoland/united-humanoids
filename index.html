@@ -138,8 +138,8 @@ footer p{margin:0 0 10px}
   <nav>
     <button id="nav-list" class="on">list</button>
     <button id="nav-map">map</button>
-    <a href="parts.html">parts</a>
-    <a href="https://github.com/DragonelRoland/united-humanoids">data</a>
+    <a href="parts.html" data-view="parts">parts</a>
+    <a href="https://github.com/DragonelRoland/united-humanoids" data-view="data">data</a>
     <button id="nav-dark" title="Light or dark">◐</button>
   </nav>
 </header>
@@ -176,6 +176,39 @@ footer p{margin:0 0 10px}
   </footer>
 </main>
 <div class="corner" id="corner"></div>
+
+<script>
+// Analytics: PostHog (US cloud), cookieless. It sets no cookie and writes nothing to local or session storage.
+// The library loads async. If it is blocked, track() only fills a small array and the page works unchanged.
+// This block is the same in index.html and parts.html: change both.
+function track(name, props, leaving) {
+  // leaving: the click navigates away, so send at once instead of waiting for the next batch
+  try { window.posthog.capture(name, props, leaving ? {transport: 'sendBeacon', send_instantly: true} : undefined); } catch (e) {}
+}
+try {
+  !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],Object.defineProperty(u,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e}}),Object.defineProperty(u.people,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(){return u.toString(1)+".people (stub)"}}),o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagResult isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+  posthog.init('phc_toJuWYgU8G78QMuWaEMfMxZYdXndYJA5S5FRF2khtuey', {
+    api_host: 'https://us.i.posthog.com',
+    defaults: '2026-08-30',
+    cookieless_mode: 'always',
+    person_profiles: 'never',
+    autocapture: false,
+    rageclick: false,
+    capture_dead_clicks: false,
+    capture_heatmaps: false,
+    capture_performance: false,
+    capture_exceptions: false,
+    capture_pageleave: false,
+    disable_scroll_properties: true,
+    disable_session_recording: true,
+    disable_surveys: true,
+    disable_conversations: true,
+    disable_external_dependency_loading: true,
+    advanced_disable_flags: true,
+    mask_personal_data_properties: true,
+  });
+} catch (e) {}
+</script>
 
 <script>
 const $ = s => document.querySelector(s);
@@ -369,8 +402,13 @@ function draw() {
   }
   $('#tbl').innerHTML = h + '</tbody>';
 }
+function opened(via) {   // via: 'click' on the page, or 'link' when the address already named the model
+  const m = D.models.find(m => m.id === open);
+  if (m) track('sheet_opened', {model_id: m.id, maker: D.companies[m.company]?.name || m.company, via});
+}
 function toggle(id, scroll) {
   open = open === id ? null : id;
+  if (open) opened('click');
   history.replaceState(null, '', open ? '#' + open : location.pathname);
   draw();
   if (open && scroll) document.getElementById(open)?.scrollIntoView({behavior: 'smooth', block: 'start'});
@@ -685,8 +723,10 @@ addEventListener('mouseover', e => {
   document.querySelectorAll('.fig.on, tr.m.on').forEach(x => { if (x.dataset.id !== open) x.classList.remove('on'); });
   document.querySelectorAll(`[data-id="${CSS.escape(el.dataset.id)}"]`).forEach(x => x.classList.add('on'));
 });
-$('#nav-list').onclick = () => show('list');
-$('#nav-map').onclick = () => show('map');
+const shown = () => $('#map').hidden ? 'list' : 'map';
+$('#nav-list').onclick = () => { if (shown() !== 'list') track('view_switched', {from: shown(), to: 'list'}); show('list'); };
+$('#nav-map').onclick = () => { if (shown() !== 'map') track('view_switched', {from: shown(), to: 'map'}); show('map'); };
+document.querySelectorAll('a[data-view]').forEach(a => a.addEventListener('click', () => track('view_switched', {from: shown(), to: a.dataset.view}, true)));
 const scheme = s => { document.documentElement.style.colorScheme = s; try { localStorage.scheme = s; } catch (e) {} };
 try { if (localStorage.scheme) scheme(localStorage.scheme); } catch (e) {}
 $('#nav-dark').onclick = () => scheme(getComputedStyle(document.documentElement).colorScheme === 'dark' ? 'light' : 'dark');
@@ -710,7 +750,9 @@ function route() {
   const h = location.hash.slice(1);
   if (h === 'map') return show('map');
   show('list');
+  const was = open;
   open = D.models.some(m => m.id === h) ? h : null;
+  if (open && open !== was) opened('link');
   draw();
   if (open) document.getElementById(open)?.scrollIntoView({block: 'start'});
 }

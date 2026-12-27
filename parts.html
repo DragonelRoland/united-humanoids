@@ -69,7 +69,7 @@ footer{margin-top:40px;color:var(--ink2);font-size:13px;max-width:78ch}
 </head>
 <body>
 <main>
-  <p class="meta" style="margin:0 0 18px"><a href="./">united humanoids</a> · <a href="./#map">map</a> · parts</p>
+  <p class="meta" style="margin:0 0 18px"><a href="./" data-view="list">united humanoids</a> · <a href="./#map" data-view="map">map</a> · parts</p>
   <h1>The parts that run short</h1>
   <p class="sub">Which parts run short as humanoid robots go from thousands to millions a year, and at what volume. Every number is dated and linked to its source.</p>
   <p class="meta" id="meta"></p>
@@ -95,6 +95,38 @@ footer{margin-top:40px;color:var(--ink2);font-size:13px;max-width:78ch}
     <p>Found a mistake? <a href="https://github.com/DragonelRoland/united-humanoids/issues/new?template=correction.yml" target="_blank" rel="noopener">Send a correction on GitHub</a> with a link to the source, or write to <a href="mailto:roland@unitedhumanoids.org?subject=United%20Humanoids%20correction%3A%20parts">roland@unitedhumanoids.org</a>.</p>
   </footer>
 </main>
+<script>
+// Analytics: PostHog (US cloud), cookieless. It sets no cookie and writes nothing to local or session storage.
+// The library loads async. If it is blocked, track() only fills a small array and the page works unchanged.
+// This block is the same in index.html and parts.html: change both.
+function track(name, props, leaving) {
+  // leaving: the click navigates away, so send at once instead of waiting for the next batch
+  try { window.posthog.capture(name, props, leaving ? {transport: 'sendBeacon', send_instantly: true} : undefined); } catch (e) {}
+}
+try {
+  !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],Object.defineProperty(u,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e}}),Object.defineProperty(u.people,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(){return u.toString(1)+".people (stub)"}}),o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagResult isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+  posthog.init('phc_toJuWYgU8G78QMuWaEMfMxZYdXndYJA5S5FRF2khtuey', {
+    api_host: 'https://us.i.posthog.com',
+    defaults: '2026-08-30',
+    cookieless_mode: 'always',
+    person_profiles: 'never',
+    autocapture: false,
+    rageclick: false,
+    capture_dead_clicks: false,
+    capture_heatmaps: false,
+    capture_performance: false,
+    capture_exceptions: false,
+    capture_pageleave: false,
+    disable_scroll_properties: true,
+    disable_session_recording: true,
+    disable_surveys: true,
+    disable_conversations: true,
+    disable_external_dependency_loading: true,
+    advanced_disable_flags: true,
+    mask_personal_data_properties: true,
+  });
+} catch (e) {}
+</script>
 <script>
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmt = n => Number(n).toLocaleString("en-US");
@@ -217,6 +249,7 @@ function detail(c, series, S, open) {
   </details>`;
 }
 load();
+document.querySelectorAll('a[data-view]').forEach(a => a.addEventListener('click', () => track('view_switched', {from: 'parts', to: a.dataset.view}, true)));
 </script>
 </body>
 </html>
