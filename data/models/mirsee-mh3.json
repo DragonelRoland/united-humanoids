@@ -241,11 +241,19 @@
  },
  "parts": [],
  "image": {
-  "url": "https://mirsee.com/media/july22/DSC01158.webp",
-  "page": "https://mirsee.com",
+  "url": "https://www.youtube.com/watch?v=n177Zja4E4o",
+  "page": "https://www.youtube.com/@mirseerobotics",
   "credit": "Mirsee Robotics",
-  "as_of": "2026-12-21",
-  "full_body": false
+  "as_of": "2026-12-27",
+  "frame_s": 0,
+  "crop": [
+   0.36,
+   0.35,
+   0.64,
+   0.95
+  ],
+  "full_body": true,
+  "note": "Frame turned 6 degrees clockwise to level the tilted camera; the background (kegs, wall, floor) around the robot painted grey before the cut-out. Crop refers to the turned frame."
  },
  "measured": []
 }

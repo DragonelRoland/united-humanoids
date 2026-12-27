@@ -236,6 +236,14 @@
   }
  },
  "parts": [],
- "image": null,
+ "image": {
+  "url": "https://cdn.sanity.io/images/wynvfo0v/production/ae46e2a7e19334dbf221cbff5d989648f0fb8843-3840x2160.jpg",
+  "page": "https://vesoma.com/media",
+  "credit": "Vesoma",
+  "as_of": "2026-12-27",
+  "full_body": false,
+  "note": "Maker's design visualisation, not a photo of hardware.",
+  "shows": 0.2
+ },
  "measured": []
 }
