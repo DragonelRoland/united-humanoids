@@ -328,16 +328,15 @@
   "page": "https://www.youtube.com/@NEURARobotics",
   "credit": "NEURA Robotics",
   "as_of": "2026-12-27",
-  "frame_s": 55.6,
+  "frame_s": 16.96,
   "crop": [
-   0.55,
-   0.27,
-   0.805,
-   0.785
+   0.64,
+   0,
+   0.93,
+   1
   ],
-  "full_body": false,
-  "note": "Frame turned 14 degrees to level the camera (crop applies to the turned frame); a floodlight behind the thigh is painted grey.",
-  "shows": 0.7
+  "full_body": true,
+  "note": "Frame of the Gen 4 reveal film: the robot walks in. People stand elsewhere in the frame, outside the crop."
  },
  "measured": []
 }

@@ -65,9 +65,6 @@ mark{background:var(--mark);color:inherit;padding:2px 3px;margin:0 -3px}
 .lineup .fig.unknown svg *{stroke-dasharray:3 3}
 .lineup .fig img{display:block;max-width:128px;object-fit:contain;object-position:bottom;filter:grayscale(1) contrast(1.04);opacity:.82;transition:filter .15s,opacity .15s}
 .lineup .fig:hover img,.lineup .fig.on img{filter:none;opacity:1}
-.lineup .fig .part{display:flex;flex-direction:column;align-items:center}
-.lineup .fig .part img{-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
-.lineup .fig .part i{flex:1;width:0;border-left:1px dashed currentColor;opacity:.55}
 .lineup .fig.unknown img{opacity:.38}
 .lineup .fig.unknown:hover img,.lineup .fig.unknown.on img{opacity:.7}
 .top{display:flex;gap:28px;align-items:flex-start;margin:6px 0 26px}
@@ -351,7 +348,7 @@ function fix(m, c) {   // ways to report a mistake on this sheet, each with the 
 function sheet(m) {
   const c = D.companies[m.company] || {};
   const im = m.image && m.image.file ? m.image : null, [fixTop, fixEnd] = fix(m, c);
-  let h = `<div class="top">${im ? `<figure class="shot"><img src="${esc(im.file)}" alt="${esc(m.name)}" loading="lazy"><figcaption>image: <a href="${esc(im.page)}" target="_blank" rel="noopener">${esc(im.credit)}</a>, cut out, read ${esc(day(im.as_of))}</figcaption></figure>` : ''}<p class="one">${esc(m.one_line)} <span class="dim">Reviewed ${esc(day(m.last_reviewed))}.${m.confirmed_by_maker ? ' Confirmed by the maker ' + esc(day(m.confirmed_by_maker.date)) + '.' : ' Not yet confirmed by the maker.'}${im ? '' : ' No maker image of the whole robot found.'}${fixTop}</span></p></div><div class="sheet">`;
+  let h = `<div class="top">${im ? `<figure class="shot"><img src="${esc(im.file)}" alt="${esc(m.name)}" loading="lazy"><figcaption>image: <a href="${esc(im.page)}" target="_blank" rel="noopener">${esc(im.credit)}</a>, cut out, read ${esc(day(im.as_of))}${im.generated ? '. ' + esc(im.generated) : ''}</figcaption></figure>` : ''}<p class="one">${esc(m.one_line)} <span class="dim">Reviewed ${esc(day(m.last_reviewed))}.${m.confirmed_by_maker ? ' Confirmed by the maker ' + esc(day(m.confirmed_by_maker.date)) + '.' : ' Not yet confirmed by the maker.'}${im ? '' : ' No maker image of the whole robot found.'}${fixTop}</span></p></div><div class="sheet">`;
   for (const [name, fields] of SECTIONS) {
     h += `<div class="sec"><h3>${name}</h3>` + fields.map(([p, l]) => line(l, get(m, p), p)).join('');
     if (name === 'actuators') {
@@ -388,22 +385,18 @@ function figure(hm, form) {
   const arms = [-1, 1].map(s => `<path d="M${s * .14} .19L${s * .165} .36L${s * .175} .52L${s * .178} .575"/><circle class="j" cx="${s * .14}" cy=".19" r=".016"/><circle class="j" cx="${s * .165}" cy=".36" r=".014"/><circle class="j" cx="${s * .175}" cy=".52" r=".011"/>`).join('');
   return `<svg width="${Wd.toFixed(1)}" height="${H.toFixed(1)}" viewBox="-.21 -.005 .42 1.01" aria-hidden="true"><rect x="-.045" y="0" width=".09" height=".115" rx=".032"/><path d="M0 .115V.15"/><path d="M-.12 .17H.12L.085 .47H-.085Z"/>${arms}${legs}</svg>`;
 }
-/* a model in the line-up: the maker's picture if it shows the whole robot; a partial picture at its share of the
-   height, faded at the cut, with a dashed line for the part it does not show; a plain figure if there is none */
+/* a model in the line-up: the maker's picture of the whole robot, or a plain figure if there is none */
 function shape(m, hm) {
-  const im = m.image && m.image.file ? m.image : null, H = hm * PX;
-  if (im && im.full_body) return `<img src="${esc(im.file)}" height="${H.toFixed(0)}" alt="" loading="lazy">`;
-  if (im && im.shows) return `<span class="part" style="height:${H.toFixed(0)}px"><img src="${esc(im.file)}" height="${(H * im.shows).toFixed(0)}" alt="" loading="lazy"><i></i></span>`;
-  return figure(hm, m.form);
+  const im = m.image && m.image.file ? m.image : null;
+  return im && im.full_body ? `<img src="${esc(im.file)}" height="${(hm * PX).toFixed(0)}" alt="" loading="lazy">` : figure(hm, m.form);
 }
 function drawLineup(rows) {
   let h = [1, 1.5, 2].map(mt => `<div class="axis" style="bottom:${60 + mt * PX}px"><span>${mt.toFixed(1)} m</span></div>`).join('') + `<div class="axis" style="bottom:60px"></div><div class="row">`;
   for (const m of rows) {
     const f = get(m, 'body.height_cm'), known = pub(f) && typeof first(f).value === 'number';
     const hm = known ? first(f).value / 100 : 1.7;
-    const part = m.image && m.image.file && !m.image.full_body && m.image.shows;
-    const tip = [known ? '' : 'Height not published. Drawn at 1.70 m, not to scale.', part ? "The maker's picture does not show the whole robot. The dashed line stands for the rest." : ''].filter(Boolean).join(' ');
-    h += `<button class="fig${known ? '' : ' unknown'}${open === m.id ? ' on' : ''}" data-id="${esc(m.id)}" title="${tip}">${shape(m, hm)}<span class="cap"><b>${esc(m.name)}</b><br>${esc((D.companies[m.company] || {}).short || (D.companies[m.company] || {}).name || '')}<br>${known ? (hm).toFixed(2) + ' m' : 'height —'}</span></button>`;
+    const tip = [known ? '' : 'Height not published. Drawn at 1.70 m, not to scale.', m.image && m.image.file && m.image.generated || ''].filter(Boolean).join(' ');
+    h += `<button class="fig${known ? '' : ' unknown'}${open === m.id ? ' on' : ''}" data-id="${esc(m.id)}" title="${esc(tip)}">${shape(m, hm)}<span class="cap"><b>${esc(m.name)}</b><br>${esc((D.companies[m.company] || {}).short || (D.companies[m.company] || {}).name || '')}<br>${known ? (hm).toFixed(2) + ' m' : 'height —'}</span></button>`;
   }
   $('#lineup').innerHTML = h + '</div>';
 }

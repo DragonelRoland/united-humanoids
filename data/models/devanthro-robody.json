@@ -310,18 +310,19 @@
  },
  "parts": [],
  "image": {
-  "url": "https://www.plim.com/site/assets/img/meet-hero-m.webp",
-  "page": "https://www.plim.com/meet-plim",
+  "url": "https://www.youtube.com/watch?v=-3wOH_s22yg",
+  "page": "https://www.youtube.com/channel/UCFJEBZvDAFzUaTlo-8YajLQ",
   "credit": "Plim Robotics",
   "as_of": "2026-12-27",
+  "frame_s": 74,
   "crop": [
-   0.12,
-   0.13,
-   0.9,
-   0.85
+   0.235,
+   0.22,
+   0.43,
+   0.8
   ],
-  "full_body": false,
-  "shows": 0.5
+  "full_body": true,
+  "note": "Frame of the launch film, brightened (gamma 1.5). A person sits elsewhere in the frame, outside the crop. The dark column and base were cut out in a second pass (box 0.255,0.56,0.43,0.80) and joined in place."
  },
  "measured": []
 }
