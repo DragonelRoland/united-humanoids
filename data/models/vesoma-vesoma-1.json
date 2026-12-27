@@ -241,9 +241,9 @@
   "page": "https://vesoma.com/media",
   "credit": "Vesoma",
   "as_of": "2026-12-27",
-  "full_body": false,
-  "note": "Maker's design visualisation, not a photo of hardware.",
-  "shows": 0.2
+  "full_body": true,
+  "generated": "Only the head, neck and shoulders follow the maker's design visualisation. The body below is AI-generated and shows no real hardware.",
+  "note": "The maker has published only head-and-shoulders renders of the Vesoma 1. The whole figure was generated on 2026-12-27 with Gemini 3 Pro Image (fal.ai, nano-banana-pro/edit) from two of those renders."
  },
  "measured": []
 }

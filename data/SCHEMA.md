@@ -101,7 +101,7 @@ image                null, or {"url": direct link to the source, "page": the mak
                      "url" is one of three: an image file (jpg, png or webp), a video of the maker (a file,
                      or a video on its own YouTube, Vimeo, Bilibili or X account), or the maker's press kit
                      (an archive, or a file in a shared folder). Never an image from a news site, a dealer
-                     or another third party, and never one that shows a person. pipeline/image-brief.md
+                     or another third party. The cut-out never shows a person. pipeline/image-brief.md
                      has the full rule.
                        "frame_s": with a video, the second the frame was taken at.
                        "kit_file": with a press kit, the path of the image inside it.
@@ -110,12 +110,10 @@ image                null, or {"url": direct link to the source, "page": the mak
                      Set by the reviewer after looking at the cut-out, never by the research agent:
                        "full_body": true when the cut-out shows the whole robot standing; only then it
                                     stands in the line-up, scaled by its published height.
-                       "shows": only with full_body false, and only when the cut-out shows the robot upright
-                                from the top of the head downward: the share of the standing height it covers
-                                (0.45 for head to waist, 0.75 for head to knees). The line-up then draws the
-                                picture at that share of the height, faded at the cut, with a dashed line for
-                                the part it does not show. Without it the model stands in the line-up as a
-                                plain figure. It is an estimate by eye, not a published figure.
+                       "generated": only when part of the picture is AI-generated: one or two sentences saying
+                                which part is the maker's and which is generated. Shown under the picture on
+                                the sheet and on hover in the line-up. Last resort, when the maker has shown
+                                no more of the robot (pipeline/image-brief.md).
                        "crop": optional [x0, y0, x1, y1], fractions of the image, when it holds more than the robot.
                      `python3 pipeline/directory.py images` fetches the image and writes img/<id>.png.
                      It cannot fetch a video frame or a press-kit file; those cut-outs are made by hand
