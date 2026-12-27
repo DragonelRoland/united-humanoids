@@ -1,0 +1,280 @@
+{
+ "id": "bracket-bot-1",
+ "company": "bracket-bot",
+ "name": "Bracket Bot 1",
+ "generation": "Gen 3.0",
+ "predecessor": null,
+ "form": "wheeled",
+ "last_reviewed": "2026-12-28",
+ "confirmed_by_maker": null,
+ "one_line": "A thin mast on a two-wheeled balancing base with a head and two 7-degree-of-freedom arms; pre-production units have been shown, none is confirmed delivered, and the maker says shipping starts in January 2027.",
+ "status": {
+  "value": "prototype",
+  "as_of": "2026-09-21",
+  "source": "Brian Machado, founder, post on X",
+  "url": "https://x.com/sincethestudy/status/2101891004076859565",
+  "grade": "claim",
+  "note": "Founder calls the unit shown on stage at Hack the North 'pre-production'; no delivery to a customer is stated."
+ },
+ "announced": {
+  "value": "2026-06-10",
+  "as_of": "2026-06-10",
+  "source": "Brian Machado, founder, post on X",
+  "url": "https://x.com/sincethestudy/status/2064737892937969964",
+  "grade": "claim",
+  "note": "Earliest post found that shows the two-arm robot on video; the company's launch post of 2026-07-01 no longer opens."
+ },
+ "first_delivery": [
+  {
+   "status": "not_published",
+   "checked": "2026-12-28",
+   "checked_url": "https://www.bracketbot.com/",
+   "note": "No delivery date on the site, which is a single page."
+  },
+  {
+   "value": "2027-01",
+   "as_of": "2026-12-21",
+   "source": "Brian Machado, founder, post on X",
+   "url": "https://x.com/sincethestudy/status/2135107109155156082",
+   "grade": "claim",
+   "note": "Planned date, not a delivery: 'Bracket Bot starts shipping in January'."
+  }
+ ],
+ "tasks": {
+  "value": [
+   "retail",
+   "household"
+  ],
+  "as_of": "2026-06-30",
+  "source": "Brian Machado, founder, post on X",
+  "url": "https://x.com/sincethestudy/status/2072072174178083120",
+  "grade": "claim",
+  "note": "Founder: robots 'in your home, office, grocery store'; a store demo ran at the NACS trade show in October 2026."
+ },
+ "body": {
+  "height_cm": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-28",
+    "checked_url": "https://www.bracketbot.com/",
+    "note": "Not stated."
+   },
+   {
+    "value": 173,
+    "unit": "cm",
+    "as_of": "2026-07-02",
+    "source": "Chris Paxton, It Can Think! newsletter",
+    "url": "https://itcanthink.substack.com/p/rise-of-the-cheap-robots",
+    "grade": "trade",
+    "note": "Newsletter gives about 5 ft 8 in for Gen 2.5 and names no source; not on any maker page read."
+   }
+  ],
+  "weight_kg": {
+   "status": "not_published",
+   "checked": "2026-12-28",
+   "checked_url": "https://www.bracketbot.com/",
+   "note": "Not stated."
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-28",
+   "checked_url": "https://www.bracketbot.com/",
+   "note": "Only the arms are stated: 7 per arm."
+  },
+  "dof_breakdown": {
+   "value": "arms 7x2; base, head and grippers not stated",
+   "as_of": "2026-06-18",
+   "source": "Brian Machado, founder, post on X",
+   "url": "https://x.com/sincethestudy/status/2067479968159072352",
+   "grade": "claim",
+   "note": "Founder: 'bi-manual (2x 7DOF) mobile robot'."
+  },
+  "payload_kg": {
+   "status": "not_published",
+   "checked": "2026-12-28",
+   "checked_url": "https://www.bracketbot.com/",
+   "note": "Not stated."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-28",
+   "checked_url": "https://www.bracketbot.com/",
+   "note": "Not stated."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-28",
+   "checked_url": "https://www.bracketbot.com/",
+   "note": "Type and maker not stated; the founder's posts of July and August 2026 say custom actuators and plastic gearboxes are in development."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-28",
+   "checked_url": "https://www.bracketbot.com/",
+   "note": "Not stated."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-28",
+   "checked_url": "https://www.bracketbot.com/",
+   "note": "Not stated."
+  },
+  "type": {
+   "value": "gripper",
+   "as_of": "2026-12-09",
+   "source": "Brian Machado, founder, post on X",
+   "url": "https://x.com/sincethestudy/status/2130742747267240076",
+   "grade": "claim",
+   "note": "Founder, in a reply: '7 Dof + gripper'; his photo of 2026-12-07 shows a gripper on each arm."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-28",
+   "checked_url": "https://www.bracketbot.com/",
+   "note": "Not stated."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-28",
+   "checked_url": "https://www.bracketbot.com/",
+   "note": "Not stated for the gripper; the site says the maker designs all parts itself."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "value": "Maker's own depth camera; count and resolution not stated",
+   "as_of": "2026-07-28",
+   "source": "Brian Machado, founder, post on X",
+   "url": "https://x.com/sincethestudy/status/2082233653787246782",
+   "grade": "claim",
+   "note": "Founder lists 'Custom Depth camera, higher FOV and quality than RealSense' among parts developed in house."
+  },
+  "lidar": {
+   "value": "none",
+   "as_of": "2026-09-18",
+   "source": "Brian Machado, founder, post on X",
+   "url": "https://x.com/sincethestudy/status/2100786063497179505",
+   "grade": "claim",
+   "note": "Founder on the maker's mapping software: 'No LiDAR, no IMU, pure clean visual odometry'."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-28",
+   "checked_url": "https://www.bracketbot.com/",
+   "note": "Not stated."
+  }
+ },
+ "compute": {
+  "chip": {
+   "status": "not_published",
+   "checked": "2026-12-28",
+   "checked_url": "https://www.bracketbot.com/",
+   "note": "Not stated."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-28",
+   "checked_url": "https://www.bracketbot.com/",
+   "note": "Not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "status": "not_published",
+   "checked": "2026-12-28",
+   "checked_url": "https://www.bracketbot.com/",
+   "note": "No model named."
+  },
+  "partner": {
+   "value": "in-house",
+   "as_of": "2026-07-28",
+   "source": "Brian Machado, founder, post on X",
+   "url": "https://x.com/sincethestudy/status/2082233653787246782",
+   "grade": "claim",
+   "note": "Founder: 'we do all our own data collection, model training, inference serving, evals'."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-28",
+   "checked_url": "https://www.bracketbot.com/",
+   "note": "Not stated."
+  },
+  "runtime_h": {
+   "status": "not_published",
+   "checked": "2026-12-28",
+   "checked_url": "https://www.bracketbot.com/",
+   "note": "Not stated."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-28",
+   "checked_url": "https://www.bracketbot.com/",
+   "note": "Not stated."
+  }
+ },
+ "commercial": {
+  "price_usd": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-28",
+    "checked_url": "https://www.bracketbot.com/",
+    "note": "No price on the site."
+   },
+   {
+    "value": 3000,
+    "unit": "USD",
+    "as_of": "2026-07-01",
+    "source": "Bracket Bot, reply on X",
+    "url": "https://x.com/bracketbot/status/2072198990515601523",
+    "grade": "claim",
+    "note": "Company account, in a reply: 'less than $3000'; an upper bound, not a list price."
+   }
+  ],
+  "availability": {
+   "value": "Waitlist; the site has no order button and no price",
+   "as_of": "2026-12-21",
+   "source": "Brian Machado, founder, post on X",
+   "url": "https://x.com/sincethestudy/status/2135107109155156082",
+   "grade": "claim",
+   "note": "Founder: 'starts shipping in January, extremely oversubscribed waitlist'; site read on 2026-12-28."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-28",
+   "checked_url": "https://www.bracketbot.com/",
+   "note": "No delivery to a customer stated; the founder took 10 'first production' units to a hackathon in September 2026."
+  },
+  "customers": [],
+  "manufacturer": {
+   "value": "Own production in the United States; site not named",
+   "as_of": "2026-07-28",
+   "source": "Brian Machado, founder, post on X",
+   "url": "https://x.com/sincethestudy/status/2082233653787246782",
+   "grade": "claim",
+   "note": "Founder: 'Bracket Bot makes high performance robots in the US'; assembly time cut 'from 300 hours down to 3 hours'."
+  }
+ },
+ "parts": [],
+ "image": {
+  "url": "https://pbs.twimg.com/media/HY9ec4MbAAA5VhF?format=jpg&name=orig",
+  "page": "https://x.com/sincethestudy/status/2130025007434928136",
+  "credit": "Bracket Bot",
+  "as_of": "2026-12-28",
+  "crop": [
+   0.06,
+   0.07,
+   0.285,
+   0.87
+  ],
+  "full_body": true,
+  "note": "Photo posted by the founder, Brian Machado, from IEEE Humanoids on 2026-12-07; the left of the two robots in it."
+ },
+ "measured": []
+}
