@@ -1,0 +1,32 @@
+<!doctype html><meta charset="utf-8">
+<style>
+html,body{margin:0}
+body{width:1200px;height:630px;background:#f7f7f4;color:#141413;overflow:hidden;position:relative;
+  font:13px/1.4 ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;-webkit-font-smoothing:antialiased}
+.t{position:absolute;left:72px;top:64px}
+h1{font-size:64px;font-weight:400;margin:0;letter-spacing:-.5px}
+p{font-size:29px;margin:18px 0 0;color:#141413}
+.u{position:absolute;left:72px;bottom:56px;font-size:24px;color:#77756e}
+.row{position:absolute;right:72px;bottom:62px;display:flex;align-items:flex-end;gap:26px}
+.base{position:absolute;left:72px;right:72px;bottom:118px;border-top:2px solid #dddbd3}
+svg{display:block;overflow:visible}
+svg *{stroke:#141413;fill:none;stroke-width:2;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}
+svg .j{fill:#f7f7f4}
+.rowwrap{position:absolute;left:110px;right:110px;bottom:120px;display:flex;justify-content:space-between;align-items:flex-end}
+</style>
+<div class="t"><h1>united humanoids</h1><p>Humanoid robots, what is inside them, and how many exist.</p></div>
+<div class="rowwrap" id="r"></div>
+<div class="base"></div>
+<div class="u">unitedhumanoids.org</div>
+<script>
+const PX = 150;
+function figure(hm, form) {
+  const H = hm * PX, Wd = H * 0.42;
+  const legs = form === 'wheeled'
+    ? `<path d="M0 .47V.86"/><rect x="-.13" y=".86" width=".26" height=".09" rx=".02"/><circle class="j" cx="-.09" cy=".965" r=".032"/><circle class="j" cx=".09" cy=".965" r=".032"/>`
+    : [-1, 1].map(s => `<path d="M${s * .055} .5L${s * .06} .73L${s * .06} .95"/><rect x="${s > 0 ? .03 : -.115}" y=".955" width=".085" height=".04" rx=".012"/><circle class="j" cx="${s * .055}" cy=".5" r=".016"/><circle class="j" cx="${s * .06}" cy=".73" r=".016"/><circle class="j" cx="${s * .06}" cy=".95" r=".013"/>`).join('');
+  const arms = [-1, 1].map(s => `<path d="M${s * .14} .19L${s * .165} .36L${s * .175} .52L${s * .178} .575"/><circle class="j" cx="${s * .14}" cy=".19" r=".016"/><circle class="j" cx="${s * .165}" cy=".36" r=".014"/><circle class="j" cx="${s * .175}" cy=".52" r=".011"/>`).join('');
+  return `<svg width="${Wd.toFixed(1)}" height="${H.toFixed(1)}" viewBox="-.21 -.005 .42 1.01"><rect x="-.045" y="0" width=".09" height=".115" rx=".032"/><path d="M0 .115V.15"/><path class="b" d="M-.12 .17H.12L.085 .47H-.085Z"/>${arms}${legs}</svg>`;
+}
+document.getElementById('r').innerHTML = [[1.32,''],[1.75,''],[1.6,'wheeled'],[1.68,''],[1.27,''],[1.8,''],[1.45,'wheeled'],[1.72,''],[1.55,'']].map(a => figure(a[0], a[1])).join('');
+</script>
