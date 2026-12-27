@@ -96,6 +96,7 @@ tr.m.open td{border-bottom-color:transparent}
 .sub{padding:5px 0 5px 0;border-top:1px dotted var(--rule)}
 .sub:first-of-type{border-top:0}
 .sub b{font-weight:400}
+.fix{max-width:760px;margin:30px 0 0;color:var(--ink2)}
 
 /* map */
 #map{margin-top:40px}
@@ -169,8 +170,9 @@ footer p{margin:0 0 10px}
   <footer>
     <p>Every figure has a date and a link to its source. A dotted dash means the maker publishes nothing; what others report is listed next to it, never instead of it.</p>
     <p>Source grades: <span id="grades"></span></p>
-    <p>The data is free to use with credit (CC BY 4.0). Found a mistake, or build one of these robots? <a href="https://github.com/DragonelRoland/united-humanoids/issues">Send a correction</a> with a link. Not affiliated with any company named here.</p>
-    <p>Robot images belong to their makers and are shown with credit. A maker that wants its image changed or removed: <a href="https://github.com/DragonelRoland/united-humanoids/issues">say so here</a> and it is done the same day.</p>
+    <p>Found a mistake, or build one of these robots? <a href="https://github.com/DragonelRoland/united-humanoids/issues/new/choose" target="_blank" rel="noopener">Send a correction on GitHub</a> with a link to the source, or write to <a href="mailto:roland@unitedhumanoids.org?subject=United%20Humanoids%20correction">roland@unitedhumanoids.org</a>. Every sheet ends with a link that names its robot for you.</p>
+    <p>The data is free to use with credit (CC BY 4.0). Not affiliated with any company named here.</p>
+    <p>Robot images belong to their makers and are shown with credit. A maker that wants its image changed or removed: <a href="https://github.com/DragonelRoland/united-humanoids/issues/new?template=image.yml" target="_blank" rel="noopener">say so on GitHub</a> or by mail, and it is done the same day.</p>
   </footer>
 </main>
 <div class="corner" id="corner"></div>
@@ -186,6 +188,8 @@ const day = d => { if (!d) return ''; const [y, m, dd] = String(d).split('-'); r
 const num = v => typeof v === 'number' ? (Math.round(v * 10) / 10).toLocaleString('en-US') : String(v);
 const link = (u, t) => /^https?:\/\//.test(u || '') ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>` : esc(t);
 const UNIT = {'body.height_cm':'cm','body.weight_kg':'kg','body.payload_kg':'kg','body.speed_m_s':'m/s','battery.capacity_wh':'Wh','battery.runtime_h':'h'};
+
+const REPO = 'https://github.com/DragonelRoland/united-humanoids', MAIL = 'roland@unitedhumanoids.org', SITE = 'https://unitedhumanoids.org/';
 
 let D, sortKey = 'announced', sortDir = -1, region = 'all', open = null;
 
@@ -286,10 +290,18 @@ function line(label, f, path) {
 function sub(title, o, body) {
   return `<div class="sub"><b>${title}</b><div class="f"><span class="s" style="grid-column:1/-1">${body ? body + '<br>' : ''}${src(o)}</span>${o.note ? `<span class="n" style="grid-column:1/-1">${esc(o.note)}</span>` : ''}</div></div>`;
 }
+function fix(m, c) {   // ways to report a mistake on this sheet, each with the model already filled in: [short, for the top; full, for the end]
+  const q = o => Object.entries(o).map(([k, v]) => k + '=' + encodeURIComponent(v)).join('&');
+  const who = `${m.name} (${c.name || m.company})`, at = SITE + '#' + m.id;
+  const issue = `${REPO}/issues/new?` + q({template: 'correction.yml', title: 'Correction: ' + who, model: who + ', ' + at});
+  const mail = `mailto:${MAIL}?` + q({subject: 'United Humanoids correction: ' + who, body: `Robot: ${who}\n${at}\n\nWhat is wrong, and what should it say:\n\n\nLink to the source:\n\n`});
+  return [` Something wrong? <a href="${esc(issue)}" target="_blank" rel="noopener">Report it</a> or <a href="${esc(mail)}">write a mail</a>.`,
+    `<p class="fix">Wrong or out of date? <a href="${esc(issue)}" target="_blank" rel="noopener">Report it on GitHub</a> with a link to the source, <a href="${esc(REPO + '/edit/main/data/models/' + m.id + '.json')}" target="_blank" rel="noopener">change the file yourself</a> (GitHub turns your edit into a pull request), or write to <a href="${esc(mail)}">${MAIL}</a>. If you work for ${esc(c.name || 'the maker')}, say so: a confirmation from the maker is shown on the sheet.</p>`];
+}
 function sheet(m) {
   const c = D.companies[m.company] || {};
-  const im = m.image && m.image.file ? m.image : null;
-  let h = `<div class="top">${im ? `<figure class="shot"><img src="${esc(im.file)}" alt="${esc(m.name)}" loading="lazy"><figcaption>image: <a href="${esc(im.page)}" target="_blank" rel="noopener">${esc(im.credit)}</a>, cut out, read ${esc(day(im.as_of))}</figcaption></figure>` : ''}<p class="one">${esc(m.one_line)} <span class="dim">Reviewed ${esc(day(m.last_reviewed))}.${m.confirmed_by_maker ? ' Confirmed by the maker ' + esc(day(m.confirmed_by_maker.date)) + '.' : ' Not yet confirmed by the maker.'}${im ? '' : ' No maker image of the whole robot found.'}</span></p></div><div class="sheet">`;
+  const im = m.image && m.image.file ? m.image : null, [fixTop, fixEnd] = fix(m, c);
+  let h = `<div class="top">${im ? `<figure class="shot"><img src="${esc(im.file)}" alt="${esc(m.name)}" loading="lazy"><figcaption>image: <a href="${esc(im.page)}" target="_blank" rel="noopener">${esc(im.credit)}</a>, cut out, read ${esc(day(im.as_of))}</figcaption></figure>` : ''}<p class="one">${esc(m.one_line)} <span class="dim">Reviewed ${esc(day(m.last_reviewed))}.${m.confirmed_by_maker ? ' Confirmed by the maker ' + esc(day(m.confirmed_by_maker.date)) + '.' : ' Not yet confirmed by the maker.'}${im ? '' : ' No maker image of the whole robot found.'}${fixTop}</span></p></div><div class="sheet">`;
   for (const [name, fields] of SECTIONS) {
     h += `<div class="sec"><h3>${name}</h3>` + fields.map(([p, l]) => line(l, get(m, p), p)).join('');
     if (name === 'actuators') {
@@ -313,7 +325,7 @@ function sheet(m) {
     + (c.plans || []).map(p => { const o = first(p); return o && o.value ? sub('plan', o, esc(o.value)) : ''; }).join('')
     + (c.factories || []).map(x => sub('factory: ' + esc(x.name || x.city), x, [x.city, x.capacity_per_year ? num(x.capacity_per_year) + ' a year stated' : '', x.status].filter(Boolean).map(esc).join(' · '))).join('')
     + '</div></div>';
-  return h;
+  return h + fixEnd;
 }
 
 /* line-up: plain figures drawn to scale by height */
@@ -687,7 +699,7 @@ fetch('data/directory.json').then(r => r.json()).then(d => {
     figs += m._pub + (get(m, 'actuators.groups') || []).length + (m.parts || []).length + (get(m, 'commercial.customers') || []).length;
   }
   const nc = Object.keys(D.companies).length;
-  $('#watch').innerHTML = (D.watchlist || []).length ? `<h3>checked, not listed</h3>` + D.watchlist.map(w => `<p><b>${esc(w.name.startsWith(w.maker) ? w.name : w.maker + ' ' + w.name)}</b>, ${esc(w.country)}. ${esc(w.why)} <span class="dim">Checked ${esc(day(w.checked))}${w.url ? `, <a href="${esc(w.url)}" target="_blank" rel="noopener">source</a>` : ''}.</span></p>`).join('') : '';
+  $('#watch').innerHTML = (D.watchlist || []).length ? `<h3>checked, not listed</h3>` + D.watchlist.map(w => `<p><b>${esc(w.name.startsWith(w.maker) ? w.name : w.maker + ' ' + w.name)}</b>, ${esc(w.country)}. ${esc(w.why)} <span class="dim">Checked ${esc(day(w.checked))}${w.url ? `, <a href="${esc(w.url)}" target="_blank" rel="noopener">source</a>` : ''}.</span></p>`).join('') + `<p>Is a maker missing, or has one of these shown or shipped a robot since? <a href="${REPO}/issues/new?template=missing.yml" target="_blank" rel="noopener">Say so on GitHub</a> with a link, or write to <a href="mailto:${MAIL}?subject=${encodeURIComponent('United Humanoids: missing robot')}">${MAIL}</a>.</p>` : '';
   $('#stats').innerHTML = `${D.models.length} models from ${nc} makers. ${figs} figures, each with a date and a source. Makers publish <mark>${pubd} of ${total}</mark> fields; the rest is marked, not guessed.`;
   $('#grades').innerHTML = Object.entries(D.grades).map(([k, v]) => `<span class="g">${k}</span> ${esc(v.charAt(0).toLowerCase() + v.slice(1))}`).join(' · ');
   $('#corner').textContent = `updated ${day(D.built).toLowerCase()}`;

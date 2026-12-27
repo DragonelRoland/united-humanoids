@@ -26,7 +26,7 @@ This repository is the database. The site is two static pages that read JSON fil
 
 **Which makers are in.** Every maker based in the US, Canada, Europe, the UK or Israel that has shown real hardware. A maker elsewhere is in if a named source gives it 1,000 or more humanoids shipped in one calendar year, or if a buyer in the US or Europe can order one of its models at a public price. Robots on a wheeled base count.
 
-**Add or correct a model.** Open an issue with a link to the source, or a pull request that changes the model file. `python3 pipeline/directory.py check` must end with `0 field problems`.
+**Add or correct a model.** By issue, pull request or mail: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## The parts page
 

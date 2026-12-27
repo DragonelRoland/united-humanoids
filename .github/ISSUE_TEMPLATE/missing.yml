@@ -1,0 +1,30 @@
+name: A robot or maker is missing
+description: A humanoid that should be listed, or a maker on the "checked, not listed" list that now qualifies.
+title: "Missing: "
+labels: ["missing"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Which makers are listed: every maker based in the US, Canada, Europe, the UK or Israel that has shown working hardware. A maker elsewhere is listed if a named source gives it 1,000 or more humanoids shipped in one calendar year, or if a buyer in the US or Europe can order one of its models at a public price. Robots on a wheeled base count; two arms on a cart without a torso do not.
+  - type: input
+    id: name
+    attributes:
+      label: Maker and robot
+      placeholder: "Pink Robotics, P0"
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: The maker's page
+      placeholder: "https://"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Where the robot is shown working, or the source for units shipped or price
+      description: A link to the maker's own video, a public demonstration, a filing or a shop page. Renders do not count.
+    validations:
+      required: true
