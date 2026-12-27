@@ -1,0 +1,248 @@
+{
+ "id": "pulsar-robotics-s1",
+ "company": "pulsar-robotics",
+ "name": "S1",
+ "generation": "S1",
+ "predecessor": null,
+ "form": "biped",
+ "last_reviewed": "2026-12-27",
+ "confirmed_by_maker": null,
+ "one_line": "Pulsar Robotics' modular humanoid, a torso with two arms that mounts on legs or wheels; a walking prototype was shown in December 2026 and none has shipped.",
+ "status": {
+  "value": "prototype",
+  "as_of": "2026-12-22",
+  "source": "Pasha Rizali, CEO, post on LinkedIn",
+  "url": "https://www.linkedin.com/posts/pasha-rizali_robotics-humanoids-demoday-ugcPost-7541072060509241344-joj8/",
+  "grade": "claim",
+  "note": "CEO: built in 2.5 months, 'now it walks'; his photo shows it on its legs at the demo day with two team members' hands on it."
+ },
+ "announced": {
+  "value": "2026-12-18",
+  "as_of": "2026-12-18",
+  "source": "Pasha Rizali, CEO, post on LinkedIn",
+  "url": "https://www.linkedin.com/posts/pasha-rizali_robotics-humanoids-demoday-ugcPost-7541072060509241344-joj8/",
+  "grade": "claim",
+  "note": "First shown at the European Robotics House demo day in Dübendorf near Zurich; the post is dated 2026-12-22."
+ },
+ "first_delivery": {
+  "status": "not_published",
+  "checked": "2026-12-27",
+  "checked_url": "https://www.pulsar-robotics.com/",
+  "note": "No delivery date stated; the home page offers a pre-order call."
+ },
+ "tasks": {
+  "value": [
+   "manufacturing",
+   "logistics"
+  ],
+  "as_of": "2026-12-22",
+  "source": "Pulsar Robotics, booth banner in the CEO's post on LinkedIn",
+  "url": "https://www.linkedin.com/posts/pasha-rizali_robotics-humanoids-demoday-ugcPost-7541072060509241344-joj8/",
+  "grade": "claim",
+  "note": "Banner lists manufacturing, logistics and construction; the post calls its second robot an 'industrial-grade semi-humanoid'."
+ },
+ "body": {
+  "height_cm": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pulsar-robotics.com/species/",
+   "note": "Not stated."
+  },
+  "weight_kg": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pulsar-robotics.com/species/",
+   "note": "Not stated."
+  },
+  "dof_total": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pulsar-robotics.com/species/",
+   "note": "Not stated; it changes with the limbs fitted."
+  },
+  "dof_breakdown": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pulsar-robotics.com/species/",
+   "note": "Not stated."
+  },
+  "payload_kg": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pulsar-robotics.com/species/",
+   "note": "Not stated."
+  },
+  "speed_m_s": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pulsar-robotics.com/species/",
+   "note": "Not stated."
+  }
+ },
+ "actuators": {
+  "summary": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pulsar-robotics.com/hiring/",
+   "note": "No actuator type, maker or torque; the hiring page names a 48 V bus in the torso and one interface that every limb plugs into."
+  },
+  "count": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pulsar-robotics.com/species/",
+   "note": "Not stated."
+  },
+  "groups": []
+ },
+ "hands": {
+  "dof": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pulsar-robotics.com/species/",
+   "note": "Not stated."
+  },
+  "type": {
+   "value": "interchangeable wrist tools; no hand or gripper specified",
+   "as_of": "2026-12-27",
+   "source": "Pulsar Robotics, home page",
+   "url": "https://www.pulsar-robotics.com/",
+   "grade": "spec",
+   "note": "Page description: 'Legs, arms and wrist tools swap on site in minutes.' Read on 2026-12-27."
+  },
+  "tactile": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pulsar-robotics.com/species/",
+   "note": "Not stated."
+  },
+  "made": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pulsar-robotics.com/species/",
+   "note": "Not stated."
+  }
+ },
+ "sensors": {
+  "cameras": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pulsar-robotics.com/species/",
+   "note": "Not stated."
+  },
+  "lidar": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pulsar-robotics.com/species/",
+   "note": "Not stated."
+  },
+  "force_torque": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pulsar-robotics.com/species/",
+   "note": "Not stated."
+  }
+ },
+ "compute": {
+  "chip": {
+   "value": "NVIDIA Jetson, model not stated",
+   "as_of": "2026-12-22",
+   "source": "Pasha Rizali, CEO, post on LinkedIn",
+   "url": "https://www.linkedin.com/posts/pasha-rizali_robotics-humanoids-demoday-ugcPost-7541072060509241344-joj8/",
+   "grade": "claim",
+   "note": "CEO: 'a motherboard dock that makes switching Jetson computers easy'."
+  },
+  "memory": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pulsar-robotics.com/species/",
+   "note": "Not stated."
+  }
+ },
+ "ai": {
+  "model": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pulsar-robotics.com/software/",
+   "note": "No control model named; the maker's own software, Spin and Species, is marked 'Coming soon'."
+  },
+  "partner": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pulsar-robotics.com/software/",
+   "note": "None named; the CEO's post of 2026-12-22 says work with model companies is starting."
+  }
+ },
+ "battery": {
+  "capacity_wh": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pulsar-robotics.com/hiring/",
+   "note": "Not stated; the hiring page names a 48 V bus in the torso."
+  },
+  "runtime_h": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pulsar-robotics.com/species/",
+   "note": "Not stated."
+  },
+  "charge": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pulsar-robotics.com/species/",
+   "note": "Not stated."
+  }
+ },
+ "commercial": {
+  "price_usd": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pulsar-robotics.com/",
+   "note": "No price on the site."
+  },
+  "availability": {
+   "value": "Pre-order by booking a call with the maker; no price, terms or delivery date published",
+   "as_of": "2026-12-27",
+   "source": "Pulsar Robotics, home page",
+   "url": "https://www.pulsar-robotics.com/",
+   "grade": "spec",
+   "note": "'Pre-order now' opens a calendar booking. Read on 2026-12-27."
+  },
+  "units_shipped": {
+   "status": "not_published",
+   "checked": "2026-12-27",
+   "checked_url": "https://www.pulsar-robotics.com/",
+   "note": "No delivery stated; the CEO's post names Fraunhofer IGP as a customer without saying of which product."
+  },
+  "customers": [],
+  "manufacturer": {
+   "value": "Designed in Switzerland and Germany, assembled in Europe; no site named",
+   "as_of": "2026-12-27",
+   "source": "Pulsar Robotics, home page",
+   "url": "https://www.pulsar-robotics.com/",
+   "grade": "spec",
+   "note": "From the page description; the CEO's post says the prototype was built in 2.5 months before the demo day. Read on 2026-12-27."
+  }
+ },
+ "parts": [
+  {
+   "part": "compute",
+   "supplier": "NVIDIA",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-12-22",
+   "source": "Pasha Rizali, CEO, post on LinkedIn",
+   "url": "https://www.linkedin.com/posts/pasha-rizali_robotics-humanoids-demoday-ugcPost-7541072060509241344-joj8/",
+   "grade": "claim",
+   "note": "The CEO names Jetson computers in a swappable dock, not a module or a supply agreement."
+  }
+ ],
+ "image": {
+  "url": "https://www.pulsar-robotics.com/assets/s1/page/modular/img/grid/noir/legs.v31.webp",
+  "page": "https://www.pulsar-robotics.com/",
+  "credit": "Pulsar Robotics",
+  "as_of": "2026-12-27",
+  "note": "Maker's render of S1 on legs, a file its site's order configurator loads; no page showing it was found. Not a photo.",
+  "full_body": true
+ },
+ "measured": []
+}
