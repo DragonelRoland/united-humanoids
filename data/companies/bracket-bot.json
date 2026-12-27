@@ -1,0 +1,75 @@
+{
+ "id": "bracket-bot",
+ "name": "Bracket Bot",
+ "aka": [
+  "Bracket Bot Inc.",
+  "BracketBot"
+ ],
+ "region": "west",
+ "country": "United States",
+ "last_reviewed": "2026-12-28",
+ "confirmed_by_maker": null,
+ "hq": {
+  "city": "San Francisco",
+  "country": "United States",
+  "lat": 37.7749,
+  "lon": -122.4194,
+  "as_of": "2026-12-28",
+  "source": "Bracket Bot, home page: 'onsite robotics careers in San Francisco'",
+  "url": "https://www.bracketbot.com/",
+  "grade": "spec"
+ },
+ "founded": {
+  "value": 2025,
+  "unit": "year",
+  "as_of": "2026-12-28",
+  "source": "Built In, company profile beside a Bracket Bot job ad",
+  "url": "https://builtin.com/job/chief-staff/12049603",
+  "grade": "trade",
+  "note": "Job board's company profile; the robot began as a University of Waterloo final-year project in 2024. Read on 2026-12-28."
+ },
+ "ownership": {
+  "value": "private",
+  "as_of": "2026-12-28",
+  "source": "Bracket Bot, job ad on Built In",
+  "url": "https://builtin.com/job/chief-staff/12049603",
+  "grade": "claim",
+  "note": "Backers named in the ad: Fifty Years, BoxGroup, SV Angel, Betaworks, Pace Capital, and angels including Nat Friedman."
+ },
+ "funding": {
+  "status": "not_published",
+  "checked": "2026-12-28",
+  "checked_url": "https://www.bracketbot.com/",
+  "note": "No amount stated; the maker's job ad names its backers only."
+ },
+ "headcount": {
+  "value": 9,
+  "unit": "people",
+  "as_of": "2026-12-28",
+  "source": "Built In, company profile beside a Bracket Bot job ad",
+  "url": "https://builtin.com/job/chief-staff/12049603",
+  "grade": "trade",
+  "note": "Job board's company profile. Read on 2026-12-28."
+ },
+ "factories": [],
+ "shipments": [],
+ "plans": [
+  {
+   "value": "Start shipping Bracket Bot 1 in January 2027",
+   "as_of": "2026-12-21",
+   "source": "Brian Machado, founder, post on X",
+   "url": "https://x.com/sincethestudy/status/2135107109155156082",
+   "grade": "claim",
+   "note": "Earlier targets have passed: a 'Buy Now' button by the end of summer 2026 and 100 robots a week by the end of 2026."
+  }
+ ],
+ "links": {
+  "website": "https://www.bracketbot.com/",
+  "careers": "https://jobs.ashbyhq.com/bracket-bot",
+  "press": null
+ },
+ "inclusion": {
+  "rule": "west",
+  "note": "Based in San Francisco; showed the two-arm robot working in public in 2026 (Hack the North, NACS, IEEE Humanoids)."
+ }
+}
