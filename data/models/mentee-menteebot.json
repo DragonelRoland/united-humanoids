@@ -115,6 +115,14 @@
    "grade": "spec",
    "note": "Bot page: 'Self-made actuators fully integrated on-board sensors and drivers'. Rotary not stated; no torque given. Read on 2026-12-21."
   },
+  "made": {
+   "value": "in-house",
+   "as_of": "2026-12-21",
+   "source": "MenteeBot, bot page; Mobileye, acquisition release",
+   "url": "https://www.menteebot.com/bot/",
+   "grade": "spec",
+   "note": "Bot page: 'Self-made actuators'. Read on 2026-12-21."
+  },
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",

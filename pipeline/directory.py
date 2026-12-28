@@ -153,6 +153,12 @@ def check():
         st = st[0] if isinstance(st, list) and st else st
         if isinstance(st, dict) and st.get("value") and st["value"] not in STATUS:
             problems.append(f"{w}.status: {st['value']!r} not allowed")
+        if get(m, "actuators.made") is not None:  # optional: who makes the actuators of the whole robot
+            figure(get(m, "actuators.made"), f"{w}.actuators.made")
+        pr = get(m, "commercial.price_usd")
+        for i, o in enumerate(pr if isinstance(pr, list) else [pr]):
+            if isinstance(o, dict) and "version" in o and not (isinstance(o["version"], str) and o["version"].strip()):
+                problems.append(f"{w}.commercial.price_usd[{i}]: version must name the version the price buys")
         for i, g in enumerate(get(m, "actuators.groups") or []):
             sourced(g, f"{w}.actuators.groups[{i}]")
             if g.get("group") not in GROUPS:

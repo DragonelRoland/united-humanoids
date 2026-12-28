@@ -102,6 +102,14 @@
    "grade": "spec",
    "note": "Launch post: modules vertically integrated, in-house, actuators 2x faster than prior generation; BotQ post says outside vendors make piece parts."
   },
+  "made": {
+   "value": "in-house",
+   "as_of": "2025-10-09",
+   "source": "Figure, Introducing Figure 03; BotQ",
+   "url": "https://www.figure.ai/news/introducing-figure-03",
+   "grade": "spec",
+   "note": "Designed in-house; the BotQ post says outside vendors make some piece parts."
+  },
   "count": {
    "status": "not_published",
    "checked": "2026-12-20",

@@ -122,6 +122,14 @@
     "note": "Read on 2026-12-21. Page names no reducer; in-house status for H2 not sourced."
    }
   ],
+  "made": {
+   "value": "in-house",
+   "as_of": "2026-05-25",
+   "source": "Unitree, STAR Market prospectus (review draft)",
+   "url": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf",
+   "grade": "primary",
+   "note": "Company-wide: the prospectus lists motors, reducers and joint modules as own production; not by model."
+  },
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",
@@ -276,6 +284,7 @@
    {
     "value": 29900,
     "unit": "USD",
+    "version": "H2",
     "as_of": "2026-12-21",
     "source": "Unitree, H2 product page",
     "url": "https://www.unitree.com/H2",

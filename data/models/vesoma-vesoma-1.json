@@ -98,6 +98,14 @@
    "grade": "spec",
    "note": "Launch post: actuation designed for training, not adapted from industrial parts; no type, count or supplier."
   },
+  "made": {
+   "value": "in-house",
+   "as_of": "2026-12-21",
+   "source": "Vesoma, launch post and actuator job ad",
+   "url": "https://vesoma.com/careers/actuator-mechanical-engineer-d5c7a47d",
+   "grade": "spec",
+   "note": "Maker says it designs its own actuation; no type, count or supplier is given."
+  },
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",

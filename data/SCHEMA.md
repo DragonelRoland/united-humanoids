@@ -35,7 +35,7 @@ Not published by the maker:
  "checked_url": "https://www.figure.ai/figure", "note": ""}
 ```
 
-Use this when the maker's own pages were read and the figure is not there, and no source of grade `primary`, `spec` or `teardown` gives it. If only press or broker figures exist, give a list instead: first the `not_published` object, then the press figures. The page then shows "not published" and lists what others report.
+Use this when the maker's own pages were read and the figure is not there, and no source of grade `primary`, `spec` or `teardown` gives it. If only press or broker figures exist, give a list instead: first the `not_published` object, then the press figures. The sheet then shows "not published" and lists what others report. The list shows the first of those figures in grey with a °, and its tooltip names the source.
 
 Not yet researched: `{"status": "not_researched"}`.
 
@@ -62,6 +62,10 @@ body.height_cm  body.weight_kg  body.dof_total  body.dof_breakdown (string, e.g.
 body.payload_kg  body.speed_m_s
 
 actuators.summary    figure; one sentence: rotary or linear, in-house or bought
+actuators.made       optional figure; who makes the actuators of the robot as a whole: "in-house" (the maker designs or
+                     builds them itself) or the supplier's name. Set it only when a source says so for the whole robot and
+                     no joint group below does; otherwise the list reads the groups. A deal that is signed but not yet
+                     stated as fitted is "Name (agreed)" or "Name (planned)"; unnamed sources are "Name (reported)".
 actuators.count      figure; number of actuators in the body, hands excluded
 actuators.groups     list (may be empty) of
     {"group": "legs" | "arms" | "waist" | "neck" | "hands",
@@ -89,7 +93,13 @@ ai.partner           figure; "in-house" or the partner's name
 
 battery.capacity_wh  battery.runtime_h  battery.charge (string)
 
-commercial.price_usd        figure; list price in USD for the base version. note: other currencies, lease, deposit
+commercial.price_usd        figure; list price in USD for the version the entry's other figures describe. note: other
+                            currencies, lease, deposit. Where the maker prices in euros only, "unit" is "EUR" and the value
+                            is not converted.
+                              "version": optional; the version this price buys, in the maker's words ("R1 Air"). Give it
+                              whenever the maker sells more than one. Other versions follow in the list, each with its own.
+                              If a cheaper version lacks something a buyer would assume (development access, hands),
+                              the note says so.
 commercial.availability     figure; string: who can order it today, and where
 commercial.units_shipped    figure or list; cumulative units of THIS model delivered to customers. note: what the source counts
 commercial.customers        list of {"name", "note", as_of, source, url, grade}
@@ -155,8 +165,9 @@ factories           list of {"name", "city", "lat", "lon", "capacity_per_year", 
 shipments           list of {"period", "units", "scope", "counts", as_of, source, url, grade, note}
                     units is a number. scope says what is counted (all humanoids, one model, wheeled included or not)
                     counts is shipped (humanoids shipped, delivered or sold), made (humanoids produced, not stated
-                    as delivered) or other (other robot types, units lent for tests). The page's default order uses
-                    the largest shipped figure of a maker for its models that have no figure of their own
+                    as delivered) or other (other robot types, units lent for tests). The page's default order and the
+                    list's shipped column use the largest shipped figure of a maker for its models that have no figure
+                    of their own; the list marks it "all models"
 plans               list of figures; value is one sentence with its number
 links               {"website", "careers", "press"}
 inclusion           {"rule": "west" | "volume" | "reach", "note"}
@@ -166,7 +177,7 @@ inclusion           {"rule": "west" | "volume" | "reach", "note"}
 
 - A figure without a date and a link does not go in.
 - A note is one sentence, at most 160 characters. It says what the reader needs to judge the figure: a definition, a doubt, a conversion. Nothing else.
-- Read the maker's own pages first. Press figures never replace "not published"; they sit next to it.
+- Read the maker's own pages first. In the files, press figures never replace "not published"; they sit after it. The list shows them in grey with a °, never in the maker's ink.
 - Never write a link you did not open. If a number was seen only in a search result, say "seen second-hand only" in `note` and grade it `trade`.
 - Do not estimate, average or convert a range into one number. A range goes in `note`, and `value` is the lower bound with "from" in `note`, or the field stays a string.
 - Wikipedia and other robot directories are leads, not sources. Use them only for a company's founding year and stock listing, never for a spec, a price or a count.

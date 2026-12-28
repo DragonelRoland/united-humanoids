@@ -51,7 +51,8 @@ Accuracy and honest gaps matter more than completeness. A field marked "not publ
 Model file, top-level keys: `id, company, name, generation, predecessor, form, last_reviewed, confirmed_by_maker, one_line, status, announced, first_delivery, tasks, body, actuators, hands, sensors, compute, ai, battery, commercial, parts, image, measured`.
 
 - `body`, `hands`, `sensors`, `compute`, `ai`, `battery`, `commercial` are objects holding the sub-fields named in the schema. `body.height_cm` is `{"body": {"height_cm": {...}}}`.
-- `actuators` is `{"summary": figure, "count": figure, "groups": [...]}`.
+- `actuators` is `{"summary": figure, "count": figure, "groups": [...]}`. Add `"made"` (a figure: "in-house" or the supplier's name) only when a source says who makes the actuators of the whole robot and no joint group does.
+- A price names what it buys: if the maker sells more than one version, give `"version"` on each price, and say in the note what the cheaper one lacks (development access, hands).
 - Every sub-field named in the schema must be present: a figure, a `not_published` object, or a list.
 
 Company file: the keys in the schema's company section. `hq` needs the city's latitude and longitude in decimal degrees. `inclusion.rule` is `west` for makers based in the US, Canada, Europe, the UK or Israel. For all others it is `volume` (a named source gives 1,000 or more humanoids shipped in one calendar year) or `reach` (a buyer in the US or Europe can order a model at a public price), with the sourced fact in `inclusion.note`.

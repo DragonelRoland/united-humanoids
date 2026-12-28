@@ -129,6 +129,14 @@
     "note": "Nov 2025. Not tied to Gen 4 in any source I opened."
    }
   ],
+  "made": {
+   "value": "Schaeffler (agreed)",
+   "as_of": "2025-11-04",
+   "source": "Schaeffler and NEURA, partnership announcement (via Robotics & Automation News)",
+   "url": "https://roboticsandautomationnews.com/2025/11/04/schaeffler-and-neura-robotics-agree-future-oriented-technology-partnership/96211/",
+   "grade": "claim",
+   "note": "Schaeffler is to develop and supply actuators for NEURA humanoids; not tied to Gen 4 in any source opened."
+  },
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",
@@ -272,6 +280,7 @@
    {
     "value": 98000,
     "unit": "EUR",
+    "version": "Gen 3.5",
     "as_of": "2026-12-21",
     "source": "NEURA, 4NE1 reservation page",
     "url": "https://neura-robotics.com/product/4ne1-reservation/",

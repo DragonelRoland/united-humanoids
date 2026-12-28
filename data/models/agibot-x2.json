@@ -305,6 +305,7 @@
    {
     "value": 27999,
     "unit": "USD",
+    "version": "base X2, 30 DoF",
     "as_of": "2026-12-20",
     "source": "Dealer guide comparing X2 and X2 Ultra (GlobalDroneHQ)",
     "url": "https://globaldronehq.com/blogs/guides/agibot-x2-vs-x2-ultra",

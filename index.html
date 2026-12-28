@@ -91,6 +91,11 @@ th:first-child,td:first-child{padding-left:0}
 td .mk{color:var(--ink2)}
 td .u{color:var(--ink2)}
 .np{color:var(--ink2);border-bottom:1px dotted var(--ink2);cursor:help}
+td .sm{color:var(--ink2);font-size:11px}
+td .mk{display:inline-block;max-width:21ch;overflow:hidden;text-overflow:ellipsis;vertical-align:top}
+td .w{width:13ch;white-space:normal;overflow-wrap:break-word;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+td .w.n{width:12ch}
+td [title]{cursor:help}
 tr.d td{white-space:normal;text-align:left;padding:6px 0 44px;border-bottom:1px solid var(--ink)}
 tr.m.open td{border-bottom-color:transparent}
 
@@ -180,7 +185,7 @@ footer p{margin:0 0 10px}
   <section id="watch" class="watch"></section>
 
   <footer>
-    <p>Every figure has a date and a link to its source. A dotted dash means the maker publishes nothing; what others report is listed next to it, never instead of it.</p>
+    <p>Every figure has a date and a link to its source. A dash means that no source gives the figure. A grey figure with a ° stands in where the maker publishes none for this model: what the press, a broker or an executive reports, the maker's own figure in another currency or for another version, or under "shipped" the maker's count over all its models. Hover over it for the source, or open the sheet, which says "not published" first and lists the rest.</p>
     <p>Source grades: <span id="grades"></span></p>
     <p>Found a mistake, or build one of these robots? <a href="https://github.com/DragonelRoland/united-humanoids/issues/new/choose" target="_blank" rel="noopener">Send a correction on GitHub</a> with a link to the source, or write to <a href="mailto:roland@unitedhumanoids.org?subject=United%20Humanoids%20correction">roland@unitedhumanoids.org</a>. Every sheet ends with a link that names its robot for you.</p>
     <p>The data is free to use with credit (CC BY 4.0). Not affiliated with any company named here.</p>
@@ -247,8 +252,9 @@ const COLS = [
   {p:'body.dof_total', label:'dof'},
   {p:'body.payload_kg', label:'payload'},
   {p:'hands.dof', label:'hand dof'},
-  {p:'actuators.count', label:'actuat.'},
-  {p:'compute.chip', label:'compute', t:1, cut:15},
+  {k:'act', label:'actuators by', t:1, wrap:1},
+  {k:'red', label:'reducers by', t:1, wrap:1},
+  {p:'compute.chip', label:'compute', t:1, wrap:1, narrow:1},
   {p:'battery.capacity_wh', label:'battery'},
   {p:'commercial.price_usd', label:'price', usd:1},
   {p:'commercial.units_shipped', label:'shipped'},
@@ -257,7 +263,7 @@ const COLS = [
 
 const SECTIONS = [
   ['body', [['body.height_cm','height'],['body.weight_kg','weight'],['body.dof_total','degrees of freedom'],['body.dof_breakdown','by body part'],['body.payload_kg','payload'],['body.speed_m_s','speed']]],
-  ['actuators', [['actuators.summary','summary'],['actuators.count','count']]],
+  ['actuators', [['actuators.summary','summary'],['actuators.made','made by'],['actuators.count','count']]],
   ['hands', [['hands.dof','degrees of freedom'],['hands.type','drive'],['hands.tactile','touch'],['hands.made','made by']]],
   ['sensing', [['sensors.cameras','cameras'],['sensors.lidar','lidar'],['sensors.force_torque','force and torque']]],
   ['compute and ai', [['compute.chip','chip'],['compute.memory','memory'],['ai.model','model'],['ai.partner','partner']]],
@@ -271,10 +277,12 @@ function fresh(o) {
   const t = Date.parse(String(o.as_of).length === 7 ? o.as_of + '-15' : o.as_of);
   return (Date.parse(D.built) - t) / 864e5 < 30;
 }
+const filled = o => !!o && o.value !== undefined && o.value !== null && o.value !== '';
+const money = o => (o.unit === 'EUR' ? '€' : '$') + num(o.value) + (/ per /.test(o.unit || '') ? ' ' + o.unit.replace(/^\S+ /, '') : '');
 function val(o, path) {
   let v = o.value, u = o.unit || UNIT[path] || '';
   if (Array.isArray(v)) return esc(v.join(', '));
-  if (path === 'commercial.price_usd' && typeof v === 'number') return '$' + num(v);
+  if (path === 'commercial.price_usd' && typeof v === 'number') return esc(money(o));
   if (/^\d{4}-\d{2}/.test(String(v))) return esc(day(v));
   return esc(num(v)) + (u && typeof v === 'number' ? ' ' + esc(u) : '');
 }
@@ -285,33 +293,75 @@ function npText(o) {
   if (o.status === 'not_researched') return 'Not yet researched.';
   return `Not published by the maker. Checked ${day(o.checked)}.`;
 }
-function cell(m, c) {
-  if (c.k === 'name') return `${esc(m.name)}<br><span class="mk">${esc(D.companies[m.company]?.name || m.company)}</span>`;
-  if (c.k === 'pub') return `${m._pub}<span class="u"> of ${D.fields.length}</span>`;
+// What the list shows for a figure. The maker's own figure comes first. Where the maker publishes none, the first
+// figure another source reports stands in, drawn in grey with a °, so it never passes for the maker's word.
+// The sheet is unchanged: it says "not published" first and lists what others report under it.
+function listFig(m, c) {
   const f = get(m, c.p), o = first(f);
-  if (c.p === 'commercial.units_shipped' && typeof m._units !== 'number' && m._maker) {
-    const s = m._maker;
-    return `<span class="np" title="${esc(`The maker's figure for all its models, not this model alone. ${s.scope}. ${s.source}, ${day(s.as_of)}.`)}">${num(s.units)}°</span>`;
+  const others = (Array.isArray(f) ? f.slice(1) : []).filter(filled);
+  // units shipped: a model without a number of its own takes its maker's largest shipped figure, as the default order does
+  if (c.p === 'commercial.units_shipped' && typeof m._units !== 'number' && m._maker)
+    return {o: Object.assign({value: m._maker.units}, m._maker), by: 'total', np: pub(f) ? null : o, rest: pub(f) ? [o].concat(others) : others};
+  if (pub(f)) return {o, by: 'maker', rest: others};
+  if (others.length) return {o: others[0], by: 'other', np: o, rest: others.slice(1)};
+  return {o, by: null, rest: []};
+}
+const plain = (o, c) => c.usd && typeof o.value === 'number' ? money(o) : num(o.value) + (typeof o.value === 'number' && (o.unit || UNIT[c.p]) ? ' ' + (o.unit || UNIT[c.p]) : '');
+const said = o => `${o.source || 'a source'}, ${day(o.as_of)}, ${o.grade}`;
+const when = p => String(p).replace(/^cumulative /, '').replace(/\d{4}-\d{2}(-\d{2})?/g, d => day(d));
+// Who makes the actuators (k 'act') or the reducers (k 'red'). weak: only the press, a broker or an unconfirmed report says so.
+function madeBy(m, k) {
+  const name = s => /in-house/i.test(s) ? 'in-house' : String(s).replace(/\s*\([^)]*\)\s*$/, '');
+  const press = g => g === 'trade' || g === 'broker';
+  if (k === 'red') {
+    const ps = (m.parts || []).filter(p => p.part === 'reducers' && p.supplier);
+    return ps.length ? {text: ps.map(p => name(p.supplier) + (p.relation === 'confirmed' ? '' : ' (' + p.relation + ')')).join(', '),
+      weak: ps.every(p => p.relation !== 'confirmed'), tip: ps.map(p => `${p.supplier}: ${p.type && p.type !== 'not stated' ? p.type + ' reducers, ' : p.type ? 'reducer type not stated, ' : ''}${p.relation} (${said(p)}).`).join(' ')} : null;
   }
-  if (!pub(f)) {
-    const others = Array.isArray(f) ? f.slice(1).filter(x => x.value !== undefined) : [];
-    const tip = npText(o || {status:'not_researched'}) + (others.length ? ' Others report: ' + others.map(x => num(x.value) + (x.unit ? ' ' + x.unit : '') + ' (' + x.grade + ')').join('; ') + '.' : '');
-    return `<span class="np" title="${esc(tip)}">—${others.length ? '°' : ''}</span>`;
+  const a = first(get(m, 'actuators.made'));
+  if (filled(a)) return {text: String(a.value), weak: press(a.grade), tip: `${said(a)}.${a.note ? ' ' + a.note : ''}`};
+  const gs = (get(m, 'actuators.groups') || []).filter(g => g.made === 'in-house' || (g.made === 'supplier' && g.supplier));
+  const label = g => g.made === 'supplier' ? name(g.supplier) : 'in-house' + (g.supplier ? ' with ' + name(g.supplier) : '');
+  return gs.length ? {text: [...new Set(gs.map(label))].join(', '), weak: gs.every(g => press(g.grade)), tip: gs.map(g => `${g.group}: ${label(g)} (${said(g)}).`).join(' ')} : null;
+}
+function cell(m, c) {
+  if (c.k === 'name') { const n = D.companies[m.company]?.name || m.company; return `${esc(m.name)}<br><span class="mk"${n.length > 21 ? ` title="${esc(n)}"` : ''}>${esc(n)}</span>`; }
+  if (c.k === 'pub') return `${m._pub}<span class="u"> of ${D.fields.length}</span>`;
+  if (c.wrap) return `<div class="w${c.narrow ? ' n' : ''}">${text(m, c)}</div>`;
+  return text(m, c);
+}
+function text(m, c) {
+  if (c.k === 'act' || c.k === 'red') {
+    const b = madeBy(m, c.k);
+    if (!b) return `<span class="np" title="${c.k === 'act' ? 'No source says who makes the actuators.' : 'No source names a reducer supplier.'}">—</span>`;
+    const t = b.text;
+    return b.weak ? `<span class="np" title="${esc('Not confirmed by the maker. ' + b.tip)}">${esc(t)}°</span>` : `<span title="${esc(b.tip)}">${esc(t)}</span>`;
   }
+  const {o, by, np, rest} = listFig(m, c);
+  if (!by) return `<span class="np" title="${esc(npText(o || {status:'not_researched'}))}">—</span>`;
   let v = o.value, s;
-  if (c.usd && typeof v === 'number') s = '$' + num(v);
+  if (c.usd && typeof v === 'number') s = esc(money(Object.assign({}, o, {value: Math.round(v)})));
   else if (c.date) s = esc(day(String(v).slice(0, 7)));
   else if (typeof v === 'number') s = num(v) + (UNIT[c.p] ? `<span class="u"> ${UNIT[c.p]}</span>` : '');
-  else { s = String(v); if (c.cut && s.length > c.cut) s = s.slice(0, c.cut - 1) + '…'; else if (!c.t && s.length > 12) s = s.slice(0, 11) + '…'; s = esc(s); }
-  return fresh(o) ? `<mark>${s}</mark>` : s;
+  else { s = String(v); const cut = c.t ? c.cut : by === 'maker' ? 12 : 7; if (cut && s.length > cut) s = s.slice(0, cut - 1) + '…'; s = esc(s); }
+  const why = np && np.note ? np.note.replace(/([^.!?])$/, '$1.') : np ? npText(np) : '';
+  const also = rest.length ? ' Also: ' + rest.map(x => plain(x, c) + (x.version ? ' for the ' + x.version : '') + ' (' + said(x) + ')').join('; ') + '.' : '';
+  if (by === 'maker') {
+    const tip = (o.version ? 'Price of the ' + o.version + '.' : '') + (o.version || c.usd ? also : '');
+    s = fresh(o) ? `<mark>${s}</mark>` : s;
+    return tip ? `<span title="${esc(tip.trim())}">${s}</span>` : s;
+  }
+  if (by === 'total') return `<span class="np" title="${esc(`${why} Shown instead: the maker's figure for all its models, ${when(o.period)}. ${o.scope} (${said(o)}).${rest.length ? ' Reported for this model: ' + rest.map(x => plain(x, c) + ' (' + said(x) + ')').join('; ') + '.' : ''}`.trim())}">${s}°</span><br><span class="sm">all models</span>`;
+  return `<span class="np" title="${esc(`${why} Shown instead: ${plain(o, c)}${o.version ? ' for the ' + o.version : ''} (${said(o)}).${o.note ? ' ' + o.note : ''}${also}`)}">${s}°</span>`;
 }
 function sortVal(m, c) {
   if (c.k === 'name') return m.name.toLowerCase();
   if (c.k === 'pub') return m._pub;
+  if (c.k === 'act' || c.k === 'red') { const b = madeBy(m, c.k); return b ? b.text.toLowerCase() : null; }
   if (c.p === 'commercial.units_shipped') return shipped(m);
-  const f = get(m, c.p);
-  if (!pub(f)) return null;
-  const v = first(f).value;
+  const {o, by} = listFig(m, c);
+  if (!by) return null;
+  const v = o.value;
   if (typeof v === 'number') return v;
   if (c.t || c.date) return String(v).toLowerCase();
   const n = parseFloat(String(v).replace(/,/g, ''));
@@ -324,7 +374,7 @@ function line(label, f, path) {
   let h = `<div class="f"><span class="l">${esc(label)}</span>`;
   if (o.value !== undefined && o.value !== null && o.value !== '') {
     const v = val(o, path);
-    h += `<span class="v">${fresh(o) ? '<mark>' + v + '</mark>' : v}</span><span class="s">${src(o)}</span>`;
+    h += `<span class="v">${fresh(o) ? '<mark>' + v + '</mark>' : v}${o.version ? ` <span class="dim">· ${esc(o.version)}</span>` : ''}</span><span class="s">${src(o)}</span>`;
   } else {
     h += `<span class="v"><span class="np">—</span> <span class="dim">${esc(npText(o))}</span></span>`;
     if (o.checked_url) h += `<span class="s">${link(o.checked_url, 'page checked')}</span>`;
@@ -332,7 +382,7 @@ function line(label, f, path) {
   if (o.note) h += `<span class="n">${esc(o.note)}</span>`;
   for (const x of list.slice(1)) {
     if (x.value === undefined) continue;
-    h += `<span class="s">${o.value === undefined ? 'others report' : 'also'}: ${val(x, path)} · ${src(x)}</span>`;
+    h += `<span class="s">${o.value === undefined ? 'others report' : 'also'}: ${val(x, path)}${x.version ? ' · ' + esc(x.version) : ''} · ${src(x)}</span>`;
     if (x.note) h += `<span class="n">${esc(x.note)}</span>`;
   }
   return h + '</div>';
@@ -353,7 +403,7 @@ function sheet(m) {
   const im = m.image && m.image.file ? m.image : null, [fixTop, fixEnd] = fix(m, c);
   let h = `<div class="top">${im ? `<figure class="shot"><img src="${esc(im.file)}" alt="${esc(m.name)}" loading="lazy"><figcaption>image: <a href="${esc(im.page)}" target="_blank" rel="noopener">${esc(im.credit)}</a>, cut out, read ${esc(day(im.as_of))}${im.generated ? '. ' + esc(im.generated) : ''}</figcaption></figure>` : ''}<p class="one">${esc(m.one_line)} <span class="dim">Reviewed ${esc(day(m.last_reviewed))}.${m.confirmed_by_maker ? ' Confirmed by the maker ' + esc(day(m.confirmed_by_maker.date)) + '.' : ' Not yet confirmed by the maker.'}${im ? '' : ' No maker image of the whole robot found.'}${fixTop}</span></p></div><div class="sheet">`;
   for (const [name, fields] of SECTIONS) {
-    h += `<div class="sec"><h3>${name}</h3>` + fields.map(([p, l]) => line(l, get(m, p), p)).join('');
+    h += `<div class="sec"><h3>${name}</h3>` + fields.filter(([p]) => p !== 'actuators.made' || get(m, p)).map(([p, l]) => line(l, get(m, p), p)).join('');
     if (name === 'actuators') {
       const gs = get(m, 'actuators.groups') || [];
       h += gs.map(g => sub(esc(g.group), g, [g.type, g.transmission, g.motor, g.made === 'supplier' ? g.supplier : g.made, g.count ? g.count + ' per robot' : '', g.peak].filter(Boolean).map(esc).join(' · '))).join('')
@@ -409,7 +459,7 @@ function drawLineup(rows) {
 
 /* Default order: what ships first. Status, then humanoids shipped (the model's own figure, else its maker's largest), then newest shown. */
 const TIER = {production: 0, pilot: 1, prototype: 2, concept: 3, discontinued: 4};
-const shipped = m => typeof m._units === 'number' ? m._units : m._maker ? m._maker.units : null;
+const shipped = m => { const v = listFig(m, {p: 'commercial.units_shipped'}); if (!v.by) return null; const n = typeof v.o.value === 'number' ? v.o.value : parseFloat(String(v.o.value).replace(/,/g, '')); return isNaN(n) ? null : n; };
 const desc = (x, y) => x === y ? 0 : x === null ? 1 : y === null ? -1 : x < y ? 1 : -1;
 function rank(a, b) {
   const t = m => TIER[first(m.status)?.value] ?? 5, d = m => pub(m.announced) ? String(first(m.announced).value) : null;

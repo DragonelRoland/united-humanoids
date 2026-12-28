@@ -107,6 +107,14 @@
    "grade": "primary",
    "note": "S-4/A names cycloidal actuators among systems developed in-house; launch release says proprietary cycloidal actuator technology."
   },
+  "made": {
+   "value": "in-house",
+   "as_of": "2026-09-30",
+   "source": "Agility, S-4/A (Churchill Capital Corp XI), proxy statement/prospectus",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026105334/ea0297114-05.htm",
+   "grade": "primary",
+   "note": "The S-4/A names cycloidal actuators among the systems developed in-house."
+  },
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",
