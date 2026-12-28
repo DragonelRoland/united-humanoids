@@ -365,7 +365,10 @@ function sheet(m) {
   if ((m.measured || []).length) h += `<div class="sec"><h3>measured, not claimed</h3>` + m.measured.map(r => sub(esc(r.what) + ': ' + esc(num(r.value)) + (r.unit ? ' ' + esc(r.unit) : ''), r, esc(r.event) + ' · ' + esc({lab: 'independent lab', competition: 'competition', maker: "maker's own run"}[r.kind] || r.kind))).join('') + '</div>';
   h += `<div class="sec"><h3>parts it depends on</h3>` + ((m.parts || []).map(p => {
     const part = D.parts[p.part] || {name: p.part, label: ''};
-    return sub(`<a href="parts.html#${esc(p.part)}">${esc(part.name.toLowerCase())}</a> <span class="dim">· ${esc(part.label.toLowerCase())}</span>`, p,
+    let name = part.name.toLowerCase(), tag = part.label.toLowerCase();
+    // The parts page tracks strain-wave supply; its status is shown only on strain-wave links.
+    if (p.part === 'reducers' && p.type !== 'strain-wave') { name = p.type === 'not stated' ? 'reducers' : p.type + ' reducers'; tag = p.type === 'not stated' ? 'type not stated' : ''; }
+    return sub(`<a href="parts.html#${esc(p.part)}">${esc(name)}</a>` + (tag ? ` <span class="dim">· ${esc(tag)}</span>` : ''), p,
       [p.supplier, p.relation, p.qty_per_robot ? p.qty_per_robot + ' per robot' : ''].filter(Boolean).map(esc).join(' · '));
   }).join('') || `<div class="f"><span class="v dim" style="grid-column:1/-1">No supplier is named by a source.</span></div>`) + '</div>';
   h += `<div class="sec"><h3>maker: ${esc(c.name || '')}</h3>`

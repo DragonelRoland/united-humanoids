@@ -399,6 +399,7 @@
   },
   {
    "part": "reducers",
+   "type": "not stated",
    "supplier": "Unitree (in-house)",
    "relation": "confirmed",
    "qty_per_robot": null,
