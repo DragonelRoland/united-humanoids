@@ -236,7 +236,7 @@ const UNIT = {'body.height_cm':'cm','body.weight_kg':'kg','body.payload_kg':'kg'
 
 const REPO = 'https://github.com/DragonelRoland/united-humanoids', MAIL = 'roland@unitedhumanoids.org', SITE = 'https://unitedhumanoids.org/';
 
-let D, sortKey = 'announced', sortDir = -1, region = 'all', open = null;
+let D, sortKey = 'rank', sortDir = -1, region = 'all', open = null;
 
 const COLS = [
   {k:'name', label:'model', t:1},
@@ -289,6 +289,10 @@ function cell(m, c) {
   if (c.k === 'name') return `${esc(m.name)}<br><span class="mk">${esc(D.companies[m.company]?.name || m.company)}</span>`;
   if (c.k === 'pub') return `${m._pub}<span class="u"> of ${D.fields.length}</span>`;
   const f = get(m, c.p), o = first(f);
+  if (c.p === 'commercial.units_shipped' && typeof m._units !== 'number' && m._maker) {
+    const s = m._maker;
+    return `<span class="np" title="${esc(`The maker's figure for all its models, not this model alone. ${s.scope}. ${s.source}, ${day(s.as_of)}.`)}">${num(s.units)}°</span>`;
+  }
   if (!pub(f)) {
     const others = Array.isArray(f) ? f.slice(1).filter(x => x.value !== undefined) : [];
     const tip = npText(o || {status:'not_researched'}) + (others.length ? ' Others report: ' + others.map(x => num(x.value) + (x.unit ? ' ' + x.unit : '') + ' (' + x.grade + ')').join('; ') + '.' : '');
@@ -304,6 +308,7 @@ function cell(m, c) {
 function sortVal(m, c) {
   if (c.k === 'name') return m.name.toLowerCase();
   if (c.k === 'pub') return m._pub;
+  if (c.p === 'commercial.units_shipped') return shipped(m);
   const f = get(m, c.p);
   if (!pub(f)) return null;
   const v = first(f).value;
@@ -399,9 +404,17 @@ function drawLineup(rows) {
   $('#lineup').innerHTML = h + '</div>';
 }
 
+/* Default order: what ships first. Status, then humanoids shipped (the model's own figure, else its maker's largest), then newest shown. */
+const TIER = {production: 0, pilot: 1, prototype: 2, concept: 3, discontinued: 4};
+const shipped = m => typeof m._units === 'number' ? m._units : m._maker ? m._maker.units : null;
+const desc = (x, y) => x === y ? 0 : x === null ? 1 : y === null ? -1 : x < y ? 1 : -1;
+function rank(a, b) {
+  const t = m => TIER[first(m.status)?.value] ?? 5, d = m => pub(m.announced) ? String(first(m.announced).value) : null;
+  return t(a) - t(b) || desc(shipped(a), shipped(b)) || desc(d(a), d(b)) || a.name.localeCompare(b.name);
+}
 function rows() {
   const c = COLS.find(c => (c.k || c.p) === sortKey);
-  return D.models.filter(m => region === 'all' || D.companies[m.company]?.region === region).sort((a, b) => {
+  return D.models.filter(m => region === 'all' || D.companies[m.company]?.region === region).sort(!c ? rank : (a, b) => {
     const x = sortVal(a, c), y = sortVal(b, c);
     if (x === null && y === null) return a.name.localeCompare(b.name);
     if (x === null) return 1; if (y === null) return -1;
@@ -412,7 +425,7 @@ function draw() {
   const rs = rows();
   drawLineup(rs);
   $('#bar').innerHTML = ['all', 'west', 'china'].concat(Object.values(D.companies).some(c => c.region === 'other') ? ['other'] : []).map(r => `<button data-r="${r}" class="${region === r ? 'on' : ''}">${r}</button>`).join('')
-    + `<span class="sp"></span><span>click a column to sort · click a row for the full sheet</span>`;
+    + `<span class="sp"></span><span>${sortKey === 'rank' ? 'order: in production first, then most shipped' : '<button data-k="rank">default order</button>'} · click a column to sort · click a row for the full sheet</span>`;
   let h = '<thead><tr>' + COLS.map(c => { const k = c.k || c.p; return `<th data-k="${k}" class="${c.t ? 't' : ''}">${c.label}<span class="ar">${sortKey === k ? (sortDir > 0 ? '↑' : '↓') : ''}</span></th>`; }).join('') + '</tr></thead><tbody>';
   for (const m of rs) {
     h += `<tr class="m${open === m.id ? ' open on' : ''}" data-id="${esc(m.id)}" id="${esc(m.id)}">` + COLS.map(c => `<td class="${c.t ? 't' : ''}">${cell(m, c)}</td>`).join('') + '</tr>';
@@ -730,7 +743,7 @@ function show(which) {
 }
 
 addEventListener('click', e => {
-  const th = e.target.closest('th[data-k]'), tr = e.target.closest('tr.m'), fg = e.target.closest('.fig'), rb = e.target.closest('[data-r]');
+  const th = e.target.closest('[data-k]'), tr = e.target.closest('tr.m'), fg = e.target.closest('.fig'), rb = e.target.closest('[data-r]');
   if (th) { const k = th.dataset.k; if (sortKey === k) sortDir = -sortDir; else { sortKey = k; sortDir = (k === 'name' || k === 'status') ? 1 : -1; } draw(); }
   else if (rb) { region = rb.dataset.r; draw(); }
   else if (fg) toggle(fg.dataset.id, true);
@@ -754,6 +767,9 @@ fetch('data/directory.json').then(r => r.json()).then(d => {
   let total = 0, pubd = 0, figs = 0;
   for (const m of D.models) {
     m._pub = D.fields.filter(p => pub(get(m, p))).length; pubd += m._pub; total += D.fields.length;
+    const u = first(get(m, 'commercial.units_shipped')), n = pub(u) ? (typeof u.value === 'number' ? u.value : parseFloat(String(u.value).replace(/,/g, ''))) : NaN;
+    m._units = isNaN(n) ? null : n;
+    m._maker = ((D.companies[m.company] || {}).shipments || []).filter(s => s.counts === 'shipped').sort((a, b) => b.units - a.units)[0] || null;
     figs += m._pub + (get(m, 'actuators.groups') || []).length + (m.parts || []).length + (get(m, 'commercial.customers') || []).length;
   }
   const nc = Object.keys(D.companies).length;

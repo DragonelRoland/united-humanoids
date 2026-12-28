@@ -97,6 +97,7 @@
    "period": "2025-07",
    "units": 105,
    "scope": "all humanoids: 92 N2 and 13 E1, one month",
+   "counts": "shipped",
    "as_of": "2025-08-06",
    "source": "CLS",
    "url": "https://www.cls.cn/detail/2108123",
