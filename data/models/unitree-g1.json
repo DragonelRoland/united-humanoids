@@ -297,11 +297,12 @@
    {
     "value": 13500,
     "unit": "USD",
-    "as_of": "2026-12-20",
+    "version": "G1",
+    "as_of": "2026-12-28",
     "source": "Unitree, G1 product page",
     "url": "https://www.unitree.com/g1",
     "grade": "spec",
-    "note": "Maker lists 'US $13.5K', tax and shipping excluded; EDU 'Contact sales'; a search snippet showed $16K (second-hand); China price CNY 99,000."
+    "note": "Read on 2026-12-28. 'US $13.5K', excl. tax and shipping; China price CNY 99,000. Secondary development only on the G1 EDU, sold by 'Contact sales'."
    },
    {
     "value": 16000,

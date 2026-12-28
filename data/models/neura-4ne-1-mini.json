@@ -266,6 +266,7 @@
    {
     "value": 19999,
     "unit": "EUR",
+    "version": "Standard",
     "as_of": "2026-12-21",
     "source": "NEURA, 4NE1 Mini reservation page",
     "url": "https://neura-robotics.com/product/4ne1-mini-reservation/",

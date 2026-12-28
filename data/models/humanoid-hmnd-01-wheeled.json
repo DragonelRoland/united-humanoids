@@ -103,6 +103,14 @@
    "grade": "spec",
    "note": "Maker's post: 5-year agreement, expected seven-digit actuator count. No mention of reducers. Whether Alpha units already use them is not stated."
   },
+  "made": {
+   "value": "Schaeffler (agreed)",
+   "as_of": "2026-05-13",
+   "source": "Humanoid, Schaeffler deal post",
+   "url": "https://thehumanoid.ai/humanoid-secures-landmark-deal-with-schaeffler-to-deploy-thousands-of-humanoid-robots/",
+   "grade": "spec",
+   "note": "Preferred supplier for over 50% of joint actuators through 2031; whether today's units use them is not stated."
+  },
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",

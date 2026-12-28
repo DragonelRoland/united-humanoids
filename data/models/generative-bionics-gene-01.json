@@ -130,6 +130,14 @@
     "note": "Partnership announced as planned co-development; release does not say the current prototype uses them."
    }
   ],
+  "made": {
+   "value": "Synapticon (planned)",
+   "as_of": "2026-06-16",
+   "source": "Generative Bionics, Synapticon partnership release",
+   "url": "https://news.gbionics.ai/?article=synapticon&lang=en",
+   "grade": "spec",
+   "note": "Announced as planned co-development; the release does not say the current prototype uses them."
+  },
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",

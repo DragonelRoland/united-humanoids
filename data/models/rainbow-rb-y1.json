@@ -135,6 +135,14 @@
    "grade": "primary",
    "note": "Business report, raw-material supply section; it does not break this down for RB-Y1."
   },
+  "made": {
+   "value": "in-house",
+   "as_of": "2026-03-20",
+   "source": "Rainbow Robotics, FY2025 business report (KIND)",
+   "url": "https://kind.krx.co.kr/external/2026/03/20/001000/20260320003808/11011.htm",
+   "grade": "primary",
+   "note": "Company-wide, not broken down for RB-Y1; the strain-wave reducers are bought."
+  },
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",
@@ -266,6 +274,7 @@
    {
     "value": 80000,
     "unit": "USD",
+    "version": "Research platform",
     "as_of": "2024-05-08",
     "source": "Rainbow Robotics, RB-Y1 pre-order release",
     "url": "https://rainbow-robotics.com/press-release-rainbow-robotics-begins-pre-orders-of-bimanual-mobile-manipulator-rb-y1-the-worlds-first-research-platform-for-ai-experts-for-80000-usd/",
@@ -275,6 +284,7 @@
    {
     "value": 120000,
     "unit": "USD",
+    "version": "Commercial platform",
     "as_of": "2024-05-08",
     "source": "Rainbow Robotics, RB-Y1 pre-order release",
     "url": "https://rainbow-robotics.com/press-release-rainbow-robotics-begins-pre-orders-of-bimanual-mobile-manipulator-rb-y1-the-worlds-first-research-platform-for-ai-experts-for-80000-usd/",
