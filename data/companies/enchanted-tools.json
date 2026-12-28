@@ -71,6 +71,7 @@
    "period": "cumulative to 2026-12-01",
    "units": 50,
    "scope": "Mirokaï robots sold, per sale file",
+   "counts": "shipped",
    "as_of": "2026-12-01",
    "source": "FrenchWeb, citing ASPAJ takeover file",
    "url": "https://frenchweb.fr/breaking-news/enchanted-tools-annonce-sa-liquidation-judiciaire-et-cherche-un-repreneur-pour-ses-robots-mirokai/2050fca1-422e-4bfe-8120-69d45681840c",

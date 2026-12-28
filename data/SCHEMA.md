@@ -152,8 +152,11 @@ ownership           figure; string: private | listed (exchange: ticker) | subsid
 funding             figure; total raised in USD. note: last round, date, lead, valuation
 headcount           figure
 factories           list of {"name", "city", "lat", "lon", "capacity_per_year", "status", as_of, source, url, grade, note}
-shipments           list of {"period", "units", "scope", as_of, source, url, grade, note}
+shipments           list of {"period", "units", "scope", "counts", as_of, source, url, grade, note}
                     units is a number. scope says what is counted (all humanoids, one model, wheeled included or not)
+                    counts is shipped (humanoids shipped, delivered or sold), made (humanoids produced, not stated
+                    as delivered) or other (other robot types, units lent for tests). The page's default order uses
+                    the largest shipped figure of a maker for its models that have no figure of their own
 plans               list of figures; value is one sentence with its number
 links               {"website", "careers", "press"}
 inclusion           {"rule": "west" | "volume" | "reach", "note"}
