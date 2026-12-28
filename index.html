@@ -241,7 +241,7 @@ const UNIT = {'body.height_cm':'cm','body.weight_kg':'kg','body.payload_kg':'kg'
 
 const REPO = 'https://github.com/DragonelRoland/united-humanoids', MAIL = 'roland@unitedhumanoids.org', SITE = 'https://unitedhumanoids.org/';
 
-let D, sortKey = 'announced', sortDir = -1, region = 'all', open = null;
+let D, sortKey = 'rank', sortDir = -1, region = 'all', open = null;
 
 const COLS = [
   {k:'name', label:'model', t:1},
@@ -294,18 +294,16 @@ function npText(o) {
   return `Not published by the maker. Checked ${day(o.checked)}.`;
 }
 // What the list shows for a figure. The maker's own figure comes first. Where the maker publishes none, the first
-// figure another source reports stands in; for units shipped, failing that, the maker's newest count of all its
-// humanoids. Both are drawn in grey with a °, so they never pass for the maker's word. The sheet is unchanged:
-// it says "not published" first and lists what others report under it.
+// figure another source reports stands in, drawn in grey with a °, so it never passes for the maker's word.
+// The sheet is unchanged: it says "not published" first and lists what others report under it.
 function listFig(m, c) {
   const f = get(m, c.p), o = first(f);
-  if (pub(f)) return {o, by: 'maker', rest: Array.isArray(f) ? f.slice(1).filter(filled) : []};
-  const others = Array.isArray(f) ? f.slice(1).filter(filled) : [];
+  const others = (Array.isArray(f) ? f.slice(1) : []).filter(filled);
+  // units shipped: a model without a number of its own takes its maker's largest shipped figure, as the default order does
+  if (c.p === 'commercial.units_shipped' && typeof m._units !== 'number' && m._maker)
+    return {o: Object.assign({value: m._maker.units}, m._maker), by: 'total', np: pub(f) ? null : o, rest: pub(f) ? [o].concat(others) : others};
+  if (pub(f)) return {o, by: 'maker', rest: others};
   if (others.length) return {o: others[0], by: 'other', np: o, rest: others.slice(1)};
-  if (c.p === 'commercial.units_shipped') {
-    const t = (D.companies[m.company]?.shipments || []).filter(x => x.all_humanoids).sort((a, b) => String(b.as_of).localeCompare(String(a.as_of)))[0];
-    if (t) return {o: Object.assign({value: t.units}, t), by: 'total', np: o, rest: []};
-  }
   return {o, by: null, rest: []};
 }
 const plain = (o, c) => c.usd && typeof o.value === 'number' ? money(o) : num(o.value) + (typeof o.value === 'number' && (o.unit || UNIT[c.p]) ? ' ' + (o.unit || UNIT[c.p]) : '');
@@ -346,20 +344,21 @@ function text(m, c) {
   else if (c.date) s = esc(day(String(v).slice(0, 7)));
   else if (typeof v === 'number') s = num(v) + (UNIT[c.p] ? `<span class="u"> ${UNIT[c.p]}</span>` : '');
   else { s = String(v); const cut = c.t ? c.cut : by === 'maker' ? 12 : 7; if (cut && s.length > cut) s = s.slice(0, cut - 1) + '…'; s = esc(s); }
-  const why = np && np.note ? np.note.replace(/([^.!?])$/, '$1.') : npText(np || {status:'not_researched'});
+  const why = np && np.note ? np.note.replace(/([^.!?])$/, '$1.') : np ? npText(np) : '';
   const also = rest.length ? ' Also: ' + rest.map(x => plain(x, c) + (x.version ? ' for the ' + x.version : '') + ' (' + said(x) + ')').join('; ') + '.' : '';
   if (by === 'maker') {
     const tip = (o.version ? 'Price of the ' + o.version + '.' : '') + (o.version || c.usd ? also : '');
     s = fresh(o) ? `<mark>${s}</mark>` : s;
     return tip ? `<span title="${esc(tip.trim())}">${s}</span>` : s;
   }
-  if (by === 'total') return `<span class="np" title="${esc(`${why} Shown instead, the maker's total for ${when(o.period)}: ${num(o.units)}. ${o.scope} (${said(o)}).`)}">${s}°</span><br><span class="sm">all models</span>`;
+  if (by === 'total') return `<span class="np" title="${esc(`${why} Shown instead: the maker's figure for all its models, ${when(o.period)}. ${o.scope} (${said(o)}).${rest.length ? ' Reported for this model: ' + rest.map(x => plain(x, c) + ' (' + said(x) + ')').join('; ') + '.' : ''}`.trim())}">${s}°</span><br><span class="sm">all models</span>`;
   return `<span class="np" title="${esc(`${why} Shown instead: ${plain(o, c)}${o.version ? ' for the ' + o.version : ''} (${said(o)}).${o.note ? ' ' + o.note : ''}${also}`)}">${s}°</span>`;
 }
 function sortVal(m, c) {
   if (c.k === 'name') return m.name.toLowerCase();
   if (c.k === 'pub') return m._pub;
   if (c.k === 'act' || c.k === 'red') { const b = madeBy(m, c.k); return b ? b.text.toLowerCase() : null; }
+  if (c.p === 'commercial.units_shipped') return shipped(m);
   const {o, by} = listFig(m, c);
   if (!by) return null;
   const v = o.value;
@@ -455,9 +454,17 @@ function drawLineup(rows) {
   $('#lineup').innerHTML = h + '</div>';
 }
 
+/* Default order: what ships first. Status, then humanoids shipped (the model's own figure, else its maker's largest), then newest shown. */
+const TIER = {production: 0, pilot: 1, prototype: 2, concept: 3, discontinued: 4};
+const shipped = m => { const v = listFig(m, {p: 'commercial.units_shipped'}); if (!v.by) return null; const n = typeof v.o.value === 'number' ? v.o.value : parseFloat(String(v.o.value).replace(/,/g, '')); return isNaN(n) ? null : n; };
+const desc = (x, y) => x === y ? 0 : x === null ? 1 : y === null ? -1 : x < y ? 1 : -1;
+function rank(a, b) {
+  const t = m => TIER[first(m.status)?.value] ?? 5, d = m => pub(m.announced) ? String(first(m.announced).value) : null;
+  return t(a) - t(b) || desc(shipped(a), shipped(b)) || desc(d(a), d(b)) || a.name.localeCompare(b.name);
+}
 function rows() {
   const c = COLS.find(c => (c.k || c.p) === sortKey);
-  return D.models.filter(m => region === 'all' || D.companies[m.company]?.region === region).sort((a, b) => {
+  return D.models.filter(m => region === 'all' || D.companies[m.company]?.region === region).sort(!c ? rank : (a, b) => {
     const x = sortVal(a, c), y = sortVal(b, c);
     if (x === null && y === null) return a.name.localeCompare(b.name);
     if (x === null) return 1; if (y === null) return -1;
@@ -468,7 +475,7 @@ function draw() {
   const rs = rows();
   drawLineup(rs);
   $('#bar').innerHTML = ['all', 'west', 'china'].concat(Object.values(D.companies).some(c => c.region === 'other') ? ['other'] : []).map(r => `<button data-r="${r}" class="${region === r ? 'on' : ''}">${r}</button>`).join('')
-    + `<span class="sp"></span><span>click a column to sort · click a row for the full sheet</span>`;
+    + `<span class="sp"></span><span>${sortKey === 'rank' ? 'order: in production first, then most shipped' : '<button data-k="rank">default order</button>'} · click a column to sort · click a row for the full sheet</span>`;
   let h = '<thead><tr>' + COLS.map(c => { const k = c.k || c.p; return `<th data-k="${k}" class="${c.t ? 't' : ''}">${c.label}<span class="ar">${sortKey === k ? (sortDir > 0 ? '↑' : '↓') : ''}</span></th>`; }).join('') + '</tr></thead><tbody>';
   for (const m of rs) {
     h += `<tr class="m${open === m.id ? ' open on' : ''}" data-id="${esc(m.id)}" id="${esc(m.id)}">` + COLS.map(c => `<td class="${c.t ? 't' : ''}">${cell(m, c)}</td>`).join('') + '</tr>';
@@ -786,7 +793,7 @@ function show(which) {
 }
 
 addEventListener('click', e => {
-  const th = e.target.closest('th[data-k]'), tr = e.target.closest('tr.m'), fg = e.target.closest('.fig'), rb = e.target.closest('[data-r]');
+  const th = e.target.closest('[data-k]'), tr = e.target.closest('tr.m'), fg = e.target.closest('.fig'), rb = e.target.closest('[data-r]');
   if (th) { const k = th.dataset.k; if (sortKey === k) sortDir = -sortDir; else { sortKey = k; sortDir = (k === 'name' || k === 'status') ? 1 : -1; } draw(); }
   else if (rb) { region = rb.dataset.r; draw(); }
   else if (fg) toggle(fg.dataset.id, true);
@@ -810,6 +817,9 @@ fetch('data/directory.json').then(r => r.json()).then(d => {
   let total = 0, pubd = 0, figs = 0;
   for (const m of D.models) {
     m._pub = D.fields.filter(p => pub(get(m, p))).length; pubd += m._pub; total += D.fields.length;
+    const u = first(get(m, 'commercial.units_shipped')), n = pub(u) ? (typeof u.value === 'number' ? u.value : parseFloat(String(u.value).replace(/,/g, ''))) : NaN;
+    m._units = isNaN(n) ? null : n;
+    m._maker = ((D.companies[m.company] || {}).shipments || []).filter(s => s.counts === 'shipped').sort((a, b) => b.units - a.units)[0] || null;
     figs += m._pub + (get(m, 'actuators.groups') || []).length + (m.parts || []).length + (get(m, 'commercial.customers') || []).length;
   }
   const nc = Object.keys(D.companies).length;

@@ -129,8 +129,8 @@ def check():
             for k in ("period", "scope"):
                 if not s.get(k):
                     problems.append(f"{w}.shipments[{i}]: missing {k}")
-            if "all_humanoids" in s and not isinstance(s["all_humanoids"], bool):
-                problems.append(f"{w}.shipments[{i}]: all_humanoids must be true or false")
+            if s.get("counts") not in ("shipped", "made", "other"):
+                problems.append(f"{w}.shipments[{i}]: counts must be shipped, made or other")
         for i, s in enumerate(c.get("factories") or []):
             sourced(s, f"{w}.factories[{i}]")
         for i, s in enumerate(c.get("plans") or []):
