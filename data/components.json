@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "stage": "",
   "lens": "Western supply: parts a robot maker in the US or Europe can buy without relying on a Chinese supplier. China is shown as the comparison.",
   "grades": {
@@ -181,6 +181,16 @@
         }
       ],
       "observations": [
+        {
+          "date": "2026-11-30",
+          "metric": "Export control",
+          "region": "china",
+          "value": "China's export licence on high-torque robot joints takes effect 29 Dec 2026",
+          "note": "Covers an integrated drive module (motor, reducer, encoder, driver) built for controlled robots, only if max joint torque is above 200 N·m and torque density above 100 N·m/kg (both required). Sources differ on whether humanoid joints fall outside the joint category. Not the micro actuators named in the hands conditions. Seen second-hand only: law-firm summary, page returned HTTP 403 when opened. Official MOFCOM text not checked.",
+          "source": "Steptoe (law firm), via search",
+          "url": "https://www.steptoe.com/en/news-publications/global-trade-and-investment-law-blog/chinas-new-export-controls-on-advanced-robots-could-add-momentum-to-us-onshoring.html",
+          "grade": "trade"
+        },
         {
           "date": "2026-10",
           "metric": "Demand",
@@ -1219,6 +1229,16 @@
       ],
       "observations": [
         {
+          "date": "2026-11-27",
+          "metric": "Price",
+          "region": "west",
+          "value": "Conventional DRAM contract prices: Q4 2026 +10-15% QoQ, Q1 2027 +3-8% QoQ (TrendForce outlook)",
+          "note": "Increases slow through 2027; base case levels off in 2H27 and falls from 1Q28. Bear case: falls as early as Q4 2027 if server demand stalls. Seen second-hand only: quoted in trade coverage, TrendForce's own release not opened. Not a change to the verdict's figures; the 2027 decline is a bear case, not a base case.",
+          "source": "TrendForce outlook, via trade coverage",
+          "url": "https://techenclave.com/news/items/dram-contract-prices-could-level-off-in-late-2027-trendforce-forecasts",
+          "grade": "broker"
+        },
+        {
           "date": "2026-12-14",
           "metric": "Memory price",
           "region": "west",
@@ -1862,6 +1882,16 @@
         }
       ],
       "observations": [
+        {
+          "date": "2026-11-30",
+          "metric": "Export control",
+          "region": "china",
+          "value": "China's export licence on high-torque robot joints takes effect 29 Dec 2026",
+          "note": "Covers an integrated drive module (motor, reducer, encoder, driver) built for controlled robots, only if max joint torque is above 200 N·m and torque density above 100 N·m/kg (both required). Sources differ on whether humanoid joints fall outside the joint category; software and technology controls are broader. Seen second-hand only: law-firm summary of the Chinese announcement, page returned HTTP 403 when opened. Official MOFCOM text not checked.",
+          "source": "Steptoe (law firm), via search",
+          "url": "https://www.steptoe.com/en/news-publications/global-trade-and-investment-law-blog/chinas-new-export-controls-on-advanced-robots-could-add-momentum-to-us-onshoring.html",
+          "grade": "trade"
+        },
         {
           "date": "2026-11-30",
           "metric": "Export control",
