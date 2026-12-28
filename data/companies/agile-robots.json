@@ -123,6 +123,7 @@
    "period": "cumulative to 2026",
    "units": 20000,
    "scope": "industrial robotic solutions deployed or installed worldwide; arms, mobile robots and others, not humanoids only",
+   "counts": "other",
    "as_of": "2026-11-10",
    "source": "Agile Robots, Series F announcement",
    "url": "https://www.agile-robots.com/en/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/",
