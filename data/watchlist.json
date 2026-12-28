@@ -264,6 +264,14 @@
    "why": "Home-cleaning service in San Francisco run on modified Unitree G1s; builds the head, grippers and compute, not the body, and its own site names no maker.",
    "checked": "2026-12-28",
    "url": "https://www.humanoidsdaily.com/news/tau-robotics-launches-30-hour-humanoid-cleaning-service-amidst-fcc-ban-turmoil"
+  },
+  {
+   "name": "LUMA-1",
+   "maker": "Teh Bing Quan",
+   "country": "Malaysia",
+   "why": "Two people in Penang built it for about US$5,000 with 19 actuators of their own; it walks on a safety gantry in their video. Not a company, and nothing is for sale.",
+   "checked": "2026-12-28",
+   "url": "https://x.com/tehbingquan/status/2137086572592083343"
   }
  ]
 }
