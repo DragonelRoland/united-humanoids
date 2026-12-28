@@ -455,6 +455,18 @@
    "url": "https://wallstreetcn.com/articles/3768947",
    "grade": "broker",
    "note": "Named as a smaller outside supplier; Inspire Robots has 96% of the outside hand spending."
+  },
+  {
+   "part": "reducers",
+   "type": "strain-wave",
+   "supplier": "Leaderdrive (绿的谐波)",
+   "relation": "reported",
+   "qty_per_robot": null,
+   "as_of": "2026-09-03",
+   "source": "ChinaVenture via Sina Tech, report on Leaderdrive's Hong Kong listing",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-09-03/doc-iniqpqxu4365680.shtml",
+   "grade": "trade",
+   "note": "Company-wide: lists Unitree among Leaderdrive's humanoid customers, citing industry data; no filing or model is named."
   }
  ],
  "image": {
