@@ -107,6 +107,9 @@
    "grade": "primary",
    "note": "S-4/A names cycloidal actuators among systems developed in-house; launch release says proprietary cycloidal actuator technology."
   },
+  "by": [
+   "in-house"
+  ],
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",

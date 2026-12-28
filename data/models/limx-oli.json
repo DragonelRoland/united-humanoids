@@ -113,6 +113,7 @@
    "checked_url": "https://www.limxdynamics.com/en/products/oli/spec",
    "note": "Spec page gives only highest joint torque, 150 N·m; no actuator type or maker named."
   },
+  "by": [],
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",

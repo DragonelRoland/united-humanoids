@@ -86,6 +86,7 @@
    "checked_url": "https://www.pulsar-robotics.com/hiring/",
    "note": "No actuator type, maker or torque; the hiring page names a 48 V bus in the torso and one interface that every limb plugs into."
   },
+  "by": [],
   "count": {
    "status": "not_published",
    "checked": "2026-12-27",

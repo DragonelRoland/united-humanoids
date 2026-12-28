@@ -115,6 +115,9 @@
    "grade": "spec",
    "note": "Bot page: 'Self-made actuators fully integrated on-board sensors and drivers'. Rotary not stated; no torque given. Read on 2026-12-21."
   },
+  "by": [
+   "in-house"
+  ],
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",

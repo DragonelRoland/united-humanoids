@@ -62,6 +62,9 @@ body.height_cm  body.weight_kg  body.dof_total  body.dof_breakdown (string, e.g.
 body.payload_kg  body.speed_m_s
 
 actuators.summary    figure; one sentence: rotary or linear, in-house or bought
+actuators.by         plain list, not a figure: who makes the joint actuators or their motors, as the sources of the
+                     summary and the groups state it. "in-house" and, or, supplier names. Empty if no source says.
+                     The list shows it in the column "actuators by".
 actuators.count      figure; number of actuators in the body, hands excluded
 actuators.groups     list (may be empty) of
     {"group": "legs" | "arms" | "waist" | "neck" | "hands",

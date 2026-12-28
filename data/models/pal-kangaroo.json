@@ -108,6 +108,7 @@
    "grade": "spec",
    "note": "Read on 2026-12-21. PAL 2022 blog says ball-screw actuators and in-house electronics; page says custom linear actuators."
   },
+  "by": [],
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",

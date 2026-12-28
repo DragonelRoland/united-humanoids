@@ -127,6 +127,7 @@
    "checked_url": "https://pal-robotics.com/robots/talos/",
    "note": "Actuator type, transmission and maker are not stated; page says torque sensing in all joints except head, wrists and grippers."
   },
+  "by": [],
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",

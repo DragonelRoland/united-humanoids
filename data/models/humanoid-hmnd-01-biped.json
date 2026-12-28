@@ -95,12 +95,25 @@
   }
  },
  "actuators": {
-  "summary": {
-   "status": "not_published",
-   "checked": "2026-12-21",
-   "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
-   "note": "Actuators not on the page. The Schaeffler actuator agreement (2026-05-13) covers the wheeled platform only."
-  },
+  "summary": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+    "note": "Actuators not on the page."
+   },
+   {
+    "value": "Schaeffler is to develop and supply actuators, chiefly strain-wave gear actuators, for Humanoid's wheeled and bipedal robots.",
+    "as_of": "2026-01-13",
+    "source": "Schaeffler, partnership release",
+    "url": "https://www.schaeffler.com/en/media/press-releases/press-releases-detail.jsp?id=88159744",
+    "grade": "claim",
+    "note": "Preferred supplier for wheeled systems only; the supply agreement of 2026-05-13 covers the wheeled platform. Not tied to the Alpha units."
+   }
+  ],
+  "by": [
+   "Schaeffler"
+  ],
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",

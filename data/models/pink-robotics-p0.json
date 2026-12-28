@@ -98,6 +98,9 @@
    "grade": "spec",
    "note": "Ad asks the hire to design, build and test these modules; rotary or linear not stated; read on 2026-12-27."
   },
+  "by": [
+   "in-house"
+  ],
   "count": {
    "value": 32,
    "as_of": "2026-12-27",

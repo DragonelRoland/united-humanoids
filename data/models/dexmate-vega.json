@@ -118,6 +118,7 @@
    "checked_url": "https://www.dexmate.com/product/vega-1-pro",
    "note": "Actuator type and supplier not listed on maker pages read; docs.dexmate.ai returns 401."
   },
+  "by": [],
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",

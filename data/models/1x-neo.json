@@ -116,6 +116,9 @@
    "grade": "spec",
    "note": "Maker calls it a 'patented Tendon Drive' with 'highest-torque density motors on earth'; which body joints use which motor is not stated."
   },
+  "by": [
+   "in-house"
+  ],
   "count": {
    "status": "not_published",
    "checked": "2026-12-20",

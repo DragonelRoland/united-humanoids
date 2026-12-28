@@ -131,6 +131,7 @@
    "checked_url": "https://www.fftai.com/en/grx/gr3",
    "note": "No actuator type or maker named; press release says only high-performance actuators."
   },
+  "by": [],
   "count": [
    {
     "status": "not_published",
@@ -344,6 +345,18 @@
    "url": "https://pdf.dfcfw.com/pdf/H2_AN202611061831504307_1.pdf",
    "grade": "primary",
    "note": "Company-wide: PDF p.37 says its planetary reducers are used in volume by Fourier; no robot model is named."
+  },
+  {
+   "part": "reducers",
+   "type": "not stated",
+   "supplier": "Zhongda Leader (中大力德)",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-04-16",
+   "source": "Zhongda Leader, annual report 2025",
+   "url": "http://static.cninfo.com.cn/finalpage/2026-04-16/1225108100.PDF",
+   "grade": "primary",
+   "note": "Company-wide: annual report p.11 lists Fourier among end customers; the product is not stated, and the 2026 half-year list omits it."
   }
  ],
  "image": {

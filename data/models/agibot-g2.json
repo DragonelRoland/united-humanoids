@@ -119,6 +119,7 @@
    "grade": "spec",
    "note": "Read on 2026-12-21. Product page also gives no actuator detail."
   },
+  "by": [],
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",
@@ -355,6 +356,30 @@
    "url": "https://pdf.dfcfw.com/pdf/H2_AN202611061831504307_1.pdf",
    "grade": "primary",
    "note": "Company-wide: PDF p.37 says its planetary reducers are used in volume by AgiBot; no robot model is named."
+  },
+  {
+   "part": "reducers",
+   "type": "strain-wave",
+   "supplier": "Leaderdrive (绿的谐波)",
+   "relation": "reported",
+   "qty_per_robot": null,
+   "as_of": "2026-09-03",
+   "source": "ChinaVenture via Sina Tech, report on Leaderdrive's Hong Kong listing",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-09-03/doc-iniqpqxu4365680.shtml",
+   "grade": "trade",
+   "note": "Company-wide: lists AgiBot among Leaderdrive's humanoid customers, citing industry data; no filing or model is named."
+  },
+  {
+   "part": "reducers",
+   "type": "not stated",
+   "supplier": "Zhongda Leader (中大力德)",
+   "relation": "confirmed",
+   "qty_per_robot": null,
+   "as_of": "2026-08-26",
+   "source": "Zhongda Leader, half-year report 2026",
+   "url": "http://static.cninfo.com.cn/finalpage/2026-08-26/1225503752.PDF",
+   "grade": "primary",
+   "note": "Company-wide: report p.90 lists AgiBot's entity as owing 7.69m yuan for goods; the product is not stated."
   }
  ],
  "image": {

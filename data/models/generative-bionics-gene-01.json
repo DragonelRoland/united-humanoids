@@ -130,6 +130,10 @@
     "note": "Partnership announced as planned co-development; release does not say the current prototype uses them."
    }
   ],
+  "by": [
+   "in-house",
+   "Synapticon"
+  ],
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",

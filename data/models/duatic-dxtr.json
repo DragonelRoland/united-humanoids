@@ -117,6 +117,9 @@
    "grade": "spec",
    "note": "Home and about pages; Duatic's GitHub calls its DuaDrive 'a high performance robotic actuator'. Read on 2026-12-27."
   },
+  "by": [
+   "in-house"
+  ],
   "count": {
    "status": "not_published",
    "checked": "2026-12-27",

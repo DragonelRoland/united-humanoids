@@ -98,6 +98,7 @@
    "checked_url": "https://www.booster.tech/booster-k1?target=en",
    "note": "Page gives max peak joint torque 60 N·m and dual encoders; it does not name actuator type, transmission or maker."
   },
+  "by": [],
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",

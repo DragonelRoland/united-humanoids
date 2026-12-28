@@ -102,6 +102,9 @@
    "grade": "spec",
    "note": "Launch post: modules vertically integrated, in-house, actuators 2x faster than prior generation; BotQ post says outside vendors make piece parts."
   },
+  "by": [
+   "in-house"
+  ],
   "count": {
    "status": "not_published",
    "checked": "2026-12-20",

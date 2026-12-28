@@ -95,6 +95,10 @@
    "grade": "spec",
    "note": "Read on 2026-12-21. Docs say custom FOC control electronics; Orbita 2D and 3D each use Maxon motors and gearboxes."
   },
+  "by": [
+   "in-house",
+   "maxon motors"
+  ],
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",

@@ -178,6 +178,9 @@ def check():
             for k in ("what", "event"):
                 if not r.get(k):
                     problems.append(f"{w}.measured[{i}]: missing {k}")
+        by = get(m, "actuators.by")
+        if not isinstance(by, list) or not all(isinstance(x, str) and x for x in by):
+            problems.append(f"{w}.actuators.by: must be a list of names, empty if no source says who makes the actuators")
         for i, p in enumerate(m.get("parts") or []):
             sourced(p, f"{w}.parts[{i}]")
             if p.get("part") not in parts:

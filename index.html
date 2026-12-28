@@ -88,6 +88,8 @@ td{padding:10px 0 10px 11px;border-bottom:1px solid var(--rule);text-align:right
 tr.m{cursor:pointer}
 tr.m:hover td,tr.m.on td{background:color-mix(in srgb,var(--ink) 4%,transparent)}
 th:first-child,td:first-child{padding-left:0}
+td.w{white-space:normal;max-width:14ch}
+tr.m td:first-child{white-space:normal;min-width:24ch}  /* a long maker name wraps, so every column fits a laptop screen */
 td .mk{color:var(--ink2)}
 td .u{color:var(--ink2)}
 .np{color:var(--ink2);border-bottom:1px dotted var(--ink2);cursor:help}
@@ -247,7 +249,8 @@ const COLS = [
   {p:'body.dof_total', label:'dof'},
   {p:'body.payload_kg', label:'payload'},
   {p:'hands.dof', label:'hand dof'},
-  {p:'actuators.count', label:'actuat.'},
+  {k:'actby', label:'actuators by', t:1, w:1},
+  {k:'redby', label:'reducers by', t:1, w:1},
   {p:'compute.chip', label:'compute', t:1, cut:15},
   {p:'battery.capacity_wh', label:'battery'},
   {p:'commercial.price_usd', label:'price', usd:1},
@@ -285,7 +288,22 @@ function npText(o) {
   if (o.status === 'not_researched') return 'Not yet researched.';
   return `Not published by the maker. Checked ${day(o.checked)}.`;
 }
+// Who makes the actuators (actuators.by) and the reducers (the reducer links under "parts it depends on").
+function madeBy(m, c) {
+  if (c.k === 'actby') return (get(m, 'actuators.by') || []).map(n => ({n, tip: n}));
+  const seen = new Set();
+  return (m.parts || []).filter(p => p.part === 'reducers' && p.supplier).map(p => {
+    const n = /in-house/.test(p.supplier) ? 'in-house' : /^Names withheld/.test(p.supplier) ? 'undisclosed' : p.supplier.split(/[\s(（]/)[0];
+    return {n, tip: `${n}: ${p.type === 'not stated' ? 'type not stated' : p.type}, ${p.relation}`};
+  }).filter(x => !seen.has(x.n) && seen.add(x.n));
+}
 function cell(m, c) {
+  if (c.k === 'actby' || c.k === 'redby') {
+    const l = madeBy(m, c);
+    if (!l.length) return `<span class="np" title="${c.k === 'actby' ? 'No source says who makes the actuators.' : 'No source names a reducer maker.'}">—</span>`;
+    const s = l.map(x => x.n).join(', ');
+    return `<span title="${esc(l.map(x => x.tip).join('; ') + '. Sources are in the sheet.')}">${esc(s)}</span>`;
+  }
   if (c.k === 'name') return `${esc(m.name)}<br><span class="mk">${esc(D.companies[m.company]?.name || m.company)}</span>`;
   if (c.k === 'pub') return `${m._pub}<span class="u"> of ${D.fields.length}</span>`;
   const f = get(m, c.p), o = first(f);
@@ -306,6 +324,7 @@ function cell(m, c) {
   return fresh(o) ? `<mark>${s}</mark>` : s;
 }
 function sortVal(m, c) {
+  if (c.k === 'actby' || c.k === 'redby') { const l = madeBy(m, c); return l.length ? l.map(x => x.n).join(', ').toLowerCase() : null; }
   if (c.k === 'name') return m.name.toLowerCase();
   if (c.k === 'pub') return m._pub;
   if (c.p === 'commercial.units_shipped') return shipped(m);
@@ -431,7 +450,7 @@ function draw() {
     + `<span class="sp"></span><span>${sortKey === 'rank' ? 'order: in production first, then most shipped' : '<button data-k="rank">default order</button>'} · click a column to sort · click a row for the full sheet</span>`;
   let h = '<thead><tr>' + COLS.map(c => { const k = c.k || c.p; return `<th data-k="${k}" class="${c.t ? 't' : ''}">${c.label}<span class="ar">${sortKey === k ? (sortDir > 0 ? '↑' : '↓') : ''}</span></th>`; }).join('') + '</tr></thead><tbody>';
   for (const m of rs) {
-    h += `<tr class="m${open === m.id ? ' open on' : ''}" data-id="${esc(m.id)}" id="${esc(m.id)}">` + COLS.map(c => `<td class="${c.t ? 't' : ''}">${cell(m, c)}</td>`).join('') + '</tr>';
+    h += `<tr class="m${open === m.id ? ' open on' : ''}" data-id="${esc(m.id)}" id="${esc(m.id)}">` + COLS.map(c => `<td class="${c.t ? 't' : ''}${c.w ? ' w' : ''}">${cell(m, c)}</td>`).join('') + '</tr>';
     if (open === m.id) h += `<tr class="d"><td colspan="${COLS.length}"><div class="wrap">${sheet(m)}</div></td></tr>`;
   }
   $('#tbl').innerHTML = h + '</tbody>';

@@ -130,6 +130,7 @@
    "checked_url": "https://www.booster.tech/booster-t1?target=en",
    "note": "Actuator type and maker not found. RobotShop gives max joint torque 130 N·m and dual encoders."
   },
+  "by": [],
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",

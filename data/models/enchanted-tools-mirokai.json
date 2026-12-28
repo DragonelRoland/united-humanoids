@@ -113,12 +113,25 @@
   }
  },
  "actuators": {
-  "summary": {
-   "status": "not_published",
-   "checked": "2026-12-21",
-   "checked_url": "https://enchanted.tools/robot",
-   "note": "Actuator type and maker not stated; about page says Pollen Robotics supplies robot arm development."
-  },
+  "summary": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://enchanted.tools/robot",
+    "note": "Actuator type and maker not stated; about page says Pollen Robotics supplies robot arm development."
+   },
+   {
+    "value": "First prototype: maxon ECi 40 motors with planetary gearboxes in the ball base, maxon ECX Torque 22 mm motors on the other axes.",
+    "as_of": "2026-12-28",
+    "source": "maxon, customer story on Mirokaï",
+    "url": "https://www.maxongroup.com/en/knowledge-and-support/blog/mirokai-a-revolution-in-robotics-257574",
+    "grade": "claim",
+    "note": "Read on 2026-12-28; undated, written before the 2023 funding round. Whether the units sold use the same motors is not stated."
+   }
+  ],
+  "by": [
+   "maxon motors"
+  ],
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",

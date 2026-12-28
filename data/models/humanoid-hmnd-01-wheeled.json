@@ -103,6 +103,9 @@
    "grade": "spec",
    "note": "Maker's post: 5-year agreement, expected seven-digit actuator count. No mention of reducers. Whether Alpha units already use them is not stated."
   },
+  "by": [
+   "Schaeffler"
+  ],
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",

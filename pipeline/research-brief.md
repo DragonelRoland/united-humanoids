@@ -34,6 +34,7 @@ Accuracy and honest gaps matter more than completeness. A field marked "not publ
 - Only cite a link you opened yourself. If you saw a number only in a search result, grade it `trade` and say "seen second-hand only" in the note.
 - Wikipedia and other robot directories are leads, not sources. Never cite them for a spec, a price or a count.
 - Supplier links: `confirmed` only if the maker or the supplier says so. Named press or broker reports are `reported`. Unnamed sources are `rumoured`. Leave out any supplier you cannot source.
+- `actuators.by` lists who makes the joint actuators or their motors: `in-house` and, or, the supplier names your sources state. Leave it empty if no source says.
 - A reducer link carries `type`: the kind of gearbox its source names, or `not stated`. Never infer the type from the supplier's name.
 - Where sources disagree, keep both as a list. Do not pick a winner.
 - A price target or a planned date is not a price or a date. Put it next to a `not_published` object, as a list.
@@ -51,7 +52,7 @@ Accuracy and honest gaps matter more than completeness. A field marked "not publ
 Model file, top-level keys: `id, company, name, generation, predecessor, form, last_reviewed, confirmed_by_maker, one_line, status, announced, first_delivery, tasks, body, actuators, hands, sensors, compute, ai, battery, commercial, parts, image, measured`.
 
 - `body`, `hands`, `sensors`, `compute`, `ai`, `battery`, `commercial` are objects holding the sub-fields named in the schema. `body.height_cm` is `{"body": {"height_cm": {...}}}`.
-- `actuators` is `{"summary": figure, "count": figure, "groups": [...]}`.
+- `actuators` is `{"summary": figure, "by": [...], "count": figure, "groups": [...]}`.
 - Every sub-field named in the schema must be present: a figure, a `not_published` object, or a list.
 
 Company file: the keys in the schema's company section. `hq` needs the city's latitude and longitude in decimal degrees. `inclusion.rule` is `west` for makers based in the US, Canada, Europe, the UK or Israel. For all others it is `volume` (a named source gives 1,000 or more humanoids shipped in one calendar year) or `reach` (a buyer in the US or Europe can order a model at a public price), with the sourced fact in `inclusion.note`.

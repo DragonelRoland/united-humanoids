@@ -115,6 +115,10 @@
    "grade": "trade",
    "note": "maxon claim is from Hexagon's launch release (robotics.hexagon.com/?p=366); Schaeffler supply is in Hexagon's 22 Apr 2026 release."
   },
+  "by": [
+   "maxon",
+   "Schaeffler"
+  ],
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",
