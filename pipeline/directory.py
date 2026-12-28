@@ -6,12 +6,13 @@ Standard library only. Prints only what needs attention.
   python3 pipeline/directory.py check          # structure; exit code 1 on a field problem
   python3 pipeline/directory.py check --links  # also request every source URL
   python3 pipeline/directory.py build          # check, then write data/directory.json
+  python3 pipeline/directory.py due            # the re-checks in data/recheck.json whose date has come
   python3 pipeline/directory.py images [id ...]  # macOS only: fetch each maker image, cut the robot out to img/<id>.png
   python3 pipeline/directory.py map <ne_10m_land.geojson>   # one-off: write data/land.json from Natural Earth 1:10m land
 
 The schema is in data/SCHEMA.md.
 """
-import datetime, json, math, subprocess, sys, urllib.request, urllib.error
+import datetime, json, math, re, subprocess, sys, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -192,7 +193,32 @@ def check():
                 problems.append(f"{w}.parts[{i}]: relation {p.get('relation')!r}")
             if p.get("part") == "reducers" and p.get("type") not in REDUCER_TYPES:
                 problems.append(f"{w}.parts[{i}]: a reducer link needs type, one of {sorted(REDUCER_TYPES)}")
+    rc = DATA / "recheck.json"
+    if rc.exists():  # data points to look at again on a date
+        seen = set()
+        for i, e in enumerate(json.loads(rc.read_text()).get("entries", [])):
+            w = f"recheck[{i}]"
+            for k in ("id", "what", "due", "how", "added"):
+                if not e.get(k):
+                    problems.append(f"{w}: missing {k}")
+            if e.get("id") in seen:
+                problems.append(f"{w}: id {e.get('id')!r} is used twice")
+            seen.add(e.get("id"))
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(e.get("due", ""))):
+                problems.append(f"{w}: due must be YYYY-MM-DD")
+            for mid in e.get("models") or []:
+                if mid not in models:
+                    problems.append(f"{w}: model {mid!r} does not exist")
     return companies, models
+
+
+def due():
+    """Print the re-checks that are due, oldest first."""
+    today = datetime.date.today().isoformat()
+    es = sorted((e for e in json.loads((DATA / "recheck.json").read_text())["entries"] if e["due"] <= today), key=lambda e: e["due"])
+    for e in es:
+        print(f"- due {e['due']}: {e['what']}\n  models: {', '.join(e.get('models') or []) or 'none'}\n  how: {e['how']}")
+    print(f"{len(es)} re-checks due")
 
 
 def head(url):
@@ -379,6 +405,9 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "check"
     if cmd == "map":
         make_map(sys.argv[2])
+        sys.exit(0)
+    if cmd == "due":
+        due()
         sys.exit(0)
     companies, models = check()
     if cmd == "images":

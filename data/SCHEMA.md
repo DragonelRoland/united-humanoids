@@ -191,3 +191,18 @@ Makers and models that were checked and are not listed. One entry each:
 
 An entry moves into the directory when a named source meets the inclusion rule, or when real hardware is shown.
 
+## Re-checks
+
+`data/recheck.json` lists data points that have to be looked at again on a date: a supplier that is agreed but not yet fitted, a link that rests on a press report, a customer a supplier has not named yet, a promise with a date.
+
+```json
+{"id": "agreed-not-fitted", "what": "the open question, in one or two sentences",
+ "models": ["neura-4ne-1"], "due": "2027-03-29",
+ "how": "where to look", "added": "2026-12-28"}
+```
+
+- Add an entry whenever you record a figure or a link that you know is provisional. `models` may be empty when the question is about a supplier.
+- `due` is the day from which it is worth looking again: after a filing, a results call or a quarter.
+- After the check, change the model files if something was found, then move `due` forward or delete the entry. A check that finds nothing still moves the date.
+- `python3 pipeline/directory.py due` prints the entries that are due.
+

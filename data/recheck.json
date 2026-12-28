@@ -1,0 +1,101 @@
+{
+ "about": "Data points to look at again on a date. See data/SCHEMA.md, section Re-checks.",
+ "entries": [
+  {
+   "id": "leaderdrive-hk-prospectus",
+   "what": "Leaderdrive's Hong Kong listing document: does it name Unitree, UBTECH, AgiBot, Tesla or Figure as customers? Today these links rest on press reports.",
+   "models": [
+    "unitree-g1",
+    "unitree-h1",
+    "unitree-h2",
+    "unitree-r1",
+    "ubtech-walker-s2",
+    "agibot-x2",
+    "agibot-a2",
+    "agibot-g2"
+   ],
+   "due": "2027-01-25",
+   "how": "Search hkexnews.hk for the application proof of 绿的谐波 (Leader Harmonious Drive Systems); read the customer section.",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "regal-rexnord-humanoid-customer",
+   "what": "Kollmorgen's parent reported about $40M of humanoid orders for 2025 and names no customer. Does the next earnings call name one?",
+   "models": [],
+   "due": "2027-02-15",
+   "how": "Regal Rexnord's Q4 2026 earnings call transcript and investor slides.",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "harmonic-drive-north-america",
+   "what": "Harmonic Drive Systems reports one North American customer in volume production for robots and never names it. Is it named, or does a maker name Harmonic Drive?",
+   "models": [],
+   "due": "2027-02-22",
+   "how": "The briefing transcript for the next quarterly results on hds.co.jp; search the maker names in it.",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "unitree-reducers-conflict",
+   "what": "Unitree's prospectus says reducers are made in-house; press reports Leaderdrive and Zhongda Leader as suppliers, and neither confirms an order. Which holds?",
+   "models": [
+    "unitree-g1",
+    "unitree-h1",
+    "unitree-h2",
+    "unitree-r1"
+   ],
+   "due": "2027-02-22",
+   "how": "Unitree's newest listing documents and inquiry replies (procurement and top suppliers); Zhongda Leader's and Leaderdrive's announcements on cninfo.",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "agreed-not-fitted",
+   "what": "Actuator makers shown as agreed or planned: Schaeffler at Humanoid (both robots) and NEURA 4NE1, Synapticon at Generative Bionics. Does a source now say the actuators are fitted or delivered?",
+   "models": [
+    "humanoid-hmnd-01-wheeled",
+    "humanoid-hmnd-01-biped",
+    "neura-4ne-1",
+    "generative-bionics-gene-01"
+   ],
+   "due": "2027-03-29",
+   "how": "Schaeffler's and Synapticon's press releases and each maker's news page. If fitted, drop the bracket in actuators.made.",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "tesla-suppliers",
+   "what": "Tesla Optimus: Tuopu and Sanhua are reported, Mirle is rumoured. Has Tesla or a supplier confirmed any of them in a filing or an announcement?",
+   "models": [
+    "tesla-optimus-v3"
+   ],
+   "due": "2027-03-29",
+   "how": "Announcements of Tuopu (拓普集团), Sanhua (三花智控) and Mirle (盟立) on cninfo and MOPS; Tesla's earnings calls.",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "us-makers-no-supplier",
+   "what": "No source names who supplies reducers or motors to Figure, Apptronik, Agility, 1X or Sanctuary. Search from the supplier's side again.",
+   "models": [
+    "figure-03",
+    "apptronik-apollo",
+    "agility-digit",
+    "1x-neo",
+    "sanctuary-phoenix"
+   ],
+   "due": "2027-03-29",
+   "how": "One search per supplier for a release that names a US maker: Schaeffler, maxon, Kinco, Novanta, Timken, Nidec, Harmonic Drive LLC.",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "zhongda-leader-product",
+   "what": "Zhongda Leader's filings name AgiBot and Fourier as customers but not the product. Does the 2026 annual report say what they buy, and is Fourier still listed?",
+   "models": [
+    "agibot-x2",
+    "agibot-a2",
+    "agibot-g2",
+    "fourier-gr-3"
+   ],
+   "due": "2027-04-26",
+   "how": "Zhongda Leader's annual report 2026 on cninfo: end-customer list and receivables.",
+   "added": "2026-12-28"
+  }
+ ]
+}
