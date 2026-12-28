@@ -427,6 +427,18 @@
    "url": "https://dataclouds.cninfo.com.cn/sjother2/documents/2026/2026-05-25/3d7fc0538abe281340a95c9c77a90525.pdf",
    "grade": "primary",
    "note": "Prospectus p.130: hands among self-developed core components; company-wide. Hands are optional on H1; the page also allows other hands."
+  },
+  {
+   "part": "reducers",
+   "type": "strain-wave",
+   "supplier": "Leaderdrive (绿的谐波)",
+   "relation": "reported",
+   "qty_per_robot": null,
+   "as_of": "2026-09-03",
+   "source": "ChinaVenture via Sina Tech, report on Leaderdrive's Hong Kong listing",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-09-03/doc-iniqpqxu4365680.shtml",
+   "grade": "trade",
+   "note": "Company-wide: lists Unitree among Leaderdrive's humanoid customers, citing industry data; no filing or model is named."
   }
  ],
  "image": {

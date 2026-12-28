@@ -100,11 +100,29 @@
   }
  },
  "actuators": {
-  "summary": {
-   "status": "not_published",
-   "checked": "2026-12-21",
-   "checked_url": "https://www.ubtrobot.com/en/humanoid/products/WalkerS2",
-   "note": "Product page, manual and HKEX filing give no joint actuator type, transmission or supplier; page mentions only a high-torque waist servo, ±162 degrees."
+  "summary": [
+   {
+    "status": "not_published",
+    "checked": "2026-12-21",
+    "checked_url": "https://www.ubtrobot.com/en/humanoid/products/WalkerS2",
+    "note": "Product page, manual and HKEX filing give no joint actuator type, transmission or supplier; page mentions only a high-torque waist servo, ±162 degrees."
+   },
+   {
+    "value": "Kinco frameless torque motors are in volume use in UBTECH's humanoid robots.",
+    "as_of": "2026-08-01",
+    "source": "Kinco, news post on UBTECH's partner award",
+    "url": "https://www.kinco.cn/news/company/168",
+    "grade": "claim",
+    "note": "Company-wide: the post mentions Walker S2 but ties the motors to no model. Date as given by a research agent; the page shows none."
+   }
+  ],
+  "made": {
+   "value": "Kinco motors",
+   "as_of": "2026-08-01",
+   "source": "Kinco, news post on UBTECH's partner award",
+   "url": "https://www.kinco.cn/news/company/168",
+   "grade": "claim",
+   "note": "Motors only, company-wide; who builds the joint actuators is not stated."
   },
   "count": {
    "status": "not_published",
@@ -409,6 +427,18 @@
    "url": "https://pdf.dfcfw.com/pdf/H2_AN202611061831504307_1.pdf",
    "grade": "primary",
    "note": "Company-wide: PDF p.37 says its planetary reducers are used in volume by UBTECH; no robot model is named."
+  },
+  {
+   "part": "reducers",
+   "type": "strain-wave",
+   "supplier": "Leaderdrive (绿的谐波)",
+   "relation": "reported",
+   "qty_per_robot": null,
+   "as_of": "2026-09-03",
+   "source": "ChinaVenture via Sina Tech, report on Leaderdrive's Hong Kong listing",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-09-03/doc-iniqpqxu4365680.shtml",
+   "grade": "trade",
+   "note": "Company-wide: lists UBTECH among Leaderdrive's humanoid customers, citing industry data; no filing or model is named."
   }
  ]
 }

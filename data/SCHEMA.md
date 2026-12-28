@@ -66,6 +66,7 @@ actuators.made       optional figure; who makes the actuators of the robot as a 
                      builds them itself) or the supplier's name. Set it only when a source says so for the whole robot and
                      no joint group below does; otherwise the list reads the groups. A deal that is signed but not yet
                      stated as fitted is "Name (agreed)" or "Name (planned)"; unnamed sources are "Name (reported)".
+                     A supplier of the motors only is "Name motors".
 actuators.count      figure; number of actuators in the body, hands excluded
 actuators.groups     list (may be empty) of
     {"group": "legs" | "arms" | "waist" | "neck" | "hands",
