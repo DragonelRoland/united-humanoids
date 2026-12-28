@@ -320,6 +320,7 @@
   },
   {
    "part": "reducers",
+   "type": "strain-wave",
    "supplier": "Mirle Automation (盟立)",
    "relation": "rumoured",
    "qty_per_robot": null,

@@ -389,6 +389,7 @@
   },
   {
    "part": "reducers",
+   "type": "planetary",
    "supplier": "Newstart Planetary (纽氏达特)",
    "relation": "confirmed",
    "qty_per_robot": null,

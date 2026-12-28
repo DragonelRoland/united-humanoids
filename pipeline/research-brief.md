@@ -23,7 +23,7 @@ Accuracy and honest gaps matter more than completeness. A field marked "not publ
    - compute chip and battery capacity;
    - units of this model delivered to customers, and what the source counts;
    - named customers, and where the robot is built;
-   - named part suppliers: roller screws, strain-wave reducers, motors and magnets, force and torque sensors, hands, compute.
+   - named part suppliers: roller screws, reducers (strain-wave, planetary or cycloidal), motors and magnets, force and torque sensors, hands, compute.
 6. `image`: find the maker's own product image of the whole robot. Give the direct link to the image file and the page it sits on. Do not download it. If the maker shows no such image, set `image` to null.
 7. `measured`: add an entry only for a result somebody measured, such as a lab test, a competition result with a number, or a maker's reported hours and parts handled at a customer. Otherwise leave the list empty.
 8. Write the files named in your task. Valid JSON, UTF-8, 1-space indent.
@@ -34,6 +34,7 @@ Accuracy and honest gaps matter more than completeness. A field marked "not publ
 - Only cite a link you opened yourself. If you saw a number only in a search result, grade it `trade` and say "seen second-hand only" in the note.
 - Wikipedia and other robot directories are leads, not sources. Never cite them for a spec, a price or a count.
 - Supplier links: `confirmed` only if the maker or the supplier says so. Named press or broker reports are `reported`. Unnamed sources are `rumoured`. Leave out any supplier you cannot source.
+- A reducer link carries `type`: the kind of gearbox its source names, or `not stated`. Never infer the type from the supplier's name.
 - Where sources disagree, keep both as a list. Do not pick a winner.
 - A price target or a planned date is not a price or a date. Put it next to a `not_published` object, as a list.
 - Convert to the field's unit and put the maker's wording in the note ("maker states 5 ft 8 in").

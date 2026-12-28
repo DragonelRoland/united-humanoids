@@ -389,6 +389,7 @@
   },
   {
    "part": "reducers",
+   "type": "not stated",
    "supplier": "Unitree (in-house)",
    "relation": "confirmed",
    "qty_per_robot": null,
@@ -411,6 +412,7 @@
   },
   {
    "part": "reducers",
+   "type": "not stated",
    "supplier": "Meihu (美湖股份)",
    "relation": "reported",
    "qty_per_robot": null,

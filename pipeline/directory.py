@@ -37,6 +37,7 @@ FORMS = {"biped", "wheeled", "other"}
 STATUS = {"concept", "prototype", "pilot", "production", "discontinued"}
 GROUPS = {"legs", "arms", "waist", "neck", "hands"}
 RELATIONS = {"confirmed", "reported", "rumoured"}
+REDUCER_TYPES = {"strain-wave", "planetary", "cycloidal", "not stated"}
 problems, urls = [], {}
 
 
@@ -181,6 +182,8 @@ def check():
                 problems.append(f"{w}.parts[{i}]: part {p.get('part')!r} is not on the parts page")
             if p.get("relation") not in RELATIONS:
                 problems.append(f"{w}.parts[{i}]: relation {p.get('relation')!r}")
+            if p.get("part") == "reducers" and p.get("type") not in REDUCER_TYPES:
+                problems.append(f"{w}.parts[{i}]: a reducer link needs type, one of {sorted(REDUCER_TYPES)}")
     return companies, models
 
 

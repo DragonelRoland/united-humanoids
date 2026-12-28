@@ -131,11 +131,14 @@ measured             optional list. Only results somebody measured, never a spec
 
 parts                list of links to parts tracked on the parts page
     {"part": "hands" | "roller-screws" | "reducers" | "ft-sensors" | "magnets" | "compute",
+     "type": for "reducers" only, required there: "strain-wave" | "planetary" | "cycloidal" | "not stated",
      "supplier": name or null,
      "relation": "confirmed" | "reported" | "rumoured",
      "qty_per_robot": number or null,
      + as_of, source, url, grade, note}
   confirmed: the maker or the supplier says so. reported: named press or broker. rumoured: unnamed sources.
+  type: the kind of gearbox this link's own source names. The parts page tracks strain-wave supply;
+  planetary and cycloidal links are listed with it, under their own type. "not stated" if the source says only "reducers".
 ```
 
 ## Company file

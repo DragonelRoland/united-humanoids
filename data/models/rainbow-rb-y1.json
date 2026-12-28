@@ -318,6 +318,7 @@
   },
   {
    "part": "reducers",
+   "type": "strain-wave",
    "supplier": "Names withheld: Japanese 'H' and 'N', Chinese 'L'",
    "relation": "confirmed",
    "qty_per_robot": null,
