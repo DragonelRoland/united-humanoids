@@ -98,6 +98,14 @@
    "grade": "spec",
    "note": "Ad asks the hire to design, build and test these modules; rotary or linear not stated; read on 2026-12-27."
   },
+  "made": {
+   "value": "in-house",
+   "as_of": "2026-12-27",
+   "source": "Pink Robotics, Mechatronics Engineer job ad",
+   "url": "https://www.pink-robotics.com/careers/mechatronics-engineer",
+   "grade": "spec",
+   "note": "Joint modules designed and built in-house; motor and gearbox suppliers not named. Set on 2026-12-30 from the summary's source, not read again."
+  },
   "count": {
    "value": 32,
    "as_of": "2026-12-27",

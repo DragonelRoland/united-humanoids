@@ -116,6 +116,14 @@
    "grade": "spec",
    "note": "Maker calls it a 'patented Tendon Drive' with 'highest-torque density motors on earth'; which body joints use which motor is not stated."
   },
+  "made": {
+   "value": "in-house",
+   "as_of": "2026-04-30",
+   "source": "1X, NEO factory post",
+   "url": "https://www.1x.tech/discover/neo-factory",
+   "grade": "spec",
+   "note": "From the summary's source: 1X designs and makes its motors itself. Set on 2026-12-30 from the already sourced sentence; the page was not read again."
+  },
   "count": {
    "status": "not_published",
    "checked": "2026-12-20",
