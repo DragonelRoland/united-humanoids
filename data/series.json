@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:42Z",
+ "generated_at": "2026-12-31T14:53Z",
  "source": "Yahoo Finance daily closes, local currency, not total return",
  "base": "2026-01-01",
  "prices": {
@@ -7,73 +7,73 @@
    "currency": "USD",
    "base_date": "2026-01-02",
    "base_close": 209.14,
-   "latest_date": "2026-12-30",
-   "latest_close": 241.73,
-   "return": 0.1558
+   "latest_date": "2026-12-31",
+   "latest_close": 237.05,
+   "return": 0.1335
   },
   "003021.SZ": {
    "currency": "CNY",
    "base_date": "2026-01-05",
    "base_close": 122.16,
-   "latest_date": "2026-12-30",
-   "latest_close": 95.89,
-   "return": -0.215
+   "latest_date": "2026-12-31",
+   "latest_close": 100.01,
+   "return": -0.1813
   },
   "603728.SS": {
    "currency": "CNY",
    "base_date": "2026-01-05",
    "base_close": 71.64,
-   "latest_date": "2026-12-30",
-   "latest_close": 61.1,
-   "return": -0.1471
+   "latest_date": "2026-12-31",
+   "latest_close": 62.09,
+   "return": -0.1333
   },
   "601689.SS": {
    "currency": "CNY",
    "base_date": "2026-01-05",
    "base_close": 77.01,
-   "latest_date": "2026-12-30",
-   "latest_close": 48.1,
-   "return": -0.3754
+   "latest_date": "2026-12-31",
+   "latest_close": 51.23,
+   "return": -0.3348
   },
   "MP": {
    "currency": "USD",
    "base_date": "2026-01-02",
    "base_close": 54.97,
-   "latest_date": "2026-12-30",
-   "latest_close": 41.92,
-   "return": -0.2375
+   "latest_date": "2026-12-31",
+   "latest_close": 42.06,
+   "return": -0.2349
   },
   "USAR": {
    "currency": "USD",
    "base_date": "2026-01-02",
    "base_close": 14.15,
-   "latest_date": "2026-12-30",
-   "latest_close": 6.69,
-   "return": -0.5273
+   "latest_date": "2026-12-31",
+   "latest_close": 6.38,
+   "return": -0.5491
   },
   "NEO.TO": {
    "currency": "CAD",
    "base_date": "2026-01-02",
    "base_close": 16.89,
-   "latest_date": "2026-12-30",
-   "latest_close": 29.73,
-   "return": 0.7602
+   "latest_date": "2026-12-31",
+   "latest_close": 29.65,
+   "return": 0.7555
   },
   "UUUU": {
    "currency": "USD",
    "base_date": "2026-01-02",
    "base_close": 16.68,
-   "latest_date": "2026-12-30",
-   "latest_close": 6.52,
-   "return": -0.6092
+   "latest_date": "2026-12-31",
+   "latest_close": 6.64,
+   "return": -0.6016
   },
   "LYC.AX": {
    "currency": "AUD",
    "base_date": "2026-01-01",
    "base_close": 12.22,
-   "latest_date": "2026-12-30",
-   "latest_close": 17.0,
-   "return": 0.3912
+   "latest_date": "2026-12-31",
+   "latest_close": 17.2,
+   "return": 0.4075
   },
   "4063.T": {
    "currency": "JPY",
@@ -87,25 +87,25 @@
    "currency": "CNY",
    "base_date": "2026-01-05",
    "base_close": 34.7,
-   "latest_date": "2026-12-30",
-   "latest_close": 25.99,
-   "return": -0.251
+   "latest_date": "2026-12-31",
+   "latest_close": 26.69,
+   "return": -0.2308
   },
   "000970.SZ": {
    "currency": "CNY",
    "base_date": "2026-01-05",
    "base_close": 13.7,
-   "latest_date": "2026-12-30",
-   "latest_close": 9.7,
-   "return": -0.292
+   "latest_date": "2026-12-31",
+   "latest_close": 9.77,
+   "return": -0.2869
   },
   "NOVT": {
    "currency": "USD",
    "base_date": "2026-01-02",
    "base_close": 111.14,
-   "latest_date": "2026-12-30",
-   "latest_close": 142.18,
-   "return": 0.2793
+   "latest_date": "2026-12-31",
+   "latest_close": 139.19,
+   "return": 0.2524
   },
   "SHA0.DE": {
    "currency": "EUR",
@@ -119,33 +119,33 @@
    "currency": "CNY",
    "base_date": "2026-01-05",
    "base_close": 70.62,
-   "latest_date": "2026-12-30",
-   "latest_close": 58.92,
-   "return": -0.1657
+   "latest_date": "2026-12-31",
+   "latest_close": 60.64,
+   "return": -0.1413
   },
   "300007.SZ": {
    "currency": "CNY",
    "base_date": "2026-01-05",
    "base_close": 63.48,
-   "latest_date": "2026-12-30",
-   "latest_close": 34.88,
-   "return": -0.4505
+   "latest_date": "2026-12-31",
+   "latest_close": 36.36,
+   "return": -0.4272
   },
   "NVDA": {
    "currency": "USD",
    "base_date": "2026-01-02",
    "base_close": 188.85,
-   "latest_date": "2026-12-30",
-   "latest_close": 137.18,
-   "return": -0.2736
+   "latest_date": "2026-12-31",
+   "latest_close": 135.44,
+   "return": -0.2828
   },
   "MU": {
    "currency": "USD",
    "base_date": "2026-01-02",
    "base_close": 315.42,
-   "latest_date": "2026-12-30",
-   "latest_close": 712.05,
-   "return": 1.2575
+   "latest_date": "2026-12-31",
+   "latest_close": 686.35,
+   "return": 1.176
   },
   "000660.KS": {
    "currency": "KRW",
@@ -175,33 +175,33 @@
    "currency": "USD",
    "base_date": "2026-01-02",
    "base_close": 172.98,
-   "latest_date": "2026-12-30",
-   "latest_close": 162.54,
-   "return": -0.0604
+   "latest_date": "2026-12-31",
+   "latest_close": 159.04,
+   "return": -0.0806
   },
   "NXPI": {
    "currency": "USD",
    "base_date": "2026-01-02",
    "base_close": 221.28,
-   "latest_date": "2026-12-30",
-   "latest_close": 270.47,
-   "return": 0.2223
+   "latest_date": "2026-12-31",
+   "latest_close": 263.04,
+   "return": 0.1887
   },
   "9660.HK": {
    "currency": "HKD",
    "base_date": "2026-01-02",
    "base_close": 8.99,
-   "latest_date": "2026-12-30",
-   "latest_close": 3.49,
-   "return": -0.6112
+   "latest_date": "2026-12-31",
+   "latest_close": 3.64,
+   "return": -0.5951
   },
   "2049.TW": {
    "currency": "TWD",
    "base_date": "2026-01-02",
    "base_close": 196.0,
-   "latest_date": "2026-12-30",
-   "latest_close": 386.0,
-   "return": 0.9694
+   "latest_date": "2026-12-31",
+   "latest_close": 396.5,
+   "return": 1.023
   },
   "6481.T": {
    "currency": "JPY",
@@ -215,41 +215,41 @@
    "currency": "USD",
    "base_date": "2026-01-02",
    "base_close": 249.87,
-   "latest_date": "2026-12-30",
-   "latest_close": 336.77,
-   "return": 0.3478
+   "latest_date": "2026-12-31",
+   "latest_close": 335.29,
+   "return": 0.3419
   },
   "603009.SS": {
    "currency": "CNY",
    "base_date": "2026-01-05",
    "base_close": 49.0,
-   "latest_date": "2026-12-30",
-   "latest_close": 77.59,
-   "return": 0.5835
+   "latest_date": "2026-12-31",
+   "latest_close": 81.48,
+   "return": 0.6629
   },
   "603667.SS": {
    "currency": "CNY",
    "base_date": "2026-01-05",
    "base_close": 74.2,
-   "latest_date": "2026-12-30",
-   "latest_close": 56.04,
-   "return": -0.2447
+   "latest_date": "2026-12-31",
+   "latest_close": 60.77,
+   "return": -0.181
   },
   "300100.SZ": {
    "currency": "CNY",
    "base_date": "2026-01-05",
    "base_close": 39.32,
-   "latest_date": "2026-12-30",
-   "latest_close": 25.01,
-   "return": -0.3639
+   "latest_date": "2026-12-31",
+   "latest_close": 25.74,
+   "return": -0.3454
   },
   "601100.SS": {
    "currency": "CNY",
    "base_date": "2026-01-05",
    "base_close": 113.5,
-   "latest_date": "2026-12-30",
-   "latest_close": 112.88,
-   "return": -0.0055
+   "latest_date": "2026-12-31",
+   "latest_close": 116.92,
+   "return": 0.0301
   },
   "6324.T": {
    "currency": "JPY",
@@ -279,25 +279,25 @@
    "currency": "USD",
    "base_date": "2026-01-02",
    "base_close": 86.29,
-   "latest_date": "2026-12-30",
-   "latest_close": 108.23,
-   "return": 0.2543
+   "latest_date": "2026-12-31",
+   "latest_close": 106.19,
+   "return": 0.2307
   },
   "SKF-B.ST": {
    "currency": "SEK",
    "base_date": "2026-01-02",
    "base_close": 247.9,
    "latest_date": "2026-12-30",
-   "latest_close": 276.7,
-   "return": 0.1162
+   "latest_close": 276.3,
+   "return": 0.1146
   },
   "688017.SS": {
    "currency": "CNY",
    "base_date": "2026-01-05",
    "base_close": 191.06,
-   "latest_date": "2026-12-30",
-   "latest_close": 305.5,
-   "return": 0.599
+   "latest_date": "2026-12-31",
+   "latest_close": 324.81,
+   "return": 0.7
   }
  }
 }
