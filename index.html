@@ -320,7 +320,8 @@ function madeBy(m, k) {
   }
   const a = first(get(m, 'actuators.made'));
   if (filled(a)) return {text: String(a.value), weak: press(a.grade), tip: `${said(a)}.${a.note ? ' ' + a.note : ''}`};
-  const gs = (get(m, 'actuators.groups') || []).filter(g => g.made === 'in-house' || (g.made === 'supplier' && g.supplier));
+  // hands have their own field (hands.made); a hands entry alone does not say who makes the robot's actuators
+  const gs = (get(m, 'actuators.groups') || []).filter(g => g.group !== 'hands' && (g.made === 'in-house' || (g.made === 'supplier' && g.supplier)));
   const label = g => g.made === 'supplier' ? name(g.supplier) : 'in-house' + (g.supplier ? ' with ' + name(g.supplier) : '');
   return gs.length ? {text: [...new Set(gs.map(label))].join(', '), weak: gs.every(g => press(g.grade)), tip: gs.map(g => `${g.group}: ${label(g)} (${said(g)}).`).join(' ')} : null;
 }

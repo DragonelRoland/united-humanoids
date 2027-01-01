@@ -121,6 +121,14 @@
    "grade": "spec",
    "note": "Post gives no volumes or contract terms. 'Fully rotational joints' is from the launch post."
   },
+  "made": {
+   "value": "Hyundai Mobis (agreed)",
+   "as_of": "2026-01-07",
+   "source": "Boston Dynamics, Hyundai Mobis collaboration post",
+   "url": "https://bostondynamics.com/news/hyundai-mobis-forms-strategic-collaboration-framework-with-boston-dynamics/",
+   "grade": "spec",
+   "note": "Hyundai Mobis 'will supply actuators for Atlas'; not stated as fitted. The hands are Boston Dynamics' own (see hands). Page read again on 2026-12-30."
+  },
   "count": {
    "status": "not_published",
    "checked": "2026-12-21",
