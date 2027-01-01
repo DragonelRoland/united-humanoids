@@ -7,14 +7,14 @@
  "form": "biped",
  "last_reviewed": "2026-12-20",
  "confirmed_by_maker": null,
- "one_line": "Consumer home humanoid with tendon-driven joints, sold to US customers by pre-order since 28 Oct 2025; as of 20 Dec 2026 no customer delivery is confirmed.",
+ "one_line": "Consumer home humanoid with tendon-driven joints, sold to US customers by pre-order since 28 Oct 2025; the first units went to friends and family of 1X staff in December 2026.",
  "status": {
   "value": "pilot",
   "as_of": "2026-04-30",
   "source": "1X, NEO factory post",
   "url": "https://www.1x.tech/discover/neo-factory",
   "grade": "spec",
-  "note": "Factory in Hayward is in full-scale production, but no customer delivery is confirmed, so listed as pilot, not production."
+  "note": "First deliveries (Dec 2026) went only to friends and family of the team, in limited number; listed as pilot, not production."
  },
  "announced": {
   "value": "2025-10-28",
@@ -26,10 +26,12 @@
  },
  "first_delivery": [
   {
-   "status": "not_published",
-   "checked": "2026-12-20",
-   "checked_url": "https://www.1x.tech/neo",
-   "note": "Order page says 'US Deliveries start 2026'; no delivery date is given. Pages read: product page, order page, newsroom posts to 2026-07-09."
+   "value": "2026-12",
+   "as_of": "2026-12-29",
+   "source": "1X, 2026 Update (letter from Bernt Bornich)",
+   "url": "https://www.1x.tech/discover/1x-2026-update",
+   "grade": "spec",
+   "note": "'The first units have already shipped to pre-order holders'; this month they went to friends and family of the company. Read on 2027-01-01."
   },
   {
    "value": "2026-12",
@@ -298,10 +300,12 @@
   },
   "units_shipped": [
    {
-    "status": "not_published",
-    "checked": "2026-12-20",
-    "checked_url": "https://www.1x.tech/neo",
-    "note": "No customer delivery announced on the product page, order page or newsroom up to 2026-07-09 (latest post found)."
+    "value": "first units, no count",
+    "as_of": "2026-12-29",
+    "source": "1X, Delivery Update",
+    "url": "https://www.1x.tech/discover/1x-delivery-update",
+    "grade": "spec",
+    "note": "Deliveries began in the Bay Area in 2026 to friends and family of the team who hold pre-orders; 'a limited number'. Read on 2027-01-01."
    },
    {
     "value": 0,
